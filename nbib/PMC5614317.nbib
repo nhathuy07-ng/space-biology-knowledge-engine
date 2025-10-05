@@ -1,0 +1,108 @@
+PMID- 28829425
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180205
+LR  - 20250530
+IS  - 1940-087X (Electronic)
+IS  - 1940-087X (Linking)
+IP  - 126
+DP  - 2017 Aug 15
+TI  - Real-time In Vivo Recording of Arabidopsis Calcium Signals During Insect Feeding 
+      Using a Fluorescent Biosensor.
+LID - 10.3791/56142 [doi]
+LID - 56142
+AB  - Calcium ions are predicted to be key signaling entities during biotic 
+      interactions, with calcium signaling forming an established part of the plant 
+      defense response to microbial elicitors and to wounding caused by chewing 
+      insects, eliciting systemic calcium signals in plants. However, the role of 
+      calcium in vivo during biotic stress is still unclear. This protocol describes 
+      the use of a genetically-encoded calcium sensor to detect calcium signals in 
+      plants during feeding by a hemipteran pest. Hemipterans such as aphids pierce a 
+      small number of cells with specialized, elongated sucking mouthparts, making them 
+      the ideal tool to study calcium dynamics when a plant is faced with a biotic 
+      stress, which is distinct from a wounding response. In addition, fluorescent 
+      biosensors are revolutionizing the measurement of signaling molecules in vivo in 
+      both animals and plants. Expressing a GFP-based calcium biosensor, GCaMP3, in the 
+      model plant Arabidopsis thaliana allows for the real-time imaging of plant 
+      calcium dynamics during insect feeding, with a high spatial and temporal 
+      resolution. A repeatable and robust assay has been developed using the 
+      fluorescence microscopy of detached GCaMP3 leaves, allowing for the continuous 
+      measurement of cytosolic calcium dynamics before, during, and after insect 
+      feeding. This reveals a highly-localized rapid calcium elevation around the aphid 
+      feeding site that occurs within a few minutes. The protocol can be adapted to 
+      other biotic stresses, such as additional insect species, while the use of 
+      Arabidopsis thaliana allows for the rapid generation of mutants to facilitate the 
+      molecular analysis of the phenomenon.
+FAU - Vincent, Thomas R
+AU  - Vincent TR
+AD  - Department of Metabolic Biology, John Innes Centre, Norwich Research Park.
+FAU - Canham, James
+AU  - Canham J
+AD  - Department of Metabolic Biology, John Innes Centre, Norwich Research Park.
+FAU - Toyota, Masatsugu
+AU  - Toyota M
+AD  - Department of Botany, University of Wisconsin, Madison; Department of 
+      Biochemistry and Molecular Biology, Saitama University; Precursory Research for 
+      Embryonic Science and Technology (PRESTO), Japan Science and Technology Agency 
+      (JST).
+FAU - Avramova, Marieta
+AU  - Avramova M
+AD  - Department of Metabolic Biology, John Innes Centre, Norwich Research Park.
+FAU - Mugford, Sam T
+AU  - Mugford ST
+AD  - Department of Cell and Developmental Biology, John Innes Centre, Norwich Research 
+      Park.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - Department of Botany, University of Wisconsin, Madison.
+FAU - Miller, Anthony J
+AU  - Miller AJ
+AD  - Department of Metabolic Biology, John Innes Centre, Norwich Research Park.
+FAU - Hogenhout, Saskia
+AU  - Hogenhout S
+AD  - Department of Cell and Developmental Biology, John Innes Centre, Norwich Research 
+      Park; saskia.hogenhout@jic.ac.uk.
+FAU - Sanders, Dale
+AU  - Sanders D
+AD  - Department of Metabolic Biology, John Innes Centre, Norwich Research Park; 
+      dale.sanders@jic.ac.uk.
+LA  - eng
+GR  - BBS/E/J/000C0623/BB_/Biotechnology and Biological Sciences Research 
+      Council/United Kingdom
+GR  - B/JJ004561/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+PT  - Journal Article
+PT  - Video-Audio Media
+DEP - 20170815
+PL  - United States
+TA  - J Vis Exp
+JT  - Journal of visualized experiments : JoVE
+JID - 101313252
+RN  - 147336-22-9 (Green Fluorescent Proteins)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+MH  - Animals
+MH  - Aphids/*physiology
+MH  - Arabidopsis/genetics/metabolism
+MH  - Biosensing Techniques/*methods
+MH  - Calcium/*analysis/metabolism
+MH  - *Calcium Signaling
+MH  - Cytosol/metabolism
+MH  - Green Fluorescent Proteins/genetics/metabolism
+MH  - Microscopy, Fluorescence/instrumentation/*methods
+MH  - Plant Leaves/metabolism
+MH  - Plants, Genetically Modified
+MH  - Video Recording/methods
+PMC - PMC5614317
+EDAT- 2017/08/23 06:00
+MHDA- 2018/02/06 06:00
+PMCR- 2017/08/15
+CRDT- 2017/08/23 06:00
+PHST- 2017/08/23 06:00 [entrez]
+PHST- 2017/08/23 06:00 [pubmed]
+PHST- 2018/02/06 06:00 [medline]
+PHST- 2017/08/15 00:00 [pmc-release]
+AID - 56142 [pii]
+AID - 10.3791/56142 [doi]
+PST - epublish
+SO  - J Vis Exp. 2017 Aug 15;(126):56142. doi: 10.3791/56142.

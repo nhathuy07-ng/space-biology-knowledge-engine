@@ -1,0 +1,215 @@
+PMID- 31629686
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200825
+LR  - 20201218
+IS  - 2405-4720 (Electronic)
+IS  - 2405-4712 (Print)
+IS  - 2405-4712 (Linking)
+VI  - 9
+IP  - 6
+DP  - 2019 Dec 18
+TI  - MetaMiner: A Scalable Peptidogenomics Approach for Discovery of Ribosomal Peptide 
+      Natural Products with Blind Modifications from Microbial Communities.
+PG  - 600-608.e4
+LID - S2405-4712(19)30312-6 [pii]
+LID - 10.1016/j.cels.2019.09.004 [doi]
+AB  - Ribosomally synthesized and post-translationally modified peptides (RiPPs) are an 
+      important class of natural products that contain antibiotics and a variety of 
+      other bioactive compounds. The existing methods for discovery of RiPPs by 
+      combining genome mining and computational mass spectrometry are limited to 
+      discovering specific classes of RiPPs from small datasets, and these methods fail 
+      to handle unknown post-translational modifications. Here, we present MetaMiner, a 
+      software tool for addressing these challenges that is compatible with large-scale 
+      screening platforms for natural product discovery. After searching millions of 
+      spectra in the Global Natural Products Social (GNPS) molecular networking 
+      infrastructure against just eight genomic and metagenomic datasets, MetaMiner 
+      discovered 31 known and seven unknown RiPPs from diverse microbial communities, 
+      including human microbiome and lichen microbiome, and microorganisms isolated 
+      from the International Space Station.
+CI  - Copyright (c) 2019 Elsevier Inc. All rights reserved.
+FAU - Cao, Liu
+AU  - Cao L
+AD  - Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, 
+      USA.
+FAU - Gurevich, Alexey
+AU  - Gurevich A
+AD  - Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. 
+      Petersburg State University, St. Petersburg, Russia.
+FAU - Alexander, Kelsey L
+AU  - Alexander KL
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, 
+      University of California, San Diego, San Diego, CA, USA; Department of Chemistry 
+      and Biochemistry, University of California, San Diego, San Diego, CA, USA.
+FAU - Naman, C Benjamin
+AU  - Naman CB
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, 
+      University of California, San Diego, San Diego, CA, USA; Li Dak Sum Yip Yio Chin 
+      Kenneth Li Marine Biopharmaceutical Research Center, Department of Marine 
+      Pharmacy, College of Food and Pharmaceutical Sciences, Ningbo University, Ningbo, 
+      Zhejiang, China.
+FAU - Leao, Tiago
+AU  - Leao T
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, 
+      University of California, San Diego, San Diego, CA, USA.
+FAU - Glukhov, Evgenia
+AU  - Glukhov E
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, 
+      University of California, San Diego, San Diego, CA, USA.
+FAU - Luzzatto-Knaan, Tal
+AU  - Luzzatto-Knaan T
+AD  - Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and 
+      Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA.
+FAU - Vargas, Fernando
+AU  - Vargas F
+AD  - Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and 
+      Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA.
+FAU - Quinn, Robby
+AU  - Quinn R
+AD  - Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and 
+      Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA.
+FAU - Bouslimani, Amina
+AU  - Bouslimani A
+AD  - Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and 
+      Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA.
+FAU - Nothias, Louis Felix
+AU  - Nothias LF
+AD  - Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and 
+      Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA.
+FAU - Sanders, Jon G
+AU  - Sanders JG
+AD  - Department of Pediatrics, University of California, San Diego School of Medicine, 
+      San Diego, CA, USA.
+FAU - Benitez, Rodolfo A S
+AU  - Benitez RAS
+AD  - Department of Pediatrics, University of California, San Diego School of Medicine, 
+      San Diego, CA, USA.
+FAU - Thompson, Luke R
+AU  - Thompson LR
+AD  - Department of Biological Sciences and Northern Gulf Institute, University of 
+      Southern Mississippi, Hattiesburg, MS, USA; Ocean Chemistry and Ecosystems 
+      Division, Atlantic Oceanographic and Meteorological Laboratory, National Oceanic 
+      and Atmospheric Administration, stationed at Southwest Fisheries Science Center, 
+      La Jolla, CA, USA.
+FAU - Hamid, Md-Nafiz
+AU  - Hamid MN
+AD  - Department of Veterinary Microbiology and Preventive Medicine, Iowa State 
+      University, Ames, IA, USA; Interdepartmental program in Bioinformatics and 
+      Computational Biology, Iowa State University, Ames, IA, USA.
+FAU - Morton, James T
+AU  - Morton JT
+AD  - Department of Pediatrics, University of California, San Diego School of Medicine, 
+      San Diego, CA, USA; Department of Computer Science and Engineering, University of 
+      California, San Diego, San Diego, CA, USA.
+FAU - Mikheenko, Alla
+AU  - Mikheenko A
+AD  - Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. 
+      Petersburg State University, St. Petersburg, Russia.
+FAU - Shlemov, Alexander
+AU  - Shlemov A
+AD  - Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. 
+      Petersburg State University, St. Petersburg, Russia.
+FAU - Korobeynikov, Anton
+AU  - Korobeynikov A
+AD  - Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. 
+      Petersburg State University, St. Petersburg, Russia; Department of Mathematics 
+      and Mechanics, St. Petersburg State University, St. Petersburg, Russia.
+FAU - Friedberg, Iddo
+AU  - Friedberg I
+AD  - Department of Veterinary Microbiology and Preventive Medicine, Iowa State 
+      University, Ames, IA, USA; Interdepartmental program in Bioinformatics and 
+      Computational Biology, Iowa State University, Ames, IA, USA.
+FAU - Knight, Rob
+AU  - Knight R
+AD  - Department of Pediatrics, University of California, San Diego School of Medicine, 
+      San Diego, CA, USA; Department of Computer Science and Engineering, University of 
+      California, San Diego, San Diego, CA, USA; Center for Microbiome Innovation, 
+      Jacobs School of Engineering, University of California San Diego, San Diego, CA, 
+      USA; Department of Bioengineering, University of California, San Diego, San 
+      Diego, CA, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA.
+FAU - Gerwick, William H
+AU  - Gerwick WH
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, 
+      University of California, San Diego, San Diego, CA, USA.
+FAU - Gerwick, Lena
+AU  - Gerwick L
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, 
+      University of California, San Diego, San Diego, CA, USA.
+FAU - Dorrestein, Pieter C
+AU  - Dorrestein PC
+AD  - Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and 
+      Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA; 
+      Center for Microbiome Innovation, Jacobs School of Engineering, University of 
+      California San Diego, San Diego, CA, USA.
+FAU - Pevzner, Pavel A
+AU  - Pevzner PA
+AD  - Department of Computer Science and Engineering, University of California, San 
+      Diego, San Diego, CA, USA; Center for Microbiome Innovation, Jacobs School of 
+      Engineering, University of California San Diego, San Diego, CA, USA.
+FAU - Mohimani, Hosein
+AU  - Mohimani H
+AD  - Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, 
+      USA; Department of Computer Science and Engineering, University of California, 
+      San Diego, San Diego, CA, USA. Electronic address: hoseinm@andrew.cmu.edu.
+LA  - eng
+GR  - R01 GM118815/GM/NIGMS NIH HHS/United States
+GR  - R01 GM107550/GM/NIGMS NIH HHS/United States
+GR  - P41 GM103484/GM/NIGMS NIH HHS/United States
+GR  - R01 GM097509/GM/NIGMS NIH HHS/United States
+GR  - T32 CA009523/CA/NCI NIH HHS/United States
+GR  - DP2 GM137413/GM/NIGMS NIH HHS/United States
+GR  - R01 GM065490/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20191016
+PL  - United States
+TA  - Cell Syst
+JT  - Cell systems
+JID - 101656080
+RN  - 0 (Peptides)
+SB  - IM
+MH  - Computational Biology/*methods
+MH  - Genomics/methods
+MH  - Humans
+MH  - Microbiota/*genetics
+MH  - Peptides/chemistry
+MH  - Protein Processing, Post-Translational/*genetics
+MH  - Ribosomes/genetics
+MH  - Software
+PMC - PMC6952069
+MID - NIHMS1545138
+OTO - NOTNLM
+OT  - computational mass spectrometry
+OT  - metagenomics
+OT  - microbial metabolites
+OT  - natural products discovery
+OT  - ribosomally synthesized and post-translationally modified peptides
+EDAT- 2019/10/21 06:00
+MHDA- 2020/08/26 06:00
+PMCR- 2020/12/18
+CRDT- 2019/10/21 06:00
+PHST- 2019/01/11 00:00 [received]
+PHST- 2019/04/23 00:00 [revised]
+PHST- 2019/09/12 00:00 [accepted]
+PHST- 2019/10/21 06:00 [pubmed]
+PHST- 2020/08/26 06:00 [medline]
+PHST- 2019/10/21 06:00 [entrez]
+PHST- 2020/12/18 00:00 [pmc-release]
+AID - S2405-4712(19)30312-6 [pii]
+AID - 10.1016/j.cels.2019.09.004 [doi]
+PST - ppublish
+SO  - Cell Syst. 2019 Dec 18;9(6):600-608.e4. doi: 10.1016/j.cels.2019.09.004. Epub 
+      2019 Oct 16.

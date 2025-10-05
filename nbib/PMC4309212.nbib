@@ -1,0 +1,102 @@
+PMID- 25667933
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20151116
+LR  - 20230120
+IS  - 2314-6141 (Electronic)
+IS  - 2314-6133 (Print)
+VI  - 2015
+DP  - 2015
+TI  - Genes required for survival in microgravity revealed by genome-wide yeast 
+      deletion collections cultured during spaceflight.
+PG  - 976458
+LID - 10.1155/2015/976458 [doi]
+LID - 976458
+AB  - Spaceflight is a unique environment with profound effects on biological systems 
+      including tissue redistribution and musculoskeletal stresses. However, the more 
+      subtle biological effects of spaceflight on cells and organisms are difficult to 
+      measure in a systematic, unbiased manner. Here we test the utility of the 
+      molecularly barcoded yeast deletion collection to provide a quantitative 
+      assessment of the effects of microgravity on a model organism. We developed 
+      robust hardware to screen, in parallel, the complete collection of ~4800 
+      homozygous and ~5900 heterozygous (including ~1100 single-copy deletions of 
+      essential genes) yeast deletion strains, each carrying unique DNA that acts as 
+      strain identifiers. We compared strain fitness for the homozygous and 
+      heterozygous yeast deletion collections grown in spaceflight and ground, as well 
+      as plus and minus hyperosmolar sodium chloride, providing a second additive 
+      stressor. The genome-wide sensitivity profiles obtained from these treatments 
+      were then queried for their similarity to a compendium of drugs whose effects on 
+      the yeast collection have been previously reported. We found that the effects of 
+      spaceflight have high concordance with the effects of DNA-damaging agents and 
+      changes in redox state, suggesting mechanisms by which spaceflight may negatively 
+      affect cell fitness.
+FAU - Nislow, Corey
+AU  - Nislow C
+AD  - Faculty of Pharmaceutical Sciences, The University of British Columbia, 
+      Vancouver, BC, Canada V6T 1Z3.
+FAU - Lee, Anna Y
+AU  - Lee AY
+AD  - Donnelly CCBR, University of Toronto, Toronto, ON, Canada M5S 3E1.
+FAU - Allen, Patricia L
+AU  - Allen PL
+AD  - Durham VA Medical Center, Research & Development Service, Durham, NC 27705, USA.
+FAU - Giaever, Guri
+AU  - Giaever G
+AD  - Faculty of Pharmaceutical Sciences, The University of British Columbia, 
+      Vancouver, BC, Canada V6T 1Z3.
+FAU - Smith, Andrew
+AU  - Smith A
+AD  - Donnelly CCBR, University of Toronto, Toronto, ON, Canada M5S 3E1.
+FAU - Gebbia, Marinella
+AU  - Gebbia M
+AD  - Donnelly CCBR, University of Toronto, Toronto, ON, Canada M5S 3E1.
+FAU - Stodieck, Louis S
+AU  - Stodieck LS
+AD  - Bioserve Space Technologies, University of Colorado, Boulder, CO 80309, USA.
+FAU - Hammond, Jeffrey S
+AU  - Hammond JS
+AD  - The Institute for Medical Research, Durham, NC 27705, USA.
+FAU - Birdsall, Holly H
+AU  - Birdsall HH
+AD  - Department of Veterans Affairs Office of Research and Development, Washington, DC 
+      20420, USA ; Departments of Otorhinolaryngology, Immunology, and Psychiatry, 
+      Baylor College of Medicine, Houston, TX 77030, USA.
+FAU - Hammond, Timothy G
+AU  - Hammond TG
+AD  - Durham VA Medical Center, Research & Development Service, Durham, NC 27705, USA ; 
+      Department of Veterans Affairs Office of Research and Development, Washington, DC 
+      20420, USA ; Nephrology Division, Department of Internal Medicine, Duke 
+      University School of Medicine, Durham, NC 27705, USA ; Nephrology Section, 
+      Department of Internal Medicine, George Washington University School of Medicine, 
+      Washington, DC 20052, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20150113
+PL  - United States
+TA  - Biomed Res Int
+JT  - BioMed research international
+JID - 101600173
+RN  - 0 (DNA, Fungal)
+SB  - IM
+MH  - DNA, Fungal/genetics
+MH  - Evaluation Studies as Topic
+MH  - Sequence Deletion/*genetics
+MH  - Space Flight/methods
+MH  - Weightlessness
+MH  - Yeasts/*genetics/*physiology
+PMC - PMC4309212
+EDAT- 2015/02/11 06:00
+MHDA- 2015/11/17 06:00
+PMCR- 2015/01/13
+CRDT- 2015/02/11 06:00
+PHST- 2014/05/15 00:00 [received]
+PHST- 2014/09/30 00:00 [revised]
+PHST- 2014/10/15 00:00 [accepted]
+PHST- 2015/02/11 06:00 [entrez]
+PHST- 2015/02/11 06:00 [pubmed]
+PHST- 2015/11/17 06:00 [medline]
+PHST- 2015/01/13 00:00 [pmc-release]
+AID - 10.1155/2015/976458 [doi]
+PST - ppublish
+SO  - Biomed Res Int. 2015;2015:976458. doi: 10.1155/2015/976458. Epub 2015 Jan 13.

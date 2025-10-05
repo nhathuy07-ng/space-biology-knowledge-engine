@@ -1,0 +1,96 @@
+PMID- 28423006
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170428
+LR  - 20240922
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 12
+IP  - 4
+DP  - 2017
+TI  - Transcriptome and proteome responses in RNAlater preserved tissue of Arabidopsis 
+      thaliana.
+PG  - e0175943
+LID - 10.1371/journal.pone.0175943 [doi]
+LID - e0175943
+AB  - Tissue preservation is a minimal requirement for the success of plant RNA and 
+      protein expression studies. The standard of snap-freezing in liquid nitrogen is 
+      not always practical or possible. RNAlater, a concentrated solution of ammonium 
+      and cesium sulfates, has become a standard preservative in the absence of liquid 
+      nitrogen. Here, we demonstrate the effectiveness of RNAlater in preserving both 
+      RNA and proteins in Arabidopsis thaliana tissues for use in RNAseq and LC-MS/MS 
+      analysis of proteins. While successful in preserving plant material, a 
+      transcriptomic and proteomic response is evident. Specifically, 5770 gene 
+      transcripts, 84 soluble proteins, and 120 membrane-bound proteins were found to 
+      be differentially expressed at a log-fold change of +/-1 (P </= 0.05). This response 
+      is mirrored in the abundance of post-translational modifications, with 23 of the 
+      108 (21.3%) phosphorylated proteins showing altered abundance at a log-fold 
+      change of +/-1 (P </= 0.05). While RNAlater is effective in preserving biological 
+      information, our findings warrant caution in its use for transcriptomic and 
+      proteomic experiments.
+FAU - Kruse, Colin P S
+AU  - Kruse CPS
+AUID- ORCID: 0000-0001-7070-8889
+AD  - Department of Environmental and Plant Biology, Ohio University, Athens, OH, 
+      United States of America.
+FAU - Basu, Proma
+AU  - Basu P
+AD  - Department of Environmental and Plant Biology, Ohio University, Athens, OH, 
+      United States of America.
+FAU - Luesse, Darron R
+AU  - Luesse DR
+AD  - Department of Biological Sciences, Southern Illinois University Edwardsville, 
+      Edwardsville, IL, United States of America.
+FAU - Wyatt, Sarah E
+AU  - Wyatt SE
+AD  - Department of Environmental and Plant Biology, Ohio University, Athens, OH, 
+      United States of America.
+LA  - eng
+GR  - P30 CA091842/CA/NCI NIH HHS/United States
+GR  - UL1 TR000448/TR/NCATS NIH HHS/United States
+PT  - Journal Article
+DEP - 20170419
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Fixatives)
+RN  - 0 (RNA, Plant)
+RN  - 1KSV9V4Y4I (Cesium)
+RN  - 8D6R91CS62 (cesium sulfate)
+RN  - SU46BAM238 (Ammonium Sulfate)
+SB  - IM
+MH  - Ammonium Sulfate/chemistry
+MH  - Arabidopsis/*genetics
+MH  - Arabidopsis Proteins/*genetics
+MH  - Cesium/chemistry
+MH  - Chromatography, Liquid
+MH  - Fixatives/chemistry
+MH  - Gene Expression Profiling
+MH  - *Gene Expression Regulation, Plant
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Oxidation-Reduction
+MH  - Phosphorylation
+MH  - *Protein Processing, Post-Translational
+MH  - RNA, Plant/*genetics
+MH  - Tandem Mass Spectrometry
+MH  - Tissue Preservation/*methods
+MH  - *Transcriptome
+PMC - PMC5397022
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2017/04/20 06:00
+MHDA- 2017/04/30 06:00
+PMCR- 2017/04/19
+CRDT- 2017/04/20 06:00
+PHST- 2016/12/15 00:00 [received]
+PHST- 2017/04/03 00:00 [accepted]
+PHST- 2017/04/20 06:00 [entrez]
+PHST- 2017/04/20 06:00 [pubmed]
+PHST- 2017/04/30 06:00 [medline]
+PHST- 2017/04/19 00:00 [pmc-release]
+AID - PONE-D-16-49469 [pii]
+AID - 10.1371/journal.pone.0175943 [doi]
+PST - epublish
+SO  - PLoS One. 2017 Apr 19;12(4):e0175943. doi: 10.1371/journal.pone.0175943. 
+      eCollection 2017.

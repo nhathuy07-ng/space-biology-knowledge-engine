@@ -1,0 +1,121 @@
+PMID- 37449525
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230811
+LR  - 20250530
+IS  - 2050-084X (Electronic)
+IS  - 2050-084X (Linking)
+VI  - 12
+DP  - 2023 Jul 14
+TI  - The AUX1-AFB1-CNGC14 module establishes a longitudinal root surface pH profile.
+LID - 10.7554/eLife.85193 [doi]
+LID - e85193
+AB  - Plant roots navigate in the soil environment following the gravity vector. Cell 
+      divisions in the meristem and rapid cell growth in the elongation zone propel the 
+      root tips through the soil. Actively elongating cells acidify their apoplast to 
+      enable cell wall extension by the activity of plasma membrane AHA H(+)-ATPases. 
+      The phytohormone auxin, central regulator of gravitropic response and root 
+      development, inhibits root cell growth, likely by rising the pH of the apoplast. 
+      However, the role of auxin in the regulation of the apoplastic pH gradient along 
+      the root tip is unclear. Here, we show, by using an improved method for 
+      visualization and quantification of root surface pH, that the Arabidopsis 
+      thaliana root surface pH shows distinct acidic and alkaline zones, which are not 
+      primarily determined by the activity of AHA H(+)-ATPases. Instead, the distinct 
+      domain of alkaline pH in the root transition zone is controlled by a rapid auxin 
+      response module, consisting of the AUX1 auxin influx carrier, the AFB1 auxin 
+      co-receptor, and the CNCG14 calcium channel. We demonstrate that the rapid auxin 
+      response pathway is required for an efficient navigation of the root tip.
+CI  - (c) 2023, Serre, Wernerova et al.
+FAU - Serre, Nelson B C
+AU  - Serre NBC
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+FAU - Wernerova, Dasa
+AU  - Wernerova D
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+AD  - Institute of Cell and Interaction Biology, Heinrich-Heine-University Dusseldorf, 
+      Dusseldorf, Germany.
+FAU - Vittal, Pruthvi
+AU  - Vittal P
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+FAU - Dubey, Shiv Mani
+AU  - Dubey SM
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+FAU - Medvecka, Eva
+AU  - Medvecka E
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+FAU - Jelinkova, Adriana
+AU  - Jelinkova A
+AD  - Institute of Experimental Botany, Czech Academy of Sciences, Prague, Czech 
+      Republic.
+FAU - Petrasek, Jan
+AU  - Petrasek J
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+AD  - Institute of Experimental Botany, Czech Academy of Sciences, Prague, Czech 
+      Republic.
+FAU - Grossmann, Guido
+AU  - Grossmann G
+AUID- ORCID: 0000-0001-7529-9244
+AD  - Institute of Cell and Interaction Biology, Heinrich-Heine-University Dusseldorf, 
+      Dusseldorf, Germany.
+AD  - CEPLAS - Cluster of Excellence on Plant Sciences, Heinrich-Heine-University 
+      Dusseldorf, Dusseldorf, Germany.
+FAU - Fendrych, Matyas
+AU  - Fendrych M
+AUID- ORCID: 0000-0002-9767-8699
+AD  - Department of Experimental Plant Biology, Faculty of Science, Charles University, 
+      Prague, Czech Republic.
+LA  - eng
+GR  - 803048/ERC_/European Research Council/International
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20230714
+PL  - England
+TA  - Elife
+JT  - eLife
+JID - 101579614
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Indoleacetic Acids)
+RN  - 0 (Soil)
+RN  - EC 3.6.1.- (Adenosine Triphosphatases)
+RN  - 0 (AUX1 protein, Arabidopsis)
+RN  - 0 (CNGC14 protein, Arabidopsis)
+RN  - 0 (Cyclic Nucleotide-Gated Cation Channels)
+SB  - IM
+CIN - Elife. 2023 Aug 30;12:e91025. doi: 10.7554/eLife.91025. PMID: 37647106
+MH  - *Arabidopsis Proteins/metabolism
+MH  - Plant Roots
+MH  - *Arabidopsis/metabolism
+MH  - Indoleacetic Acids/metabolism
+MH  - Hydrogen-Ion Concentration
+MH  - Soil
+MH  - Adenosine Triphosphatases/metabolism
+MH  - Gene Expression Regulation, Plant
+MH  - Cyclic Nucleotide-Gated Cation Channels/metabolism
+PMC - PMC10414970
+OTO - NOTNLM
+OT  - A. thaliana
+OT  - auxin
+OT  - pH
+OT  - plant biology
+OT  - root
+COIS- NS, DW, PV, SD, EM, AJ, JP, GG, MF No competing interests declared
+EDAT- 2023/07/14 13:08
+MHDA- 2023/08/11 06:42
+PMCR- 2023/07/14
+CRDT- 2023/07/14 06:55
+PHST- 2022/11/26 00:00 [received]
+PHST- 2023/07/10 00:00 [accepted]
+PHST- 2023/08/11 06:42 [medline]
+PHST- 2023/07/14 13:08 [pubmed]
+PHST- 2023/07/14 06:55 [entrez]
+PHST- 2023/07/14 00:00 [pmc-release]
+AID - 85193 [pii]
+AID - 10.7554/eLife.85193 [doi]
+PST - epublish
+SO  - Elife. 2023 Jul 14;12:e85193. doi: 10.7554/eLife.85193.

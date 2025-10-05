@@ -1,0 +1,111 @@
+PMID- 22851751
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20121203
+LR  - 20240512
+IS  - 1098-5522 (Electronic)
+IS  - 0019-9567 (Print)
+IS  - 0019-9567 (Linking)
+VI  - 80
+IP  - 10
+DP  - 2012 Oct
+TI  - Identification of critical host mitochondrion-associated genes during Ehrlichia 
+      chaffeensis infections.
+PG  - 3576-86
+LID - 10.1128/IAI.00670-12 [doi]
+AB  - Ehrlichia chaffeensis is an obligate intracellular bacterium that causes human 
+      monocytic ehrlichiosis (HME). To determine what host components are important for 
+      bacterial replication, we performed microarray analysis on Drosophila 
+      melanogaster S2 cells by comparing host gene transcript levels between permissive 
+      and nonpermissive conditions for E. chaffeensis growth. Five-hundred twenty-seven 
+      genes had increased transcript levels unique to permissive growth conditions 24 h 
+      postinfection. We screened adult flies that were mutants for several of the 
+      "permissive" genes for the ability to support Ehrlichia replication. Three 
+      additional D. melanogaster fly lines with putative mutations in pyrimidine 
+      metabolism were also tested. Ten fly lines carrying mutations in the genes 
+      CG6479, separation anxiety, chitinase 11, CG6364 (Uck2), CG6543 (Echs1), withered 
+      (whd), CG15881 (Ccdc58), CG14806 (Apop1), CG11875 (Nup37), and dumpy (dp) had 
+      increased resistance to infection with Ehrlichia. Analysis of RNA by quantitative 
+      real-time reverse transcription-PCR (qRT-PCR) confirmed that the bacterial load 
+      was decreased in these mutant flies compared to wild-type infected control flies. 
+      Seven of these genes (san, Cht11, Uck2, Echs1, whd, Ccdc58, and Apop1) encoded 
+      proteins that had mitochondrial functions or could be associated with proteins 
+      with mitochondrial functions. Treatment of THP-1 cells with double-stranded RNA 
+      to silence the human UCK2 gene indicates that the disruption of the 
+      uridine-cytidine kinase affects E. chaffeensis replication in human macrophages. 
+      Experiments with cyclopentenyl cytosine (CPEC), a CTP synthetase inhibitor and 
+      cytosine, suggest that the nucleotide salvage pathway is essential for E. 
+      chaffeensis replication and that it may be important for the provision of CTP, 
+      uridine, and cytidine nucleotides.
+FAU - Von Ohlen, Tonia
+AU  - Von Ohlen T
+AD  - Kansas State University, Division of Biology, Manhattan, Kansas, USA.
+FAU - Luce-Fedrow, Alison
+AU  - Luce-Fedrow A
+FAU - Ortega, M Teresa
+AU  - Ortega MT
+FAU - Ganta, Roman R
+AU  - Ganta RR
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+LA  - eng
+GR  - RR16475/RR/NCRR NIH HHS/United States
+GR  - P20 RR017686/RR/NCRR NIH HHS/United States
+GR  - P20 RR016475/RR/NCRR NIH HHS/United States
+GR  - HD02528/HD/NICHD NIH HHS/United States
+GR  - AI088070/AI/NIAID NIH HHS/United States
+GR  - R21 AI088070/AI/NIAID NIH HHS/United States
+GR  - AI55052/AI/NIAID NIH HHS/United States
+GR  - RR17686/RR/NCRR NIH HHS/United States
+GR  - R56 AI070908/AI/NIAID NIH HHS/United States
+GR  - AI052206/AI/NIAID NIH HHS/United States
+GR  - R01 AI055052/AI/NIAID NIH HHS/United States
+GR  - R01 AI052206/AI/NIAID NIH HHS/United States
+GR  - R01 AI070908/AI/NIAID NIH HHS/United States
+GR  - P30 HD002528/HD/NICHD NIH HHS/United States
+GR  - AI070908/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20120730
+PL  - United States
+TA  - Infect Immun
+JT  - Infection and immunity
+JID - 0246127
+RN  - 0 (Drosophila Proteins)
+RN  - EC 2.7.1.48 (UCK2 protein, human)
+RN  - EC 2.7.1.48 (Uridine Kinase)
+SB  - IM
+MH  - Animals
+MH  - Cell Differentiation
+MH  - Cell Line
+MH  - Drosophila Proteins/*genetics/metabolism
+MH  - Drosophila melanogaster/*genetics/microbiology
+MH  - Ehrlichia chaffeensis/*physiology
+MH  - Ehrlichiosis/genetics/*immunology
+MH  - Gene Expression Regulation/*immunology
+MH  - Gene Knockdown Techniques
+MH  - Gene Silencing
+MH  - Granulocyte Precursor Cells/metabolism
+MH  - Humans
+MH  - Mitochondria/genetics/metabolism
+MH  - Protein Array Analysis
+MH  - Real-Time Polymerase Chain Reaction/methods
+MH  - Reverse Transcriptase Polymerase Chain Reaction/methods
+MH  - Uridine Kinase/genetics/metabolism
+PMC - PMC3457586
+EDAT- 2012/08/02 06:00
+MHDA- 2012/12/10 06:00
+PMCR- 2013/04/01
+CRDT- 2012/08/02 06:00
+PHST- 2012/08/02 06:00 [entrez]
+PHST- 2012/08/02 06:00 [pubmed]
+PHST- 2012/12/10 06:00 [medline]
+PHST- 2013/04/01 00:00 [pmc-release]
+AID - IAI.00670-12 [pii]
+AID - 00670-12 [pii]
+AID - 10.1128/IAI.00670-12 [doi]
+PST - ppublish
+SO  - Infect Immun. 2012 Oct;80(10):3576-86. doi: 10.1128/IAI.00670-12. Epub 2012 Jul 
+      30.

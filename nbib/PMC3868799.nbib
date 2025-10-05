@@ -1,0 +1,105 @@
+PMID- 24169547
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20140224
+LR  - 20211021
+IS  - 1945-7170 (Electronic)
+IS  - 0013-7227 (Print)
+IS  - 0013-7227 (Linking)
+VI  - 155
+IP  - 1
+DP  - 2014 Jan
+TI  - Bone marrow leptin signaling mediates obesity-associated adipose tissue 
+      inflammation in male mice.
+PG  - 40-6
+LID - 10.1210/en.2013-1607 [doi]
+AB  - Obesity is characterized by an increased recruitment of proinflammatory 
+      macrophages to the adipose tissue (AT), leading to systemic inflammation and 
+      metabolic disease. The pathogenesis of this AT inflammation, however, remains to 
+      be elucidated. The circulating adipokine leptin is increased in obesity and is 
+      involved in immune cell function and activation. In the present study, we 
+      investigated the role of leptin in the induction of obesity-associated 
+      inflammation. We generated radiation chimeric C57BL/6J mice reconstituted with 
+      either leptin receptor-deficient (db/db) or wild-type (WT) bone marrow and 
+      challenged them with a high-fat diet (HFD) for 16 weeks. Mice reconstituted with 
+      db/db bone marrow (WT/db), had significantly lower body weight and adiposity 
+      compared with mice with WT bone marrow (WT/WT). Gonadal AT in WT/db mice 
+      displayed a 2-fold lower expression of the inflammatory genes Tnfa, Il6, and 
+      Ccl2. In addition, gonadal fat of WT/db mice contained significantly fewer 
+      crown-like structures compared with WT/WT mice, and most of their AT macrophages 
+      expressed macrophage galactose-type C type lectin 1 (MGL1) and were C-C chemokine 
+      receptor type 2 (CCR2)-negative, indicative of an anti-inflammatory phenotype. 
+      Moreover, WT/db mice exhibited greater insulin sensitivity compared with WT/WT 
+      mice. These data show that disrupted leptin signaling in bone marrow-derived 
+      cells attenuates the proinflammatory conditions that mediate many of the 
+      metabolic complications that characterize obesity. Our findings establish a novel 
+      mechanism involved in the regulation of obesity-associated systemic inflammation 
+      and support the hypothesis that leptin is a proinflammatory cytokine.
+FAU - Dib, Lea H
+AU  - Dib LH
+AD  - Department of Human Nutrition (L.H.D., T.M.) and Division of Biology (M.T.O., 
+      S.D.F., S.K.C.), Kansas State University, Manhattan, Kansas 66506.
+FAU - Ortega, M Teresa
+AU  - Ortega MT
+FAU - Fleming, Sherry D
+AU  - Fleming SD
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+FAU - Melgarejo, Tonatiuh
+AU  - Melgarejo T
+LA  - eng
+GR  - P20 RR017686/RR/NCRR NIH HHS/United States
+GR  - AI088070/AI/NIAID NIH HHS/United States
+GR  - R21 AI088070/AI/NIAID NIH HHS/United States
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+GR  - P20 RR017708/RR/NCRR NIH HHS/United States
+GR  - RR17708/RR/NCRR NIH HHS/United States
+GR  - AI061691/AI/NIAID NIH HHS/United States
+GR  - P20 RR016475/RR/NCRR NIH HHS/United States
+GR  - R01 AI061691/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20131220
+PL  - United States
+TA  - Endocrinology
+JT  - Endocrinology
+JID - 0375040
+RN  - 0 (Leptin)
+RN  - 0 (Receptors, Leptin)
+SB  - IM
+CIN - Endocrinology. 2014 Jan;155(1):12-4. doi: 10.1210/en.2013-2027. PMID: 24364586
+MH  - Adipose Tissue/*metabolism
+MH  - Animal Feed
+MH  - Animals
+MH  - Body Composition
+MH  - Bone Marrow/*metabolism
+MH  - Diet, High-Fat
+MH  - Disease Models, Animal
+MH  - Gene Expression Profiling
+MH  - *Gene Expression Regulation
+MH  - Immunohistochemistry
+MH  - Inflammation
+MH  - Leptin/*metabolism
+MH  - Macrophages/metabolism
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Obesity/metabolism
+MH  - Receptors, Leptin/*genetics/metabolism
+MH  - Signal Transduction
+PMC - PMC3868799
+EDAT- 2013/10/31 06:00
+MHDA- 2014/02/25 06:00
+PMCR- 2015/01/01
+CRDT- 2013/10/31 06:00
+PHST- 2013/10/31 06:00 [entrez]
+PHST- 2013/10/31 06:00 [pubmed]
+PHST- 2014/02/25 06:00 [medline]
+PHST- 2015/01/01 00:00 [pmc-release]
+AID - en.2013-1607 [pii]
+AID - EN-13-1607 [pii]
+AID - 10.1210/en.2013-1607 [doi]
+PST - ppublish
+SO  - Endocrinology. 2014 Jan;155(1):40-6. doi: 10.1210/en.2013-1607. Epub 2013 Dec 20.

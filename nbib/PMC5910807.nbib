@@ -1,0 +1,91 @@
+PMID- 29618610
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180829
+LR  - 20181114
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 115
+IP  - 16
+DP  - 2018 Apr 17
+TI  - Roll maneuvers are essential for active reorientation of Caenorhabditis elegans 
+      in 3D media.
+PG  - E3616-E3625
+LID - 10.1073/pnas.1706754115 [doi]
+AB  - Locomotion of the nematode Caenorhabditis elegans is a key observable used in 
+      investigations ranging from behavior to neuroscience to aging. However, while the 
+      natural environment of this model organism is 3D, quantitative investigations of 
+      its locomotion have been mostly limited to 2D motion. Here, we present a 
+      quantitative analysis of how the nematode reorients itself in 3D media. We 
+      identify a unique behavioral state of C. elegans-a roll maneuver-which is an 
+      essential component of 3D locomotion in burrowing and swimming. The rolls, 
+      associated with nonzero torsion of the nematode body, result in rotation of the 
+      plane of dorsoventral body undulations about the symmetry axis of the trajectory. 
+      When combined with planar turns in a new undulation plane, the rolls allow the 
+      nematode to reorient its body in any direction, thus enabling complete 
+      exploration of 3D space. The rolls observed in swimming are much faster than the 
+      ones in burrowing; we show that this difference stems from a purely hydrodynamic 
+      enhancement mechanism and not from a gait change or an increase in the body 
+      torsion. This result demonstrates that hydrodynamic viscous forces can enhance 3D 
+      reorientation in undulatory locomotion, in contrast to known hydrodynamic 
+      hindrance of both forward motion and planar turns.
+FAU - Bilbao, Alejandro
+AU  - Bilbao A
+AD  - Department of Mechanical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Patel, Amar K
+AU  - Patel AK
+AUID- ORCID: 0000-0003-1718-7521
+AD  - Department of Mechanical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Rahman, Mizanur
+AU  - Rahman M
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AUID- ORCID: 0000-0001-6036-1949
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Blawzdziewicz, Jerzy
+AU  - Blawzdziewicz J
+AD  - Department of Mechanical Engineering, Texas Tech University, Lubbock, TX 79409; 
+      jerzy.blawzdziewicz@ttu.edu.
+AD  - Department of Physics, Texas Tech University, Lubbock, TX 79409.
+LA  - eng
+GR  - R21 AG050503/AG/NIA NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Video-Audio Media
+DEP - 20180404
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans/*physiology
+MH  - Hydrodynamics
+MH  - Models, Biological
+MH  - Rotation
+MH  - Swimming/*physiology
+PMC - PMC5910807
+OTO - NOTNLM
+OT  - 3D gait
+OT  - Caenorhabdtis elegans
+OT  - behavior
+OT  - maneuverability
+OT  - undulatory locomotion
+COIS- The authors declare no conflict of interest.
+EDAT- 2018/04/06 06:00
+MHDA- 2018/08/30 06:00
+PMCR- 2018/10/17
+CRDT- 2018/04/06 06:00
+PHST- 2018/04/06 06:00 [pubmed]
+PHST- 2018/08/30 06:00 [medline]
+PHST- 2018/04/06 06:00 [entrez]
+PHST- 2018/10/17 00:00 [pmc-release]
+AID - 1706754115 [pii]
+AID - 201706754 [pii]
+AID - 10.1073/pnas.1706754115 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2018 Apr 17;115(16):E3616-E3625. doi: 
+      10.1073/pnas.1706754115. Epub 2018 Apr 4.

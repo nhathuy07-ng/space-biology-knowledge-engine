@@ -1,0 +1,123 @@
+PMID- 25587034
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20151203
+LR  - 20220316
+IS  - 1535-9484 (Electronic)
+IS  - 1535-9476 (Print)
+IS  - 1535-9476 (Linking)
+VI  - 14
+IP  - 3
+DP  - 2015 Mar
+TI  - Proteomic study of microsomal proteins reveals a key role for Arabidopsis annexin 
+      1 in mediating heat stress-induced increase in intracellular calcium levels.
+PG  - 686-94
+LID - 10.1074/mcp.M114.042697 [doi]
+AB  - To understand the early signaling steps in the response of plant cells to 
+      increased environmental temperature, 2-D difference gel electrophoresis was used 
+      to study the proteins in microsomes of Arabidopsis seedlings that are regulated 
+      early during heat stress. Using mass spectrometry, 19 microsomal proteins that 
+      showed an altered expression level within 5 min after heat treatment were 
+      identified. Among these proteins, annexin 1 (AtANN1) was one of those 
+      up-regulated rapidly after heat-shock treatment. Functional studies show 
+      loss-of-function mutants for AtANN1 and its close homolog AtANN2 were more 
+      sensitive to heat-shock treatment, whereas plants overexpressing AtANN1 showed 
+      more resistance to this treatment. Correspondingly, the heat-induced expression 
+      of heat-shock proteins and heat-shock factors is inhibited in ann1/ann2 double 
+      mutant, and the heat-activated increase in cytoplasmic calcium concentration 
+      ([Ca(2+)]cyt) is greatly impaired in the ann1 mutant and almost undetectable in 
+      ann1/ann2 double mutant. Taken together these results suggest that AtANN1 is 
+      important in regulating the heat-induced increase in [Ca(2+)]cyt and in the 
+      response of Arabidopsis seedlings to heat stress.
+CI  - (c) 2015 by The American Society for Biochemistry and Molecular Biology, Inc.
+FAU - Wang, Xu
+AU  - Wang X
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China.
+FAU - Ma, Xiaolong
+AU  - Ma X
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China.
+FAU - Wang, Hui
+AU  - Wang H
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China.
+FAU - Li, Bingjie
+AU  - Li B
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China.
+FAU - Clark, Greg
+AU  - Clark G
+AD  -  section signDepartment of Molecular Biosciences, University of Texas, Austin, Texas 78712.
+FAU - Guo, Yi
+AU  - Guo Y
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China.
+FAU - Roux, Stan
+AU  - Roux S
+AD  -  section signDepartment of Molecular Biosciences, University of Texas, Austin, Texas 78712.
+FAU - Sun, Daye
+AU  - Sun D
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China.
+FAU - Tang, Wenqiang
+AU  - Tang W
+AD  - From the double daggerKey Laboratory of Molecular and Cellular Biology of Ministry of 
+      Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key 
+      Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei 
+      Normal University, Shijiazhuang, Hebei 050024, China, tangwq@mail.hebtu.edu.cn.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20150113
+PL  - United States
+TA  - Mol Cell Proteomics
+JT  - Molecular & cellular proteomics : MCP
+JID - 101125647
+RN  - 0 (Annexin A2)
+RN  - 0 (Annexins)
+RN  - 0 (Arabidopsis Proteins)
+RN  - EC 1.11.1- (annexin 1, Arabidopsis)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+MH  - Annexin A2/genetics/metabolism
+MH  - Annexins/*genetics/*metabolism
+MH  - Arabidopsis/*physiology
+MH  - Arabidopsis Proteins/*genetics/*metabolism
+MH  - Calcium/*metabolism
+MH  - Cytoplasm/metabolism
+MH  - Gene Expression Regulation, Plant
+MH  - Heat-Shock Response
+MH  - Hot Temperature
+MH  - Microsomes/metabolism
+MH  - Mutation
+MH  - Proteomics/*methods
+MH  - Seedlings/*metabolism
+MH  - Up-Regulation
+PMC - PMC4349987
+EDAT- 2015/01/15 06:00
+MHDA- 2015/12/15 06:00
+PMCR- 2016/03/01
+CRDT- 2015/01/15 06:00
+PHST- 2015/01/15 06:00 [entrez]
+PHST- 2015/01/15 06:00 [pubmed]
+PHST- 2015/12/15 06:00 [medline]
+PHST- 2016/03/01 00:00 [pmc-release]
+AID - S1535-9476(20)33232-1 [pii]
+AID - M114.042697 [pii]
+AID - 10.1074/mcp.M114.042697 [doi]
+PST - ppublish
+SO  - Mol Cell Proteomics. 2015 Mar;14(3):686-94. doi: 10.1074/mcp.M114.042697. Epub 
+      2015 Jan 13.

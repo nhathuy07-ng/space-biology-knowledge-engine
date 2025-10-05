@@ -1,0 +1,104 @@
+PMID- 33881536
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211227
+LR  - 20240403
+IS  - 1532-298X (Electronic)
+IS  - 1040-4651 (Print)
+IS  - 1040-4651 (Linking)
+VI  - 33
+IP  - 7
+DP  - 2021 Aug 13
+TI  - Spatial and temporal localization of SPIRRIG and WAVE/SCAR reveal roles for these 
+      proteins in actin-mediated root hair development.
+PG  - 2131-2148
+LID - 10.1093/plcell/koab115 [doi]
+AB  - Root hairs are single-cell protrusions that enable roots to optimize nutrient and 
+      water acquisition. These structures attain their tubular shapes by confining 
+      growth to the cell apex, a process called tip growth. The actin cytoskeleton and 
+      endomembrane systems are essential for tip growth; however, little is known about 
+      how these cellular components coordinate their activities during this process. 
+      Here, we show that SPIRRIG (SPI), a beige and Chediak Higashi domain-containing 
+      protein involved in membrane trafficking, and BRK1 and SCAR2, subunits of the 
+      WAVE/SCAR (W/SC) actin nucleating promoting complex, display polarized 
+      localizations in Arabidopsis thaliana root hairs during distinct developmental 
+      stages. SPI accumulates at the root hair apex via post-Golgi compartments and 
+      positively regulates tip growth by maintaining tip-focused vesicle secretion and 
+      filamentous-actin integrity. BRK1 and SCAR2 on the other hand, mark the root hair 
+      initiation domain to specify the position of root hair emergence. Consistent with 
+      the localization data, tip growth was reduced in spi and the position of root 
+      hair emergence was disrupted in brk1 and scar1234. BRK1 depletion coincided with 
+      SPI accumulation as root hairs transitioned from initiation to tip growth. Taken 
+      together, our work uncovers a role for SPI in facilitating actin-dependent root 
+      hair development in Arabidopsis through pathways that might intersect with W/SC.
+CI  - (c) The Author(s) 2021. Published by Oxford University Press on behalf of American 
+      Society of Plant Biologists.
+FAU - Chin, Sabrina
+AU  - Chin S
+AUID- ORCID: 0000-0003-3897-3812
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, 
+      USA.
+FAU - Kwon, Taegun
+AU  - Kwon T
+AUID- ORCID: 0000-0002-0205-8535
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, 
+      USA.
+FAU - Khan, Bibi Rafeiza
+AU  - Khan BR
+AUID- ORCID: 0000-0002-7661-0142
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, 
+      USA.
+FAU - Sparks, J Alan
+AU  - Sparks JA
+AUID- ORCID: 0000-0002-4492-9810
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, 
+      USA.
+FAU - Mallery, Eileen L
+AU  - Mallery EL
+AUID- ORCID: 0000-0002-0363-5920
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, 
+      Indiana 47907, USA.
+FAU - Szymanski, Daniel B
+AU  - Szymanski DB
+AUID- ORCID: 0000-0001-8255-424X
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, 
+      Indiana 47907, USA.
+AD  - Department of Biological Sciences, Purdue University, West Lafayette, Indiana 
+      47907, USA.
+FAU - Blancaflor, Elison B
+AU  - Blancaflor EB
+AUID- ORCID: 0000-0001-6115-9670
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, 
+      USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - England
+TA  - Plant Cell
+JT  - The Plant cell
+JID - 9208688
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (SPIRRIG protein, Arabidopsis)
+SB  - IM
+CIN - Plant Cell. 2021 Aug 13;33(7):2106-2107. doi: 10.1093/plcell/koab129. PMID: 
+      35233604
+MH  - Actin Cytoskeleton/genetics/metabolism
+MH  - Arabidopsis/genetics/*metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Plant Roots/genetics/*metabolism
+PMC - PMC8364238
+EDAT- 2021/04/22 06:00
+MHDA- 2021/12/28 06:00
+PMCR- 2021/04/20
+CRDT- 2021/04/21 12:18
+PHST- 2021/04/15 00:00 [accepted]
+PHST- 2021/04/22 06:00 [pubmed]
+PHST- 2021/12/28 06:00 [medline]
+PHST- 2021/04/21 12:18 [entrez]
+PHST- 2021/04/20 00:00 [pmc-release]
+AID - 6244235 [pii]
+AID - koab115 [pii]
+AID - 10.1093/plcell/koab115 [doi]
+PST - ppublish
+SO  - Plant Cell. 2021 Aug 13;33(7):2131-2148. doi: 10.1093/plcell/koab115.

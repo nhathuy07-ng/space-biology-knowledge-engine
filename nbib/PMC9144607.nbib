@@ -1,0 +1,84 @@
+PMID- 35629329
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220716
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 5
+DP  - 2022 Apr 29
+TI  - CAMDLES: CFD-DEM Simulation of Microbial Communities in Spaceflight and 
+      Artificial Microgravity.
+LID - 10.3390/life12050660 [doi]
+LID - 660
+AB  - We present CAMDLES (CFD-DEM Artificial Microgravity Developments for Living 
+      Ecosystem Simulation), an extension of CFDEM((R))Coupling to model biological 
+      flows, growth, and mass transfer in artificial microgravity devices. For microbes 
+      that accompany humans into space, microgravity-induced alterations in the fluid 
+      environment are likely to be a major factor in the microbial experience of 
+      spaceflight. Computational modeling is needed to investigate how well 
+      ground-based microgravity simulation methods replicate that experience. CAMDLES 
+      incorporates agent-based modeling to study inter-species metabolite transport 
+      within microbial communities in rotating wall vessel bioreactors (RWVs). 
+      Preexisting CFD modeling of RWVs has not yet incorporated growth; CAMDLES employs 
+      the simultaneous modeling of biological, chemical, and mechanical processes in a 
+      micro-scale rotating reference frame environment. Simulation mass transfer 
+      calculations were correlated with Monod dynamic parameters to predict relative 
+      growth rates between artificial microgravity, spaceflight microgravity, and 1 g 
+      conditions. By simulating a microbial model community of metabolically 
+      cooperative strains of Escherichia coli and Salmonella enterica, we found that 
+      the greatest difference between microgravity and an RWV or 1 g gravity was when 
+      species colocalized in dense aggregates. We also investigated the influence of 
+      other features of the system on growth, such as spatial distribution, product 
+      yields, and diffusivity. Our simulation provides a basis for future laboratory 
+      experiments using this community for investigation in artificial microgravity and 
+      spaceflight microgravity. More broadly, our development of these models creates a 
+      framework for novel hypothesis generation and design of biological experiments 
+      with RWVs, coupling the effects of RWV size, rotation rate, and mass transport 
+      directly to bacterial growth in microbial communities.
+FAU - An, Rocky
+AU  - An R
+AUID- ORCID: 0000-0003-0944-1358
+AD  - Sibley School of Mechanical and Aerospace Engineering, Cornell University, 
+      Ithaca, NY 14850, USA.
+AD  - Department of Biological and Environmental Engineering, Cornell University, 
+      Ithaca, NY 14850, USA.
+FAU - Lee, Jessica Audrey
+AU  - Lee JA
+AUID- ORCID: 0000-0002-0250-4064
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20220429
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9144607
+OTO - NOTNLM
+OT  - CFD-DEM
+OT  - clinostat
+OT  - computational fluid dynamics
+OT  - microbial community
+OT  - microgravity
+OT  - population dynamics
+OT  - rotating wall vessel
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/05/29 06:00
+MHDA- 2022/05/29 06:01
+PMCR- 2022/04/29
+CRDT- 2022/05/28 01:27
+PHST- 2022/03/19 00:00 [received]
+PHST- 2022/04/18 00:00 [revised]
+PHST- 2022/04/22 00:00 [accepted]
+PHST- 2022/05/28 01:27 [entrez]
+PHST- 2022/05/29 06:00 [pubmed]
+PHST- 2022/05/29 06:01 [medline]
+PHST- 2022/04/29 00:00 [pmc-release]
+AID - life12050660 [pii]
+AID - life-12-00660 [pii]
+AID - 10.3390/life12050660 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Apr 29;12(5):660. doi: 10.3390/life12050660.

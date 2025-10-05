@@ -1,0 +1,110 @@
+PMID- 39408667
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241016
+LR  - 20241019
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 25
+IP  - 19
+DP  - 2024 Sep 26
+TI  - Effect of Simulated Cosmic Radiation on Cytomegalovirus Reactivation and Lytic 
+      Replication.
+LID - 10.3390/ijms251910337 [doi]
+LID - 10337
+AB  - Human exploration of the solar system will expose crew members to galactic cosmic 
+      radiation (GCR), with a potential for adverse health effects. GCR particles 
+      (protons and ions) move at nearly the speed of light and easily penetrate space 
+      station walls, as well as the human body. Previously, we have shown reactivation 
+      of latent herpesviruses, including herpes simplex virus, Varicella zoster virus, 
+      Epstein-Barr virus, and cytomegalovirus (CMV), during stays at the International 
+      Space Station. Given the prevalence of latent CMV and the known propensity of 
+      space radiation to cause alterations in many cellular processes, we undertook 
+      this study to understand the role of GCR in reactivating latent CMV. Latently 
+      infected Kasumi cells with CMV were irradiated with (137)Cs gamma rays, 150 MeV 
+      protons, 600 MeV/n carbon ions, 600 MeV/n iron ions, proton ions, and simulated 
+      GCR. The CMV copy number increased significantly in the cells exposed to 
+      radiation as compared with the non-irradiated controls. Viral genome sequencing 
+      did not reveal significant nucleotide differences among the compared groups. 
+      However, transcriptome analysis showed the upregulation of transcription of the 
+      UL49 ORF, implicating it in the switch from latent to lytic replication. These 
+      findings support our hypothesis that GCR may be a strong contributor to the 
+      reactivation of CMV infection seen in ISS crew members.
+FAU - Mehta, Satish K
+AU  - Mehta SK
+AUID- ORCID: 0000-0003-4198-3261
+AD  - JES Tech, NASA, Johnson Space Center, Houston, TX 77058, USA.
+FAU - Diak, Douglass M
+AU  - Diak DM
+AD  - Aegis Aerospace, Inc., Houston, TX 77598, USA.
+FAU - Bustos-Lopez, Sara
+AU  - Bustos-Lopez S
+AD  - Department of Health and Human Performance, University of Houston, Houston, TX 
+      77004, USA.
+FAU - Nelman-Gonzalez, Mayra
+AU  - Nelman-Gonzalez M
+AD  - KBR, Houston, TX 77002, USA.
+FAU - Chen, Xi
+AU  - Chen X
+AD  - KBR, Houston, TX 77002, USA.
+FAU - Plante, Ianik
+AU  - Plante I
+AUID- ORCID: 0009-0001-9189-3654
+AD  - KBR, Houston, TX 77002, USA.
+FAU - Stray, Stephen J
+AU  - Stray SJ
+AD  - Department of Cell and Molecular Biology, University of Mississippi Medical 
+      Center, Jackson, MS 39216, USA.
+FAU - Tandon, Ritesh
+AU  - Tandon R
+AD  - Department of Cell and Molecular Biology, University of Mississippi Medical 
+      Center, Jackson, MS 39216, USA.
+FAU - Crucian, Brian E
+AU  - Crucian BE
+AD  - NASA, Johnson Space Center, Houston, TX 77058, USA.
+LA  - eng
+GR  - 80NSSC19K1603/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20240926
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - *Cosmic Radiation/adverse effects
+MH  - *Cytomegalovirus/physiology/radiation effects
+MH  - Humans
+MH  - *Virus Replication/radiation effects
+MH  - *Virus Activation/radiation effects
+MH  - Virus Latency/radiation effects
+MH  - Genome, Viral
+MH  - Gamma Rays
+MH  - Cytomegalovirus Infections/virology
+MH  - Cell Line
+PMC - PMC11477029
+OTO - NOTNLM
+OT  - cytomegalovirus
+OT  - galactic cosmic radiation
+OT  - herpes viral reactivation
+OT  - radiation
+OT  - spaceflight
+COIS- Author Satish K. Mehta were employed by the company JES Tech. Author Douglass M. 
+      Diak were employed by the company Aegis Aerospace. The remaining authors declare 
+      that the research was conducted in the absence of any commercial or financial 
+      relationships that could be construed as a potential conflict of interest.
+EDAT- 2024/10/16 10:18
+MHDA- 2024/10/16 10:19
+PMCR- 2024/09/26
+CRDT- 2024/10/16 01:07
+PHST- 2024/08/12 00:00 [received]
+PHST- 2024/09/19 00:00 [revised]
+PHST- 2024/09/21 00:00 [accepted]
+PHST- 2024/10/16 10:19 [medline]
+PHST- 2024/10/16 10:18 [pubmed]
+PHST- 2024/10/16 01:07 [entrez]
+PHST- 2024/09/26 00:00 [pmc-release]
+AID - ijms251910337 [pii]
+AID - ijms-25-10337 [pii]
+AID - 10.3390/ijms251910337 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2024 Sep 26;25(19):10337. doi: 10.3390/ijms251910337.

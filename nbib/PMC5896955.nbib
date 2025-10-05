@@ -1,0 +1,138 @@
+PMID- 29561262
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190624
+LR  - 20231112
+IS  - 2050-084X (Electronic)
+IS  - 2050-084X (Linking)
+VI  - 7
+DP  - 2018 Mar 21
+TI  - The signaling lipid sphingosine 1-phosphate regulates mechanical pain.
+LID - 10.7554/eLife.33285 [doi]
+LID - e33285
+AB  - Somatosensory neurons mediate responses to diverse mechanical stimuli, from 
+      innocuous touch to noxious pain. While recent studies have identified distinct 
+      populations of A mechanonociceptors (AMs) that are required for mechanical pain, 
+      the molecular underpinnings of mechanonociception remain unknown. Here, we show 
+      that the bioactive lipid sphingosine 1-phosphate (S1P) and S1P Receptor 3 (S1PR3) 
+      are critical regulators of acute mechanonociception. Genetic or pharmacological 
+      ablation of S1PR3, or blockade of S1P production, significantly impaired the 
+      behavioral response to noxious mechanical stimuli, with no effect on responses to 
+      innocuous touch or thermal stimuli. These effects are mediated by fast-conducting 
+      A mechanonociceptors, which displayed a significant decrease in 
+      mechanosensitivity in S1PR3 mutant mice. We show that S1PR3 signaling tunes 
+      mechanonociceptor excitability via modulation of KCNQ2/3 channels. Our findings 
+      define a new role for S1PR3 in regulating neuronal excitability and establish the 
+      importance of S1P/S1PR3 signaling in the setting of mechanical pain thresholds.
+CI  - (c) 2018, Hill et al.
+FAU - Hill, Rose Z
+AU  - Hill RZ
+AUID- ORCID: 0000-0001-9558-6400
+AD  - Department of Molecular and Cell Biology, University of California, Berkeley, 
+      Berkeley, United States.
+FAU - Hoffman, Benjamin U
+AU  - Hoffman BU
+AUID- ORCID: 0000-0002-9831-4061
+AD  - Department of Physiology and Cellular Biophysics, Columbia University College of 
+      Physicians and Surgeons, New York, United States.
+AD  - Medical Scientist Training Program, Columbia University, New York, United States.
+FAU - Morita, Takeshi
+AU  - Morita T
+AUID- ORCID: 0000-0002-8570-6744
+AD  - Department of Molecular and Cell Biology, University of California, Berkeley, 
+      Berkeley, United States.
+FAU - Campos, Stephanie M
+AU  - Campos SM
+AD  - Neurobiology Course, Marine Biological Laboratory, Woods Hole, United States.
+FAU - Lumpkin, Ellen A
+AU  - Lumpkin EA
+AD  - Department of Physiology and Cellular Biophysics, Columbia University College of 
+      Physicians and Surgeons, New York, United States.
+AD  - Neurobiology Course, Marine Biological Laboratory, Woods Hole, United States.
+FAU - Brem, Rachel B
+AU  - Brem RB
+AD  - Department of Plant and Microbial Biology, University of California, Berkeley, 
+      Berkeley, United States.
+AD  - Buck Institute for Research on Aging, Novato, United States.
+FAU - Bautista, Diana M
+AU  - Bautista DM
+AUID- ORCID: 0000-0002-6809-8951
+AD  - Department of Molecular and Cell Biology, University of California, Berkeley, 
+      Berkeley, United States.
+AD  - Neurobiology Course, Marine Biological Laboratory, Woods Hole, United States.
+AD  - Helen Wills Neuroscience Institute, University of California, Berkeley, Berkeley, 
+      United States.
+LA  - eng
+GR  - NS077224/NS/NINDS NIH HHS/United States
+GR  - NS105449/NS/NINDS NIH HHS/United States
+GR  - AR051219/AR/NIAMS NIH HHS/United States
+GR  - R01 AR059385/AR/NIAMS NIH HHS/United States
+GR  - R01 AR051219/AR/NIAMS NIH HHS/United States
+GR  - AR059385/AR/NIAMS NIH HHS/United States
+GR  - NS098097/NS/NINDS NIH HHS/United States
+GR  - R25 NS063307/NS/NINDS NIH HHS/United States
+GR  - F31 NS105449/NS/NINDS NIH HHS/United States
+GR  - R56 NS098097/NS/NINDS NIH HHS/United States
+GR  - GM007367/GM/NIGMS NIH HHS/United States
+GR  - T32 GM007367/GM/NIGMS NIH HHS/United States
+GR  - T32 GM007232/GM/NIGMS NIH HHS/United States
+GR  - Faculty Scholar Award/HHMI/Howard Hughes Medical Institute/United States
+GR  - R21 NS077224/NS/NINDS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20180321
+PL  - England
+TA  - Elife
+JT  - eLife
+JID - 101579614
+RN  - 0 (KCNQ2 Potassium Channel)
+RN  - 0 (KCNQ3 Potassium Channel)
+RN  - 0 (Lysophospholipids)
+RN  - 0 (Receptors, Lysosphingolipid)
+RN  - 0 (S1pr3 protein, mouse)
+RN  - 0 (Sphingosine-1-Phosphate Receptors)
+RN  - 26993-30-6 (sphingosine 1-phosphate)
+RN  - NGZ37HRE42 (Sphingosine)
+SB  - IM
+MH  - Animals
+MH  - Cells, Cultured
+MH  - Ganglia, Spinal/cytology/metabolism/physiology
+MH  - KCNQ2 Potassium Channel/metabolism/physiology
+MH  - KCNQ3 Potassium Channel/metabolism/physiology
+MH  - Lysophospholipids/*physiology
+MH  - Mechanoreceptors/*physiology
+MH  - Mice, Inbred C57BL
+MH  - Mice, Knockout
+MH  - Mice, Transgenic
+MH  - Pain/*physiopathology
+MH  - Pain Threshold
+MH  - Receptors, Lysosphingolipid/genetics/metabolism
+MH  - Signal Transduction/*physiology
+MH  - Sphingosine/*analogs & derivatives/physiology
+MH  - Sphingosine-1-Phosphate Receptors
+PMC - PMC5896955
+OTO - NOTNLM
+OT  - GPCR signaling
+OT  - mechanical pain
+OT  - mouse
+OT  - neuronal excitability
+OT  - neuroscience
+OT  - nociception
+OT  - pain
+OT  - somatosensation
+COIS- RH, BH, TM, SC, EL, RB, DB No competing interests declared
+EDAT- 2018/03/22 06:00
+MHDA- 2019/06/25 06:00
+PMCR- 2018/03/22
+CRDT- 2018/03/22 06:00
+PHST- 2017/11/02 00:00 [received]
+PHST- 2018/03/14 00:00 [accepted]
+PHST- 2018/03/22 06:00 [pubmed]
+PHST- 2019/06/25 06:00 [medline]
+PHST- 2018/03/22 06:00 [entrez]
+PHST- 2018/03/22 00:00 [pmc-release]
+AID - 33285 [pii]
+AID - 10.7554/eLife.33285 [doi]
+PST - epublish
+SO  - Elife. 2018 Mar 21;7:e33285. doi: 10.7554/eLife.33285.

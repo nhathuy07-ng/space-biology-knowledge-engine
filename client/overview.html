@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Statistics</title>
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script>
+        function aggregate_most_researched_topics() {
+            axios.get("/explore/aggregate-all-topics/").then((resp) => {
+                let d = resp.data.t
+                let highest = d[0][1]
+                let w = document.getElementById("topics-ranking")
+                 let wl = document.getElementById("loader")
+                for (let dpoint of d.slice(0, 15)) {
+                    // el = `<p>${dpoint[0]}</p><br/><progress max="${highest}" value="${dpoint[1]}"></progress>`
+                    el = document.createElement("div")
+                    pr = document.createElement("progress")
+                    la = document.createElement("p")
+                    la.style.marginBottom = "5px"
+                    la.style.marginTop = "20px"
+                    la.innerText = dpoint[0] + " (" + dpoint[1] + ") "
+
+                    pr.max = highest
+                    pr.value = dpoint[1]
+                    pr.style.width = "100%"
+                    el.appendChild(la)
+                    el.appendChild(pr)
+
+                    w.append(el)
+                    wl.style.display = "none"
+                }
+
+            })
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            aggregate_most_researched_topics()
+        })
+
+    </script>
+
+</head>
+<body>
+    <ul class="nav nav-tabs">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html" >Document Search</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" href="overview.html">Statistics</a>
+        </li>
+    </ul>
+
+    <div style="padding: 15px">
+        <h3>Most researched topics</h3>
+        <p>Pulled from the set of 608 Space Biology papers.</p>
+        <div id="topics-ranking">
+            <!--        Loader -->
+        <svg id="loader" width="200" height="200" display="block" shape-rendering="auto" style="background:rgb(255, 255, 255)" preserveAspectRatio="xMidYMid" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="35" fill="none" stroke="#5b6be1" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="10">
+        <animateTransform attributeName="transform" dur="1s" keyTimes="0;1" repeatCount="indefinite" type="rotate" values="0 50 50;360 50 50"/>
+        </circle>
+        </svg>
+        </div>
+    </div>
+
+
+
+</body>
+</html>

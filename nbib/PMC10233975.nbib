@@ -1,0 +1,120 @@
+PMID- 37264385
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230605
+LR  - 20240919
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 11
+IP  - 1
+DP  - 2023 Jun 1
+TI  - Characterization of metagenome-assembled genomes from the International Space 
+      Station.
+PG  - 125
+LID - 10.1186/s40168-023-01545-7 [doi]
+LID - 125
+AB  - BACKGROUND: Several investigations on the microbial diversity and functional 
+      properties of the International Space Station (ISS) environment were carried out 
+      to understand the influence of spaceflight conditions on the microbial 
+      population. However, metagenome-assembled genomes (MAGs) of ISS samples are yet 
+      to be generated and subjected to various genomic analyses, including phylogenetic 
+      affiliation, predicted functional pathways, antimicrobial resistance, and 
+      virulence characteristics. RESULTS: In total, 46 MAGs were assembled from 21 ISS 
+      environmental metagenomes, in which metaSPAdes yielded 20 MAGs and metaWRAP 
+      generated 26 MAGs. Among 46 MAGs retrieved, 18 bacterial species were identified, 
+      including one novel genus/species combination (Kalamiella piersonii) and one 
+      novel bacterial species (Methylobacterium ajmalii). In addition, four bins 
+      exhibited fungal genomes; this is the first-time fungal genomes were assembled 
+      from ISS metagenomes. Phylogenetic analyses of five bacterial species showed 
+      ISS-specific evolution. The genes pertaining to cell membranes, such as 
+      transmembrane transport, cell wall organization, and regulation of cell shape, 
+      were enriched. Variations in the antimicrobial-resistant (AMR) and virulence 
+      genes of the selected 20 MAGs were characterized to predict the ecology and 
+      evolution of biosafety level (BSL) 2 microorganisms in space. Since microbial 
+      virulence increases in microgravity, AMR gene sequences of MAGs were compared 
+      with genomes of respective ISS isolates and corresponding type strains. Among 
+      these 20 MAGs characterized, AMR genes were more prevalent in the Enterobacter 
+      bugandensis MAG, which has been predominantly isolated from clinical samples. 
+      MAGs were further used to analyze if genes involved in AMR and biofilm formation 
+      of viable microbes in ISS have variation due to generational evolution in 
+      microgravity and radiation pressure. CONCLUSIONS: Comparative analyses of MAGs 
+      and whole-genome sequences of related ISS isolates and their type strains were 
+      characterized to understand the variation related to the microbial evolution 
+      under microgravity. The Pantoea/Kalamiella strains have the maximum 
+      single-nucleotide polymorphisms found within the ISS strains examined. This may 
+      suggest that Pantoea/Kalamiella strains are much more subjective to microgravity 
+      changes. The reconstructed genomes will enable researchers to study the evolution 
+      of genomes under microgravity and low-dose irradiation compared to the evolution 
+      of microbes here on Earth. Video Abstract.
+CI  - (c) 2023. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA.
+FAU - Wood, Jason M
+AU  - Wood JM
+AUID- ORCID: 0000-0002-0847-4695
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA.
+FAU - Patane, Jose
+AU  - Patane J
+AD  - Departamento de Bioquimica, Instituto de Quimica, Universidade de Sao Paulo, Sao 
+      Paulo, SP, Brazil.
+FAU - Moura, Livia Maria Silva
+AU  - Moura LMS
+AD  - Departamento de Bioquimica, Instituto de Quimica, Universidade de Sao Paulo, Sao 
+      Paulo, SP, Brazil.
+FAU - Lombardino, Jonathan
+AU  - Lombardino J
+AD  - Department of Bacteriology, University of Wisconsin-Madison, Madison, WI, USA.
+FAU - Setubal, Joao Carlos
+AU  - Setubal JC
+AD  - Departamento de Bioquimica, Instituto de Quimica, Universidade de Sao Paulo, Sao 
+      Paulo, SP, Brazil.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-8724-8177
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA. 
+      kjvenkat@jpl.nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Video-Audio Media
+DEP - 20230601
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Anti-Infective Agents)
+SB  - IM
+MH  - Metagenome
+MH  - Phylogeny
+MH  - Bacteria
+MH  - *Space Flight
+MH  - *Gammaproteobacteria/genetics
+MH  - *Anti-Infective Agents
+MH  - Metagenomics
+PMC - PMC10233975
+OTO - NOTNLM
+OT  - Genome-inferred phenotype
+OT  - ISS
+OT  - Metagenome-assembled genomes
+OT  - Microgravity
+COIS- The authors declare no competing interests.
+EDAT- 2023/06/02 01:07
+MHDA- 2023/06/05 06:42
+PMCR- 2023/06/01
+CRDT- 2023/06/01 23:40
+PHST- 2022/08/05 00:00 [received]
+PHST- 2023/04/07 00:00 [accepted]
+PHST- 2023/06/05 06:42 [medline]
+PHST- 2023/06/02 01:07 [pubmed]
+PHST- 2023/06/01 23:40 [entrez]
+PHST- 2023/06/01 00:00 [pmc-release]
+AID - 10.1186/s40168-023-01545-7 [pii]
+AID - 1545 [pii]
+AID - 10.1186/s40168-023-01545-7 [doi]
+PST - epublish
+SO  - Microbiome. 2023 Jun 1;11(1):125. doi: 10.1186/s40168-023-01545-7.

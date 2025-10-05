@@ -1,0 +1,97 @@
+PMID- 28143395
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171010
+LR  - 20220330
+IS  - 1471-2229 (Electronic)
+IS  - 1471-2229 (Linking)
+VI  - 17
+IP  - 1
+DP  - 2017 Feb 1
+TI  - Skewing in Arabidopsis roots involves disparate environmental signaling pathways.
+PG  - 31
+LID - 10.1186/s12870-017-0975-9 [doi]
+LID - 31
+AB  - BACKGROUND: Skewing root patterns provide key insights into root growth 
+      strategies and mechanisms that produce root architectures. Roots exhibit skewing 
+      and waving when grown on a tilted, impenetrable surface. The genetics guiding 
+      these morphologies have been examined, revealing that some Arabidopsis ecotypes 
+      skew and wave (e.g. WS), while others skew insignificantly but still wave (e.g. 
+      Col-0). The underlying molecular mechanisms of skewing and waving remain unclear. 
+      In this study, transcriptome data were derived from two Arabidopsis ecotypes, WS 
+      and Col-0, under three tilted growth conditions in order to identify candidate 
+      genes involved in skewing. RESULTS: This work identifies a number of genes that 
+      are likely involved in skewing, using growth conditions that differentially 
+      affect skewing and waving. Comparing the gene expression profiles of WS and Col-0 
+      in different tilted growth conditions identified 11 candidate genes as 
+      potentially involved in the control of skewing. These 11 genes are involved in 
+      several different cellular processes, including sugar transport, salt signaling, 
+      cell wall organization, and hormone signaling. CONCLUSIONS: This study identified 
+      11 genes whose change in expression level is associated with root skewing 
+      behavior. These genes are involved in signaling and perception, rather than the 
+      physical restructuring of root. Future work is needed to elucidate the potential 
+      role of these candidate genes during root skewing.
+FAU - Schultz, Eric R
+AU  - Schultz ER
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL, 32611, USA.
+AD  - Present address: Department of Biology, Washington University in St. Louis, St. 
+      Louis, MO, 63130, USA.
+FAU - Zupanska, Agata K
+AU  - Zupanska AK
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL, 32611, USA.
+FAU - Sng, Natasha J
+AU  - Sng NJ
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL, 32611, USA.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL, 32611, USA.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL, 32611, USA. robferl@ufl.edu.
+AD  - Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL, 32610, USA. robferl@ufl.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20170201
+PL  - England
+TA  - BMC Plant Biol
+JT  - BMC plant biology
+JID - 100967807
+RN  - 0 (Arabidopsis Proteins)
+SB  - IM
+MH  - Arabidopsis/genetics/metabolism/*physiology
+MH  - Arabidopsis Proteins/*genetics/metabolism
+MH  - Ecotype
+MH  - Gene Expression Profiling
+MH  - *Gene Expression Regulation, Plant
+MH  - Plant Roots/genetics/*growth & development/*metabolism
+MH  - Signal Transduction
+PMC - PMC5286820
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - Microarray
+OT  - Morphometrics
+OT  - Root skewing
+OT  - Root waving
+OT  - Transcriptomics
+EDAT- 2017/02/02 06:00
+MHDA- 2017/10/11 06:00
+PMCR- 2017/02/01
+CRDT- 2017/02/02 06:00
+PHST- 2016/06/15 00:00 [received]
+PHST- 2017/01/12 00:00 [accepted]
+PHST- 2017/02/02 06:00 [entrez]
+PHST- 2017/02/02 06:00 [pubmed]
+PHST- 2017/10/11 06:00 [medline]
+PHST- 2017/02/01 00:00 [pmc-release]
+AID - 10.1186/s12870-017-0975-9 [pii]
+AID - 975 [pii]
+AID - 10.1186/s12870-017-0975-9 [doi]
+PST - epublish
+SO  - BMC Plant Biol. 2017 Feb 1;17(1):31. doi: 10.1186/s12870-017-0975-9.

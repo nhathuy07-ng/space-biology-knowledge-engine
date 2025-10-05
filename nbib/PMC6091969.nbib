@@ -1,0 +1,116 @@
+PMID- 30071103
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190122
+LR  - 20190719
+IS  - 1553-7374 (Electronic)
+IS  - 1553-7366 (Print)
+IS  - 1553-7366 (Linking)
+VI  - 14
+IP  - 8
+DP  - 2018 Aug
+TI  - Macrophages inhibit Aspergillus fumigatus germination and neutrophil-mediated 
+      fungal killing.
+PG  - e1007229
+LID - 10.1371/journal.ppat.1007229 [doi]
+LID - e1007229
+AB  - In immunocompromised individuals, Aspergillus fumigatus causes invasive fungal 
+      disease that is often difficult to treat. Exactly how immune mechanisms control 
+      A. fumigatus in immunocompetent individuals remains unclear. Here, we use 
+      transparent zebrafish larvae to visualize and quantify neutrophil and macrophage 
+      behaviors in response to different A. fumigatus strains. We find that macrophages 
+      form dense clusters around spores, establishing a protective niche for fungal 
+      survival. Macrophages exert these protective effects by inhibiting fungal 
+      germination, thereby inhibiting subsequent neutrophil recruitment and 
+      neutrophil-mediated killing. Germination directly drives fungal clearance as 
+      faster-growing CEA10-derived strains are killed better in vivo than 
+      slower-growing Af293-derived strains. Additionally, a CEA10 pyrG-deficient strain 
+      with impaired germination is cleared less effectively by neutrophils. Host 
+      inflammatory activation through Myd88 is required for killing of a CEA10-derived 
+      strain but not sufficient for killing of an Af293-derived strain, further 
+      demonstrating the role of fungal-intrinsic differences in the ability of a host 
+      to clear an infection. Altogether, we describe a new role for macrophages in the 
+      persistence of A. fumigatus and highlight the ability of different A. fumigatus 
+      strains to adopt diverse modes of virulence.
+FAU - Rosowski, Emily E
+AU  - Rosowski EE
+AUID- ORCID: 0000-0002-6761-1098
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+FAU - Raffa, Nicholas
+AU  - Raffa N
+AUID- ORCID: 0000-0003-0112-5262
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+AD  - Microbiology Doctoral Training Program, University of Wisconsin-Madison, Madison, 
+      Wisconsin, United States of America.
+FAU - Knox, Benjamin P
+AU  - Knox BP
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+AD  - Microbiology Doctoral Training Program, University of Wisconsin-Madison, Madison, 
+      Wisconsin, United States of America.
+FAU - Golenberg, Netta
+AU  - Golenberg N
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+AD  - Graduate Program in Cellular and Molecular Biology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+FAU - Keller, Nancy P
+AU  - Keller NP
+AUID- ORCID: 0000-0002-4386-9473
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+AD  - Department of Bacteriology, University of Wisconsin-Madison, Madison, Wisconsin, 
+      United States of America.
+FAU - Huttenlocher, Anna
+AU  - Huttenlocher A
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, United States of America.
+AD  - Department of Pediatrics, University of Wisconsin-Madison, Madison, Wisconsin, 
+      United States of America.
+LA  - eng
+GR  - F32 AI113956/AI/NIAID NIH HHS/United States
+GR  - R35 GM118027/GM/NIGMS NIH HHS/United States
+GR  - R01 AI065728/AI/NIAID NIH HHS/United States
+GR  - T32 GM008349/GM/NIGMS NIH HHS/United States
+GR  - T32 GM008449/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20180802
+PL  - United States
+TA  - PLoS Pathog
+JT  - PLoS pathogens
+JID - 101238921
+SB  - IM
+MH  - Animals
+MH  - Animals, Genetically Modified
+MH  - Aspergillosis/immunology/microbiology
+MH  - Aspergillus fumigatus/genetics/*immunology/*physiology
+MH  - *Cytotoxicity, Immunologic
+MH  - Larva
+MH  - Macrophages/*physiology
+MH  - Neutrophils/*physiology
+MH  - Organisms, Genetically Modified
+MH  - Phagocytosis/immunology
+MH  - Spores, Fungal/genetics/*immunology
+MH  - Zebrafish/embryology/growth & development/immunology
+PMC - PMC6091969
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2018/08/03 06:00
+MHDA- 2019/01/23 06:00
+PMCR- 2018/08/02
+CRDT- 2018/08/03 06:00
+PHST- 2018/03/13 00:00 [received]
+PHST- 2018/07/18 00:00 [accepted]
+PHST- 2018/08/14 00:00 [revised]
+PHST- 2018/08/03 06:00 [pubmed]
+PHST- 2019/01/23 06:00 [medline]
+PHST- 2018/08/03 06:00 [entrez]
+PHST- 2018/08/02 00:00 [pmc-release]
+AID - PPATHOGENS-D-18-00504 [pii]
+AID - 10.1371/journal.ppat.1007229 [doi]
+PST - epublish
+SO  - PLoS Pathog. 2018 Aug 2;14(8):e1007229. doi: 10.1371/journal.ppat.1007229. 
+      eCollection 2018 Aug.

@@ -1,0 +1,73 @@
+PMID- 29270444
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 2332-7774 (Print)
+IS  - 2332-7774 (Electronic)
+IS  - 2332-7774 (Linking)
+VI  - 5
+IP  - 1
+DP  - 2017 Jul
+TI  - Validation of Methods to Assess the Immunoglobulin Gene Repertoire in Tissues 
+      Obtained from Mice on the International Space Station.
+PG  - 2-23
+AB  - Spaceflight is known to affect immune cell populations. In particular, splenic B 
+      cell numbers decrease during spaceflight and in ground-based physiological 
+      models. Although antibody isotype changes have been assessed during and after 
+      space flight, an extensive characterization of the impact of spaceflight on 
+      antibody composition has not been conducted in mice. Next Generation Sequencing 
+      and bioinformatic tools are now available to assess antibody repertoires. We can 
+      now identify immunoglobulin gene- segment usage, junctional regions, and 
+      modifications that contribute to specificity and diversity. Due to limitations on 
+      the International Space Station, alternate sample collection and storage methods 
+      must be employed. Our group compared Illumina MiSeq sequencing data from multiple 
+      sample preparation methods in normal C57Bl/6J mice to validate that sample 
+      preparation and storage would not bias the outcome of antibody repertoire 
+      characterization. In this report, we also compared sequencing techniques and a 
+      bioinformatic workflow on the data output when we assessed the IgH and Igkappa 
+      variable gene usage. This included assessments of our bioinformatic workflow on 
+      Illumina HiSeq and MiSeq datasets and is specifically designed to reduce bias, 
+      capture the most information from Ig sequences, and produce a data set that 
+      provides other data mining options. We validated our workflow by comparing our 
+      normal mouse MiSeq data to existing murine antibody repertoire studies validating 
+      it for future antibody repertoire studies.
+FAU - Rettig, Trisha A
+AU  - Rettig TA
+AD  - Division of Biology, Kansas State University, Manhattan, KS.
+FAU - Ward, Claire
+AU  - Ward C
+AD  - Division of Biology, Kansas State University, Manhattan, KS.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AD  - Division of Radiation Research, Loma Linda University, Loma Linda University, CA.
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+AD  - Division of Biology, Kansas State University, Manhattan, KS.
+LA  - eng
+GR  - NNX15AB45G/NASA/NASA/United States
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+GR  - NNX13AN34G/NASA/NASA/United States
+GR  - NNX13AN34G/NASA/NASA/United States
+GR  - NNX15AB45G/NASA/NASA/United States
+PT  - Journal Article
+PL  - United States
+TA  - Gravit Space Res
+JT  - Gravitational and space research : publication of the American Society for 
+      Gravitational and Space Research
+JID - 101633011
+PMC - PMC5736159
+MID - NIHMS924608
+OTO - NOTNLM
+OT  - Bioinformatics
+OT  - Immunoglobulin Gene Use
+OT  - Next Generation Sequencing
+EDAT- 2017/12/23 06:00
+MHDA- 2017/12/23 06:01
+PMCR- 2017/12/19
+CRDT- 2017/12/23 06:00
+PHST- 2017/12/23 06:00 [entrez]
+PHST- 2017/12/23 06:00 [pubmed]
+PHST- 2017/12/23 06:01 [medline]
+PHST- 2017/12/19 00:00 [pmc-release]
+PST - ppublish
+SO  - Gravit Space Res. 2017 Jul;5(1):2-23.

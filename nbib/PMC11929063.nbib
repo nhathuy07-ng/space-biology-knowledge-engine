@@ -1,0 +1,117 @@
+PMID- 40123744
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250325
+IS  - 2329-0501 (Print)
+IS  - 2329-0501 (Electronic)
+IS  - 2329-0501 (Linking)
+VI  - 33
+IP  - 1
+DP  - 2025 Mar 13
+TI  - Preclinical development of TAK-754, a high-performance AAV8-based vector 
+      expressing coagulation factor VIII.
+PG  - 101424
+LID - 10.1016/j.omtm.2025.101424 [doi]
+LID - 101424
+AB  - This report concerns the preclinical development of TAK-754, an AAV8-based human 
+      factor VIII (FVIII) vector designed to deliver a codon-optimized and CpG-depleted 
+      B domain-deleted F8 transgene under the control of a liver-specific promoter for 
+      gene therapy in patients with hemophilia A. A dose-dependent increase in plasma 
+      FVIII activity was detected in FVIII knockout mice at a dose of 1.0 x 10(12) 
+      TAK-754 capsid particles (CP)/kg or higher. This increase was shown to be in 
+      accordance with a dose-dependent decrease in blood loss in a hemostatic efficacy 
+      assay. TAK-754 (3.1 x 10(12) CP/kg) mediated long-term and stable FVIII 
+      expression in immunologically tolerant transgenic human FVIII mice. Toxicology 
+      and biodistribution assessments with a single administration of TAK-754 ranging 
+      between 1.9 x 10(12) and 5.0 x 10(13) CP/kg were conducted in male C57BL/6J mice. 
+      The highest TAK-754 dose occurred without TAK-754-related adverse clinical signs. 
+      Biodistribution profiling showed predominant detection in the liver with a low 
+      occurrence of vector DNA in other tissues. Integration site analysis revealed 
+      minimal vector integration, with no observations of clonal outgrowth or preferred 
+      integrations in genes previously implicated in hepatocellular carcinoma formation 
+      within the observation period. These preclinical studies demonstrate a good 
+      safety and efficacy profile for TAK-754.
+CI  - (c) 2025 The Authors. Published by Elsevier Inc. on behalf of The American Society 
+      of Gene and Cell Therapy.
+FAU - Lengler, Johannes
+AU  - Lengler J
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Weiller, Markus
+AU  - Weiller M
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Horling, Franziska
+AU  - Horling F
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Mayrhofer, Josef
+AU  - Mayrhofer J
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Schuster, Maria
+AU  - Schuster M
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Falkner, Falko G
+AU  - Falkner FG
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Gil-Farina, Irene
+AU  - Gil-Farina I
+AD  - Noscendo, 72770 Kusterdingen, Germany.
+FAU - Klugmann, Matthias
+AU  - Klugmann M
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Scheiflinger, Friedrich
+AU  - Scheiflinger F
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Hoellriegl, Werner
+AU  - Hoellriegl W
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+FAU - Rottensteiner, Hanspeter
+AU  - Rottensteiner H
+AD  - Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, 
+      Austria.
+LA  - eng
+PT  - Journal Article
+DEP - 20250128
+PL  - United States
+TA  - Mol Ther Methods Clin Dev
+JT  - Molecular therapy. Methods & clinical development
+JID - 101624857
+PMC - PMC11929063
+OTO - NOTNLM
+OT  - AAV
+OT  - FVIII
+OT  - adeno-associated virus
+OT  - biodistribution
+OT  - gene therapy
+OT  - hemophilia A
+OT  - safety
+OT  - vector immunogenicity
+OT  - vector integration
+COIS- M.W. is an employee of Baxalta Innovations GmbH, a member of the Takeda group of 
+      companies. J.L., F.H., J.M., M.S., F.G.F., M.K., F.S., W.H., and H.R. were 
+      employees of Baxalta Innovations GmbH, a member of the Takeda group of companies, 
+      at the time of the study. I.G.-F. was an employee of Genewerk at the time of the 
+      study.
+EDAT- 2025/03/24 06:30
+MHDA- 2025/03/24 06:31
+PMCR- 2025/01/28
+CRDT- 2025/03/24 05:56
+PHST- 2024/08/30 00:00 [received]
+PHST- 2025/01/24 00:00 [accepted]
+PHST- 2025/03/24 06:31 [medline]
+PHST- 2025/03/24 06:30 [pubmed]
+PHST- 2025/03/24 05:56 [entrez]
+PHST- 2025/01/28 00:00 [pmc-release]
+AID - S2329-0501(25)00019-1 [pii]
+AID - 101424 [pii]
+AID - 10.1016/j.omtm.2025.101424 [doi]
+PST - epublish
+SO  - Mol Ther Methods Clin Dev. 2025 Jan 28;33(1):101424. doi: 
+      10.1016/j.omtm.2025.101424. eCollection 2025 Mar 13.

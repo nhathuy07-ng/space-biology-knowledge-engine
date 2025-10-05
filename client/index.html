@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <title>Space Biology Knowledge Cloud</title>
+
+    <script>
+        let chosen_topics = new Set()
+
+        sessionStorage.clear()
+
+        async function toggleTopicFilter() {
+            topic_filtering = document.getElementById("topic-filtering")
+            if (topic_filtering.style.display == "none") {
+                topic_filtering.style.display = "flex"
+                topic_filtering.style.flexDirection = "column"
+                topic_filtering.style.flexWrap = "wrap"
+                await getTopics()
+            } else {
+                topic_filtering.style.display = "none"
+            }
+        }
+
+        async function handle_topic_toggle(ev) {
+            // console.log(ev.srcElement.checked, ev.srcElement.id.substr(6))
+            if (ev.srcElement.checked) {
+                chosen_topics.add(ev.srcElement.id.substr(6))
+
+            } else {
+                chosen_topics.delete(ev.srcElement.id.substr(6))
+            }
+        }
+
+        async function getTopics() {
+            axios.get("/explore/aggregate-all-topics/", {
+                params: {
+                    important_only: false
+                }
+            }).then(
+                (result) => {
+                    topics = result.data
+                    topic_filtering = document.getElementById("topic-filtering")
+                    topic_filtering.innerHTML = ""
+                    for (let topic of topics.t.slice(0, 30)) {
+                        e = document.createElement("input")
+                        l = document.createElement("label")
+                        s = document.createElement("span")
+                        e.type = "checkbox"
+                        e.id = "topic_" + topic[0]
+                        e.addEventListener('click', handle_topic_toggle)
+                        l.textContent = topic[0]  + " (" + topic[1] + ")"
+                        l.htmlFor = "topic_" + topic[0]
+                        s.appendChild(e)
+                        s.appendChild(l)
+                        topic_filtering.appendChild(s)
+
+                    }
+                }
+            )
+        }
+
+        function search() {
+            queryString = document.getElementById("query-bar").value
+            returnAll = document.getElementById("show-all").checked
+            titleOnly = document.getElementById("search-title-only").checked
+            topicsString = [...chosen_topics].join(",")
+            console.log(queryString, returnAll, titleOnly, topicsString)
+            sessionStorage.setItem("q", queryString)
+            sessionStorage.setItem("retAll",returnAll)
+            sessionStorage.setItem("titleOnly", titleOnly)
+            sessionStorage.setItem("topics", topicsString)
+
+            window.location = "search.html"
+        }
+
+        getTopics()
+
+    </script>
+
+</head>
+<body>
+    <ul class="nav nav-tabs">
+        <li class="nav-item">
+            <a class="nav-link active" href="index.html" >Document Search</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="overview.html">Statistics</a>
+        </li>
+
+    </ul>
+    <div style=" height: 100dvh; display: flex; justify-content: center; align-items: center; flex-direction: column">
+        <h1>Space Biology Knowledge Cloud</h1>
+        <input id="query-bar" class="form-control" style="width: 40rem; margin: 15px" type="text" placeholder="Search...">
+        <p style="color: grey">NB: Use "search query" for strict matching.</p>
+        <div>
+            <button class="btn btn-primary" onclick="search()">Search</button>
+            <button id="topic-filter-toggle" class="btn btn-outline-primary" onclick="toggleTopicFilter()">Toggle topic filter</button>
+        </div>
+
+        <div id="topic-filtering" style="display: none; max-height: 300px; overflow: scroll">
+            Topic filtering
+        </div>
+
+        <fieldset class="form-check">
+            <p style="margin-bottom: 5px; margin-top: 20px">Search by:</p>
+            <input class="form-check-input" checked name="search-op" value="search-all" id="search-all" type="radio">
+            <label class="form-check-label" for="search-all">Title, abstract, PMCID, authors and keywords</label>
+            <br>
+            <input class="form-check-input" name="search-op" value="search-title-only" id="search-title-only" value="" type="radio">
+            <label class="form-check-label" for="search-title-only">Title and PMCID only</label>
+
+            <p style="margin-bottom: 5px; margin-top: 20px">Show:</p>
+            <input class="form-check-input" checked type="radio" name="search-lim" value="show-first-50" id="show-first-50">
+            <label class="form-check-label" for="show-first-50">First 50 entries</label>
+            <br>
+            <input class="form-check-input" type="radio" name="search-lim" value="show-all" id="show-all">
+
+            <label class="form-check-label" for="show-all">All entries</label>
+        </fieldset>
+    </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+PMID- 35328027
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220427
+LR  - 20250530
+IS  - 2073-4425 (Electronic)
+IS  - 2073-4425 (Linking)
+VI  - 13
+IP  - 3
+DP  - 2022 Mar 8
+TI  - Detection of Target Genes for Drug Repurposing to Treat Skeletal Muscle Atrophy 
+      in Mice Flown in Spaceflight.
+LID - 10.3390/genes13030473 [doi]
+LID - 473
+AB  - Skeletal muscle atrophy is a common condition in aging, diabetes, and in long 
+      duration spaceflights due to microgravity. This article investigates multi-modal 
+      gene disease and disease drug networks via link prediction algorithms to select 
+      drugs for repurposing to treat skeletal muscle atrophy. Key target genes that 
+      cause muscle atrophy in the left and right extensor digitorum longus muscle 
+      tissue, gastrocnemius, quadriceps, and the left and right soleus muscles are 
+      detected using graph theoretic network analysis, by mining the transcriptomic 
+      datasets collected from mice flown in spaceflight made available by GeneLab. We 
+      identified the top muscle atrophy gene regulators by the Pearson correlation and 
+      Bayesian Markov blanket method. The gene disease knowledge graph was constructed 
+      using the scalable precision medicine knowledge engine. We computed node 
+      embeddings, random walk measures from the networks. Graph convolutional networks, 
+      graph neural networks, random forest, and gradient boosting methods were trained 
+      using the embeddings, network features for predicting links and ranking top 
+      gene-disease associations for skeletal muscle atrophy. Drugs were selected and a 
+      disease drug knowledge graph was constructed. Link prediction methods were 
+      applied to the disease drug networks to identify top ranked drugs for therapeutic 
+      treatment of skeletal muscle atrophy. The graph convolution network performs best 
+      in link prediction based on receiver operating characteristic curves and 
+      prediction accuracies. The key genes involved in skeletal muscle atrophy are 
+      associated with metabolic and neurodegenerative diseases. The drugs selected for 
+      repurposing using the graph convolution network method were nutrients, 
+      corticosteroids, anti-inflammatory medications, and others related to insulin.
+FAU - Manian, Vidya
+AU  - Manian V
+AUID- ORCID: 0000-0003-3834-8857
+AD  - Department of Electrical & Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+AD  - Biomedical Engineering, University of Puerto Rico, Mayaguez, PR 00681-9000, USA.
+FAU - Orozco-Sandoval, Jairo
+AU  - Orozco-Sandoval J
+AUID- ORCID: 0000-0001-5438-1177
+AD  - Department of Electrical & Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+FAU - Diaz-Martinez, Victor
+AU  - Diaz-Martinez V
+AD  - Department of Electrical & Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+FAU - Janwa, Heeralal
+AU  - Janwa H
+AD  - Department of Mathematics, University of Puerto Rico, Rio Piedras, PR 00925-2537, 
+      USA.
+FAU - Agrinsoni, Carlos
+AU  - Agrinsoni C
+AD  - Department of Mathematics, University of Puerto Rico, Rio Piedras, PR 00925-2537, 
+      USA.
+LA  - eng
+GR  - 80NSSC20K0132/NSSC/Shared Services Center NASA/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20220308
+PL  - Switzerland
+TA  - Genes (Basel)
+JT  - Genes
+JID - 101551097
+SB  - IM
+MH  - Animals
+MH  - Bayes Theorem
+MH  - *Drug Repositioning
+MH  - Mice
+MH  - Muscle, Skeletal
+MH  - Muscular Atrophy/drug therapy/genetics
+MH  - *Space Flight
+PMC - PMC8953707
+OTO - NOTNLM
+OT  - diseases
+OT  - drugs
+OT  - gradient boosting method
+OT  - graph convolutional neural networks
+OT  - graph neural network
+OT  - knowledge graphs
+OT  - link prediction
+OT  - machine learning
+OT  - node embeddings
+OT  - random forest
+OT  - random walk
+OT  - skeletal muscle atrophy
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/03/26 06:00
+MHDA- 2022/04/28 06:00
+PMCR- 2022/03/08
+CRDT- 2022/03/25 01:05
+PHST- 2022/01/15 00:00 [received]
+PHST- 2022/02/25 00:00 [revised]
+PHST- 2022/03/03 00:00 [accepted]
+PHST- 2022/03/25 01:05 [entrez]
+PHST- 2022/03/26 06:00 [pubmed]
+PHST- 2022/04/28 06:00 [medline]
+PHST- 2022/03/08 00:00 [pmc-release]
+AID - genes13030473 [pii]
+AID - genes-13-00473 [pii]
+AID - 10.3390/genes13030473 [doi]
+PST - epublish
+SO  - Genes (Basel). 2022 Mar 8;13(3):473. doi: 10.3390/genes13030473.

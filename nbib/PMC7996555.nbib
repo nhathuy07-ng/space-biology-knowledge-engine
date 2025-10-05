@@ -1,0 +1,106 @@
+PMID- 33668919
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210802
+LR  - 20250530
+IS  - 2073-4425 (Electronic)
+IS  - 2073-4425 (Linking)
+VI  - 12
+IP  - 3
+DP  - 2021 Feb 25
+TI  - Network Analysis of Gene Transcriptions of Arabidopsis thaliana in Spaceflight 
+      Microgravity.
+LID - 10.3390/genes12030337 [doi]
+LID - 337
+AB  - The transcriptomic datasets of the plant model organism Arabidopsis thaliana 
+      grown in the International Space Station provided by GeneLab have been mined to 
+      isolate the impact of spaceflight microgravity on gene expressions related to 
+      root growth. A set of computational tools is used to identify the hub genes that 
+      respond differently in spaceflight with controlled lighting compared to on the 
+      ground. These computational tools based on graph-theoretic approaches are used to 
+      infer gene regulatory networks from the transcriptomic datasets. The three main 
+      algorithms used for network analyses are LASSO, Pearson correlation, and the HITS 
+      algorithm. Graph-based spectral analyses reveal distinct properties of the 
+      spaceflight microgravity networks for the WS, Col-0, and mutant phyD ecotypes. 
+      The set of hub genes that are significantly altered in spaceflight microgravity 
+      are mainly involved in cell wall synthesis, protein transport, response to auxin, 
+      stress responses, and catabolic processes. Network analysis highlights five 
+      important root growth-regulating hub genes that have the highest outdegree 
+      distribution in spaceflight microgravity networks. These concerned genes coding 
+      for proteins are identified from the Gene Regulatory Networks (GRNs) 
+      corresponding to spaceflight total light environment. Furthermore, network 
+      analysis uncovers genes that encode nucleotide-diphospho-sugar interconversion 
+      enzymes that have higher transcriptional regulation in spaceflight microgravity 
+      and are involved in cell wall biosynthesis.
+FAU - Manian, Vidya
+AU  - Manian V
+AUID- ORCID: 0000-0003-3834-8857
+AD  - Department of Electrical and Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+AD  - Department of Bioengineering, University of Puerto Rico, Mayaguez, PR 00681-9000, 
+      USA.
+FAU - Orozco, Jairo
+AU  - Orozco J
+AUID- ORCID: 0000-0001-5438-1177
+AD  - Department of Electrical and Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+FAU - Gangapuram, Harshini
+AU  - Gangapuram H
+AUID- ORCID: 0000-0002-3113-8016
+AD  - Department of Bioengineering, University of Puerto Rico, Mayaguez, PR 00681-9000, 
+      USA.
+FAU - Janwa, Heeralal
+AU  - Janwa H
+AD  - Department of Mathematics, University of Puerto Rico, Rio Piedras, PR 00925-2537, 
+      USA.
+FAU - Agrinsoni, Carlos
+AU  - Agrinsoni C
+AD  - Department of Mathematics, University of Puerto Rico, Rio Piedras, PR 00925-2537, 
+      USA.
+LA  - eng
+GR  - 80NSSC19M0167/NSSC/Shared Services Center NASA/United States
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210225
+PL  - Switzerland
+TA  - Genes (Basel)
+JT  - Genes
+JID - 101551097
+RN  - 0 (Arabidopsis Proteins)
+SB  - IM
+MH  - Algorithms
+MH  - Arabidopsis/genetics/*growth & development
+MH  - Arabidopsis Proteins/genetics
+MH  - Computational Biology/*methods
+MH  - Databases, Genetic
+MH  - Gene Expression Regulation, Plant
+MH  - *Gene Regulatory Networks
+MH  - Plant Roots/genetics/growth & development
+MH  - Space Flight
+MH  - Weightlessness
+PMC - PMC7996555
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - cell wall biosynthesis
+OT  - gene expression
+OT  - graphs
+OT  - network analysis
+OT  - root growth
+OT  - spaceflight microgravity
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/03/07 06:00
+MHDA- 2021/08/03 06:00
+PMCR- 2021/02/25
+CRDT- 2021/03/06 01:03
+PHST- 2020/12/26 00:00 [received]
+PHST- 2021/02/08 00:00 [revised]
+PHST- 2021/02/23 00:00 [accepted]
+PHST- 2021/03/06 01:03 [entrez]
+PHST- 2021/03/07 06:00 [pubmed]
+PHST- 2021/08/03 06:00 [medline]
+PHST- 2021/02/25 00:00 [pmc-release]
+AID - genes12030337 [pii]
+AID - genes-12-00337 [pii]
+AID - 10.3390/genes12030337 [doi]
+PST - epublish
+SO  - Genes (Basel). 2021 Feb 25;12(3):337. doi: 10.3390/genes12030337.

@@ -1,0 +1,240 @@
+PMID- 33870146
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240809
+IS  - 2589-0042 (Electronic)
+IS  - 2589-0042 (Linking)
+VI  - 24
+IP  - 4
+DP  - 2021 Apr 23
+TI  - NASA GeneLab RNA-seq consensus pipeline: standardized processing of short-read 
+      RNA-seq data.
+PG  - 102361
+LID - 10.1016/j.isci.2021.102361 [doi]
+LID - 102361
+AB  - With the development of transcriptomic technologies, we are able to quantify 
+      precise changes in gene expression profiles from astronauts and other organisms 
+      exposed to spaceflight. Members of NASA GeneLab and GeneLab-associated analysis 
+      working groups (AWGs) have developed a consensus pipeline for analyzing 
+      short-read RNA-sequencing data from spaceflight-associated experiments. The 
+      pipeline includes quality control, read trimming, mapping, and gene 
+      quantification steps, culminating in the detection of differentially expressed 
+      genes. This data analysis pipeline and the results of its execution using data 
+      submitted to GeneLab are now all publicly available through the GeneLab database. 
+      We present here the full details and rationale for the construction of this 
+      pipeline in order to promote transparency, reproducibility, and reusability of 
+      pipeline data; to provide a template for data processing of future 
+      spaceflight-relevant datasets; and to encourage cross-analysis of data from other 
+      databases with the data available in GeneLab.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AD  - Logyx, LLC, Mountain View, CA 94043, USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Zhang, Zhe
+AU  - Zhang Z
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia, University of Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Rathi, Komal S
+AU  - Rathi KS
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia, University of Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Fogle, Homer
+AU  - Fogle H
+AD  - The Bionetics Corporation, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - da Silveira, Willian A
+AU  - da Silveira WA
+AD  - Institute for Global Food Security (IGFS) & School of Biological Sciences, 
+      Queen's University Belfast, Belfast, UK.
+FAU - Barker, Richard J
+AU  - Barker RJ
+AD  - Department of Botany, University of Wisconsin, Madison, WI 53706, USA.
+FAU - Bass, Joseph J
+AU  - Bass JJ
+AD  - MRC Versus Arthritis Centre for Musculoskeletal Ageing Research, Royal Derby 
+      Hospital, University of Nottingham & National Institute for Health Research 
+      Nottingham Biomedical Research Centre, Derby DE22 3DT, UK.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA 02142, USA.
+FAU - Berrios, Daniel C
+AU  - Berrios DC
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Blaber, Elizabeth A
+AU  - Blaber EA
+AD  - Center for Biotechnology and Interdisciplinary Studies, Department of Biomedical 
+      Engineering, Rensselaer Polytechnic Institute, Troy, NY 12180, USA.
+FAU - Cekanaviciute, Egle
+AU  - Cekanaviciute E
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Costa, Helio A
+AU  - Costa HA
+AD  - Departments of Pathology, and of Biomedical Data Science, Stanford University 
+      School of Medicine, Stanford, CA 94305, USA.
+FAU - Davin, Laurence B
+AU  - Davin LB
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA 
+      99164, USA.
+FAU - Fisch, Kathleen M
+AU  - Fisch KM
+AD  - Center for Computational Biology & Bioinformatics, Department of Medicine, 
+      University of California, San Diego, La Jolla, CA 92093, USA.
+FAU - Gebre, Samrawit G
+AU  - Gebre SG
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Geniza, Matthew
+AU  - Geniza M
+AD  - Phylos Bioscience, Portland, OR 97214, USA.
+FAU - Gilbert, Rachel
+AU  - Gilbert R
+AD  - NASA Postdoctoral Program, Universities Space Research Association, NASA Ames 
+      Research Center, Moffett Field, CA 94035, USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - Department of Botany, University of Wisconsin, Madison, WI 53706, USA.
+FAU - Hardiman, Gary
+AU  - Hardiman G
+AD  - Institute for Global Food Security (IGFS) & School of Biological Sciences, 
+      Queen's University Belfast, Belfast, UK.
+AD  - Medical University of South Carolina, Charleston, SC, USA.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 
+      28040 Madrid, Spain.
+FAU - Kidane, Yared H
+AU  - Kidane YH
+AD  - Center for Pediatric Bone Biology and Translational Research, Texas Scottish Rite 
+      Hospital for Children, 2222 Welborn St., Dallas, TX 75219, USA.
+FAU - Kruse, Colin P S
+AU  - Kruse CPS
+AD  - Los Alamos National Laboratory, Bioscience Division, Los Alamos, NM 87545, USA.
+FAU - Lee, Michael D
+AU  - Lee MD
+AD  - Exobiology Branch, NASA Ames Research Center, Mountain View, CA 94035, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98154, USA.
+FAU - Liefeld, Ted
+AU  - Liefeld T
+AD  - Department of Medicine, University of California San Diego, San Diego, CA 92093, 
+      USA.
+FAU - Lewis, Norman G
+AU  - Lewis NG
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA 
+      99164, USA.
+FAU - McDonald, J Tyson
+AU  - McDonald JT
+AD  - Department of Radiation Medicine, Georgetown University Medical Center, 
+      Washington, DC 20007, USA.
+FAU - Meller, Robert
+AU  - Meller R
+AD  - Department of Neurobiology and Pharmacology, Morehouse School of Medicine, 
+      Atlanta, GA 30310, USA.
+FAU - Mishra, Tejaswini
+AU  - Mishra T
+AD  - Department of Genetics, Stanford University School of Medicine, Stanford, CA 
+      94305, USA.
+FAU - Perera, Imara Y
+AU  - Perera IY
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC 27695, USA.
+FAU - Ray, Shayoni
+AU  - Ray S
+AD  - NGM Biopharmaceuticals, South San Francisco, CA 94080, USA.
+FAU - Reinsch, Sigrid S
+AU  - Reinsch SS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Rosenthal, Sara Brin
+AU  - Rosenthal SB
+AD  - Center for Computational Biology & Bioinformatics, Department of Medicine, 
+      University of California, San Diego, La Jolla, CA 92093, USA.
+FAU - Strong, Michael
+AU  - Strong M
+AD  - National Jewish Health, Center for Genes, Environment, and Health, 1400 Jackson 
+      Street, Denver, CO 80206, USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - Ohio Musculoskeletal and Neurological Institute and Department of Biomedical 
+      Sciences, Ohio University, Athens, OH 43147, USA.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Department of Biology, University of North Florida, Jacksonville, FL 32224, USA.
+FAU - Taylor, Deanne M
+AU  - Taylor DM
+AD  - Department of Biomedical and Health Informatics, Children's Hospital of 
+      Philadelphia and the Department of Pediatrics, Perelman School of Medicine, 
+      University of Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Vandenbrink, Joshua P
+AU  - Vandenbrink JP
+AD  - Department of Biology, Louisiana Tech University, Ruston, LA 71272, USA.
+FAU - Villacampa, Alicia
+AU  - Villacampa A
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 
+      28040 Madrid, Spain.
+FAU - Weging, Silvio
+AU  - Weging S
+AD  - Institute of Computer Science, Martin-Luther University Halle-Wittenberg, 
+      Von-Seckendorff-Platz 1, Halle 06120, Germany.
+FAU - Wolverton, Chris
+AU  - Wolverton C
+AD  - Department of Botany and Microbiology, Ohio Wesleyan University, Delaware, OH, 
+      USA.
+FAU - Wyatt, Sarah E
+AU  - Wyatt SE
+AD  - Department of Environmental and Plant Biology, Ohio University, Athens, OH 45701, 
+      USA.
+AD  - Interdisciplinary Program in Molecular and Cellular Biology, Ohio University, 
+      Athens, OH 45701, USA.
+FAU - Zea, Luis
+AU  - Zea L
+AD  - BioServe Space Technologies, Aerospace Engineering Sciences Department, 
+      University of Colorado Boulder, Boulder 80303 USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+LA  - eng
+GR  - R50 CA243876/CA/NCI NIH HHS/United States
+PT  - Journal Article
+DEP - 20210326
+PL  - United States
+TA  - iScience
+JT  - iScience
+JID - 101724038
+PMC - PMC8044432
+OTO - NOTNLM
+OT  - Omics
+OT  - Space Sciences
+COIS- The authors declare no competing interests.
+EDAT- 2021/04/20 06:00
+MHDA- 2021/04/20 06:01
+PMCR- 2021/03/26
+CRDT- 2021/04/19 06:40
+PHST- 2020/09/08 00:00 [received]
+PHST- 2020/10/30 00:00 [revised]
+PHST- 2021/03/23 00:00 [accepted]
+PHST- 2021/04/19 06:40 [entrez]
+PHST- 2021/04/20 06:00 [pubmed]
+PHST- 2021/04/20 06:01 [medline]
+PHST- 2021/03/26 00:00 [pmc-release]
+AID - S2589-0042(21)00329-1 [pii]
+AID - 102361 [pii]
+AID - 10.1016/j.isci.2021.102361 [doi]
+PST - epublish
+SO  - iScience. 2021 Mar 26;24(4):102361. doi: 10.1016/j.isci.2021.102361. eCollection 
+      2021 Apr 23.

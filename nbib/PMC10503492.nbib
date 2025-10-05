@@ -1,0 +1,139 @@
+PMID- 36070701
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220909
+LR  - 20250728
+IS  - 2211-1247 (Electronic)
+VI  - 40
+IP  - 10
+DP  - 2022 Sep 6
+TI  - Artificial gravity partially protects space-induced neurological deficits in 
+      Drosophila melanogaster.
+PG  - 111279
+LID - S2211-1247(22)01099-3 [pii]
+LID - 10.1016/j.celrep.2022.111279 [doi]
+AB  - Spaceflight poses risks to the central nervous system (CNS), and understanding 
+      neurological responses is important for future missions. We report CNS changes in 
+      Drosophila aboard the International Space Station in response to spaceflight 
+      microgravity (SFmug) and artificially simulated Earth gravity (SF1g) via inflight 
+      centrifugation as a countermeasure. While inflight behavioral analyses of SFmug 
+      exhibit increased activity, postflight analysis displays significant climbing 
+      defects, highlighting the sensitivity of behavior to altered gravity. Multi-omics 
+      analysis shows alterations in metabolic, oxidative stress and synaptic 
+      transmission pathways in both SFmug and SF1g; however, neurological changes 
+      immediately postflight, including neuronal loss, glial cell count alterations, 
+      oxidative damage, and apoptosis, are seen only in SFmug. Additionally, progressive 
+      neuronal loss and a glial phenotype in SF1g and SFmug brains, with pronounced 
+      phenotypes in SFmug, are seen upon acclimation to Earth conditions. Overall, our 
+      results indicate that artificial gravity partially protects the CNS from the 
+      adverse effects of spaceflight.
+CI  - Published by Elsevier Inc.
+FAU - Mhatre, Siddhita D
+AU  - Mhatre SD
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA; KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA; COSMIAC 
+      Research Center, University of New Mexico, Albuquerque, NM 87131, USA.
+FAU - Iyer, Janani
+AU  - Iyer J
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA; KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA; Universities 
+      Space Research Association, Mountain View, CA 94043, USA.
+FAU - Petereit, Juli
+AU  - Petereit J
+AD  - Nevada Bioinformatics Center, University of Nevada, Reno, NV 89557, USA.
+FAU - Dolling-Boreham, Roberta M
+AU  - Dolling-Boreham RM
+AD  - Department of Electrical and Biomedical Engineering, McMaster University, 
+      Hamilton, ON L8S 4L8, Canada; Blue Marble Space Institute of Science, Seattle, WA 
+      94035, USA.
+FAU - Tyryshkina, Anastasia
+AU  - Tyryshkina A
+AD  - Department of Biochemistry & Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, USA.
+FAU - Paul, Amber M
+AU  - Paul AM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA; Universities Space Research Association, Mountain View, CA 94043, USA; Blue 
+      Marble Space Institute of Science, Seattle, WA 94035, USA; NASA Postdoctoral 
+      Program, Universities Space Research Association, NASA Ames Research Center, 
+      Moffett Field, CA 94035, USA; Embry-Riddle Aeronautical University, Department of 
+      Human Factors and Behavioral Neurobiology, Daytona Beach, FL 32114, USA.
+FAU - Gilbert, Rachel
+AU  - Gilbert R
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA; NASA Postdoctoral Program, Universities Space Research Association, NASA 
+      Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Jensen, Matthew
+AU  - Jensen M
+AD  - Department of Biochemistry & Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, USA.
+FAU - Woolsey, Rebekah J
+AU  - Woolsey RJ
+AD  - Nevada Proteomics Center, University of Nevada, Reno, NV 89557, USA.
+FAU - Anand, Sulekha
+AU  - Anand S
+AD  - Department of Biological Sciences, San Jose State University, San Jose, CA 95192, 
+      USA.
+FAU - Sowa, Marianne B
+AU  - Sowa MB
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Quilici, David R
+AU  - Quilici DR
+AD  - Nevada Proteomics Center, University of Nevada, Reno, NV 89557, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Girirajan, Santhosh
+AU  - Girirajan S
+AD  - Department of Biochemistry & Molecular Biology, Pennsylvania State University, 
+      University Park, PA 16802, USA.
+FAU - Bhattacharya, Sharmila
+AU  - Bhattacharya S
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA; Biological and Physical Sciences Division, NASA Headquarters, Washington DC 
+      20024, USA. Electronic address: sharmila.bhattacharya@nasa.gov.
+LA  - eng
+GR  - P20 GM103440/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PL  - United States
+TA  - Cell Rep
+JT  - Cell reports
+JID - 101573691
+SB  - IM
+MH  - Animals
+MH  - Drosophila/genetics
+MH  - Drosophila melanogaster
+MH  - *Gravity, Altered
+MH  - *Space Flight
+MH  - *Weightlessness/adverse effects
+PMC - PMC10503492
+MID - NIHMS1881633
+OTO - NOTNLM
+OT  - CP: Neuroscience
+OT  - Drosophila
+OT  - ISS
+OT  - acclimation
+OT  - artificial gravity
+OT  - brain morphology
+OT  - microgravity
+OT  - oxidative stress
+OT  - spaceflight
+COIS- Declaration of interests The authors declare no competing interests.
+EDAT- 2022/09/08 06:00
+MHDA- 2022/09/11 06:00
+PMCR- 2023/09/15
+CRDT- 2022/09/07 18:23
+PHST- 2021/07/26 00:00 [received]
+PHST- 2022/03/16 00:00 [revised]
+PHST- 2022/08/05 00:00 [accepted]
+PHST- 2022/09/07 18:23 [entrez]
+PHST- 2022/09/08 06:00 [pubmed]
+PHST- 2022/09/11 06:00 [medline]
+PHST- 2023/09/15 00:00 [pmc-release]
+AID - S2211-1247(22)01099-3 [pii]
+AID - 10.1016/j.celrep.2022.111279 [doi]
+PST - ppublish
+SO  - Cell Rep. 2022 Sep 6;40(10):111279. doi: 10.1016/j.celrep.2022.111279.

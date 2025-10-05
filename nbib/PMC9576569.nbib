@@ -1,0 +1,100 @@
+PMID- 36267920
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20221022
+IS  - 2589-0042 (Electronic)
+IS  - 2589-0042 (Linking)
+VI  - 25
+IP  - 10
+DP  - 2022 Oct 21
+TI  - Muscle atrophy phenotype gene expression during spaceflight is linked to a 
+      metabolic crosstalk in both the liver and the muscle in mice.
+PG  - 105213
+LID - 10.1016/j.isci.2022.105213 [doi]
+LID - 105213
+AB  - Human expansion in space is hampered by the physiological risks of spaceflight. 
+      The muscle and the liver are among the most affected tissues during spaceflight 
+      and their relationships in response to space exposure have never been studied. We 
+      compared the transcriptome response of liver and quadriceps from mice on NASA RR1 
+      mission, after 37 days of exposure to spaceflight using GSEA, ORA, and sparse 
+      partial least square-differential analysis. We found that lipid metabolism is the 
+      most affected biological process between the two organs. A specific gene cluster 
+      expression pattern in the liver strongly correlated with glucose sparing and an 
+      energy-saving response affecting high energy demand process gene expression such 
+      as DNA repair, autophagy, and translation in the muscle. Our results show that 
+      impaired lipid metabolism gene expression in the liver and muscle atrophy gene 
+      expression are two paired events during spaceflight, for which dietary changes 
+      represent a possible countermeasure.
+CI  - (c) 2022 The Author(s).
+FAU - Vitry, Geraldine
+AU  - Vitry G
+AD  - International Space University, 67400 Illkirch-Graffenstaden, France.
+AD  - Staffordshire University, Department of Biological Sciences, School of Health, 
+      Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, 
+      Stoke-on-Trent ST4 2DF, UK.
+FAU - Finch, Rebecca
+AU  - Finch R
+AD  - Staffordshire University, Department of Biological Sciences, School of Health, 
+      Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, 
+      Stoke-on-Trent ST4 2DF, UK.
+FAU - Mcstay, Gavin
+AU  - Mcstay G
+AD  - Staffordshire University, Department of Biological Sciences, School of Health, 
+      Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, 
+      Stoke-on-Trent ST4 2DF, UK.
+FAU - Behesti, Afshin
+AU  - Behesti A
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA 02142, USA.
+FAU - Dejean, Sebastien
+AU  - Dejean S
+AD  - Institut de Mathematiques de Toulouse, UMR5219, Universite de Toulouse, CNRS, 
+      UPS, Cedex 9, 31062 Toulouse, France.
+FAU - Larose, Tricia
+AU  - Larose T
+AD  - International Space University, 67400 Illkirch-Graffenstaden, France.
+AD  - Department of Community Medicine and Global Health, Institute of Health and 
+      Society, University of Oslo, Oslo, Norway.
+FAU - Wotring, Virginia
+AU  - Wotring V
+AD  - International Space University, 67400 Illkirch-Graffenstaden, France.
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX 77030, USA.
+FAU - da Silveira, Willian Abraham
+AU  - da Silveira WA
+AD  - International Space University, 67400 Illkirch-Graffenstaden, France.
+AD  - Staffordshire University, Department of Biological Sciences, School of Health, 
+      Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, 
+      Stoke-on-Trent ST4 2DF, UK.
+LA  - eng
+PT  - Journal Article
+DEP - 20220924
+PL  - United States
+TA  - iScience
+JT  - iScience
+JID - 101724038
+PMC - PMC9576569
+OTO - NOTNLM
+OT  - Astronautics
+OT  - Omics
+OT  - Space medicine
+OT  - Space sciences
+COIS- The authors declare no competing interests.
+EDAT- 2022/10/22 06:00
+MHDA- 2022/10/22 06:01
+PMCR- 2022/09/24
+CRDT- 2022/10/21 03:04
+PHST- 2022/04/08 00:00 [received]
+PHST- 2022/08/30 00:00 [revised]
+PHST- 2022/09/22 00:00 [accepted]
+PHST- 2022/10/21 03:04 [entrez]
+PHST- 2022/10/22 06:00 [pubmed]
+PHST- 2022/10/22 06:01 [medline]
+PHST- 2022/09/24 00:00 [pmc-release]
+AID - S2589-0042(22)01485-7 [pii]
+AID - 105213 [pii]
+AID - 10.1016/j.isci.2022.105213 [doi]
+PST - epublish
+SO  - iScience. 2022 Sep 24;25(10):105213. doi: 10.1016/j.isci.2022.105213. eCollection 
+      2022 Oct 21.

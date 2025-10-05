@@ -1,0 +1,115 @@
+PMID- 39420071
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241017
+LR  - 20241020
+IS  - 2399-3642 (Electronic)
+IS  - 2399-3642 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2024 Oct 17
+TI  - Protein kinase 2 of the giant sarcomeric protein UNC-89 regulates mitochondrial 
+      morphology and function.
+PG  - 1342
+LID - 10.1038/s42003-024-07042-3 [doi]
+LID - 1342
+AB  - UNC-89 is a giant sarcomeric M-line protein required for sarcomere organization 
+      and optimal muscle function. UNC-89 contains two protein kinase domains, PK1 and 
+      PK2, separated by an elastic region. Here we show that PK2 is a canonical kinase 
+      expected to be catalytically active. C. elegans expressing UNC-89 with a lysine 
+      to alanine (KtoA) mutation to inactivate PK2 have normally organized sarcomeres 
+      and SR, and normal muscle function. PK2 KtoA mutants have fragmented 
+      mitochondria, correlated with more mitochondrially-associated DRP-1. PK2 KtoA 
+      mutants have increased ATP levels, increased glycolysis and altered levels of 
+      electron transport chain complexes. Muscle mitochondria show increased complex I 
+      and decreased complex II basal respiration, each of which cannot be uncoupled. 
+      This suggests that mutant mitochondria are already uncoupled, possibly resulting 
+      from an increased level of the uncoupling protein, UCP-4. Our results suggest 
+      signaling from sarcomeres to mitochondria, to help match energy requirements with 
+      energy production.
+CI  - (c) 2024. The Author(s).
+FAU - Matsunaga, Yohei
+AU  - Matsunaga Y
+AD  - Department of Pathology, Emory University, Atlanta, GA, USA.
+FAU - Qadota, Hiroshi
+AU  - Qadota H
+AD  - Department of Pathology, Emory University, Atlanta, GA, USA.
+FAU - Ghazal, Nasab
+AU  - Ghazal N
+AUID- ORCID: 0000-0001-9298-3144
+AD  - Department of Pediatrics, Emory University, Atlanta, GA, USA.
+FAU - Lesanpezeshki, Leila
+AU  - Lesanpezeshki L
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, USA.
+FAU - Dorendorf, Till
+AU  - Dorendorf T
+AUID- ORCID: 0000-0002-8319-8010
+AD  - Department of Biology, University of Konstanz, Konstanz, Germany.
+FAU - Moody, Jasmine C
+AU  - Moody JC
+AD  - Department of Pathology, Emory University, Atlanta, GA, USA.
+FAU - Ahier, Arnaud
+AU  - Ahier A
+AD  - Clem Jones Centre for Ageing Dementia Research, Queensland Brain Institute, The 
+      University of Queensland, Brisbane, QLD, Australia.
+FAU - Matheny, Courtney J
+AU  - Matheny CJ
+AUID- ORCID: 0000-0001-7707-5180
+AD  - Department of Pathology, Emory University, Atlanta, GA, USA.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, USA.
+FAU - Zuryn, Steven
+AU  - Zuryn S
+AD  - Clem Jones Centre for Ageing Dementia Research, Queensland Brain Institute, The 
+      University of Queensland, Brisbane, QLD, Australia.
+FAU - Mayans, Olga
+AU  - Mayans O
+AD  - Department of Biology, University of Konstanz, Konstanz, Germany.
+FAU - Kwong, Jennifer Q
+AU  - Kwong JQ
+AUID- ORCID: 0000-0001-9867-7658
+AD  - Department of Pediatrics, Emory University, Atlanta, GA, USA.
+FAU - Benian, Guy M
+AU  - Benian GM
+AUID- ORCID: 0000-0002-8236-3176
+AD  - Department of Pathology, Emory University, Atlanta, GA, USA. pathgb@emory.edu.
+LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - R01 GM144729/GM/NIGMS NIH HHS/United States
+GR  - R01 HL160693/HL/NHLBI NIH HHS/United States
+GR  - 2050009/National Science Foundation (NSF)/
+PT  - Journal Article
+DEP - 20241017
+PL  - England
+TA  - Commun Biol
+JT  - Communications biology
+JID - 101719179
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Muscle Proteins)
+RN  - 0 (Unc-89 protein, C elegans)
+SB  - IM
+MH  - Animals
+MH  - *Caenorhabditis elegans/genetics/metabolism
+MH  - *Caenorhabditis elegans Proteins/metabolism/genetics
+MH  - *Mitochondria/metabolism
+MH  - Muscle Proteins/metabolism/genetics
+MH  - Mutation
+MH  - *Sarcomeres/metabolism
+PMC - PMC11487192
+COIS- The authors declare no competing interests.
+EDAT- 2024/10/18 00:30
+MHDA- 2024/10/18 00:31
+PMCR- 2024/10/17
+CRDT- 2024/10/17 23:32
+PHST- 2023/05/23 00:00 [received]
+PHST- 2024/10/10 00:00 [accepted]
+PHST- 2024/10/18 00:31 [medline]
+PHST- 2024/10/18 00:30 [pubmed]
+PHST- 2024/10/17 23:32 [entrez]
+PHST- 2024/10/17 00:00 [pmc-release]
+AID - 10.1038/s42003-024-07042-3 [pii]
+AID - 7042 [pii]
+AID - 10.1038/s42003-024-07042-3 [doi]
+PST - epublish
+SO  - Commun Biol. 2024 Oct 17;7(1):1342. doi: 10.1038/s42003-024-07042-3.

@@ -1,0 +1,159 @@
+PMID- 39994230
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250509
+LR  - 20250509
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 16
+IP  - 1
+DP  - 2025 Feb 24
+TI  - Glutathione triggers leaf-to-leaf, calcium-based plant defense signaling.
+PG  - 1915
+LID - 10.1038/s41467-025-57239-1 [doi]
+LID - 1915
+AB  - Animals rely on nervous systems to cope with environmental variability, whereas 
+      plants are characterized by lack of nervous system but still have evolved 
+      systemic communication systems through signaling molecules that trigger 
+      long-distance defense signaling events when encountered with environmental 
+      challenges. Here, our genetic screening of the previously constructed hairpin 
+      RNA-based Arabidopsis library identifies a glutathione (GSH)-deficient mutant 
+      that has high accumulation of glutamate (Glu), a previously defined wound signal 
+      essential for activating plant defense, but disharmoniously exhibits attenuation 
+      of defense signaling events. We further uncover GSH as a critical signaling 
+      molecule that relies on GLUTAMATE RECEPTOR-LIKE 3.3 (GLR3.3) to trigger 
+      long-distance calcium-based defense signaling events in plants. Our findings 
+      offer new insights into highly sophisticated systemic defense systems evolved by 
+      plants to defend against herbivory and pathogen invasion.
+CI  - (c) 2025. The Author(s).
+FAU - Li, Rui
+AU  - Li R
+AUID- ORCID: 0009-0008-8041-7135
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China.
+AD  - Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key 
+      Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, 
+      Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural 
+      Sciences, Shenzhen, China.
+FAU - Yang, Yongfang
+AU  - Yang Y
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China.
+AD  - Key Laboratory of Seed Innovation, Institute of Genetics and Developmental 
+      Biology, Chinese Academy of Sciences, Beijing, 100101, China.
+FAU - Lou, Hao
+AU  - Lou H
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China.
+FAU - Wang, Weicheng
+AU  - Wang W
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China.
+FAU - Du, Ran
+AU  - Du R
+AUID- ORCID: 0000-0002-6647-0780
+AD  - Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key 
+      Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, 
+      Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural 
+      Sciences, Shenzhen, China.
+FAU - Chen, Haidong
+AU  - Chen H
+AD  - Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key 
+      Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, 
+      Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural 
+      Sciences, Shenzhen, China.
+FAU - Du, Xiaoxi
+AU  - Du X
+AUID- ORCID: 0000-0002-1500-1247
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China.
+AD  - Hainan Key Laboratory for Biosafety Monitoring and Molecular Breeding in 
+      Off-Season Reproduction Regions, Institute of Tropical Bioscience and 
+      Biotechnology & San Ya Research Institute, Chinese Academy of Tropical 
+      Agricultural Sciences, Haikou, China.
+FAU - Hu, Shuai
+AU  - Hu S
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China.
+AD  - Hainan Key Laboratory for Biosafety Monitoring and Molecular Breeding in 
+      Off-Season Reproduction Regions, Institute of Tropical Bioscience and 
+      Biotechnology & San Ya Research Institute, Chinese Academy of Tropical 
+      Agricultural Sciences, Haikou, China.
+FAU - Wang, Guo-Liang
+AU  - Wang GL
+AUID- ORCID: 0000-0001-8877-3064
+AD  - Department of Plant Pathology, Ohio State University, Columbus, OH, 43210, USA. 
+      wang.620@osu.edu.
+FAU - Yan, Jianbin
+AU  - Yan J
+AUID- ORCID: 0000-0001-7934-8808
+AD  - Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key 
+      Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, 
+      Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural 
+      Sciences, Shenzhen, China. jianbinlab@caas.cn.
+FAU - Shan, Xiaoyi
+AU  - Shan X
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China. shanxy80@mail.tsinghua.edu.cn.
+FAU - Xie, Daoxin
+AU  - Xie D
+AUID- ORCID: 0000-0002-0493-4295
+AD  - MOE Key Laboratory of Bioinformatics, Tsinghua-Peking Joint Center for Life 
+      Sciences, and School of Life Sciences, Tsinghua University, Beijing, 100084, 
+      China. daoxinlab@mail.tsinghua.edu.cn.
+AD  - State Key Laboratory of Hybrid Rice, Hunan Hybrid Rice Research Center, Hunan 
+      Academy of Agricultural Sciences, Changsha, 410125, China. 
+      daoxinlab@mail.tsinghua.edu.cn.
+LA  - eng
+GR  - 32388101/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+GR  - 32488302/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+GR  - 2020M670286/China Postdoctoral Science Foundation/
+PT  - Journal Article
+DEP - 20250224
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (Arabidopsis Proteins)
+RN  - SY7Q814VUP (Calcium)
+RN  - GAN16C9B8O (Glutathione)
+RN  - 3KX376GY7L (Glutamic Acid)
+RN  - 0 (Receptors, Glutamate)
+SB  - IM
+MH  - *Arabidopsis/metabolism/genetics/immunology
+MH  - *Plant Leaves/metabolism/genetics/immunology
+MH  - Arabidopsis Proteins/metabolism/genetics
+MH  - *Calcium/metabolism
+MH  - *Glutathione/metabolism/genetics
+MH  - Signal Transduction
+MH  - Glutamic Acid/metabolism
+MH  - Gene Expression Regulation, Plant
+MH  - Receptors, Glutamate/metabolism/genetics
+MH  - Calcium Signaling
+MH  - Mutation
+PMC - PMC11850895
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2025/02/25 00:22
+MHDA- 2025/02/25 00:23
+PMCR- 2025/02/24
+CRDT- 2025/02/24 23:26
+PHST- 2024/06/19 00:00 [received]
+PHST- 2025/02/14 00:00 [accepted]
+PHST- 2025/02/25 00:23 [medline]
+PHST- 2025/02/25 00:22 [pubmed]
+PHST- 2025/02/24 23:26 [entrez]
+PHST- 2025/02/24 00:00 [pmc-release]
+AID - 10.1038/s41467-025-57239-1 [pii]
+AID - 57239 [pii]
+AID - 10.1038/s41467-025-57239-1 [doi]
+PST - epublish
+SO  - Nat Commun. 2025 Feb 24;16(1):1915. doi: 10.1038/s41467-025-57239-1.

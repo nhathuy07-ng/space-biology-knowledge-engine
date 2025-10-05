@@ -1,0 +1,115 @@
+PMID- 29088549
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180907
+LR  - 20210408
+IS  - 1557-8070 (Electronic)
+IS  - 1531-1074 (Print)
+IS  - 1557-8070 (Linking)
+VI  - 17
+IP  - 11
+DP  - 2017 Nov
+TI  - ARG1 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to 
+      Spaceflight.
+PG  - 1077-1111
+LID - 10.1089/ast.2016.1538 [doi]
+AB  - Scientific access to spaceflight and especially the International Space Station 
+      has revealed that physiological adaptation to spaceflight is accompanied or 
+      enabled by changes in gene expression that significantly alter the transcriptome 
+      of cells in spaceflight. A wide range of experiments have shown that plant 
+      physiological adaptation to spaceflight involves gene expression changes that 
+      alter cell wall and other metabolisms. However, while transcriptome profiling 
+      aptly illuminates changes in gene expression that accompany spaceflight 
+      adaptation, mutation analysis is required to illuminate key elements required for 
+      that adaptation. Here we report how transcriptome profiling was used to gain 
+      insight into the spaceflight adaptation role of Altered response to gravity 1 
+      (Arg1), a gene known to affect gravity responses in plants on Earth. The study 
+      compared expression profiles of cultured lines of Arabidopsis thaliana derived 
+      from wild-type (WT) cultivar Col-0 to profiles from a knock-out line deficient in 
+      the gene encoding ARG1 (ARG1 KO), both on the ground and in space. The cell lines 
+      were launched on SpaceX CRS-2 as part of the Cellular Expression Logic (CEL) 
+      experiment of the BRIC-17 spaceflight mission. The cultured cell lines were grown 
+      within 60 mm Petri plates in Petri Dish Fixation Units (PDFUs) that were housed 
+      within the Biological Research In Canisters (BRIC) hardware. Spaceflight samples 
+      were fixed on orbit. Differentially expressed genes were identified between the 
+      two environments (spaceflight and comparable ground controls) and the two 
+      genotypes (WT and ARG1 KO). Each genotype engaged unique genes during 
+      physiological adaptation to the spaceflight environment, with little overlap. 
+      Most of the genes altered in expression in spaceflight in WT cells were found to 
+      be Arg1-dependent, suggesting a major role for that gene in the physiological 
+      adaptation of undifferentiated cells to spaceflight. Key Words: 
+      ARG1-Spaceflight-Gene expression-Physiological adaptation-BRIC. Astrobiology 17, 
+      1077-1111.
+FAU - Zupanska, Agata K
+AU  - Zupanska AK
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+FAU - Schultz, Eric R
+AU  - Schultz ER
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+FAU - Yao, JiQiang
+AU  - Yao J
+AD  - 2 Interdisciplinary Center for Biotechnology Research, University of Florida , 
+      Gainesville, Florida.
+AD  - 3 Present address: Moffitt Cancer Center, Tampa, Florida.
+FAU - Sng, Natasha J
+AU  - Sng NJ
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+FAU - Zhou, Mingqi
+AU  - Zhou M
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+FAU - Callaham, Jordan B
+AU  - Callaham JB
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+AD  - 2 Interdisciplinary Center for Biotechnology Research, University of Florida , 
+      Gainesville, Florida.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - 1 Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+LA  - eng
+GR  - P30 CA076292/CA/NCI NIH HHS/United States
+PT  - Journal Article
+DEP - 20171031
+PL  - United States
+TA  - Astrobiology
+JT  - Astrobiology
+JID - 101088083
+RN  - 0 (ARG1 protein, Arabidopsis)
+RN  - 0 (Arabidopsis Proteins)
+SB  - IM
+MH  - Adaptation, Physiological/*genetics
+MH  - Arabidopsis/cytology/*physiology
+MH  - Arabidopsis Proteins/*physiology
+MH  - Cell Culture Techniques/methods
+MH  - Cell Line
+MH  - Gene Expression Profiling
+MH  - Gene Expression Regulation, Plant/*physiology
+MH  - Gene Knockout Techniques
+MH  - Plants, Genetically Modified
+MH  - Seedlings/physiology
+MH  - *Space Flight
+MH  - Weightlessness/adverse effects
+PMC - PMC8024390
+COIS- No competing financial interests exist.
+EDAT- 2017/11/01 06:00
+MHDA- 2018/09/08 06:00
+PMCR- 2018/11/01
+CRDT- 2017/11/01 06:00
+PHST- 2017/11/01 06:00 [pubmed]
+PHST- 2018/09/08 06:00 [medline]
+PHST- 2017/11/01 06:00 [entrez]
+PHST- 2018/11/01 00:00 [pmc-release]
+AID - 10.1089/ast.2016.1538 [pii]
+AID - 10.1089/ast.2016.1538 [doi]
+PST - ppublish
+SO  - Astrobiology. 2017 Nov;17(11):1077-1111. doi: 10.1089/ast.2016.1538. Epub 2017 
+      Oct 31.

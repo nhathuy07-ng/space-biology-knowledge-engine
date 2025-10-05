@@ -1,0 +1,101 @@
+PMID- 20808807
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20101104
+LR  - 20211020
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 5
+IP  - 8
+DP  - 2010 Aug 23
+TI  - Growth performance and root transcriptome remodeling of Arabidopsis in response 
+      to Mars-like levels of magnesium sulfate.
+PG  - e12348
+LID - 10.1371/journal.pone.0012348 [doi]
+LID - e12348
+AB  - BACKGROUND: Martian regolith (unconsolidated surface material) is a potential 
+      medium for plant growth in bioregenerative life support systems during manned 
+      missions on Mars. However, hydrated magnesium sulfate mineral levels in the 
+      regolith of Mars can reach as high as 10 wt%, and would be expected to be highly 
+      inhibitory to plant growth. METHODOLOGY AND PRINCIPAL FINDINGS: Disabling ion 
+      transporters AtMRS2-10 and AtSULTR1;2, which are plasma membrane localized in 
+      peripheral root cells, is not an effective way to confer tolerance to magnesium 
+      sulfate soils. Arabidopsis mrs2-10 and sel1-10 knockout lines do not mitigate the 
+      growth inhibiting impacts of high MgSO(4).7H(2)O concentrations observed with 
+      wildtype plants. A global approach was used to identify novel genes with 
+      potential to enhance tolerance to high MgSO(4).7H(2)O (magnesium sulfate) stress. 
+      The early Arabidopsis root transcriptome response to elevated concentrations of 
+      magnesium sulfate was characterized in Col-0, and also between Col-0 and the 
+      mutant line cax1-1, which was confirmed to be relatively tolerant of high levels 
+      of MgSO(4).7H(2)O in soil solution. Differentially expressed genes in Col-0 
+      treated for 45 min. encode enzymes primarily involved in hormone metabolism, 
+      transcription factors, calcium-binding proteins, kinases, cell wall related 
+      proteins and membrane-based transporters. Over 200 genes encoding transporters 
+      were differentially expressed in Col-0 up to 180 min. of exposure, and one of the 
+      first down-regulated genes was CAX1. The importance of this early response in 
+      wildtype Arabidopsis is exemplified in the fact that only four transcripts were 
+      differentially expressed between Col-0 and cax1-1 at 180 min. after initiation of 
+      treatment. CONCLUSIONS/SIGNIFICANCE: The results provide a solid basis for the 
+      understanding of the metabolic response of plants to elevated magnesium sulfate 
+      soils; it is the first transcriptome analysis of plants in this environment. The 
+      results foster the development of Mars soil-compatible plants by showing that 
+      cax1 mutants exhibit partial tolerance to magnesium sulfate, and by elucidating a 
+      small subset (500 vs. >10,000) of candidate genes for mutation or metabolic 
+      engineering that will enhance tolerance to magnesium sulfate soils.
+FAU - Visscher, Anne M
+AU  - Visscher AM
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, Florida, 
+      United States of America.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+FAU - Kirst, Matias
+AU  - Kirst M
+FAU - Guy, Charles L
+AU  - Guy CL
+FAU - Schuerger, Andrew C
+AU  - Schuerger AC
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20100823
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Antiporters)
+RN  - 0 (Cation Transport Proteins)
+RN  - 0 (Membrane Transport Proteins)
+RN  - 0 (calcium-hydrogen antiporters)
+RN  - 7487-88-9 (Magnesium Sulfate)
+SB  - IM
+MH  - Antiporters/genetics
+MH  - Arabidopsis/drug effects/*genetics/*growth & development/physiology
+MH  - Cation Transport Proteins/genetics
+MH  - Dose-Response Relationship, Drug
+MH  - Extraterrestrial Environment/*chemistry
+MH  - *Gene Expression Profiling
+MH  - Gene Expression Regulation, Plant/drug effects
+MH  - Magnesium Sulfate/*pharmacology
+MH  - *Mars
+MH  - Membrane Transport Proteins/genetics
+MH  - Plant Roots/drug effects/*genetics/*growth & development/physiology
+MH  - Stress, Physiological/drug effects/genetics
+PMC - PMC2925951
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2010/09/03 06:00
+MHDA- 2010/11/05 06:00
+PMCR- 2010/08/23
+CRDT- 2010/09/03 06:00
+PHST- 2010/01/24 00:00 [received]
+PHST- 2010/07/12 00:00 [accepted]
+PHST- 2010/09/03 06:00 [entrez]
+PHST- 2010/09/03 06:00 [pubmed]
+PHST- 2010/11/05 06:00 [medline]
+PHST- 2010/08/23 00:00 [pmc-release]
+AID - 10-PONE-RA-15773R2 [pii]
+AID - 10.1371/journal.pone.0012348 [doi]
+PST - epublish
+SO  - PLoS One. 2010 Aug 23;5(8):e12348. doi: 10.1371/journal.pone.0012348.

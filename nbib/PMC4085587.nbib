@@ -1,0 +1,85 @@
+PMID- 25006354
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20140709
+LR  - 20211021
+IS  - 1874-2858 (Print)
+IS  - 1874-2858 (Electronic)
+IS  - 1874-2858 (Linking)
+VI  - 8
+DP  - 2014
+TI  - Conservation of the Low-shear Modeled Microgravity Response in Enterobacteriaceae 
+      and Analysis of the trp Genes in this Response.
+PG  - 51-8
+LID - 10.2174/1874285801408010051 [doi]
+AB  - Low fluid shear force, including that encountered in microgravity models, induces 
+      bacterial responses, but the range of bacteria capable of responding to this 
+      signal remains poorly characterized. We systematically analyzed a range of Gram 
+      negative Enterobacteriaceae for conservation of the low-shear modeled 
+      microgravity (LSMMG) response using phenotypic assays, qPCR, and targeted 
+      mutations. Our results indicate LSMMG response conservation across 
+      Enterobacteriacae with potential variance in up- or down-regulation of a given 
+      response depending on genus. Based on the data, we analyzed the role of the trp 
+      operon genes and the TrpR regulator in the LSMMG response using targeted 
+      mutations in these genes in S. Typhimurium and E. coli. We found no alteration of 
+      the LSMMG response compared to WT in these mutant strains under the conditions 
+      tested here. To our knowledge, this study is first-of-kind for Citrobacter, 
+      Enterobacter, and Serratia, presents novel data for Escherichia, and provides the 
+      first analysis of trp genes in LSMMG responses. This impacts our understanding of 
+      how LSMMG affects bacteria and our ability to modify bacteria with this condition 
+      in the future.
+FAU - Soni, Anjali
+AU  - Soni A
+AD  - Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 
+      19085 ; Virginia Commonwealth University, School of Dentistry, Richmond, VA23298.
+FAU - O'Sullivan, Laura
+AU  - O'Sullivan L
+AD  - Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 
+      19085 ; University of Pennsylvania,School of Veterinary Medicine, Philadelphia, 
+      PA 19104.
+FAU - Quick, Laura N
+AU  - Quick LN
+AD  - Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 
+      19085 ; Children's Hospital of Philadelphia, Philadelphia, PA 19104.
+FAU - Ott, C Mark
+AU  - Ott CM
+AD  - NASA/Johnson Space Center, Habitability and Environmental Factors Division, 
+      Houston, TX77058.
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+AD  - Arizona State University, Biodesign Institute, Center for Infectious Diseases and 
+      Vaccinology, Tempe, AZ85281.
+FAU - Wilson, James W
+AU  - Wilson JW
+AD  - Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 
+      19085.
+LA  - eng
+PT  - Journal Article
+DEP - 20140613
+PL  - United Arab Emirates
+TA  - Open Microbiol J
+JT  - The open microbiology journal
+JID - 101480482
+PMC - PMC4085587
+OTO - NOTNLM
+OT  - Enterobacteriaceae
+OT  - Salmonella Typhimurium.
+OT  - environmental response
+OT  - low shear modeled microgravity
+OT  - rotating wall vessel
+EDAT- 2014/07/10 06:00
+MHDA- 2014/07/10 06:01
+PMCR- 2014/01/01
+CRDT- 2014/07/10 06:00
+PHST- 2014/01/30 00:00 [received]
+PHST- 2014/03/19 00:00 [revised]
+PHST- 2014/04/03 00:00 [accepted]
+PHST- 2014/07/10 06:00 [entrez]
+PHST- 2014/07/10 06:00 [pubmed]
+PHST- 2014/07/10 06:01 [medline]
+PHST- 2014/01/01 00:00 [pmc-release]
+AID - TOMICROJ-8-51 [pii]
+AID - 10.2174/1874285801408010051 [doi]
+PST - epublish
+SO  - Open Microbiol J. 2014 Jun 13;8:51-8. doi: 10.2174/1874285801408010051. 
+      eCollection 2014.

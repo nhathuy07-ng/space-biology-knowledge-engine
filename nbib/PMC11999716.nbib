@@ -1,0 +1,120 @@
+PMID- 40233938
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250415
+LR  - 20250420
+IS  - 1365-2672 (Electronic)
+IS  - 1364-5072 (Print)
+IS  - 1364-5072 (Linking)
+VI  - 136
+IP  - 4
+DP  - 2025 Apr 1
+TI  - Metagenomic interrogation of urban Superfund site reveals antimicrobial 
+      resistance reservoir and bioremediation potential.
+LID - 10.1093/jambio/lxaf076 [doi]
+LID - lxaf076
+AB  - AIMS: We investigate the bioremediation potential of the microbiome of the 
+      Gowanus Canal, a contaminated waterway in Brooklyn, NY, USA, designated a 
+      Superfund site by the US Environmental Protection Agency due to high 
+      concentrations of contaminants, including polychlorinated biphenyls, 
+      petrochemicals, and heavy metals. METHODS AND RESULTS: We present a metagenomic 
+      analysis of the Gowanus Canal sediment, consisting of a longitudinal study of 
+      surface sediment and a depth-based study of sediment core samples. We demonstrate 
+      that the resident microbiome includes 455 species, including extremophiles across 
+      a range of saltwater and freshwater species, which collectively encode 64 
+      metabolic pathways related to organic contaminant degradation and 1171 genes 
+      related to heavy metal utilization and detoxification. Furthermore, our genetic 
+      screening reveals an environmental reservoir of antimicrobial resistance markers 
+      falling within 8 different classes of resistance, as well as de-novo 
+      characterization of 2319 biosynthetic gene clusters and diverse groups of 
+      secondary metabolites with biomining potential. CONCLUSION: The microbiome of the 
+      Gowanus Canal is a biotechnological resource of novel metabolic functions that 
+      could aid in efforts for bioremediation, AMR reservoir mapping, and heavy metal 
+      mitigation.
+CI  - (c) The Author(s) 2025. Published by Oxford University Press on behalf of Applied 
+      Microbiology International.
+FAU - Kolokotronis, Sergios-Orestis
+AU  - Kolokotronis SO
+AUID- ORCID: 0000-0003-3309-8465
+AD  - Departments of Epidemiology and Biostatistics, Medicine, and Cell Biology, SUNY 
+      Downstate Health Sciences University, 450 Clarkson Ave, Brooklyn, NY, United 
+      States.
+FAU - Bhattacharya, Chandrima
+AU  - Bhattacharya C
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, 1300 York Avenue 
+      0021, United States.
+FAU - Panja, Rupobrata
+AU  - Panja R
+AD  - Center for Computational and Integrative Biology, Rutgers University, 201 S 
+      Broadway Camden, NJ 08103, United States.
+FAU - Quate, Ian
+AU  - Quate I
+AD  - Fruit Studio, 352 Depot Street, Suite 250, Asheville, NC 28801, United States.
+FAU - Seibert, Matthew
+AU  - Seibert M
+AD  - School of Architecture, University of Virginia, Campbell Hall, PO Box 400122, 
+      Charlottesville, VA 22904, United States.
+FAU - Jorgensen, Ellen
+AU  - Jorgensen E
+AD  - Biotech without Borders, 43-01 21st St Suite 319, Long Island City, NY 11101, 
+      United States.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, 1300 York Avenue 
+      0021, United States.
+FAU - Henaff, Elizabeth M
+AU  - Henaff EM
+AUID- ORCID: 0000-0001-7906-9681
+AD  - NYU Tandon School of Engineering, Integrated Design and Media, Center for Urban 
+      Science and Progress, Chemical and Biomolecular Engineering, 370 Jay Street, 
+      Brooklyn, NY 11201, United States.
+LA  - eng
+GR  - R01 MH125246/MH/NIMH NIH HHS/United States
+GR  - 80NSSC24K0728/NASA/NASA/United States
+GR  - R01AI125416/NH/NIH HHS/United States
+GR  - 1758800/National Science Foundation/
+PT  - Journal Article
+PL  - England
+TA  - J Appl Microbiol
+JT  - Journal of applied microbiology
+JID - 9706280
+RN  - 0 (Metals, Heavy)
+RN  - 0 (Water Pollutants, Chemical)
+RN  - DFC2HB4I0K (Polychlorinated Biphenyls)
+SB  - IM
+MH  - Biodegradation, Environmental
+MH  - Metagenomics
+MH  - *Microbiota/genetics
+MH  - Metals, Heavy/metabolism
+MH  - *Geologic Sediments/microbiology
+MH  - *Bacteria/genetics/metabolism/drug effects/isolation & 
+      purification/classification
+MH  - Water Pollutants, Chemical/metabolism
+MH  - Polychlorinated Biphenyls/metabolism
+MH  - *Drug Resistance, Bacterial/genetics
+MH  - Metagenome
+PMC - PMC11999716
+OTO - NOTNLM
+OT  - EPA Superfund
+OT  - antimicrobial resistance
+OT  - biomining
+OT  - bioremediation
+OT  - environmental contamination
+OT  - metagenomics
+COIS- None declared.
+EDAT- 2025/04/16 00:24
+MHDA- 2025/04/16 00:25
+PMCR- 2025/04/16
+CRDT- 2025/04/15 20:12
+PHST- 2024/10/25 00:00 [received]
+PHST- 2025/01/03 00:00 [revised]
+PHST- 2025/03/25 00:00 [accepted]
+PHST- 2025/04/16 00:25 [medline]
+PHST- 2025/04/16 00:24 [pubmed]
+PHST- 2025/04/15 20:12 [entrez]
+PHST- 2025/04/16 00:00 [pmc-release]
+AID - 8113800 [pii]
+AID - lxaf076 [pii]
+AID - 10.1093/jambio/lxaf076 [doi]
+PST - ppublish
+SO  - J Appl Microbiol. 2025 Apr 1;136(4):lxaf076. doi: 10.1093/jambio/lxaf076.

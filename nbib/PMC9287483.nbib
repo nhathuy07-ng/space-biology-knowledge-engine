@@ -1,0 +1,77 @@
+PMID- 35856037
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220721
+IS  - 2589-0042 (Electronic)
+IS  - 2589-0042 (Linking)
+VI  - 25
+IP  - 8
+DP  - 2022 Aug 19
+TI  - Recent transcriptomic studies to elucidate the plant adaptive response to 
+      spaceflight and to simulated space environments.
+PG  - 104687
+LID - 10.1016/j.isci.2022.104687 [doi]
+LID - 104687
+AB  - Discovering the adaptation mechanisms of plants to the space environment is 
+      essential for supporting human space exploration. Transcriptomic analyses allow 
+      the identification of adaptation response pathways by detecting changes in gene 
+      expression at the global genome level caused by the main factors of the space 
+      environment, namely altered gravity and cosmic radiation. This article reviews 
+      transcriptomic studies carried out from plants grown in spaceflights and in 
+      different ground-based microgravity simulators. Despite differences in plant 
+      growth conditions, these studies have shown that cell wall remodeling, oxidative 
+      stress, defense response, and photosynthesis are common altered processes in 
+      plants grown under spaceflight conditions. European scientists have significantly 
+      contributed to the acquisition of this knowledge, e.g., by showing the role of 
+      red light in the adaptation response of plants (EMCS experiments) and the 
+      mechanisms of cellular response and adaptation mostly affecting cell cycle 
+      regulation, using cell cultures in microgravity simulators.
+CI  - (c) 2022 The Author(s).
+FAU - Manzano, Aranzazu
+AU  - Manzano A
+AD  - PCNPmuG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de 
+      Investigaciones Biologicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 
+      Madrid, Spain.
+FAU - Carnero-Diaz, Eugenie
+AU  - Carnero-Diaz E
+AD  - Institut Systematique, Evolution, Biodiversite (ISYEB), Museum National 
+      d'Histoire Naturelle, Sorbonne Universite, CNRS, EPHE, UA, Paris, 75005, France.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - PCNPmuG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de 
+      Investigaciones Biologicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 
+      Madrid, Spain.
+FAU - Medina, F Javier
+AU  - Medina FJ
+AD  - PCNPmuG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de 
+      Investigaciones Biologicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 
+      Madrid, Spain.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20220630
+PL  - United States
+TA  - iScience
+JT  - iScience
+JID - 101724038
+PMC - PMC9287483
+OTO - NOTNLM
+OT  - Microgravity sciences
+OT  - Omics
+OT  - Plant biology
+OT  - Space sciences
+COIS- The authors declare no competing interests.
+EDAT- 2022/07/21 06:00
+MHDA- 2022/07/21 06:01
+PMCR- 2022/06/30
+CRDT- 2022/07/20 04:11
+PHST- 2022/07/20 04:11 [entrez]
+PHST- 2022/07/21 06:00 [pubmed]
+PHST- 2022/07/21 06:01 [medline]
+PHST- 2022/06/30 00:00 [pmc-release]
+AID - S2589-0042(22)00959-2 [pii]
+AID - 104687 [pii]
+AID - 10.1016/j.isci.2022.104687 [doi]
+PST - epublish
+SO  - iScience. 2022 Jun 30;25(8):104687. doi: 10.1016/j.isci.2022.104687. eCollection 
+      2022 Aug 19.

@@ -1,0 +1,87 @@
+PMID- 33686090
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210330
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2021 Mar 8
+TI  - Modeled microgravity alters lipopolysaccharide and outer membrane vesicle 
+      production of the beneficial symbiont Vibrio fischeri.
+PG  - 8
+LID - 10.1038/s41526-021-00138-8 [doi]
+LID - 8
+AB  - Reduced gravity, or microgravity, can have a pronounced impact on the physiology 
+      of animals, but the effects on their associated microbiomes are not well 
+      understood. Here, the impact of modeled microgravity on the shedding of 
+      Gram-negative lipopolysaccharides (LPS) by the symbiotic bacterium Vibrio 
+      fischeri was examined using high-aspect ratio vessels. LPS from V. fischeri is 
+      known to induce developmental apoptosis within its symbiotic tissues, which is 
+      accelerated under modeled microgravity conditions. In this study, we provide 
+      evidence that exposure to modeled microgravity increases the amount of LPS 
+      released by the bacterial symbiont in vitro. The higher rates of shedding under 
+      modeled microgravity conditions are associated with increased production of 
+      outer-membrane vesicles (OMV), which has been previously correlated to flagellar 
+      motility. Mutants of V. fischeri defective in the production and rotation of 
+      their flagella show significant decreases in LPS shedding in all treatments, but 
+      levels of LPS are higher under modeled microgravity despite loss of motility. 
+      Modeled microgravity also appears to affect the outer-membrane integrity of V. 
+      fischeri, as cells incubated under modeled microgravity conditions are more 
+      susceptible to cell-membrane-disrupting agents. These results suggest that, like 
+      their animal hosts, the physiology of symbiotic microbes can be altered under 
+      microgravity-like conditions, which may have important implications for host 
+      health during spaceflight.
+FAU - Vroom, Madeline M
+AU  - Vroom MM
+AUID- ORCID: 0000-0002-7560-359X
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, USA.
+FAU - Rodriguez-Ocasio, Yaneli
+AU  - Rodriguez-Ocasio Y
+AUID- ORCID: 0000-0002-4727-4418
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, USA.
+FAU - Lynch, Jonathan B
+AU  - Lynch JB
+AUID- ORCID: 0000-0001-5221-7090
+AD  - Pacific Biosciences Research Center, Kewalo Marine Laboratory, University of 
+      Hawai'i at Manoa, Honolulu, HI, USA.
+AD  - Department of Integrative Biology and Physiology, University of California, Los 
+      Angeles, CA, USA.
+FAU - Ruby, Edward G
+AU  - Ruby EG
+AUID- ORCID: 0000-0002-4112-4830
+AD  - Pacific Biosciences Research Center, Kewalo Marine Laboratory, University of 
+      Hawai'i at Manoa, Honolulu, HI, USA.
+FAU - Foster, Jamie S
+AU  - Foster JS
+AUID- ORCID: 0000-0001-8603-4006
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, USA. jfoster@ufl.edu.
+LA  - eng
+GR  - F32 GM119238/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20210308
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC7940393
+COIS- The authors declare no competing interests.
+EDAT- 2021/03/10 06:00
+MHDA- 2021/03/10 06:01
+PMCR- 2021/03/08
+CRDT- 2021/03/09 06:06
+PHST- 2020/09/03 00:00 [received]
+PHST- 2021/02/02 00:00 [accepted]
+PHST- 2021/03/09 06:06 [entrez]
+PHST- 2021/03/10 06:00 [pubmed]
+PHST- 2021/03/10 06:01 [medline]
+PHST- 2021/03/08 00:00 [pmc-release]
+AID - 10.1038/s41526-021-00138-8 [pii]
+AID - 138 [pii]
+AID - 10.1038/s41526-021-00138-8 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2021 Mar 8;7(1):8. doi: 10.1038/s41526-021-00138-8.

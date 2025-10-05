@@ -1,0 +1,104 @@
+PMID- 28112437
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171121
+LR  - 20250530
+IS  - 1365-313X (Electronic)
+IS  - 0960-7412 (Print)
+IS  - 0960-7412 (Linking)
+VI  - 90
+IP  - 4
+DP  - 2017 May
+TI  - Orchestrating rapid long-distance signaling in plants with Ca(2+) , ROS and 
+      electrical signals.
+PG  - 698-707
+LID - 10.1111/tpj.13492 [doi]
+AB  - Plants show a rapid systemic response to a wide range of environmental stresses, 
+      where the signals from the site of stimulus perception are transmitted to distal 
+      organs to elicit plant-wide responses. A wide range of signaling molecules are 
+      trafficked through the plant, but a trio of potentially interacting messengers, 
+      reactive oxygen species (ROS), Ca(2+) and electrical signaling ('trio signaling') 
+      appear to form a network supporting rapid signal transmission. The molecular 
+      components underlying this rapid communication are beginning to be identified, 
+      such as the ROS producing NAPDH oxidase RBOHD, the ion channel two pore channel 1 
+      (TPC1), and glutamate receptor-like channels GLR3.3 and GLR3.6. The plant cell 
+      wall presents a plant-specific route for possible propagation of signals from 
+      cell to cell. However, the degree to which the cell wall limits information 
+      exchange between cells via transfer of small molecules through an extracellular 
+      route, or whether it provides an environment to facilitate transmission of 
+      regulators such as ROS or H(+) remains to be determined. Similarly, the role of 
+      plasmodesmata as both conduits and gatekeepers for the propagation of rapid 
+      cell-to-cell signaling remains a key open question. Regardless of how signals 
+      move from cell to cell, they help prepare distant parts of the plant for 
+      impending challenges from specific biotic or abiotic stresses.
+CI  - (c) 2017 The Authors The Plant Journal (c) 2017 John Wiley & Sons Ltd.
+FAU - Choi, Won-Gyu
+AU  - Choi WG
+AD  - Department of Biochemistry and Molecular Biology, University of Nevada, 1664 
+      North Virginia Street, Reno, NV, 89557, USA.
+FAU - Miller, Gad
+AU  - Miller G
+AD  - The Mina and Everard Goodman Faculty of Life Sciences, Bar-Ilan University, The 
+      Gonda Medical Diagnostic Research Building (204), Room 211, Ramat-Gan, 52900, 
+      Israel.
+FAU - Wallace, Ian
+AU  - Wallace I
+AD  - Department of Biochemistry and Molecular Biology, University of Nevada, 1664 
+      North Virginia Street, Reno, NV, 89557, USA.
+FAU - Harper, Jeffrey
+AU  - Harper J
+AD  - Department of Biochemistry and Molecular Biology, University of Nevada, 1664 
+      North Virginia Street, Reno, NV, 89557, USA.
+FAU - Mittler, Ron
+AU  - Mittler R
+AD  - Department of Biological Sciences, College of Arts and Sciences, University of 
+      North Texas, 1155 Union Circle #305220, Denton, TX, 76203, USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - Department of Botany, University of Wisconsin, Birge Hall, 430 Lincoln Drive, 
+      Madison, WI, 53706, USA.
+LA  - eng
+GR  - NNX14AT25G/NASA/NASA/United States
+GR  - NNX14AT25G/NASA/NASA/United States
+PT  - Editorial
+DEP - 20170330
+PL  - England
+TA  - Plant J
+JT  - The Plant journal : for cell and molecular biology
+JID - 9207397
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Reactive Oxygen Species)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+MH  - Arabidopsis/metabolism
+MH  - Arabidopsis Proteins/metabolism
+MH  - Calcium/*metabolism
+MH  - Calcium Signaling/genetics/physiology
+MH  - Cell Communication/genetics/physiology
+MH  - Plant Roots/metabolism
+MH  - Plants/*metabolism
+MH  - Plasmodesmata/metabolism
+MH  - Reactive Oxygen Species/*metabolism
+PMC - PMC5677518
+MID - NIHMS915018
+OTO - NOTNLM
+OT  - calcium
+OT  - cell-to-cell communication
+OT  - plasmodesmata
+OT  - reactive oxygen species
+OT  - systemic signaling
+COIS- CONFLICT OF INTEREST The authors declare no conflict of interest.
+EDAT- 2017/01/24 06:00
+MHDA- 2017/11/29 06:00
+PMCR- 2018/05/01
+CRDT- 2017/01/24 06:00
+PHST- 2016/10/19 00:00 [received]
+PHST- 2017/01/15 00:00 [revised]
+PHST- 2017/01/17 00:00 [accepted]
+PHST- 2017/01/24 06:00 [pubmed]
+PHST- 2017/11/29 06:00 [medline]
+PHST- 2017/01/24 06:00 [entrez]
+PHST- 2018/05/01 00:00 [pmc-release]
+AID - 10.1111/tpj.13492 [doi]
+PST - ppublish
+SO  - Plant J. 2017 May;90(4):698-707. doi: 10.1111/tpj.13492. Epub 2017 Mar 30.

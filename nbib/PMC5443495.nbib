@@ -1,0 +1,128 @@
+PMID- 28542224
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170919
+LR  - 20210514
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 12
+IP  - 5
+DP  - 2017
+TI  - Is spaceflight-induced immune dysfunction linked to systemic changes in 
+      metabolism?
+PG  - e0174174
+LID - 10.1371/journal.pone.0174174 [doi]
+LID - e0174174
+AB  - The Space Shuttle Atlantis launched on its final mission (STS-135) on July 8, 
+      2011. After just under 13 days, the shuttle landed safely at Kennedy Space Center 
+      (KSC) for the last time. Female C57BL/6J mice flew as part of the Commercial 
+      Biomedical Testing Module-3 (CBTM-3) payload. Ground controls were maintained at 
+      the KSC facility. Subsets of these mice were made available to investigators as 
+      part of NASA's Bio-specimen Sharing Program (BSP). Our group characterized cell 
+      phenotype distributions and phagocytic function in the spleen, catecholamine and 
+      corticosterone levels in the adrenal glands, and transcriptomics/metabolomics in 
+      the liver. Despite decreases in most splenic leukocyte subsets, there were 
+      increases in reactive oxygen species (ROS)-related activity. Although there were 
+      increases noted in corticosterone levels in both the adrenals and liver, there 
+      were no significant changes in catecholamine levels. Furthermore, functional 
+      analysis of gene expression and metabolomic profiles suggest that the functional 
+      changes are not due to oxidative or psychological stress. Despite changes in gene 
+      expression patterns indicative of increases in phagocytic activity (e.g. 
+      endocytosis and formation of peroxisomes), there was no corresponding increase in 
+      genes related to ROS metabolism. In contrast, there were increases in expression 
+      profiles related to fatty acid oxidation with decreases in glycolysis-related 
+      profiles. Given the clear link between immune function and metabolism in many 
+      ground-based diseases, we propose a similar link may be involved in 
+      spaceflight-induced decrements in immune and metabolic function.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AUID- ORCID: 0000-0002-2915-9686
+AD  - Department of Basic Sciences, Division of Radiation Research, Loma Linda 
+      University School of Medicine, Loma Linda, CA, United States of America.
+FAU - Mao, Xiao Wen
+AU  - Mao XW
+AD  - Department of Basic Sciences, Division of Radiation Research, Loma Linda 
+      University School of Medicine, Loma Linda, CA, United States of America.
+FAU - Bellinger, Denise L
+AU  - Bellinger DL
+AD  - Department of Anatomy, Loma Linda University, Loma Linda, CA, United States of 
+      America.
+FAU - Jonscher, Karen R
+AU  - Jonscher KR
+AD  - Department of Anesthesiology, School of Medicine, University of Colorado Anschutz 
+      Medical Campus, Denver, CO, United States of America.
+FAU - Stodieck, Louis S
+AU  - Stodieck LS
+AD  - BioServe Space Technologies, University of Colorado at Boulder, Boulder, CO, 
+      United States of America.
+FAU - Ferguson, Virginia L
+AU  - Ferguson VL
+AD  - BioServe Space Technologies, University of Colorado at Boulder, Boulder, CO, 
+      United States of America.
+FAU - Bateman, Ted A
+AU  - Bateman TA
+AD  - Department of Bioengineering, University of North Carolina at Chapel Hill, Chapel 
+      Hill, NC, United States of America.
+FAU - Mohney, Robert P
+AU  - Mohney RP
+AD  - Metabolon, Inc., Morrisville, NC, United States of America.
+FAU - Gridley, Daila S
+AU  - Gridley DS
+AD  - Department of Basic Sciences, Division of Radiation Research, Loma Linda 
+      University School of Medicine, Loma Linda, CA, United States of America.
+LA  - eng
+PT  - Journal Article
+DEP - 20170524
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Catecholamines)
+RN  - 0 (Reactive Oxygen Species)
+RN  - 0 (Receptors, Corticotropin)
+RN  - W980KJ009P (Corticosterone)
+SB  - IM
+MH  - Adrenal Glands/*metabolism/pathology
+MH  - Animals
+MH  - Catecholamines/metabolism
+MH  - Cell Survival
+MH  - Corticosterone/metabolism
+MH  - Female
+MH  - Gene Expression Profiling
+MH  - Immune System Diseases/etiology/metabolism/pathology
+MH  - Leukocytes/immunology/metabolism/pathology
+MH  - Liver/*metabolism
+MH  - Metabolic Diseases/etiology/metabolism/pathology
+MH  - Metabolome
+MH  - Metabolomics
+MH  - Mice, Inbred C57BL
+MH  - Models, Animal
+MH  - Phagocytosis
+MH  - Reactive Oxygen Species/metabolism
+MH  - Receptors, Corticotropin/metabolism
+MH  - *Space Flight
+MH  - Spleen/*immunology/*metabolism/pathology
+MH  - Transcriptome
+PMC - PMC5443495
+COIS- Competing Interests: Robert Mohney is an employee of Metabolon, Inc., a 
+      fee-for-service metabolomics company, and, as such, has affiliations with or 
+      financial involvement with Metabolon, Inc. The author has no other relevant 
+      affiliations or financial involvement with any organization or entity with a 
+      financial interest in or financial conflict with the subject matter or materials 
+      discussed in the manuscript apart from those disclosed. This does not alter our 
+      adherence to PLOS ONE policies on sharing data and materials.
+EDAT- 2017/05/26 06:00
+MHDA- 2017/09/20 06:00
+PMCR- 2017/05/24
+CRDT- 2017/05/26 06:00
+PHST- 2016/07/29 00:00 [received]
+PHST- 2017/03/04 00:00 [accepted]
+PHST- 2017/05/26 06:00 [entrez]
+PHST- 2017/05/26 06:00 [pubmed]
+PHST- 2017/09/20 06:00 [medline]
+PHST- 2017/05/24 00:00 [pmc-release]
+AID - PONE-D-16-30416 [pii]
+AID - 10.1371/journal.pone.0174174 [doi]
+PST - epublish
+SO  - PLoS One. 2017 May 24;12(5):e0174174. doi: 10.1371/journal.pone.0174174. 
+      eCollection 2017.

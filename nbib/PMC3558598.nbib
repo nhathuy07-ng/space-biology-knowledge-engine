@@ -1,0 +1,103 @@
+PMID- 23306065
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20130809
+LR  - 20211021
+IS  - 1618-0607 (Electronic)
+IS  - 1438-4221 (Print)
+IS  - 1438-4221 (Linking)
+VI  - 303
+IP  - 1
+DP  - 2013 Jan
+TI  - Ehrlichia chaffeensis replication sites in adult Drosophila melanogaster.
+PG  - 40-9
+LID - S1438-4221(12)00094-X [pii]
+LID - 10.1016/j.ijmm.2012.12.002 [doi]
+AB  - Ehrlichia chaffeensis is a Gram-negative, obligate intracellular bacterium which 
+      causes the tick-borne disease human monocytic ehrlichiosis. In vertebrates, E. 
+      chaffeensis replicates in monocytes and macrophages. However, no clear cell or 
+      tissue tropism has been defined in arthropods. Our group identified two host 
+      genes that control E. chaffeensis replication and infection in vivo in 
+      Drosophila, Uridine cytidine kinase and separation anxiety. Using the UAS-GAL4 
+      RNAi system, we generated F1 flies (UAS-gene of interestRNAi x tissue-GAL4 flies) 
+      that have Uck2 or san silenced in ubiquitous or tissue-specific fashion. When 
+      Uck2 or san were suppressed in the hemocytes or in the fat body, E. chaffeensis 
+      replicated poorly and caused significantly less severe infections. Silencing of 
+      these genes in the eyes, wings, or the salivary glands did not impact fly 
+      susceptibility or bacterial replication. Our data suggest that in Drosophila, E. 
+      chaffeensis replicates within the hemocytes, the insect homolog of mammalian 
+      macrophages, and in the fat body, the liver homolog of mammals.
+CI  - Copyright (c) 2012 Elsevier GmbH. All rights reserved.
+FAU - Drolia, Rishi
+AU  - Drolia R
+AD  - Division of Biology, Kansas State University, Manhattan, KS 66506, USA.
+FAU - Von Ohlen, Tonia
+AU  - Von Ohlen T
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+LA  - eng
+GR  - RR16475/RR/NCRR NIH HHS/United States
+GR  - P20 RR017686/RR/NCRR NIH HHS/United States
+GR  - P20 RR016475/RR/NCRR NIH HHS/United States
+GR  - GM103418/GM/NIGMS NIH HHS/United States
+GR  - RR017686/RR/NCRR NIH HHS/United States
+GR  - AI088070/AI/NIAID NIH HHS/United States
+GR  - R21 AI088070/AI/NIAID NIH HHS/United States
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+GR  - R01 AI052206/AI/NIAID NIH HHS/United States
+GR  - AI55052/AI/NIAID NIH HHS/United States
+GR  - AI052206/AI/NIAID NIH HHS/United States
+GR  - R01 AI055052/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20130108
+PL  - Germany
+TA  - Int J Med Microbiol
+JT  - International journal of medical microbiology : IJMM
+JID - 100898849
+RN  - 0 (Drosophila Proteins)
+RN  - 0 (RNA, Bacterial)
+RN  - EC 2.7.1.48 (Uridine Kinase)
+SB  - IM
+MH  - Animals
+MH  - Cell Line
+MH  - Dogs
+MH  - Drosophila Proteins/*genetics
+MH  - Drosophila melanogaster/enzymology/genetics/*microbiology
+MH  - Ehrlichia chaffeensis/genetics/growth & development/*physiology
+MH  - Ehrlichiosis/*microbiology
+MH  - Eye/microbiology
+MH  - Fat Body/microbiology
+MH  - Female
+MH  - Gene Silencing
+MH  - Hemocytes/microbiology
+MH  - Host-Pathogen Interactions
+MH  - Humans
+MH  - Macrophages/microbiology
+MH  - Male
+MH  - Monocytes/microbiology
+MH  - Organ Specificity
+MH  - RNA Interference
+MH  - RNA, Bacterial/genetics
+MH  - Survival Analysis
+MH  - Uridine Kinase/genetics
+MH  - Wings, Animal/microbiology
+PMC - PMC3558598
+MID - NIHMS430600
+EDAT- 2013/01/12 06:00
+MHDA- 2013/08/10 06:00
+PMCR- 2014/01/08
+CRDT- 2013/01/12 06:00
+PHST- 2012/08/16 00:00 [received]
+PHST- 2012/10/22 00:00 [revised]
+PHST- 2012/12/02 00:00 [accepted]
+PHST- 2013/01/12 06:00 [entrez]
+PHST- 2013/01/12 06:00 [pubmed]
+PHST- 2013/08/10 06:00 [medline]
+PHST- 2014/01/08 00:00 [pmc-release]
+AID - S1438-4221(12)00094-X [pii]
+AID - 10.1016/j.ijmm.2012.12.002 [doi]
+PST - ppublish
+SO  - Int J Med Microbiol. 2013 Jan;303(1):40-9. doi: 10.1016/j.ijmm.2012.12.002. Epub 
+      2013 Jan 8.

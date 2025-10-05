@@ -1,0 +1,130 @@
+PMID- 31443374
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200122
+LR  - 20200309
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 20
+IP  - 17
+DP  - 2019 Aug 22
+TI  - Mice Exposed to Combined Chronic Low-Dose Irradiation and Modeled Microgravity 
+      Develop Long-Term Neurological Sequelae.
+LID - 10.3390/ijms20174094 [doi]
+LID - 4094
+AB  - Spaceflight poses many challenges for humans. Ground-based analogs typically 
+      focus on single parameters of spaceflight and their associated acute effects. 
+      This study assesses the long-term transcriptional effects following single and 
+      combination spaceflight analog conditions using the mouse model: simulated 
+      microgravity via hindlimb unloading (HLU) and/or low-dose gamma-ray irradiation (LDR) 
+      for 21 days, followed by 4 months of readaptation. Changes in gene expression and 
+      epigenetic modifications in brain samples during readaptation were analyzed by 
+      whole transcriptome shotgun sequencing (RNA-seq) and reduced representation 
+      bisulfite sequencing (RRBS). The results showed minimal gene expression and 
+      cytosine methylation alterations at 4 months readaptation within single treatment 
+      conditions of HLU or LDR. In contrast, following combined HLU+LDR, gene 
+      expression and promoter methylation analyses showed multiple altered pathways 
+      involved in neurogenesis and neuroplasticity, the regulation of neuropeptides, 
+      and cellular signaling. In brief, neurological readaptation following combined 
+      chronic LDR and HLU is a dynamic process that involves pathways that regulate 
+      neuronal function and structure and may lead to late onset neurological sequelae.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA.
+FAU - Paul, Amber M
+AU  - Paul AM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - Universities Space Research Association, Columbia, MD 21046, USA.
+FAU - da Silveira, Willian A
+AU  - da Silveira WA
+AD  - Institute for Global Food Security (IGF), School of Biological Sciences, Queen's 
+      University, Belfast, Northern Ireland BT7 1NN, UK.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - KBR, Moffett Field, CA 94035, USA.
+FAU - Reinsch, Sigrid S
+AU  - Reinsch SS
+AUID- ORCID: 0000-0002-6484-7521
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Szewczyk, Nathaniel
+AU  - Szewczyk N
+AUID- ORCID: 0000-0003-4425-9746
+AD  - MRC/ARUK Centre for Musculoskeletal Ageing Research & National Institute for 
+      Health Research Nottingham Biomedical Research Centre, Royal Derby Hospital, 
+      University of Nottingham, Derby DE22 3DT, UK.
+FAU - Stanbouly, Seta
+AU  - Stanbouly S
+AD  - Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, 
+      Loma Linda University, Loma Linda, CA 92354, USA.
+FAU - Wang, Charles
+AU  - Wang C
+AD  - Center for Genomics, School of Medicine, Loma Linda University, Loma Linda, CA 
+      92354, USA.
+AD  - Department of Basic Sciences, School of Medicine, Loma Linda University, Loma 
+      Linda, CA 92354, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AUID- ORCID: 0000-0002-4153-0249
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA. jonathan.m.galazka@nasa.gov.
+FAU - Mao, Xiao Wen
+AU  - Mao XW
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, 
+      Loma Linda University, Loma Linda, CA 92354, USA. xmao@llu.edu.
+LA  - eng
+PT  - Journal Article
+DEP - 20190822
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Biomarkers)
+SB  - IM
+MH  - Animals
+MH  - Biomarkers
+MH  - Body Weight
+MH  - Brain/metabolism/physiopathology
+MH  - DNA Methylation
+MH  - Disease Models, Animal
+MH  - *Disease Susceptibility
+MH  - Environmental Exposure/adverse effects
+MH  - Female
+MH  - Gamma Rays
+MH  - Gene Expression Profiling
+MH  - Mice
+MH  - Nervous System Diseases/*etiology/metabolism
+MH  - Promoter Regions, Genetic
+MH  - *Radiation Dosage
+MH  - *Radiation, Ionizing
+MH  - Signal Transduction
+MH  - Transcriptome
+MH  - *Weightlessness
+MH  - Weightlessness Simulation
+PMC - PMC6747492
+OTO - NOTNLM
+OT  - brain
+OT  - chronic low-dose irradiation
+OT  - hindlimb unloading
+OT  - transcriptome
+COIS- The authors declare no conflict of interest.
+EDAT- 2019/08/25 06:00
+MHDA- 2020/01/23 06:00
+PMCR- 2019/09/01
+CRDT- 2019/08/25 06:00
+PHST- 2019/07/18 00:00 [received]
+PHST- 2019/08/09 00:00 [revised]
+PHST- 2019/08/09 00:00 [accepted]
+PHST- 2019/08/25 06:00 [entrez]
+PHST- 2019/08/25 06:00 [pubmed]
+PHST- 2020/01/23 06:00 [medline]
+PHST- 2019/09/01 00:00 [pmc-release]
+AID - ijms20174094 [pii]
+AID - ijms-20-04094 [pii]
+AID - 10.3390/ijms20174094 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2019 Aug 22;20(17):4094. doi: 10.3390/ijms20174094.

@@ -1,0 +1,88 @@
+PMID- 21398541
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110712
+LR  - 20211020
+IS  - 1098-5530 (Electronic)
+IS  - 0021-9193 (Print)
+IS  - 0021-9193 (Linking)
+VI  - 193
+IP  - 9
+DP  - 2011 May
+TI  - Characterization of the Salmonella enterica serovar Typhimurium ydcI gene, which 
+      encodes a conserved DNA binding protein required for full acid stress resistance.
+PG  - 2208-17
+LID - 10.1128/JB.01335-10 [doi]
+AB  - Salmonella enterica serovar Typhimurium possesses a stimulon of genes that are 
+      differentially regulated in response to conditions of low fluid shear force that 
+      increase bacterial virulence and alter other phenotypes. In this study, we show 
+      that a previously uncharacterized member of this stimulon, ydcI or STM1625, 
+      encodes a highly conserved DNA binding protein with related homologs present in a 
+      range of gram-negative bacterial genera. Gene expression analysis shows that ydcI 
+      is expressed in different bacterial genera and is involved in its autoregulation 
+      in S. Typhimurium. We demonstrate that purified YdcI protein specifically binds a 
+      DNA probe consisting of its own promoter sequence. We constructed an S. 
+      Typhimurium DeltaydcI mutant strain and show that this strain is more sensitive to 
+      both organic and inorganic acid stress than is an isogenic WT strain, and this 
+      defect is complemented in trans. Moreover, our data indicate that ydcI is part of 
+      the rpoS regulon related to stress resistance. The S. Typhimurium DeltaydcI mutant 
+      was able to invade cultured cells to the same degree as the WT strain, but a 
+      strain in which ydcI expression is induced invaded cells at a level 2.8 times 
+      higher than that of the WT. In addition, induction of ydcI expression in S. 
+      Typhimurium resulted in the formation of a biofilm in stationary-phase cultures. 
+      These data indicate the ydcI gene encodes a conserved DNA binding protein 
+      involved with aspects of prokaryotic biology related to stress resistance and 
+      possibly virulence.
+FAU - Jennings, Matthew E
+AU  - Jennings ME
+AD  - Villanova University, Villanova, PA 19085, USA.
+FAU - Quick, Laura N
+AU  - Quick LN
+FAU - Soni, Anjali
+AU  - Soni A
+FAU - Davis, Richard R
+AU  - Davis RR
+FAU - Crosby, Kathleen
+AU  - Crosby K
+FAU - Ott, C Mark
+AU  - Ott CM
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+FAU - Wilson, James W
+AU  - Wilson JW
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20110311
+PL  - United States
+TA  - J Bacteriol
+JT  - Journal of bacteriology
+JID - 2985120R
+RN  - 0 (Bacterial Proteins)
+RN  - 0 (DNA, Bacterial)
+SB  - IM
+MH  - Amino Acid Sequence
+MH  - Bacterial Proteins/genetics/*metabolism
+MH  - Biofilms
+MH  - *Conserved Sequence
+MH  - DNA, Bacterial/*metabolism
+MH  - Gene Expression Regulation, Bacterial/physiology
+MH  - Molecular Sequence Annotation
+MH  - Mutation
+MH  - Salmonella typhimurium/genetics/*metabolism
+MH  - Stress, Physiological
+PMC - PMC3133089
+EDAT- 2011/03/15 06:00
+MHDA- 2011/07/13 06:00
+PMCR- 2011/11/01
+CRDT- 2011/03/15 06:00
+PHST- 2011/03/15 06:00 [entrez]
+PHST- 2011/03/15 06:00 [pubmed]
+PHST- 2011/07/13 06:00 [medline]
+PHST- 2011/11/01 00:00 [pmc-release]
+AID - JB.01335-10 [pii]
+AID - 1335-10 [pii]
+AID - 10.1128/JB.01335-10 [doi]
+PST - ppublish
+SO  - J Bacteriol. 2011 May;193(9):2208-17. doi: 10.1128/JB.01335-10. Epub 2011 Mar 11.

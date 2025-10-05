@@ -1,0 +1,112 @@
+PMID- 37686374
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230911
+LR  - 20230911
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 24
+IP  - 17
+DP  - 2023 Sep 1
+TI  - Spaceflight-Induced Gene Expression Profiles in the Mouse Brain Are Attenuated by 
+      Treatment with the Antioxidant BuOE.
+LID - 10.3390/ijms241713569 [doi]
+LID - 13569
+AB  - The demands of deep space pose a health risk to the central nervous system that 
+      has long been a concern when sending humans to space. While little is known about 
+      how spaceflight affects transcription spatially in the brain, a greater 
+      understanding of this process has the potential to aid strategies that mitigate 
+      the effects of spaceflight on the brain. Therefore, we performed GeoMx Digital 
+      Spatial Profiling of mouse brains subjected to either spaceflight or grounded 
+      controls. Four brain regions were selected: Cortex, Frontal Cortex, Corunu 
+      Ammonis I, and Dentate Gyrus. Antioxidants have emerged as a potential means of 
+      attenuating the effects of spaceflight, so we treated a subset of the mice with a 
+      superoxide dismutase mimic, MnTnBuOE-2-PyP 5+ (BuOE). Our analysis revealed 
+      hundreds of differentially expressed genes due to spaceflight in each of the four 
+      brain regions. Both common and region-specific transcriptomic responses were 
+      observed. Metabolic pathways and pathways sensitive to oxidative stress were 
+      enriched in the four brain regions due to spaceflight. These findings enhance our 
+      understanding of brain regional variation in susceptibility to spaceflight 
+      conditions. BuOE reduced the transcriptomic effects of spaceflight at a large 
+      number of genes, suggesting that this compound may attenuate oxidative 
+      stress-induced brain damage caused by the spaceflight environment.
+FAU - Kremsky, Isaac
+AU  - Kremsky I
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+AD  - Center for Genomics, Loma Linda University School of Medicine, Loma Linda, CA 
+      92350, USA.
+FAU - Ali, Samir
+AU  - Ali S
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Stanbouly, Seta
+AU  - Stanbouly S
+AUID- ORCID: 0000-0002-4297-0078
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Holley, Jacob
+AU  - Holley J
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Justinen, Stephen
+AU  - Justinen S
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Pecaut, Michael
+AU  - Pecaut M
+AUID- ORCID: 0000-0002-2915-9686
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Crapo, James
+AU  - Crapo J
+AD  - Department of Medicine, Division of Pulmonary, Critical Care & Sleep Medicine, 
+      National Jewish Health, University of Colorado Denver, Denver, CO 80206, USA.
+FAU - Mao, Xiaowen
+AU  - Mao X
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+LA  - eng
+GR  - 80NSSC18K0310/NASA/NASA/United States
+GR  - NNX15AB41G/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20230901
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Antioxidants)
+SB  - IM
+MH  - Humans
+MH  - Animals
+MH  - Mice
+MH  - *Transcriptome
+MH  - Antioxidants/pharmacology
+MH  - Gene Expression Profiling
+MH  - Brain
+MH  - *Space Flight
+PMC - PMC10487739
+OTO - NOTNLM
+OT  - brain
+OT  - digital spatial profiling
+OT  - gene expression
+OT  - regional difference
+OT  - spaceflight
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/09/09 11:43
+MHDA- 2023/09/11 06:43
+PMCR- 2023/09/01
+CRDT- 2023/09/09 01:13
+PHST- 2023/08/04 00:00 [received]
+PHST- 2023/08/25 00:00 [revised]
+PHST- 2023/08/28 00:00 [accepted]
+PHST- 2023/09/11 06:43 [medline]
+PHST- 2023/09/09 11:43 [pubmed]
+PHST- 2023/09/09 01:13 [entrez]
+PHST- 2023/09/01 00:00 [pmc-release]
+AID - ijms241713569 [pii]
+AID - ijms-24-13569 [pii]
+AID - 10.3390/ijms241713569 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2023 Sep 1;24(17):13569. doi: 10.3390/ijms241713569.

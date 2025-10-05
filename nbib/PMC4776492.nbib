@@ -1,0 +1,110 @@
+PMID- 26862170
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160708
+LR  - 20250105
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 113
+IP  - 8
+DP  - 2016 Feb 23
+TI  - REDUCED CHLOROPLAST COVERAGE genes from Arabidopsis thaliana help to establish 
+      the size of the chloroplast compartment.
+PG  - E1116-25
+LID - 10.1073/pnas.1515741113 [doi]
+AB  - Eukaryotic cells require mechanisms to establish the proportion of cellular 
+      volume devoted to particular organelles. These mechanisms are poorly understood. 
+      From a screen for plastid-to-nucleus signaling mutants in Arabidopsis thaliana, 
+      we cloned a mutant allele of a gene that encodes a protein of unknown function 
+      that is homologous to two other Arabidopsis genes of unknown function and to 
+      FRIENDLY, which was previously shown to promote the normal distribution of 
+      mitochondria in Arabidopsis. In contrast to FRIENDLY, these three homologs of 
+      FRIENDLY are found only in photosynthetic organisms. Based on these data, we 
+      proposed that FRIENDLY expanded into a small gene family to help regulate the 
+      energy metabolism of cells that contain both mitochondria and chloroplasts. 
+      Indeed, we found that knocking out these genes caused a number of chloroplast 
+      phenotypes, including a reduction in the proportion of cellular volume devoted to 
+      chloroplasts to 50% of wild type. Thus, we refer to these genes as REDUCED 
+      CHLOROPLAST COVERAGE (REC). The size of the chloroplast compartment was reduced 
+      most in rec1 mutants. The REC1 protein accumulated in the cytosol and the 
+      nucleus. REC1 was excluded from the nucleus when plants were treated with 
+      amitrole, which inhibits cell expansion and chloroplast function. We conclude 
+      that REC1 is an extraplastidic protein that helps to establish the size of the 
+      chloroplast compartment, and that signals derived from cell expansion or 
+      chloroplasts may regulate REC1.
+FAU - Larkin, Robert M
+AU  - Larkin RM
+AD  - Department of Plant Biology, Michigan State University, East Lansing, MI 48824; 
+      Michigan State University-Department of Energy Plant Research Laboratory, 
+      Michigan State University, East Lansing, MI 48824; Department of Biochemistry and 
+      Molecular Biology, Michigan State University, East Lansing, MI 48824 
+      robertmorganlarkin@gmail.com.
+FAU - Stefano, Giovanni
+AU  - Stefano G
+AD  - Michigan State University-Department of Energy Plant Research Laboratory, 
+      Michigan State University, East Lansing, MI 48824;
+FAU - Ruckle, Michael E
+AU  - Ruckle ME
+AD  - Michigan State University-Department of Energy Plant Research Laboratory, 
+      Michigan State University, East Lansing, MI 48824; Department of Biochemistry and 
+      Molecular Biology, Michigan State University, East Lansing, MI 48824.
+FAU - Stavoe, Andrea K
+AU  - Stavoe AK
+AD  - Michigan State University-Department of Energy Plant Research Laboratory, 
+      Michigan State University, East Lansing, MI 48824;
+FAU - Sinkler, Christopher A
+AU  - Sinkler CA
+AD  - Michigan State University-Department of Energy Plant Research Laboratory, 
+      Michigan State University, East Lansing, MI 48824;
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AD  - Department of Plant Biology, Michigan State University, East Lansing, MI 48824; 
+      Michigan State University-Department of Energy Plant Research Laboratory, 
+      Michigan State University, East Lansing, MI 48824;
+FAU - Malmstrom, Carolyn M
+AU  - Malmstrom CM
+AD  - Department of Plant Biology, Michigan State University, East Lansing, MI 48824;
+FAU - Osteryoung, Katherine W
+AU  - Osteryoung KW
+AD  - Department of Plant Biology, Michigan State University, East Lansing, MI 48824;
+LA  - eng
+GR  - T32 GM007223/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20160209
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+RN  - 0 (Arabidopsis Proteins)
+SB  - IM
+MH  - *Arabidopsis/genetics/metabolism
+MH  - *Arabidopsis Proteins/genetics/metabolism
+MH  - *Cell Nucleus/genetics/metabolism
+MH  - *Chloroplasts/genetics/metabolism
+MH  - Genes, Chloroplast/*physiology
+MH  - Signal Transduction/*physiology
+PMC - PMC4776492
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - chlorophyll
+OT  - chloroplast
+OT  - chloroplast coverage
+OT  - plastid signaling
+COIS- The authors declare no conflict of interest.
+EDAT- 2016/02/11 06:00
+MHDA- 2016/07/09 06:00
+PMCR- 2016/02/09
+CRDT- 2016/02/11 06:00
+PHST- 2016/02/11 06:00 [entrez]
+PHST- 2016/02/11 06:00 [pubmed]
+PHST- 2016/07/09 06:00 [medline]
+PHST- 2016/02/09 00:00 [pmc-release]
+AID - 1515741113 [pii]
+AID - 201515741 [pii]
+AID - 10.1073/pnas.1515741113 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2016 Feb 23;113(8):E1116-25. doi: 
+      10.1073/pnas.1515741113. Epub 2016 Feb 9.

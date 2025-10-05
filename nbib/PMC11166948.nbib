@@ -1,0 +1,167 @@
+PMID- 38862545
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240619
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Spatiotemporal expression and control of haemoglobin in space.
+PG  - 4927
+LID - 10.1038/s41467-024-49289-8 [doi]
+LID - 4927
+AB  - It is now widely recognised that the environment in space activates a diverse set 
+      of genes involved in regulating fundamental cellular pathways. This includes the 
+      activation of genes associated with blood homoeostasis and erythropoiesis, with a 
+      particular emphasis on those involved in globin chain production. Haemoglobin 
+      biology provides an intriguing model for studying space omics, as it has been 
+      extensively explored at multiple -omic levels, spanning DNA, RNA, and protein 
+      analyses, in both experimental and clinical contexts. In this study, we examined 
+      the developmental expression of haemoglobin over time and space using a unique 
+      suite of multi-omic datasets available on NASA GeneLab, from the NASA Twins 
+      Study, the JAXA CFE study, and the Inspiration4 mission. Our findings reveal 
+      significant variations in globin gene expression corresponding to the distinct 
+      spatiotemporal characteristics of the collected samples. This study sheds light 
+      on the dynamic nature of globin gene regulation in response to the space 
+      environment and provides valuable insights into the broader implications of space 
+      omics research.
+CI  - (c) 2024. The Author(s).
+FAU - Borg, Josef
+AU  - Borg J
+AD  - Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta.
+FAU - Loy, Conor
+AU  - Loy C
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Buhagiar, Alfred
+AU  - Buhagiar A
+AD  - Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta.
+FAU - Chin, Christopher
+AU  - Chin C
+AUID- ORCID: 0000-0002-2140-3197
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - De Vlaminck, Iwijn
+AU  - De Vlaminck I
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Felice, Alex
+AU  - Felice A
+AD  - Department of Surgery, Faculty of Medicine and Surgery, University of Malta, 
+      Msida, MSD2080, Malta.
+FAU - Liu, Tammy
+AU  - Liu T
+AUID- ORCID: 0000-0002-9172-5634
+AD  - Ottawa Hospital Research Institute, Department of Medicine, Ottawa, Ontario, 
+      Canada.
+FAU - Matei, Irina
+AU  - Matei I
+AUID- ORCID: 0000-0002-5712-8430
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AUID- ORCID: 0000-0002-0276-8000
+AD  - Department of Genome Biology, Institute of Medicine, University of Tsukuba, 
+      Tsukuba, Japan.
+FAU - Mzava, Omary
+AU  - Mzava O
+AD  - Meinig School of Biomedical Engineering, Cornell University, Ithaca, NY, USA.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Smith, Scott M
+AU  - Smith SM
+AUID- ORCID: 0000-0001-9313-7900
+AD  - Biomedical Research and Environmental Sciences Division, Human Health and 
+      Performance Directorate, NASA Johnson Space Center, Houston, TX, USA.
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Trudel, Guy
+AU  - Trudel G
+AUID- ORCID: 0000-0001-5254-4294
+AD  - Ottawa Hospital Research Institute, Department of Medicine, Ottawa, Ontario, 
+      Canada.
+FAU - Zwart, Sara R
+AU  - Zwart SR
+AUID- ORCID: 0000-0001-8694-0180
+AD  - Biomedical Research and Environmental Sciences Division, Human Health and 
+      Performance Directorate, NASA Johnson Space Center, Houston, TX, USA.
+AD  - University of Texas Medical Branch, Galveston, TX, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA. afshin.beheshti@nasa.gov.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA. afshin.beheshti@nasa.gov.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA. chm2042@med.cornell.edu.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, 10065, USA. chm2042@med.cornell.edu.
+FAU - Borg, Joseph
+AU  - Borg J
+AUID- ORCID: 0000-0002-2220-5651
+AD  - Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta. 
+      joseph.j.borg@um.edu.mt.
+LA  - eng
+GR  - R01 ES032638/ES/NIEHS NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (Hemoglobins)
+SB  - IM
+MH  - Humans
+MH  - *Hemoglobins/metabolism/genetics
+MH  - Space Flight
+MH  - Gene Expression Regulation
+MH  - Erythropoiesis/genetics
+MH  - Gene Expression Profiling/methods
+PMC - PMC11166948
+COIS- The authors declare no competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:19
+PHST- 2023/06/19 00:00 [received]
+PHST- 2024/05/31 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:19 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-49289-8 [pii]
+AID - 49289 [pii]
+AID - 10.1038/s41467-024-49289-8 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4927. doi: 10.1038/s41467-024-49289-8.

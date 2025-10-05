@@ -1,0 +1,104 @@
+PMID- 27392542
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180115
+LR  - 20200225
+IS  - 1364-3703 (Electronic)
+IS  - 1464-6722 (Print)
+IS  - 1364-3703 (Linking)
+VI  - 18
+IP  - 7
+DP  - 2017 Sep
+TI  - Apyrase inhibitors enhance the ability of diverse fungicides to inhibit the 
+      growth of different plant-pathogenic fungi.
+PG  - 1012-1023
+LID - 10.1111/mpp.12458 [doi]
+AB  - A previous study has demonstrated that the treatment of Arabidopsis plants with 
+      chemical inhibitors of apyrase enzymes increases their sensitivity to herbicides. 
+      In this study, we found that the addition of the same or related apyrase 
+      inhibitors could potentiate the ability of different fungicides to inhibit the 
+      growth of five different pathogenic fungi in plate growth assays. The growth of 
+      all five fungi was partially inhibited by three commonly used fungicides: copper 
+      octanoate, myclobutanil and propiconazole. However, when these fungicides were 
+      individually tested in combination with any one of four different apyrase 
+      inhibitors (AI.1, AI.10, AI.13 or AI.15), their potency to inhibit the growth of 
+      five fungal pathogens was increased significantly relative to their application 
+      alone. The apyrase inhibitors were most effective in potentiating the ability of 
+      copper octanoate to inhibit fungal growth, and least effective in combination 
+      with propiconazole. Among the five pathogens assayed, that most sensitive to the 
+      fungicide-potentiating effects of the inhibitors was Sclerotinia sclerotiorum. 
+      Overall, among the 60 treatment combinations tested (five pathogens, four apyrase 
+      inhibitors, three fungicides), the addition of apyrase inhibitors increased 
+      significantly the sensitivity of fungi to the fungicide treatments in 53 of the 
+      combinations. Consistent with their predicted mode of action, inhibitors AI.1, 
+      AI.10 and AI.13 each increased the level of propiconazole retained in one of the 
+      fungi, suggesting that they could partially block the ability of efflux 
+      transporters to remove propiconazole from these fungi.
+CI  - (c) 2016 BSPP AND JOHN WILEY & SONS LTD.
+FAU - Kumar Tripathy, Manas
+AU  - Kumar Tripathy M
+AD  - Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 
+      78712, USA.
+FAU - Weeraratne, Gayani
+AU  - Weeraratne G
+AD  - Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 
+      78712, USA.
+FAU - Clark, Greg
+AU  - Clark G
+AD  - Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 
+      78712, USA.
+FAU - Roux, Stanley J
+AU  - Roux SJ
+AD  - Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 
+      78712, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20160915
+PL  - England
+TA  - Mol Plant Pathol
+JT  - Molecular plant pathology
+JID - 100954969
+RN  - 0 (Culture Media)
+RN  - 0 (Enzyme Inhibitors)
+RN  - 0 (Fungicides, Industrial)
+RN  - 0 (Triazoles)
+RN  - 142KW8TBSR (propiconazole)
+RN  - 35094-46-3 (adenosine 5'-O-(3-thiotriphosphate))
+RN  - 8L70Q75FXE (Adenosine Triphosphate)
+RN  - EC 3.6.1.5 (Apyrase)
+SB  - IM
+MH  - Adenosine Triphosphate/analogs & derivatives/metabolism
+MH  - Apyrase/*antagonists & inhibitors/metabolism
+MH  - Culture Media
+MH  - Enzyme Inhibitors/chemistry/*pharmacology
+MH  - Extracellular Space/metabolism
+MH  - Fungi/drug effects/enzymology/*growth & development
+MH  - Fungicides, Industrial/*pharmacology
+MH  - Phylogeny
+MH  - Plants/*microbiology
+MH  - Sequence Analysis, DNA
+MH  - Triazoles/pharmacology
+PMC - PMC6638264
+OTO - NOTNLM
+OT  - ABC transporters
+OT  - copper octanoate
+OT  - myclobutanil
+OT  - plant pathogens
+OT  - propiconazole
+EDAT- 2016/07/10 06:00
+MHDA- 2018/01/16 06:00
+PMCR- 2016/09/15
+CRDT- 2016/07/10 06:00
+PHST- 2016/05/04 00:00 [received]
+PHST- 2016/06/24 00:00 [revised]
+PHST- 2016/07/06 00:00 [accepted]
+PHST- 2016/07/10 06:00 [pubmed]
+PHST- 2018/01/16 06:00 [medline]
+PHST- 2016/07/10 06:00 [entrez]
+PHST- 2016/09/15 00:00 [pmc-release]
+AID - MPP12458 [pii]
+AID - 10.1111/mpp.12458 [doi]
+PST - ppublish
+SO  - Mol Plant Pathol. 2017 Sep;18(7):1012-1023. doi: 10.1111/mpp.12458. Epub 2016 Sep 
+      15.

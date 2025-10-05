@@ -1,0 +1,106 @@
+PMID- 33240227
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231104
+IS  - 1664-302X (Print)
+IS  - 1664-302X (Electronic)
+IS  - 1664-302X (Linking)
+VI  - 11
+DP  - 2020
+TI  - Assessing the Risk of Transfer of Microorganisms at the International Space 
+      Station Due to Cargo Delivery by Commercial Resupply Vehicles.
+PG  - 566412
+LID - 10.3389/fmicb.2020.566412 [doi]
+LID - 566412
+AB  - BACKGROUND: With increasing numbers of interplanetary missions, there is a need 
+      to establish robust protocols to ensure the protection of extraterrestrial 
+      planets being visited from contamination by terrestrial life forms. The current 
+      study is the first report comparing the commercial resupply vehicle (CRV) 
+      microbiome with the International Space Station (ISS) microbiome to understand 
+      the risks of contamination, thus serving as a model system for future planetary 
+      missions. RESULTS: Samples obtained from the internal surfaces and ground support 
+      equipment of three CRV missions were subjected to various molecular techniques 
+      for microbial diversity analysis. In total, 25 samples were collected with eight 
+      defined locations from each CRV mission prior to launch. In general, the internal 
+      surfaces of vehicles were clean, with an order of magnitude fewer microbes 
+      compared to ground support equipment. The first CRV mission had a larger 
+      microbial population than subsequent CRV missions, which were clean as compared 
+      to the initial CRV locations sampled. Cultivation assays showed the presence of 
+      Actinobacteria, Proteobacteria, Firmicutes, and Bacteroidetes and members of 
+      Ascomycota and Basidiomycota. As expected, shotgun metagenome analyses revealed 
+      the presence of more microbial taxa compared to cultivation-based assays. The 
+      internal locations of the CRV microbiome reportedly showed the presence of 
+      microorganisms capable of tolerating ultraviolet radiation (e.g., Bacillus 
+      firmus) and clustered separately from the ISS microbiome. CONCLUSIONS: The 
+      metagenome sequence comparison of the CRV microbiome with the ISS microbiome 
+      revealed significant differences showing that CRV microbiomes were a negligible 
+      part of the ISS environmental microbiome. These findings suggest that the 
+      maintenance protocols in cleaning CRV surfaces are highly effective in 
+      controlling the contaminating microbial population during cargo transfer to the 
+      ISS via the CRV route.
+CI  - Copyright (c) 2020 Mhatre, Wood, Sielaff, Mora, Duller, Singh, Karouia, 
+      Moissl-Eichinger and Venkateswaran.
+FAU - Mhatre, Snehit
+AU  - Mhatre S
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+FAU - Wood, Jason M
+AU  - Wood JM
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+FAU - Sielaff, Aleksandra Checinska
+AU  - Sielaff AC
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+FAU - Mora, Maximilian
+AU  - Mora M
+AD  - Department of Internal Medicine, Medical University of Graz, Graz, Austria.
+FAU - Duller, Stefanie
+AU  - Duller S
+AD  - Department of Internal Medicine, Medical University of Graz, Graz, Austria.
+FAU - Singh, Nitin Kumar
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AD  - Space Bioscience Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+AD  - Department of Pharmaceutical Chemistry, University of California, San Francisco, 
+      San Francisco, CA, United States.
+FAU - Moissl-Eichinger, Christine
+AU  - Moissl-Eichinger C
+AD  - Department of Internal Medicine, Medical University of Graz, Graz, Austria.
+AD  - BioTechMed-Graz, Graz, Austria.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20201106
+PL  - Switzerland
+TA  - Front Microbiol
+JT  - Frontiers in microbiology
+JID - 101548977
+PMC - PMC7677455
+OTO - NOTNLM
+OT  - International Space Station
+OT  - commercial resupply vehicle
+OT  - forward contamination
+OT  - microbial diversity
+OT  - viability
+EDAT- 2020/11/27 06:00
+MHDA- 2020/11/27 06:01
+PMCR- 2020/11/06
+CRDT- 2020/11/26 05:45
+PHST- 2020/05/27 00:00 [received]
+PHST- 2020/10/08 00:00 [accepted]
+PHST- 2020/11/26 05:45 [entrez]
+PHST- 2020/11/27 06:00 [pubmed]
+PHST- 2020/11/27 06:01 [medline]
+PHST- 2020/11/06 00:00 [pmc-release]
+AID - 10.3389/fmicb.2020.566412 [doi]
+PST - epublish
+SO  - Front Microbiol. 2020 Nov 6;11:566412. doi: 10.3389/fmicb.2020.566412. 
+      eCollection 2020.

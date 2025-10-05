@@ -1,0 +1,89 @@
+PMID- 24596331
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20141203
+LR  - 20220310
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 164
+IP  - 4
+DP  - 2014 Apr
+TI  - Ethylene-induced flavonol accumulation in guard cells suppresses reactive oxygen 
+      species and moderates stomatal aperture.
+PG  - 1707-17
+LID - 10.1104/pp.113.233528 [doi]
+AB  - Guard cell swelling controls the aperture of stomata, pores that facilitate gas 
+      exchange and water loss from leaves. The hormone abscisic acid (ABA) has a 
+      central role in regulation of stomatal closure through synthesis of second 
+      messengers, which include reactive oxygen species (ROS). ROS accumulation must be 
+      minimized by antioxidants to keep concentrations from reaching damaging levels 
+      within the cell. Flavonols are plant metabolites that have been implicated as 
+      antioxidants; however, their antioxidant activity in planta has been debated. 
+      Flavonols accumulate in guard cells of Arabidopsis thaliana, but not surrounding 
+      pavement cells, as visualized with a flavonol-specific dye. The expression of a 
+      reporter driven by the promoter of CHALCONE SYNTHASE, a gene encoding a flavonol 
+      biosynthetic enzyme, in guard cells, but not pavement cells, suggests guard 
+      cell-specific flavonoid synthesis. Increased levels of ROS were detected using a 
+      fluorescent ROS sensor in guard cells of transparent testa4-2, which has a null 
+      mutation in CHALCONE SYNTHASE and therefore synthesizes no flavonol antioxidants. 
+      Guard cells of transparent testa4-2 show more rapid ABA-induced closure than the 
+      wild type, suggesting that flavonols may dampen the ABA-dependent ROS burst that 
+      drives stomatal closing. The levels of flavonols are positively regulated in 
+      guard cells by ethylene treatment in the wild type, but not in the 
+      ethylene-insensitive2-5 mutant. In addition, in both ethylene-overproducing1 and 
+      ethylene-treated wild-type plants, elevated flavonols lead to decreasing ROS and 
+      slower ABA-mediated stomatal closure. These results are consistent with flavonols 
+      suppressing ROS accumulation and decreasing the rate of ABA-dependent stomatal 
+      closure, with ethylene-induced increases in guard cell flavonols modulating these 
+      responses.
+FAU - Watkins, Justin M
+AU  - Watkins JM
+AD  - Department of Biology and Center for Molecular Communication and Signaling, Wake 
+      Forest University, Winston-Salem, North Carolina 27109.
+FAU - Hechler, Paul J
+AU  - Hechler PJ
+FAU - Muday, Gloria K
+AU  - Muday GK
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20140304
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - 0 (2',7'-dichlorodihydrofluorescein diacetate)
+RN  - 0 (Ethylenes)
+RN  - 0 (Flavonols)
+RN  - 0 (Fluoresceins)
+RN  - 0 (Reactive Oxygen Species)
+RN  - 72S9A8J5GW (Abscisic Acid)
+RN  - 91GW059KN7 (ethylene)
+SB  - IM
+MH  - Abscisic Acid/pharmacology
+MH  - Arabidopsis/*cytology/*metabolism
+MH  - Ecotype
+MH  - Ethylenes/*pharmacology
+MH  - Flavonols/*metabolism
+MH  - Fluoresceins/metabolism
+MH  - Models, Biological
+MH  - Mutation/genetics
+MH  - Plant Stomata/*cytology/drug effects/metabolism/*physiology
+MH  - Reactive Oxygen Species/*metabolism
+MH  - Subcellular Fractions/drug effects/metabolism
+PMC - PMC3982735
+EDAT- 2014/03/07 06:00
+MHDA- 2014/12/15 06:00
+PMCR- 2014/03/04
+CRDT- 2014/03/06 06:00
+PHST- 2014/03/06 06:00 [entrez]
+PHST- 2014/03/07 06:00 [pubmed]
+PHST- 2014/12/15 06:00 [medline]
+PHST- 2014/03/04 00:00 [pmc-release]
+AID - pp.113.233528 [pii]
+AID - 233528 [pii]
+AID - 10.1104/pp.113.233528 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2014 Apr;164(4):1707-17. doi: 10.1104/pp.113.233528. Epub 2014 Mar 
+      4.

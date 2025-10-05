@@ -1,0 +1,127 @@
+PMID- 21169425
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110822
+LR  - 20211020
+IS  - 1098-5336 (Electronic)
+IS  - 0099-2240 (Print)
+IS  - 0099-2240 (Linking)
+VI  - 77
+IP  - 4
+DP  - 2011 Feb
+TI  - Transcriptional and proteomic responses of Pseudomonas aeruginosa PAO1 to 
+      spaceflight conditions involve Hfq regulation and reveal a role for oxygen.
+PG  - 1221-30
+LID - 10.1128/AEM.01582-10 [doi]
+AB  - Assessing bacterial behavior in microgravity is important for risk assessment and 
+      prevention of infectious diseases during spaceflight missions. Furthermore, this 
+      research field allows the unveiling of novel connections between low-fluid-shear 
+      regions encountered by pathogens during their natural infection process and 
+      bacterial virulence. This study is the first to characterize the 
+      spaceflight-induced global transcriptional and proteomic responses of Pseudomonas 
+      aeruginosa, an opportunistic pathogen that is present in the space habitat. P. 
+      aeruginosa responded to spaceflight conditions through differential regulation of 
+      167 genes and 28 proteins, with Hfq as a global transcriptional regulator. Since 
+      Hfq was also differentially regulated in spaceflight-grown Salmonella enterica 
+      serovar Typhimurium, Hfq represents the first spaceflight-induced regulator 
+      acting across bacterial species. The major P. aeruginosa virulence-related genes 
+      induced in spaceflight were the lecA and lecB lectin genes and the gene for 
+      rhamnosyltransferase (rhlA), which is involved in rhamnolipid production. The 
+      transcriptional response of spaceflight-grown P. aeruginosa was compared with our 
+      previous data for this organism grown in microgravity analogue conditions using 
+      the rotating wall vessel (RWV) bioreactor. Interesting similarities were 
+      observed, including, among others, similarities with regard to Hfq regulation and 
+      oxygen metabolism. While RWV-grown P. aeruginosa mainly induced genes involved in 
+      microaerophilic metabolism, P. aeruginosa cultured in spaceflight presumably 
+      adopted an anaerobic mode of growth, in which denitrification was most prominent. 
+      Whether the observed changes in pathogenesis-related gene expression in response 
+      to spaceflight culture could lead to an alteration of virulence in P. aeruginosa 
+      remains to be determined and will be important for infectious disease risk 
+      assessment and prevention, both during spaceflight missions and for the general 
+      public.
+FAU - Crabbe, Aurelie
+AU  - Crabbe A
+AD  - The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona 
+      State University, 1001 S. McAllister Avenue, Tempe, AZ 85287, UDA.
+FAU - Schurr, Michael J
+AU  - Schurr MJ
+FAU - Monsieurs, Pieter
+AU  - Monsieurs P
+FAU - Morici, Lisa
+AU  - Morici L
+FAU - Schurr, Jill
+AU  - Schurr J
+FAU - Wilson, James W
+AU  - Wilson JW
+FAU - Ott, C Mark
+AU  - Ott CM
+FAU - Tsaprailis, George
+AU  - Tsaprailis G
+FAU - Pierson, Duane L
+AU  - Pierson DL
+FAU - Stefanyshyn-Piper, Heidi
+AU  - Stefanyshyn-Piper H
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+LA  - eng
+SI  - GEO/GSE22684
+GR  - P30 CA023074/CA/NCI NIH HHS/United States
+GR  - P30 ES006694/ES/NIEHS NIH HHS/United States
+GR  - ES06694/ES/NIEHS NIH HHS/United States
+GR  - CA023074/CA/NCI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20101217
+PL  - United States
+TA  - Appl Environ Microbiol
+JT  - Applied and environmental microbiology
+JID - 7605801
+RN  - 0 (Adhesins, Bacterial)
+RN  - 0 (Bacterial Proteins)
+RN  - 0 (Host Factor 1 Protein)
+RN  - 0 (LecA protein, bacteria)
+RN  - 0 (LecB protein, Pseudomonas aeruginosa)
+RN  - 0 (Lectins)
+RN  - 0 (Virulence Factors)
+RN  - EC 2.4.1.- (Hexosyltransferases)
+RN  - EC 2.4.1.- (rhamnosyltransferase 1)
+RN  - S88TT14065 (Oxygen)
+SB  - IM
+MH  - Adhesins, Bacterial/genetics
+MH  - Bacterial Proteins/genetics
+MH  - Denitrification
+MH  - Ecological Systems, Closed
+MH  - Gene Expression Profiling
+MH  - Gene Expression Regulation, Bacterial
+MH  - Genes, Bacterial
+MH  - Hexosyltransferases/genetics
+MH  - Host Factor 1 Protein/*genetics
+MH  - Lectins/genetics
+MH  - Molecular Sequence Data
+MH  - Oxygen/metabolism
+MH  - Proteomics
+MH  - Pseudomonas aeruginosa/*genetics/*growth & development/*metabolism/pathogenicity
+MH  - Salmonella enterica/genetics
+MH  - Salmonella typhimurium/genetics/growth & development/metabolism
+MH  - *Space Flight
+MH  - Transcription, Genetic
+MH  - Virulence/genetics
+MH  - Virulence Factors/genetics
+MH  - *Weightlessness
+PMC - PMC3067220
+EDAT- 2010/12/21 06:00
+MHDA- 2011/08/23 06:00
+PMCR- 2011/08/01
+CRDT- 2010/12/21 06:00
+PHST- 2010/12/21 06:00 [entrez]
+PHST- 2010/12/21 06:00 [pubmed]
+PHST- 2011/08/23 06:00 [medline]
+PHST- 2011/08/01 00:00 [pmc-release]
+AID - AEM.01582-10 [pii]
+AID - 1582-10 [pii]
+AID - 10.1128/AEM.01582-10 [doi]
+PST - ppublish
+SO  - Appl Environ Microbiol. 2011 Feb;77(4):1221-30. doi: 10.1128/AEM.01582-10. Epub 
+      2010 Dec 17.

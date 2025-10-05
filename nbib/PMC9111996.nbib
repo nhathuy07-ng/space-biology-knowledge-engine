@@ -1,0 +1,84 @@
+PMID- 35592661
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220716
+IS  - 2405-8440 (Print)
+IS  - 2405-8440 (Electronic)
+IS  - 2405-8440 (Linking)
+VI  - 8
+IP  - 5
+DP  - 2022 May
+TI  - Asparagine biosynthesis as a mechanism of increased host lethality induced by 
+      Serratia marcescens in simulated microgravity environments.
+PG  - e09379
+LID - 10.1016/j.heliyon.2022.e09379 [doi]
+LID - e09379
+AB  - While studies have shown an increase in pathogenicity in several microbes during 
+      spaceflight and after exposure to simulated microgravity, the mechanisms 
+      underlying these changes in phenotype are not understood across different 
+      pathogens, particularly in opportunistic pathogens. This study evaluates the 
+      mechanism for increased virulence of the opportunistic gram-negative bacterium, 
+      Serratia marcescens, in simulated microgravity. Low-shear modeled microgravity 
+      (LSMMG) is used in ground-based studies to simulate the effects of microgravity 
+      as experienced in spaceflight. Our previous findings showed that there was a 
+      significant increase in mortality rates of the Drosophila melanogaster host when 
+      infected with either spaceflight or LSMMG treated S. marcescens. Here, we report 
+      that LSMMG increases asparagine uptake and synthesis in S. marcescens and that 
+      the increased host lethality induced by LSMMG bacteria grown in rich media can be 
+      recapitulated in minimal media by adding only aspartate and glutamine, the 
+      substrates of asparagine biosynthesis. Interestingly, increased bacterial growth 
+      rate alone is not sufficient to contribute to maximal host lethality, since the 
+      addition of aspartate to minimal media caused an LSMMG-specific increase in 
+      bacterial growth rate that is comparable to that induced by the combination of 
+      aspartate and glutamine, but this increase in growth does not cause an equivalent 
+      rate of host mortality. However, the addition of both aspartate and glutamine 
+      cause both an increase in host mortality and an overexpression of asparagine 
+      pathway genes in a LSMMG-dependent manner. We also report that 
+      L-asparaginase-mediated breakdown of asparagine is an effective countermeasure 
+      for the increased host mortality caused by LSMMG-treated bacteria. This 
+      investigation underscores the importance of the asparagine utilization pathway by 
+      helping uncover molecular mechanisms that underlie increased mortality rates of a 
+      model host infected with microgravity-treated S. marcescens and provides a 
+      potential mitigation strategy.
+FAU - Gilbert, Rachel
+AU  - Gilbert R
+AD  - NASA Postdoctoral Program, Universities Space Research Association, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+FAU - Tanenbaum, Nicole
+AU  - Tanenbaum N
+AD  - Dept. of Biology, University of Pennsylvania, Philadelphia, PA, USA.
+FAU - Bhattacharya, Sharmila
+AU  - Bhattacharya S
+AD  - NASA Ames Research Center, Moffett Field, CA, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20220504
+PL  - England
+TA  - Heliyon
+JT  - Heliyon
+JID - 101672560
+PMC - PMC9111996
+OTO - NOTNLM
+OT  - Asparagine
+OT  - Drosophila melanogaster
+OT  - Low shear modeled microgravity
+OT  - Serratia marcescens
+OT  - Virulence
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/05/21 06:00
+MHDA- 2022/05/21 06:01
+PMCR- 2022/05/04
+CRDT- 2022/05/20 02:28
+PHST- 2021/07/08 00:00 [received]
+PHST- 2022/03/15 00:00 [revised]
+PHST- 2022/04/28 00:00 [accepted]
+PHST- 2022/05/20 02:28 [entrez]
+PHST- 2022/05/21 06:00 [pubmed]
+PHST- 2022/05/21 06:01 [medline]
+PHST- 2022/05/04 00:00 [pmc-release]
+AID - S2405-8440(22)00667-3 [pii]
+AID - e09379 [pii]
+AID - 10.1016/j.heliyon.2022.e09379 [doi]
+PST - epublish
+SO  - Heliyon. 2022 May 4;8(5):e09379. doi: 10.1016/j.heliyon.2022.e09379. eCollection 
+      2022 May.

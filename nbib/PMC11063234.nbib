@@ -1,0 +1,129 @@
+PMID- 38699144
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250108
+IS  - 1664-042X (Print)
+IS  - 1664-042X (Electronic)
+IS  - 1664-042X (Linking)
+VI  - 15
+DP  - 2024
+TI  - Proteomic and phosphoproteomic characterization of cardiovascular tissues after 
+      long term exposure to simulated space radiation.
+PG  - 1248276
+LID - 10.3389/fphys.2024.1248276 [doi]
+LID - 1248276
+AB  - Introduction: It may take decades to develop cardiovascular dysfunction following 
+      exposure to high doses of ionizing radiation from medical therapy or from nuclear 
+      accidents. Since astronauts may be exposed continually to a complex space 
+      radiation environment unlike that experienced on Earth, it is unresolved whether 
+      there is a risk to cardiovascular health during long-term space exploration 
+      missions. Previously, we have described that mice exposed to a single dose of 
+      simplified Galactic Cosmic Ray (GCR(5-ion)) develop cardiovascular dysfunction by 
+      12 months post-radiation. Methods: To investigate the biological basis of this 
+      dysfunction, here we performed a quantitative mass spectrometry-based proteomics 
+      analysis of heart tissue (proteome and phosphoproteome) and plasma (proteome 
+      only) from these mice at 8 months post-radiation. Results: Differentially 
+      expressed proteins (DEPs) for irradiated versus sham irradiated samples 
+      (fold-change >/=1.2 and an adjusted p-value of </=0.05) were identified for each 
+      proteomics data set. For the heart proteome, there were 87 significant DEPs (11 
+      upregulated and 76 downregulated); for the heart phosphoproteome, there were 60 
+      significant differentially phosphorylated peptides (17 upregulated and 43 
+      downregulated); and for the plasma proteome, there was only one upregulated 
+      protein. A Gene Set Enrichment Analysis (GSEA) technique that assesses canonical 
+      pathways from BIOCARTA, KEGG, PID, REACTOME, and WikiPathways revealed 
+      significant perturbation in pathways in each data set. For the heart proteome, 
+      166 pathways were significantly altered (36 upregulated and 130 downregulated); 
+      for the plasma proteome, there were 73 pathways significantly altered (25 
+      upregulated and 48 downregulated); and for the phosphoproteome, there were 223 
+      pathways significantly affected at 0.1 adjusted p-value cutoff. Pathways related 
+      to inflammation were the most highly perturbed in the heart and plasma. In line 
+      with sustained inflammation, neutrophil extracellular traps (NETs) were 
+      demonstrated to be increased in GCR(5-ion) irradiated hearts at 12-month post 
+      irradiation. NETs play a fundamental role in combating bacterial pathogens, 
+      modulating inflammatory responses, inflicting damage on healthy tissues, and 
+      escalating vascular thrombosis. Discussion: These findings suggest that a single 
+      exposure to GCR(5-ion) results in long-lasting changes in the proteome and that 
+      these proteomic changes can potentiate acute and chronic health issues for 
+      astronauts, such as what we have previously described with late cardiac 
+      dysfunction in these mice.
+CI  - Copyright (c) 2024 Kidane, Lee, Smith, Wang, Mirza, Sharma, Lobo, Dewan, Chen, 
+      Diaz, Pla, Foster and Bowles.
+FAU - Kidane, Yared H
+AU  - Kidane YH
+AD  - Center for Pediatric Bone Biology and Translational Research, Scottish Rite for 
+      Children, Dallas, TX, United States.
+FAU - Lee, Franklin H
+AU  - Lee FH
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+FAU - Smith, Matthew F
+AU  - Smith MF
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+FAU - Wang, Chunbo
+AU  - Wang C
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+FAU - Mirza, Jacqueline Barbera
+AU  - Mirza JB
+AD  - Dr. Kiran C. Patel College of Allopathic Medicine, Nova Southeastern University, 
+      Fort Lauderdale, FL, United States.
+FAU - Sharma, Saachi
+AU  - Sharma S
+AD  - Stanton College Preparatory School, Jacksonville, FL, United States.
+FAU - Lobo, Alejandro A
+AU  - Lobo AA
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+FAU - Dewan, Krish C
+AU  - Dewan KC
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+FAU - Chen, Jengwei
+AU  - Chen J
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+AD  - Department of Surgery, National Taiwan University Hospital, Taipei, Taiwan.
+FAU - Diaz, Thomas E
+AU  - Diaz TE
+AD  - Eshelman School of Pharmacy, Chapel Hill, NC, United States.
+FAU - Pla, Michelle Mendiola
+AU  - Pla MM
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+FAU - Foster, Matthew W
+AU  - Foster MW
+AD  - Duke Proteomics and Metabolomics Core Facility, Duke University Medical Center, 
+      Durham, NC, United States.
+FAU - Bowles, Dawn E
+AU  - Bowles DE
+AD  - Department of Surgery, Duke University Medical Center, Durham, NC, United States.
+LA  - eng
+GR  - T32 HL007101/HL/NHLBI NIH HHS/United States
+PT  - Journal Article
+DEP - 20240418
+PL  - Switzerland
+TA  - Front Physiol
+JT  - Frontiers in physiology
+JID - 101549006
+PMC - PMC11063234
+OTO - NOTNLM
+OT  - cardiovascular degeneration
+OT  - cardiovascular disease
+OT  - galactic cosmic ray
+OT  - ionizing radiation
+OT  - mass spectrometry
+OT  - phosphoproteomics
+OT  - proteomics
+OT  - space radiation
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2024/05/03 06:43
+MHDA- 2024/05/03 06:44
+PMCR- 2024/04/18
+CRDT- 2024/05/03 03:49
+PHST- 2023/06/28 00:00 [received]
+PHST- 2024/02/09 00:00 [accepted]
+PHST- 2024/05/03 06:44 [medline]
+PHST- 2024/05/03 06:43 [pubmed]
+PHST- 2024/05/03 03:49 [entrez]
+PHST- 2024/04/18 00:00 [pmc-release]
+AID - 1248276 [pii]
+AID - 10.3389/fphys.2024.1248276 [doi]
+PST - epublish
+SO  - Front Physiol. 2024 Apr 18;15:1248276. doi: 10.3389/fphys.2024.1248276. 
+      eCollection 2024.

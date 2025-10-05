@@ -1,0 +1,113 @@
+PMID- 34489467
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220106
+LR  - 20231107
+IS  - 2055-5008 (Electronic)
+IS  - 2055-5008 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2021 Sep 6
+TI  - Longitudinal characterization of multispecies microbial populations recovered 
+      from spaceflight potable water.
+PG  - 70
+LID - 10.1038/s41522-021-00240-5 [doi]
+LID - 70
+AB  - While sequencing technologies have revolutionized our knowledge of microbial 
+      diversity, little is known about the dynamic emergent phenotypes that arise 
+      within the context of mixed-species populations, which are not fully predicted 
+      using sequencing technologies alone. The International Space Station (ISS) is an 
+      isolated, closed human habitat that can be harnessed for cross-sectional and 
+      longitudinal functional microbiome studies. Using NASA-archived microbial 
+      isolates collected from the ISS potable water system over several years, we 
+      profiled five phenotypes: antibiotic resistance, metabolism, hemolysis, and 
+      biofilm structure/composition of individual or multispecies communities, which 
+      represent characteristics that could negatively impact astronaut health and 
+      life-support systems. Data revealed a temporal dependence on interactive 
+      behaviors, suggesting possible microbial adaptation over time within the 
+      ecosystem. This study represents one of the most extensive phenotypic 
+      characterization of ISS potable water microbiota with implications for microbial 
+      risk assessments of water systems in built environments in space and on Earth.
+CI  - (c) 2021. The Author(s).
+FAU - Yang, Jiseon
+AU  - Yang J
+AUID- ORCID: 0000-0002-5393-7062
+AD  - Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign 
+      Institute, Arizona State University, Tempe, AZ, USA. jyang41@asu.edu.
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University, Tempe, AZ, USA. jyang41@asu.edu.
+FAU - Barrila, Jennifer
+AU  - Barrila J
+AUID- ORCID: 0000-0002-6597-3001
+AD  - Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign 
+      Institute, Arizona State University, Tempe, AZ, USA.
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University, Tempe, AZ, USA.
+FAU - Mark Ott, C
+AU  - Mark Ott C
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX, USA.
+FAU - King, Olivia
+AU  - King O
+AD  - Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign 
+      Institute, Arizona State University, Tempe, AZ, USA.
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University, Tempe, AZ, USA.
+AD  - Department of Infectious Disease, Imperial College London, London, UK.
+FAU - Bruce, Rebekah
+AU  - Bruce R
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX, USA.
+FAU - McLean, Robert J C
+AU  - McLean RJC
+AUID- ORCID: 0000-0002-0610-6143
+AD  - Department of Biology, Texas State University, San Marcos, TX, USA.
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+AD  - Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign 
+      Institute, Arizona State University, Tempe, AZ, USA.
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University, Tempe, AZ, USA.
+AD  - School of Life Sciences, Arizona State University, Tempe, AZ, USA.
+LA  - eng
+GR  - S10 OD023691/OD/NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210906
+PL  - United States
+TA  - NPJ Biofilms Microbiomes
+JT  - NPJ biofilms and microbiomes
+JID - 101666944
+RN  - 0 (Anti-Infective Agents)
+RN  - 0 (Drinking Water)
+SB  - IM
+MH  - Anti-Infective Agents
+MH  - Astronauts
+MH  - Bacteria/classification/isolation & purification
+MH  - Biofilms/*growth & development
+MH  - Cross-Sectional Studies
+MH  - Drinking Water/*microbiology
+MH  - Humans
+MH  - *Microbiota
+MH  - *Space Flight
+MH  - Surface Properties
+PMC - PMC8421509
+COIS- Cheryl A. Nickerson is the editor-in-chief for npj Microgravity, C. Mark Ott is 
+      deputy editor, and Jennifer Barrila is an editor.
+EDAT- 2021/09/08 06:00
+MHDA- 2022/01/07 06:00
+PMCR- 2021/09/06
+CRDT- 2021/09/07 07:14
+PHST- 2020/10/02 00:00 [received]
+PHST- 2021/07/28 00:00 [accepted]
+PHST- 2021/09/07 07:14 [entrez]
+PHST- 2021/09/08 06:00 [pubmed]
+PHST- 2022/01/07 06:00 [medline]
+PHST- 2021/09/06 00:00 [pmc-release]
+AID - 10.1038/s41522-021-00240-5 [pii]
+AID - 240 [pii]
+AID - 10.1038/s41522-021-00240-5 [doi]
+PST - epublish
+SO  - NPJ Biofilms Microbiomes. 2021 Sep 6;7(1):70. doi: 10.1038/s41522-021-00240-5.

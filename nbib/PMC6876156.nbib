@@ -1,0 +1,118 @@
+PMID- 31685639
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200402
+LR  - 20200412
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 116
+IP  - 47
+DP  - 2019 Nov 19
+TI  - Swim exercise in Caenorhabditis elegans extends neuromuscular and gut healthspan, 
+      enhances learning ability, and protects against neurodegeneration.
+PG  - 23829-23839
+LID - 10.1073/pnas.1909210116 [doi]
+AB  - Regular physical exercise is the most efficient and accessible intervention known 
+      to promote healthy aging in humans. The molecular and cellular mechanisms that 
+      mediate system-wide exercise benefits, however, remain poorly understood, 
+      especially as applies to tissues that do not participate directly in training 
+      activity. The establishment of exercise protocols for short-lived genetic models 
+      will be critical for deciphering fundamental mechanisms of transtissue exercise 
+      benefits to healthy aging. Here we document optimization of a long-term swim 
+      exercise protocol for Caenorhabditis elegans and we demonstrate its benefits to 
+      diverse aging tissues, even if exercise occurs only during a restricted phase of 
+      adulthood. We found that multiple daily swim sessions are essential for exercise 
+      adaptation, leading to body wall muscle improvements in structural gene 
+      expression, locomotory performance, and mitochondrial morphology. Swim exercise 
+      training enhances whole-animal health parameters, such as mitochondrial 
+      respiration and midlife survival, increases functional healthspan of the pharynx 
+      and intestine, and enhances nervous system health by increasing learning ability 
+      and protecting against neurodegeneration in models of tauopathy, Alzheimer's 
+      disease, and Huntington's disease. Remarkably, swim training only during early 
+      adulthood induces long-lasting systemic benefits that in several cases are still 
+      detectable well into midlife. Our data reveal the broad impact of swim exercise 
+      in promoting extended healthspan of multiple C. elegans tissues, underscore the 
+      potency of early exercise experience to influence long-term health, and establish 
+      the foundation for exploiting the powerful advantages of this genetic model for 
+      the dissection of the exercise-dependent molecular circuitry that confers 
+      system-wide health benefits to aging adults.
+CI  - Copyright (c) 2019 the Author(s). Published by PNAS.
+FAU - Laranjeiro, Ricardo
+AU  - Laranjeiro R
+AUID- ORCID: 0000-0001-7665-0833
+AD  - Department of Molecular Biology and Biochemistry, Rutgers, The State University 
+      of New Jersey, Piscataway, NJ 08854.
+FAU - Harinath, Girish
+AU  - Harinath G
+AD  - Department of Molecular Biology and Biochemistry, Rutgers, The State University 
+      of New Jersey, Piscataway, NJ 08854.
+FAU - Hewitt, Jennifer E
+AU  - Hewitt JE
+AUID- ORCID: 0000-0002-8798-1811
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Hartman, Jessica H
+AU  - Hartman JH
+AD  - Nicholas School of the Environment, Duke University, Durham, NC 27708.
+FAU - Royal, Mary Anne
+AU  - Royal MA
+AD  - Department of Molecular Biology and Biochemistry, Rutgers, The State University 
+      of New Jersey, Piscataway, NJ 08854.
+FAU - Meyer, Joel N
+AU  - Meyer JN
+AD  - Nicholas School of the Environment, Duke University, Durham, NC 27708.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AUID- ORCID: 0000-0001-6036-1949
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Driscoll, Monica
+AU  - Driscoll M
+AUID- ORCID: 0000-0002-8751-7429
+AD  - Department of Molecular Biology and Biochemistry, Rutgers, The State University 
+      of New Jersey, Piscataway, NJ 08854; driscoll@dls.rutgers.edu.
+LA  - eng
+GR  - R01 AG051995/AG/NIA NIH HHS/United States
+GR  - R01 ES028218/ES/NIEHS NIH HHS/United States
+GR  - F32 ES027306/ES/NIEHS NIH HHS/United States
+GR  - P40 OD010440/OD/NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20191104
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+SB  - IM
+MH  - Adaptation, Physiological
+MH  - Animals
+MH  - Caenorhabditis elegans/*physiology
+MH  - Intestines/physiology
+MH  - *Learning
+MH  - Muscles/physiology
+MH  - Nervous System Physiological Phenomena
+MH  - *Neuroprotection
+MH  - *Swimming
+PMC - PMC6876156
+OTO - NOTNLM
+OT  - Caenorhabditis elegans
+OT  - aging
+OT  - exercise
+OT  - muscle
+OT  - neurodegeneration
+COIS- The authors declare no competing interest.
+EDAT- 2019/11/07 06:00
+MHDA- 2020/04/03 06:00
+PMCR- 2019/11/04
+CRDT- 2019/11/06 06:00
+PHST- 2019/11/07 06:00 [pubmed]
+PHST- 2020/04/03 06:00 [medline]
+PHST- 2019/11/06 06:00 [entrez]
+PHST- 2019/11/04 00:00 [pmc-release]
+AID - 1909210116 [pii]
+AID - 201909210 [pii]
+AID - 10.1073/pnas.1909210116 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2019 Nov 19;116(47):23829-23839. doi: 
+      10.1073/pnas.1909210116. Epub 2019 Nov 4.

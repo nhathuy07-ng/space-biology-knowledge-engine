@@ -1,0 +1,91 @@
+PMID- 33163940
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 2589-0042 (Electronic)
+IS  - 2589-0042 (Linking)
+VI  - 23
+IP  - 11
+DP  - 2020 Nov 20
+TI  - The Importance of Earth Reference Controls in Spaceflight -Omics Research: 
+      Characterization of Nucleolin Mutants from the Seedling Growth Experiments.
+PG  - 101686
+LID - 10.1016/j.isci.2020.101686 [doi]
+LID - 101686
+AB  - Understanding plant adaptive responses to the space environment is a requisite 
+      for enabling space farming. Spaceflight produces deleterious effects on plant 
+      cells, particularly affecting ribosome biogenesis, a complex stress-sensitive 
+      process coordinated with cell division and differentiation, known to be activated 
+      by red light. Here, in a series of ground studies, we have used mutants from the 
+      two Arabidopsis nucleolin genes (NUC1 and NUC2, nucleolar regulators of ribosome 
+      biogenesis) to better understand their role in adaptive response mechanisms to 
+      stress on Earth. Thus, we show that nucleolin stress-related gene NUC2 can 
+      compensate for the environmental stress provided by darkness in nuc1 plants, 
+      whereas nuc2 plants are not able to provide a complete response to red light. 
+      These ground control findings, as part of the ESA/NASA Seedling Growth 
+      spaceflight experiments, will determine the basis for the identification of 
+      genetic backgrounds enabling an adaptive advantage for plants in future space 
+      experiments.
+CI  - (c) 2020 The Authors.
+FAU - Manzano, Aranzazu
+AU  - Manzano A
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 
+      28040, Madrid, Spain.
+FAU - Villacampa, Alicia
+AU  - Villacampa A
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 
+      28040, Madrid, Spain.
+FAU - Saez-Vasquez, Julio
+AU  - Saez-Vasquez J
+AD  - CNRS, Laboratoire Genome et Developpement des Plantes (LGDP), UMR 5096, 66860 
+      Perpignan, France.
+AD  - Univ. Perpignan Via Domitia, LGDP, UMR 5096, 66860 Perpignan, France.
+FAU - Kiss, John Z
+AU  - Kiss JZ
+AD  - Department of Biology, University of North Carolina-Greensboro, Greensboro, NC 
+      27402, USA.
+FAU - Medina, F Javier
+AU  - Medina FJ
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 
+      28040, Madrid, Spain.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 
+      28040, Madrid, Spain.
+LA  - eng
+GR  - 80NSSC17K0546/NSSC/Shared Services Center NASA/United States
+PT  - Journal Article
+DEP - 20201015
+PL  - United States
+TA  - iScience
+JT  - iScience
+JID - 101724038
+PMC - PMC7607443
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - Ground controls
+OT  - Nucleolus
+OT  - Omics
+OT  - Plant Biology
+OT  - RNA-Seq
+OT  - Space Sciences
+OT  - Spaceflight
+OT  - Stress response
+COIS- The authors declare no competing interests.
+EDAT- 2020/11/10 06:00
+MHDA- 2020/11/10 06:01
+PMCR- 2020/10/15
+CRDT- 2020/11/09 05:35
+PHST- 2020/07/09 00:00 [received]
+PHST- 2020/09/04 00:00 [revised]
+PHST- 2020/10/10 00:00 [accepted]
+PHST- 2020/11/09 05:35 [entrez]
+PHST- 2020/11/10 06:00 [pubmed]
+PHST- 2020/11/10 06:01 [medline]
+PHST- 2020/10/15 00:00 [pmc-release]
+AID - S2589-0042(20)30878-6 [pii]
+AID - 101686 [pii]
+AID - 10.1016/j.isci.2020.101686 [doi]
+PST - epublish
+SO  - iScience. 2020 Oct 15;23(11):101686. doi: 10.1016/j.isci.2020.101686. eCollection 
+      2020 Nov 20.

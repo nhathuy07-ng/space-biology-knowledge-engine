@@ -1,0 +1,138 @@
+PMID- 37494371
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230728
+LR  - 20231031
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 18
+IP  - 7
+DP  - 2023
+TI  - Wild mouse gut microbiota limits initial tuberculosis infection in BALB/c mice.
+PG  - e0288290
+LID - 10.1371/journal.pone.0288290 [doi]
+LID - e0288290
+AB  - Mouse models are critical tools in tuberculosis (TB) research. Recent studies 
+      have demonstrated that the wild mouse gut microbiota promotes host fitness and 
+      improves disease resistance. Here we examine whether the wild mouse gut 
+      microbiota alters the immunopathology of TB in BALB/c mice. Conventional BALB/c 
+      mice (LabC) and mice born to germ-free BALB/c mothers reconstituted with the wild 
+      mouse gut microbiota (WildR) were used in our studies. WildR mice controlled 
+      initial TB infection better than LabC mice. The microbial gut communities of LabC 
+      mice and WildR mice had similar richness but significantly different composition 
+      prior to infection. TB reduced the gut community richness in both cohorts while 
+      differences in community composition remained indicating a general TB-induced 
+      dysbiosis. The wild mouse gut microbiota did not alter the typical lung 
+      histopathology of TB in the BALB/c model that includes unstructured immune cell 
+      infiltrates with infected foamy macrophages invading alveolar spaces. Animals of 
+      both cohorts mounted robust T cell responses in lungs and spleen with lower 
+      absolute counts of CD4 and CD8 T cells in lungs of WildR mice during acute 
+      infection, corresponding with observed differences in pathogen load. In summary, 
+      LabC mice and WildR mice showed largely overlapping TB immunopathology and 
+      pathogen kinetics, with WildR mice controlling early acute infection better than 
+      LabC mice.
+CI  - Copyright: (c) 2023 Xie et al. This is an open access article distributed under the 
+      terms of the Creative Commons Attribution License, which permits unrestricted 
+      use, distribution, and reproduction in any medium, provided the original author 
+      and source are credited.
+FAU - Xie, Min
+AU  - Xie M
+AUID- ORCID: 0000-0002-9770-5351
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Tsai, Chen-Yu
+AU  - Tsai CY
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - McAdams, Zachary L
+AU  - McAdams ZL
+AUID- ORCID: 0000-0003-2883-507X
+AD  - Molecular Pathogenesis and Therapeutics Program, University of Missouri, 
+      Columbia, Missouri, United States of America.
+FAU - Oo, Myo
+AU  - Oo M
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Hansen, Mark
+AU  - Hansen M
+AUID- ORCID: 0000-0003-0567-180X
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Dougher, Maureen
+AU  - Dougher M
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Sansano, Alexander
+AU  - Sansano A
+AUID- ORCID: 0000-0003-2360-6446
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Watson, Anderson
+AU  - Watson A
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - LoMauro, Katherine
+AU  - LoMauro K
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Antilus-Sainte, Rosleine
+AU  - Antilus-Sainte R
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+FAU - Ericsson, Aaron
+AU  - Ericsson A
+AD  - Molecular Pathogenesis and Therapeutics Program, University of Missouri, 
+      Columbia, Missouri, United States of America.
+AD  - University of Missouri Metagenomics Center, Department of Veterinary 
+      Pathobiology, University of Missouri, Columbia, Missouri, United States of 
+      America.
+FAU - Dartois, Veronique
+AU  - Dartois V
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+AD  - Hackensack Meridian School of Medicine, Nutley, New Jersey, United States of 
+      America.
+FAU - Gengenbacher, Martin
+AU  - Gengenbacher M
+AUID- ORCID: 0000-0002-0208-5920
+AD  - Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New 
+      Jersey, United States of America.
+AD  - Hackensack Meridian School of Medicine, Nutley, New Jersey, United States of 
+      America.
+LA  - eng
+GR  - T32 GM008396/GM/NIGMS NIH HHS/United States
+GR  - U19 AI111143/AI/NIAID NIH HHS/United States
+GR  - U19 AI162568/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+DEP - 20230726
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+SB  - IM
+MH  - Animals
+MH  - Mice
+MH  - *Gastrointestinal Microbiome
+MH  - Mice, Inbred BALB C
+MH  - *Tuberculosis
+MH  - *Latent Tuberculosis/pathology
+MH  - Lung/pathology
+MH  - Dysbiosis/pathology
+PMC - PMC10370681
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2023/07/26 19:11
+MHDA- 2023/07/28 06:43
+PMCR- 2023/07/26
+CRDT- 2023/07/26 13:35
+PHST- 2022/12/22 00:00 [received]
+PHST- 2023/06/22 00:00 [accepted]
+PHST- 2023/07/28 06:43 [medline]
+PHST- 2023/07/26 19:11 [pubmed]
+PHST- 2023/07/26 13:35 [entrez]
+PHST- 2023/07/26 00:00 [pmc-release]
+AID - PONE-D-22-35095 [pii]
+AID - 10.1371/journal.pone.0288290 [doi]
+PST - epublish
+SO  - PLoS One. 2023 Jul 26;18(7):e0288290. doi: 10.1371/journal.pone.0288290. 
+      eCollection 2023.

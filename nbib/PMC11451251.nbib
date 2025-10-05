@@ -1,0 +1,139 @@
+PMID- 39363369
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241004
+LR  - 20241006
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2024 Oct 4
+TI  - Adaptation to space conditions of novel bacterial species isolated from the 
+      International Space Station revealed by functional gene annotations and 
+      comparative genome analysis.
+PG  - 190
+LID - 10.1186/s40168-024-01916-8 [doi]
+LID - 190
+AB  - BACKGROUND: The extreme environment of the International Space Station (ISS) puts 
+      selective pressure on microorganisms unintentionally introduced during its 20+ 
+      years of service as a low-orbit science platform and human habitat. Such pressure 
+      leads to the development of new features not found in the Earth-bound relatives, 
+      which enable them to adapt to unfavorable conditions. RESULTS: In this study, we 
+      generated the functional annotation of the genomes of five newly identified 
+      species of Gram-positive bacteria, four of which are non-spore-forming and one 
+      spore-forming, all isolated from the ISS. Using a deep-learning based 
+      tool-deepFRI-we were able to functionally annotate close to 100% of 
+      protein-coding genes in all studied species, overcoming other annotation tools. 
+      Our comparative genomic analysis highlights common characteristics across all 
+      five species and specific genetic traits that appear unique to these ISS 
+      microorganisms. Proteome analysis mirrored these genomic patterns, revealing 
+      similar traits. The collective annotations suggest adaptations to life in space, 
+      including the management of hypoosmotic stress related to microgravity via 
+      mechanosensitive channel proteins, increased DNA repair activity to counteract 
+      heightened radiation exposure, and the presence of mobile genetic elements 
+      enhancing metabolism. In addition, our findings suggest the evolution of certain 
+      genetic traits indicative of potential pathogenic capabilities, such as small 
+      molecule and peptide synthesis and ATP-dependent transporters. These traits, 
+      exclusive to the ISS microorganisms, further substantiate previous reports 
+      explaining why microbes exposed to space conditions demonstrate enhanced 
+      antibiotic resistance and pathogenicity. CONCLUSION: Our findings indicate that 
+      the microorganisms isolated from ISS we studied have adapted to life in space. 
+      Evidence such as mechanosensitive channel proteins, increased DNA repair 
+      activity, as well as metallopeptidases and novel S-layer oxidoreductases suggest 
+      a convergent adaptation among these diverse microorganisms, potentially 
+      complementing one another within the context of the microbiome. The common genes 
+      that facilitate adaptation to the ISS environment may enable bioproduction of 
+      essential biomolecules need during future space missions, or serve as potential 
+      drug targets, if these microorganisms pose health risks. Video Abstract.
+CI  - (c) 2024. The Author(s).
+FAU - Szydlowski, Lukasz M
+AU  - Szydlowski LM
+AD  - Malopolska Centre of Biotechnology, Jagiellonian University, Gronostajowa 7A, 
+      Krakow, 30-387, Malopolska, Poland.
+AD  - Sano Centre for Computational Personalized Medicine, Czarnowiejska 36, Krakow, 
+      30-054, Malopolskie, Poland.
+FAU - Bulbul, Alper A
+AU  - Bulbul AA
+AD  - Biostatistics and Medical Informatics Department, M. A. A. Acibadem University, 
+      Icerenkoy, Kayicdagi Cd.32, Istanbul, 34752, Turkey.
+FAU - Simpson, Anna C
+AU  - Simpson AC
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, CA, 
+      USA.
+FAU - Kaya, Deniz E
+AU  - Kaya DE
+AD  - Biostatistics and Medical Informatics Department, M. A. A. Acibadem University, 
+      Icerenkoy, Kayicdagi Cd.32, Istanbul, 34752, Turkey.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, CA, 
+      USA.
+FAU - Sezerman, Ugur O
+AU  - Sezerman UO
+AD  - Biostatistics and Medical Informatics Department, M. A. A. Acibadem University, 
+      Icerenkoy, Kayicdagi Cd.32, Istanbul, 34752, Turkey.
+FAU - Labaj, Pawel P
+AU  - Labaj PP
+AUID- ORCID: 0000-0002-4994-0234
+AD  - Malopolska Centre of Biotechnology, Jagiellonian University, Gronostajowa 7A, 
+      Krakow, 30-387, Malopolska, Poland.
+FAU - Kosciolek, Tomasz
+AU  - Kosciolek T
+AD  - Malopolska Centre of Biotechnology, Jagiellonian University, Gronostajowa 7A, 
+      Krakow, 30-387, Malopolska, Poland. t.kosciolek@sanoscience.org.
+AD  - Department of Data Science and Engineering, Silesian University of Technology, 
+      Akademicka 2A, Gliwice, 44-100, Slaskie, Poland. t.kosciolek@sanoscience.org.
+AD  - Sano Centre for Computational Personalized Medicine, Czarnowiejska 36, Krakow, 
+      30-054, Malopolskie, Poland. t.kosciolek@sanoscience.org.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, CA, 
+      USA. kjvenkat1955@gmail.com.
+LA  - eng
+GR  - 2019/35/D/NZ2/04353/Narodowe Centrum Nauki/
+GR  - 2020/38/E/NZ2/00598/Narodowe Centrum Nauki/
+GR  - 2019/35/D/NZ2/04353/Narodowe Centrum Nauki/
+GR  - 19-12829-26/2012 Space Biology NNH12ZTT001N/
+PT  - Journal Article
+DEP - 20241004
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Proteome)
+SB  - IM
+MH  - *Genome, Bacterial
+MH  - Space Flight
+MH  - Weightlessness
+MH  - Bacteria/genetics/classification/isolation & purification
+MH  - Adaptation, Physiological/genetics
+MH  - Molecular Sequence Annotation
+MH  - Spacecraft
+MH  - Proteome
+MH  - Phylogeny
+MH  - Genomics
+MH  - Humans
+PMC - PMC11451251
+OTO - NOTNLM
+OT  - Extremophiles
+OT  - Functional annotation
+OT  - International space station
+COIS- The authors declare no competing interests.
+EDAT- 2024/10/04 08:44
+MHDA- 2024/10/04 08:45
+PMCR- 2024/10/04
+CRDT- 2024/10/04 00:08
+PHST- 2023/10/05 00:00 [received]
+PHST- 2024/08/21 00:00 [accepted]
+PHST- 2024/10/04 08:45 [medline]
+PHST- 2024/10/04 08:44 [pubmed]
+PHST- 2024/10/04 00:08 [entrez]
+PHST- 2024/10/04 00:00 [pmc-release]
+AID - 10.1186/s40168-024-01916-8 [pii]
+AID - 1916 [pii]
+AID - 10.1186/s40168-024-01916-8 [doi]
+PST - epublish
+SO  - Microbiome. 2024 Oct 4;12(1):190. doi: 10.1186/s40168-024-01916-8.

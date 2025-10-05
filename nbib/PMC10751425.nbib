@@ -1,0 +1,145 @@
+PMID- 37722921
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231228
+LR  - 20250530
+IS  - 2190-6009 (Electronic)
+IS  - 2190-5991 (Print)
+IS  - 2190-5991 (Linking)
+VI  - 14
+IP  - 6
+DP  - 2023 Dec
+TI  - Bisphosphonates attenuate age-related muscle decline in Caenorhabditis elegans.
+PG  - 2613-2622
+LID - 10.1002/jcsm.13335 [doi]
+AB  - BACKGROUND: Age-related muscle decline (sarcopenia) associates with numerous 
+      health risk factors and poor quality of life. Drugs that counter sarcopenia 
+      without harmful side effects are lacking, and repurposing existing 
+      pharmaceuticals could expedite realistic clinical options. Recent studies suggest 
+      bisphosphonates promote muscle health; however, the efficacy of bisphosphonates 
+      as an anti-sarcopenic therapy is currently unclear. METHODS: Using Caenorhabditis 
+      elegans as a sarcopenia model, we treated animals with 100 nM, 1, 10, 100 and 
+      500 muM zoledronic acid (ZA) and assessed lifespan and healthspan (movement rates) 
+      using a microfluidic chip device. The effects of ZA on sarcopenia were examined 
+      using GFP-tagged myofibres or mitochondria at days 0, 4 and 6 post-adulthood. 
+      Mechanisms of ZA-mediated healthspan extension were determined using combined ZA 
+      and targeted RNAi gene knockdown across the life-course. RESULTS: We found 100 nM 
+      and 1 muM ZA increased lifespan (P < 0.001) and healthspan [954 +/- 53 (100 nM) and 
+      963 +/- 48 (1 muM) vs. 834 +/- 59% (untreated) population activity AUC, P < 0.05]. 
+      10 muM ZA shortened lifespan (P < 0.0001) but not healthspan (758.9 +/- 37 vs. 
+      834 +/- 59, P > 0.05), whereas 100 and 500 muM ZA were larval lethal. ZA (1 muM) 
+      significantly improved myofibrillar structure on days 4 and 6 post-adulthood (83 
+      and 71% well-organized myofibres, respectively, vs. 56 and 34% controls, 
+      P < 0.0001) and increased well-networked mitochondria at day 6 (47 vs. 16% in 
+      controls, P < 0.01). Genes required for ZA-mediated healthspan extension included 
+      fdps-1/FDPS-1 (278 +/- 9 vs. 894 +/- 17% population activity AUC in knockdown + 1 muM 
+      ZA vs. untreated controls, respectively, P < 0.0001), daf-16/FOXO (680 +/- 16 vs. 
+      894 +/- 17%, P < 0.01) and agxt-2/BAIBA (531 +/- 23 vs. 552 +/- 8%, P > 0.05). 
+      Life/healthspan was extended through knockdown of igdb-1/FNDC5 (635 +/- 10 vs. 
+      523 +/- 10% population activity AUC in gene knockdown vs. untreated controls, 
+      P < 0.01) and sir-2.3/SIRT-4 (586 +/- 10 vs. 523 +/- 10%, P < 0.05), with no 
+      synergistic improvements in ZA co-treatment vs. knockdown alone [651 +/- 12 vs. 
+      635 +/- 10% (igdb-1/FNDC5) and 583 +/- 9 vs. 586 +/- 10% (sir-2.3/SIRT-4), both 
+      P > 0.05]. Conversely, let-756/FGF21 and sir-2.2/SIRT-4 were dispensable for 
+      ZA-induced healthspan [630 +/- 6 vs. 523 +/- 10% population activity AUC in 
+      knockdown + 1 muM ZA vs. untreated controls, P < 0.01 (let-756/FGF21) and 568 +/- 9 
+      vs. 523 +/- 10%, P < 0.05 (sir-2.2/SIRT-4)]. CONCLUSIONS: Despite lacking an 
+      endoskeleton, ZA delays Caenorhabditis elegans sarcopenia, which translates to 
+      improved neuromuscular function across the life course. Bisphosphonates might, 
+      therefore, be an immediately exploitable anti-sarcopenia therapy.
+CI  - (c) 2023 The Authors. Journal of Cachexia, Sarcopenia and Muscle published by Wiley 
+      Periodicals LLC.
+FAU - Slade, Luke
+AU  - Slade L
+AUID- ORCID: 0000-0001-7660-7392
+AD  - University of Exeter Medical School, Exeter, UK.
+AD  - Faculty of Health and Life Sciences, University of Exeter, Exeter, UK.
+FAU - Bollen, Shelby E
+AU  - Bollen SE
+AD  - Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre 
+      for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and 
+      Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, 
+      Derby, UK.
+FAU - Bass, Joseph J
+AU  - Bass JJ
+AD  - Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre 
+      for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and 
+      Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, 
+      Derby, UK.
+FAU - Phillips, Bethan E
+AU  - Phillips BE
+AD  - Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre 
+      for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and 
+      Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, 
+      Derby, UK.
+FAU - Smith, Kenneth
+AU  - Smith K
+AD  - Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre 
+      for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and 
+      Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, 
+      Derby, UK.
+FAU - Wilkinson, Daniel J
+AU  - Wilkinson DJ
+AD  - Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre 
+      for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and 
+      Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, 
+      Derby, UK.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic 
+      Medicine, Athens, OH, USA.
+FAU - Atherton, Philip J
+AU  - Atherton PJ
+AD  - Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre 
+      for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and 
+      Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, 
+      Derby, UK.
+FAU - Etheridge, Timothy
+AU  - Etheridge T
+AD  - Faculty of Health and Life Sciences, University of Exeter, Exeter, UK.
+LA  - eng
+GR  - MR/P021220/1/MRC_/Medical Research Council/United Kingdom
+GR  - NSSC22K0278/NASA/NASA/United States
+GR  - NSSC22K0250/NASA/NASA/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20230918
+PL  - Germany
+TA  - J Cachexia Sarcopenia Muscle
+JT  - Journal of cachexia, sarcopenia and muscle
+JID - 101552883
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Diphosphonates)
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans/genetics
+MH  - *Caenorhabditis elegans Proteins/genetics
+MH  - Diphosphonates/pharmacology/therapeutic use
+MH  - *Sarcopenia
+MH  - Quality of Life
+MH  - Muscles
+PMC - PMC10751425
+OTO - NOTNLM
+OT  - Healthspan
+OT  - Lifespan
+OT  - Muscle
+OT  - Sarcopenia
+OT  - Zoledronic acid
+COIS- The authors declare no competing interests.
+EDAT- 2023/09/19 00:43
+MHDA- 2023/12/28 06:42
+PMCR- 2023/09/18
+CRDT- 2023/09/18 21:39
+PHST- 2023/07/17 00:00 [revised]
+PHST- 2023/03/17 00:00 [received]
+PHST- 2023/08/21 00:00 [accepted]
+PHST- 2023/12/28 06:42 [medline]
+PHST- 2023/09/19 00:43 [pubmed]
+PHST- 2023/09/18 21:39 [entrez]
+PHST- 2023/09/18 00:00 [pmc-release]
+AID - JCSM13335 [pii]
+AID - 10.1002/jcsm.13335 [doi]
+PST - ppublish
+SO  - J Cachexia Sarcopenia Muscle. 2023 Dec;14(6):2613-2622. doi: 10.1002/jcsm.13335. 
+      Epub 2023 Sep 18.

@@ -1,0 +1,116 @@
+PMID- 38980017
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240808
+LR  - 20240808
+IS  - 2165-0497 (Electronic)
+IS  - 2165-0497 (Linking)
+VI  - 12
+IP  - 8
+DP  - 2024 Aug 6
+TI  - Identification and characterization of a skin microbiome on Caenorhabditis 
+      elegans suggests environmental microbes confer cuticle protection.
+PG  - e0016924
+LID - 10.1128/spectrum.00169-24 [doi]
+LID - e00169-24
+AB  - In the wild, C. elegans are emersed in environments teeming with a veritable 
+      menagerie of microorganisms. The C. elegans cuticular surface serves as a barrier 
+      and first point of contact with their microbial environments. In this study, we 
+      identify microbes from C. elegans natural habitats that associate with its 
+      cuticle, constituting a simple "skin microbiome." We rear our animals on a 
+      modified CeMbio, mCeMbio, a consortium of ecologically relevant microbes. We 
+      first combine standard microbiological methods with an adapted micro 
+      skin-swabbing tool to describe the skin-resident bacteria on the C. elegans 
+      surface. Furthermore, we conduct 16S rRNA gene sequencing studies to identify 
+      relative shifts in the proportion of mCeMbio bacteria upon surface-sterilization, 
+      implying distinct skin- and gut-microbiomes. We find that some strains of 
+      bacteria, including Enterobacter sp. JUb101, are primarily found on the nematode 
+      skin, while others like Stenotrophomonas indicatrix JUb19 and Ochrobactrum vermis 
+      MYb71 are predominantly found in the animal's gut. Finally, we show that this 
+      skin microbiome promotes host cuticle integrity in harsh environments. Together, 
+      we identify a skin microbiome for the well-studied nematode model and propose its 
+      value in conferring host fitness advantages in naturalized contexts. IMPORTANCE: 
+      The genetic model organism C. elegans has recently emerged as a tool for 
+      understanding host-microbiome interactions. Nearly all of these studies either 
+      focus on pathogenic or gut-resident microbes. Little is known about the existence 
+      of native, nonpathogenic skin microbes or their function. We demonstrate that 
+      members of a modified C. elegans model microbiome, mCeMbio, can adhere to the 
+      animal's cuticle and confer protection from noxious environments. We combine a 
+      novel micro-swab tool, the first 16S microbial sequencing data from relatively 
+      unperturbed C. elegans, and physiological assays to demonstrate microbially 
+      mediated protection of the skin. This work serves as a foundation to explore wild 
+      C. elegans skin microbiomes and use C. elegans as a model for skin research.
+FAU - Haghani, Nadia B
+AU  - Haghani NB
+AUID- ORCID: 0009-0000-7515-6964
+AD  - Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La 
+      Jolla, California, USA.
+AD  - University of California San Diego, La Jolla, California, USA.
+FAU - Lampe, Robert H
+AU  - Lampe RH
+AUID- ORCID: 0000-0002-0578-3935
+AD  - Microbial and Environmental Genomics, J. Craig Venter Institute, La Jolla, 
+      California, USA.
+AD  - Integrative Oceanography Division, Scripps Institution of Oceanography, 
+      University of California, San Diego, La Jolla, California, USA.
+FAU - Samuel, Buck S
+AU  - Samuel BS
+AUID- ORCID: 0000-0002-4347-3997
+AD  - Alkek Center for Metagenomics and Microbiome Research, Department of Molecular 
+      Virology and Microbiology, Baylor College of Medicine, Houston, Texas, USA.
+FAU - Chalasani, Sreekanth H
+AU  - Chalasani SH
+AUID- ORCID: 0000-0003-2522-8338
+AD  - Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La 
+      Jolla, California, USA.
+AD  - University of California San Diego, La Jolla, California, USA.
+FAU - Matty, Molly A
+AU  - Matty MA
+AUID- ORCID: 0000-0002-4542-2800
+AD  - Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La 
+      Jolla, California, USA.
+AD  - Biology, University of Portland, Portland, Oregon, USA.
+LA  - eng
+GR  - 80NSSC22K0250/National Aeronautics and Space Administration (NASA)/
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - DP2DK116645/HHS | National Institutes of Health (NIH)/
+GR  - R01 MH096881/MH/NIMH NIH HHS/United States
+GR  - R01MH096881/HHS | National Institutes of Health (NIH)/
+GR  - CSP-503338/U.S. Department of Energy (DOE)/
+GR  - DP2 DK116645/DK/NIDDK NIH HHS/United States
+GR  - 2011023/National Science Foundation (NSF)/
+PT  - Journal Article
+DEP - 20240709
+PL  - United States
+TA  - Microbiol Spectr
+JT  - Microbiology spectrum
+JID - 101634614
+RN  - 0 (RNA, Ribosomal, 16S)
+SB  - IM
+MH  - Animals
+MH  - *Caenorhabditis elegans/microbiology
+MH  - *Microbiota/genetics
+MH  - *Skin/microbiology
+MH  - *Bacteria/classification/genetics/isolation & purification
+MH  - *RNA, Ribosomal, 16S/genetics
+PMC - PMC11302229
+OTO - NOTNLM
+OT  - 16S RNA
+OT  - Caenorhabditis elegans
+OT  - microbiome
+OT  - skin microbiota
+COIS- The authors declare no conflict of interest.
+EDAT- 2024/07/09 12:43
+MHDA- 2024/08/08 06:42
+PMCR- 2024/07/09
+CRDT- 2024/07/09 09:03
+PHST- 2024/08/08 06:42 [medline]
+PHST- 2024/07/09 12:43 [pubmed]
+PHST- 2024/07/09 09:03 [entrez]
+PHST- 2024/07/09 00:00 [pmc-release]
+AID - 00169-24 [pii]
+AID - spectrum.00169-24 [pii]
+AID - 10.1128/spectrum.00169-24 [doi]
+PST - ppublish
+SO  - Microbiol Spectr. 2024 Aug 6;12(8):e0016924. doi: 10.1128/spectrum.00169-24. Epub 
+      2024 Jul 9.

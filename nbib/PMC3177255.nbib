@@ -1,0 +1,90 @@
+PMID- 21521696
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110926
+LR  - 20241121
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 156
+IP  - 2
+DP  - 2011 Jun
+TI  - TNO1 is involved in salt tolerance and vacuolar trafficking in Arabidopsis.
+PG  - 514-26
+LID - 10.1104/pp.110.168963 [doi]
+AB  - The Arabidopsis (Arabidopsis thaliana) soluble N-ethylmaleimide-sensitive factor 
+      attachment protein receptor SYP41 is involved in vesicle fusion at the 
+      trans-Golgi network (TGN) and interacts with AtVPS45, SYP61, and VTI12. These 
+      proteins are involved in diverse cellular processes, including vacuole biogenesis 
+      and stress tolerance. A previously uncharacterized protein, named TNO1 (for 
+      TGN-localized SYP41-interacting protein), was identified by coimmunoprecipitation 
+      as a SYP41-interacting protein. TNO1 was found to localize to the TGN by 
+      immunofluorescence microscopy. A tno1 mutant showed increased sensitivity to high 
+      concentrations of NaCl, KCl, and LiCl and also to mannitol-induced osmotic 
+      stress. Localization of SYP61, which is involved in the salt stress response, was 
+      disrupted in the tno1 mutant. Vacuolar proteins were partially secreted to the 
+      apoplast in the tno1 mutant, suggesting that TNO1 is required for efficient 
+      protein trafficking to the vacuole. The tno1 mutant had delayed formation of the 
+      brefeldin A (BFA) compartment in cotyledons upon application of BFA, suggesting 
+      less efficient membrane fusion processes in the mutant. Unlike most TGN proteins, 
+      TNO1 does not relocate to the BFA compartment upon BFA treatment. These data 
+      demonstrate that TNO1 is involved in vacuolar trafficking and salt tolerance, 
+      potentially via roles in vesicle fusion and in maintaining TGN structure or 
+      identity.
+FAU - Kim, Sang-Jin
+AU  - Kim SJ
+AD  - Department of Genetics, Iowa State University, Ames, Iowa 50011, USA.
+FAU - Bassham, Diane C
+AU  - Bassham DC
+LA  - eng
+SI  - GENBANK/HM776995
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20110426
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Membrane Proteins)
+RN  - 0 (Qa-SNARE Proteins)
+RN  - 0 (SYP61 protein, Arabidopsis)
+RN  - 0 (TGN-localized SYP41-interacting protein, Arabidopsis)
+RN  - 0 (Vesicular Transport Proteins)
+RN  - 20350-15-6 (Brefeldin A)
+RN  - 451W47IQ8X (Sodium Chloride)
+SB  - IM
+MH  - Arabidopsis/drug effects/*physiology
+MH  - Arabidopsis Proteins/*metabolism
+MH  - Brefeldin A/pharmacology
+MH  - Gene Knockout Techniques
+MH  - Homozygote
+MH  - Membrane Fusion/drug effects
+MH  - Membrane Proteins/metabolism
+MH  - Molecular Sequence Data
+MH  - Mutation/genetics
+MH  - Osmotic Pressure/drug effects
+MH  - Protein Binding/drug effects
+MH  - Protein Transport/drug effects
+MH  - Qa-SNARE Proteins/metabolism
+MH  - Salt Tolerance/drug effects/*physiology
+MH  - Sodium Chloride/pharmacology
+MH  - Stress, Physiological/drug effects
+MH  - Vacuoles/drug effects/*metabolism
+MH  - Vesicular Transport Proteins/*metabolism
+MH  - trans-Golgi Network/drug effects/metabolism
+PMC - PMC3177255
+EDAT- 2011/04/28 06:00
+MHDA- 2011/09/29 06:00
+PMCR- 2011/04/26
+CRDT- 2011/04/28 06:00
+PHST- 2011/04/28 06:00 [entrez]
+PHST- 2011/04/28 06:00 [pubmed]
+PHST- 2011/09/29 06:00 [medline]
+PHST- 2011/04/26 00:00 [pmc-release]
+AID - pp.110.168963 [pii]
+AID - 168963 [pii]
+AID - 10.1104/pp.110.168963 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2011 Jun;156(2):514-26. doi: 10.1104/pp.110.168963. Epub 2011 Apr 
+      26.

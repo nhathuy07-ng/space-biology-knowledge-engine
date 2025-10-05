@@ -1,0 +1,111 @@
+PMID- 28554658
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170904
+LR  - 20240326
+IS  - 1096-0333 (Electronic)
+IS  - 0041-008X (Print)
+IS  - 0041-008X (Linking)
+VI  - 331
+DP  - 2017 Sep 15
+TI  - Prolonged exposure to particulate chromate inhibits RAD51 nuclear import mediator 
+      proteins.
+PG  - 101-107
+LID - S0041-008X(17)30236-3 [pii]
+LID - 10.1016/j.taap.2017.05.030 [doi]
+AB  - Particulate hexavalent chromium (Cr(VI)) is a human lung carcinogen and a human 
+      health concern. The induction of structural chromosome instability is considered 
+      to be a driving mechanism of Cr(VI)-induced carcinogenesis. Homologous 
+      recombination repair protects against Cr(VI)-induced chromosome damage, due to 
+      its highly accurate repair of Cr(VI)-induced DNA double strand breaks. However, 
+      recent studies demonstrate Cr(VI) inhibits homologous recombination repair 
+      through the misregulation of RAD51. RAD51 is an essential protein in HR repair 
+      that facilitates the search for a homologous sequence. Recent studies show 
+      prolonged Cr(VI) exposure prevents proper RAD51 subcellular localization, causing 
+      it to accumulate in the cytoplasm. Since nuclear import of RAD51 is crucial to 
+      its function, this study investigated the effect of Cr(VI) on the RAD51 nuclear 
+      import mediators, RAD51C and BRCA2. We show acute (24h) Cr(VI) exposure induces 
+      the proper localization of RAD51C and BRCA2. In contrast, prolonged (120h) 
+      exposure increased the cytoplasmic localization of both proteins, although RAD51C 
+      localization was more severely impaired. These results correlate temporally with 
+      the previously reported Cr(VI)-induced RAD51 cytoplasmic accumulation. In 
+      addition, we found Cr(VI) does not inhibit interaction between RAD51 and its 
+      nuclear import mediators. Altogether, our results suggest prolonged Cr(VI) 
+      exposure inhibits the nuclear import of RAD51C, and to a lesser extent, BRCA2, 
+      which results in the cytoplasmic accumulation of RAD51. Cr(VI)-induced inhibition 
+      of nuclear import may play a key role in its carcinogenic mechanism since the 
+      nuclear import of many tumor suppressor proteins and DNA repair proteins is 
+      crucial to their function.
+CI  - Copyright (c) 2017 Elsevier Inc. All rights reserved.
+FAU - Browning, Cynthia L
+AU  - Browning CL
+AD  - Wise Laboratory of Environmental and Genetic Toxicology, Department of 
+      Pharmacology and Toxicology, University of Louisville School of Medicine, 
+      Louisville, KY 40292, United States; Graduate School of Biomedical Science and 
+      Engineering, University of Maine, Orono, ME 04469, United States. Electronic 
+      address: cynthia_browning@brown.edu.
+FAU - Wise, John Pierce Sr
+AU  - Wise JP Sr
+AD  - Wise Laboratory of Environmental and Genetic Toxicology, Department of 
+      Pharmacology and Toxicology, University of Louisville School of Medicine, 
+      Louisville, KY 40292, United States; Graduate School of Biomedical Science and 
+      Engineering, University of Maine, Orono, ME 04469, United States. Electronic 
+      address: john.wise@louisville.edu.
+LA  - eng
+GR  - R01 ES016893/ES/NIEHS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20170526
+PL  - United States
+TA  - Toxicol Appl Pharmacol
+JT  - Toxicology and applied pharmacology
+JID - 0416575
+RN  - 0 (Chromates)
+RN  - 0 (DNA-Binding Proteins)
+RN  - 0 (Particulate Matter)
+RN  - 0 (Tumor Suppressor Proteins)
+RN  - 0 (Zinc Compounds)
+RN  - 05F2837HUF (zinc chromate)
+RN  - EC 2.7.7.- (RAD51 protein, human)
+RN  - EC 2.7.7.- (Rad51 Recombinase)
+SB  - IM
+MH  - Active Transport, Cell Nucleus/*drug effects/physiology
+MH  - Animals
+MH  - Cell Line, Transformed
+MH  - Chromates/administration & dosage/*toxicity
+MH  - Cricetinae
+MH  - Cricetulus
+MH  - DNA Damage/drug effects/physiology
+MH  - DNA-Binding Proteins/antagonists & inhibitors/metabolism
+MH  - Dose-Response Relationship, Drug
+MH  - Humans
+MH  - Particulate Matter/administration & dosage/*toxicity
+MH  - Rad51 Recombinase/*antagonists & inhibitors/*metabolism
+MH  - Tumor Suppressor Proteins/antagonists & inhibitors/metabolism
+MH  - Zinc Compounds/administration & dosage/*toxicity
+PMC - PMC5568470
+MID - NIHMS882047
+OTO - NOTNLM
+OT  - BRCA2
+OT  - Nuclear import
+OT  - Particulate chromium (VI)
+OT  - RAD51 cytoplasmic accumulation
+OT  - RAD51C
+COIS- Conflict of Interest Statement There are no other conflicts to declare.
+EDAT- 2017/05/31 06:00
+MHDA- 2017/09/05 06:00
+PMCR- 2018/09/15
+CRDT- 2017/05/31 06:00
+PHST- 2017/02/13 00:00 [received]
+PHST- 2017/05/19 00:00 [revised]
+PHST- 2017/05/24 00:00 [accepted]
+PHST- 2017/05/31 06:00 [pubmed]
+PHST- 2017/09/05 06:00 [medline]
+PHST- 2017/05/31 06:00 [entrez]
+PHST- 2018/09/15 00:00 [pmc-release]
+AID - S0041-008X(17)30236-3 [pii]
+AID - 10.1016/j.taap.2017.05.030 [doi]
+PST - ppublish
+SO  - Toxicol Appl Pharmacol. 2017 Sep 15;331:101-107. doi: 10.1016/j.taap.2017.05.030. 
+      Epub 2017 May 26.

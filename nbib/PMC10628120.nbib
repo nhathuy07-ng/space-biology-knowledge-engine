@@ -1,0 +1,162 @@
+PMID- 37932283
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231108
+LR  - 20240210
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 13
+IP  - 1
+DP  - 2023 Nov 6
+TI  - Phylogenomics, phenotypic, and functional traits of five novel (Earth-derived) 
+      bacterial species isolated from the International Space Station and their 
+      prevalence in metagenomes.
+PG  - 19207
+LID - 10.1038/s41598-023-44172-w [doi]
+LID - 19207
+AB  - With the advent of long-term human habitation in space and on the moon, 
+      understanding how the built environment microbiome of space habitats differs from 
+      Earth habitats, and how microbes survive, proliferate and spread in space 
+      conditions, is becoming more important. The microbial tracking mission series has 
+      been monitoring the microbiome of the International Space Station (ISS) for 
+      almost a decade. During this mission series, six unique strains of 
+      Gram-stain-positive bacteria, including two spore-forming and three 
+      non-spore-forming species, were isolated from the environmental surfaces of the 
+      ISS. The analysis of their 16S rRNA gene sequences revealed > 99% similarities 
+      with previously described bacterial species. To further explore their 
+      phylogenetic affiliation, whole genome sequencing was undertaken. For all 
+      strains, the gyrB gene exhibited < 93% similarity with closely related species, 
+      which proved effective in categorizing these ISS strains as novel species. 
+      Average nucleotide identity and digital DNA-DNA hybridization values, when 
+      compared to any known bacterial species, were < 94% and <50% respectively for all 
+      species described here. Traditional biochemical tests, fatty acid profiling, 
+      polar lipid, and cell wall composition analyses were performed to generate 
+      phenotypic characterization of these ISS strains. A study of the shotgun 
+      metagenomic reads from the ISS samples, from which the novel species were 
+      isolated, showed that only 0.1% of the total reads mapped to the novel species, 
+      supporting the idea that these novel species are rare in the ISS environments. 
+      In-depth annotation of the genomes unveiled a variety of genes linked to amino 
+      acid and derivative synthesis, carbohydrate metabolism, cofactors, vitamins, 
+      prosthetic groups, pigments, and protein metabolism. Further analysis of these 
+      ISS-isolated organisms revealed that, on average, they contain 46 genes 
+      associated with virulence, disease, and defense. The main predicted functions of 
+      these genes are: conferring resistance to antibiotics and toxic compounds, and 
+      enabling invasion and intracellular resistance. After conducting antiSMASH 
+      analysis, it was found that there are roughly 16 cluster types across the six 
+      strains, including beta-lactone and type III polyketide synthase (T3PKS) clusters. 
+      Based on these multi-faceted taxonomic methods, it was concluded that these six 
+      ISS strains represent five novel species, which we propose to name as follows: 
+      Arthrobacter burdickii IIF3SC-B10(T) (= NRRL B-65660(T) = DSM 115933(T)), 
+      Leifsonia virtsii F6_8S_P_1A(T) (= NRRL B-65661(T) = DSM 115931(T)), Leifsonia 
+      williamsii F6_8S_P_1B(T) (= NRRL B-65662(T) = DSM 115932(T)), Paenibacillus 
+      vandeheii F6_3S_P_1C(T) (= NRRL B-65663(T) = DSM 115940(T)), and Sporosarcina 
+      highlanderae F6_3S_P_2(T) (= NRRL B-65664(T) = DSM 115943(T)). Identifying and 
+      characterizing the genomes and phenotypes of novel microbes found in space 
+      habitats, like those explored in this study, is integral for expanding our 
+      genomic databases of space-relevant microbes. This approach offers the only 
+      reliable method to determine species composition, track microbial dispersion, and 
+      anticipate potential threats to human health from monitoring microbes on the 
+      surfaces and equipment within space habitats. By unraveling these microbial 
+      mysteries, we take a crucial step towards ensuring the safety and success of 
+      future space missions.
+CI  - (c) 2023. The Author(s).
+FAU - Simpson, Anna C
+AU  - Simpson AC
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, USA.
+FAU - Sengupta, Pratyay
+AU  - Sengupta P
+AUID- ORCID: 0000-0002-0184-9335
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600 036, India.
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600 036, India.
+AD  - Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), 
+      Indian Institute of Technology Madras, Chennai, 600 036, India.
+FAU - Zhang, Flora
+AU  - Zhang F
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, USA.
+FAU - Hameed, Asif
+AU  - Hameed A
+AUID- ORCID: 0000-0003-4445-7080
+AD  - Yenepoya Research Centre, Yenepoya (Deemed to be University), Mangalore, 575018, 
+      India.
+FAU - Parker, Ceth W
+AU  - Parker CW
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, USA.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, USA.
+FAU - Miliotis, Georgios
+AU  - Miliotis G
+AD  - Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, 
+      University of Galway, Galway, Ireland.
+FAU - Rekha, Punchappady D
+AU  - Rekha PD
+AUID- ORCID: 0000-0002-9187-6395
+AD  - Yenepoya Research Centre, Yenepoya (Deemed to be University), Mangalore, 575018, 
+      India.
+FAU - Raman, Karthik
+AU  - Raman K
+AUID- ORCID: 0000-0002-9311-7093
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600 036, India.
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600 036, India.
+AD  - Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), 
+      Indian Institute of Technology Madras, Chennai, 600 036, India.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, and the WorldQuant Initiative for 
+      Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA. 
+      kjvenkat@jpl.nasa.gov.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20231106
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+RN  - 0 (RNA, Ribosomal, 16S)
+RN  - 0 (Fatty Acids)
+RN  - 9007-49-2 (DNA)
+RN  - 0 (DNA, Bacterial)
+SB  - IM
+MH  - Humans
+MH  - *Metagenome
+MH  - Phylogeny
+MH  - RNA, Ribosomal, 16S/genetics
+MH  - Prevalence
+MH  - Phenotype
+MH  - *Paenibacillus/genetics
+MH  - Fatty Acids/analysis
+MH  - DNA
+MH  - DNA, Bacterial/genetics
+MH  - Sequence Analysis, DNA
+MH  - Bacterial Typing Techniques
+PMC - PMC10628120
+COIS- The authors declare no competing interests.
+EDAT- 2023/11/07 00:42
+MHDA- 2023/11/08 06:43
+PMCR- 2023/11/06
+CRDT- 2023/11/06 23:20
+PHST- 2023/07/27 00:00 [received]
+PHST- 2023/10/04 00:00 [accepted]
+PHST- 2023/11/08 06:43 [medline]
+PHST- 2023/11/07 00:42 [pubmed]
+PHST- 2023/11/06 23:20 [entrez]
+PHST- 2023/11/06 00:00 [pmc-release]
+AID - 10.1038/s41598-023-44172-w [pii]
+AID - 44172 [pii]
+AID - 10.1038/s41598-023-44172-w [doi]
+PST - epublish
+SO  - Sci Rep. 2023 Nov 6;13(1):19207. doi: 10.1038/s41598-023-44172-w.

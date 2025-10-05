@@ -1,0 +1,146 @@
+PMID- 39202335
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240829
+LR  - 20240903
+IS  - 2073-4425 (Electronic)
+IS  - 2073-4425 (Linking)
+VI  - 15
+IP  - 8
+DP  - 2024 Jul 24
+TI  - Simulated Microgravity Alters Gene Regulation Linked to Immunity and 
+      Cardiovascular Disease.
+LID - 10.3390/genes15080975 [doi]
+LID - 975
+AB  - Microgravity exposure induces a cephalad fluid shift and an overall reduction in 
+      physical activity levels which can lead to cardiovascular deconditioning in the 
+      absence of countermeasures. Future spaceflight missions will expose crew to 
+      extended periods of microgravity among other stressors, the effects of which on 
+      cardiovascular health are not fully known. In this study, we determined cardiac 
+      responses to extended microgravity exposure using the rat hindlimb unloading (HU) 
+      model. We hypothesized that exposure to prolonged simulated microgravity and 
+      subsequent recovery would lead to increased oxidative damage and altered 
+      expression of genes involved in the oxidative response. To test this hypothesis, 
+      we examined hearts of male (three and nine months of age) and female (3 months of 
+      age) Long-Evans rats that underwent HU for various durations up to 90 days and 
+      reambulated up to 90 days post-HU. Results indicate sex-dependent changes in 
+      oxidative damage marker 8-hydroxydeoxyguanosine (8-OHdG) and antioxidant gene 
+      expression in left ventricular tissue. Three-month-old females displayed elevated 
+      8-OHdG levels after 14 days of HU while age-matched males did not. In 
+      nine-month-old males, there were no differences in 8-OHdG levels between HU and 
+      normally loaded control males at any of the timepoints tested following HU. 
+      RNAseq analysis of left ventricular tissue from nine-month-old males after 14 
+      days of HU revealed upregulation of pathways involved in pro-inflammatory 
+      signaling, immune cell activation and differential expression of genes associated 
+      with cardiovascular disease progression. Taken together, these findings provide a 
+      rationale for targeting antioxidant and immune pathways and that sex differences 
+      should be taken into account in the development of countermeasures to maintain 
+      cardiovascular health in space.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Department of Biology, University of North Florida, Jacksonville, FL 32224, USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Steczina, Sonette
+AU  - Steczina S
+AUID- ORCID: 0000-0002-5415-828X
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98104, USA.
+FAU - Sebastian, Aimy
+AU  - Sebastian A
+AUID- ORCID: 0000-0002-7822-7040
+AD  - Lawrence Livermore National Laboratory, Livermore, CA 94550, USA.
+FAU - Hum, Nicholas R
+AU  - Hum NR
+AUID- ORCID: 0000-0003-1605-3193
+AD  - Lawrence Livermore National Laboratory, Livermore, CA 94550, USA.
+FAU - Abegaz, Metadel
+AU  - Abegaz M
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98104, USA.
+FAU - Terada, Masahiro
+AU  - Terada M
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - Universities Space Research Association, Washington, DC 20024, USA.
+FAU - Cimini, Maria
+AU  - Cimini M
+AD  - Temple University School of Medicine, Philadelphia, PA 19140, USA.
+FAU - Goukassian, David A
+AU  - Goukassian DA
+AD  - Cardiovascular Research Institute, Icahn School of Medicine at Mount Sinai, New 
+      York, NY 10029, USA.
+FAU - Schreurs, Ann-Sofie
+AU  - Schreurs AS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - Universities Space Research Association, Washington, DC 20024, USA.
+FAU - Hoban-Higgins, Tana M
+AU  - Hoban-Higgins TM
+AD  - Department of Neurobiology, Physiology and Behavior, University of California 
+      Davis, Davis, CA 95616, USA.
+FAU - Fuller, Charles A
+AU  - Fuller CA
+AD  - Department of Neurobiology, Physiology and Behavior, University of California 
+      Davis, Davis, CA 95616, USA.
+FAU - Loots, Gabriela G
+AU  - Loots GG
+AUID- ORCID: 0000-0001-9546-5561
+AD  - Lawrence Livermore National Laboratory, Livermore, CA 94550, USA.
+AD  - Department of Orthopedic Surgery, University of California Davis Health, 
+      Sacramento, CA 95817, USA.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Shirazi-Fard, Yasaman
+AU  - Shirazi-Fard Y
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+LA  - eng
+GR  - NNJ14ZSA001N-FLAGSHIP, NNJ13ZSA002N-FLAGSHIP and NNX13AD94G/NASA Human Research 
+      Program/
+GR  - DE-AC52-07NA27344./US Department of Energy/
+PT  - Journal Article
+DEP - 20240724
+PL  - Switzerland
+TA  - Genes (Basel)
+JT  - Genes
+JID - 101551097
+SB  - IM
+MH  - Animals
+MH  - Male
+MH  - Female
+MH  - Rats
+MH  - *Weightlessness Simulation
+MH  - *Rats, Long-Evans
+MH  - *Cardiovascular Diseases/genetics
+MH  - *Oxidative Stress
+MH  - *Gene Expression Regulation
+MH  - Hindlimb Suspension
+PMC - PMC11353732
+OTO - NOTNLM
+OT  - cardiovascular system
+OT  - hindlimb unloading
+OT  - immune response
+OT  - microgravity
+OT  - transcriptomics
+COIS- The authors declare no conflicts of interest.
+EDAT- 2024/08/31 09:52
+MHDA- 2024/09/01 16:17
+PMCR- 2024/07/24
+CRDT- 2024/08/29 01:18
+PHST- 2024/06/29 00:00 [received]
+PHST- 2024/07/18 00:00 [revised]
+PHST- 2024/07/19 00:00 [accepted]
+PHST- 2024/09/01 16:17 [medline]
+PHST- 2024/08/31 09:52 [pubmed]
+PHST- 2024/08/29 01:18 [entrez]
+PHST- 2024/07/24 00:00 [pmc-release]
+AID - genes15080975 [pii]
+AID - genes-15-00975 [pii]
+AID - 10.3390/genes15080975 [doi]
+PST - epublish
+SO  - Genes (Basel). 2024 Jul 24;15(8):975. doi: 10.3390/genes15080975.

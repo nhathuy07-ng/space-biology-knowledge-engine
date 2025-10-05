@@ -1,0 +1,107 @@
+PMID- 32194611
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230106
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 11
+DP  - 2020
+TI  - Root Skewing-Associated Genes Impact the Spaceflight Response of Arabidopsis 
+      thaliana.
+PG  - 239
+LID - 10.3389/fpls.2020.00239 [doi]
+LID - 239
+AB  - The observation that plant roots skew in microgravity recently refuted the 
+      long-held conviction that skewing was a gravity-dependent phenomenon. Further, 
+      spaceflight root skewing suggests that specific root morphologies and cell wall 
+      remodeling systems may be important aspects of spaceflight physiological 
+      adaptation. However, connections between skewing, cell wall modification and 
+      spaceflight physiology are currently based on inferences rather than direct 
+      tests. Therefore, the Advanced Plant Experiments-03-2 (APEX-03-2) spaceflight 
+      study was designed to elucidate the contribution of two skewing- and cell 
+      wall-associated genes in Arabidopsis to root behavior and gene expression 
+      patterns in spaceflight, to assess whether interruptions of different skewing 
+      pathways affect the overall spaceflight-associated process. SPIRAL1 is a 
+      skewing-related protein implicated in directional cell expansion, and functions 
+      by regulating cortical microtubule dynamics. SKU5 is skewing-related 
+      glycosylphosphatidylinositol-anchored protein of the plasma membrane and cell 
+      wall implicated in stress response signaling. These two genes function in 
+      different cellular pathways that affect skewing on the Earth, and enable a test 
+      of the relevance of skewing pathways to spaceflight physiological adaptation. In 
+      this study, both sku5 and spr1 mutants showed different skewing behavior and 
+      markedly different patterns of gene expression in the spaceflight environment. 
+      The spr1 mutant showed fewer differentially expressed genes than its Col-0 
+      wild-type, whereas sku5 showed considerably more than its WS wild-type. 
+      Developmental age played a substantial role in spaceflight acclimation in all 
+      genotypes, but particularly in sku5 plants, where spaceflight 4d seedlings had 
+      almost 10-times as many highly differentially expressed genes as the 8d 
+      seedlings. These differences demonstrated that the two skewing pathways 
+      represented by SKU5 and SPR1 have unique and opposite contributions to 
+      physiological adaptation to spaceflight. The spr1 response is less intense than 
+      wild type, suggesting that the loss of SPR1 positively impacts spaceflight 
+      adaptation. Conversely, the intensity of the sku5 responses suggests that the 
+      loss of SKU5 initiates a much more complex, deeper and more stress related 
+      response to spaceflight. This suggests that proper SKU5 function is important to 
+      spaceflight adaptation.
+CI  - Copyright (c) 2020 Califar, Sng, Zupanska, Paul and Ferl.
+FAU - Califar, Brandon
+AU  - Califar B
+AD  - Horticultural Sciences, University of Florida, Gainesville, FL, United States.
+AD  - The Genetics Institute, University of Florida, Gainesville, FL, United States.
+AD  - Program in Genetics and Genomics, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Sng, Natasha J
+AU  - Sng NJ
+AD  - Horticultural Sciences, University of Florida, Gainesville, FL, United States.
+FAU - Zupanska, Agata
+AU  - Zupanska A
+AD  - Horticultural Sciences, University of Florida, Gainesville, FL, United States.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - Horticultural Sciences, University of Florida, Gainesville, FL, United States.
+AD  - The Genetics Institute, University of Florida, Gainesville, FL, United States.
+AD  - Program in Genetics and Genomics, University of Florida, Gainesville, FL, United 
+      States.
+AD  - Program in Plant Molecular and Cellular Biology, University of Florida, 
+      Gainesville, FL, United States.
+AD  - Interdisciplinary Center for Biotechnology and Research, University of Florida, 
+      Gainesville, FL, United States.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Horticultural Sciences, University of Florida, Gainesville, FL, United States.
+AD  - The Genetics Institute, University of Florida, Gainesville, FL, United States.
+AD  - Program in Genetics and Genomics, University of Florida, Gainesville, FL, United 
+      States.
+AD  - Program in Plant Molecular and Cellular Biology, University of Florida, 
+      Gainesville, FL, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20200304
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC7064724
+OTO - NOTNLM
+OT  - abiotic stress
+OT  - acclimation
+OT  - physiological adaptation
+OT  - root
+OT  - skewing
+OT  - spaceflight
+OT  - transcriptomics
+EDAT- 2020/03/21 06:00
+MHDA- 2020/03/21 06:01
+PMCR- 2020/01/01
+CRDT- 2020/03/21 06:00
+PHST- 2019/09/07 00:00 [received]
+PHST- 2020/02/17 00:00 [accepted]
+PHST- 2020/03/21 06:00 [entrez]
+PHST- 2020/03/21 06:00 [pubmed]
+PHST- 2020/03/21 06:01 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2020.00239 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2020 Mar 4;11:239. doi: 10.3389/fpls.2020.00239. eCollection 
+      2020.

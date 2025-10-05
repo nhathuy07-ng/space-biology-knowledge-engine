@@ -1,0 +1,124 @@
+PMID- 34048506
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211012
+LR  - 20211012
+IS  - 1553-7374 (Electronic)
+IS  - 1553-7366 (Print)
+IS  - 1553-7366 (Linking)
+VI  - 17
+IP  - 5
+DP  - 2021 May
+TI  - A parasitoid wasp of Drosophila employs preemptive and reactive strategies to 
+      deplete its host's blood cells.
+PG  - e1009615
+LID - 10.1371/journal.ppat.1009615 [doi]
+LID - e1009615
+AB  - The wasps Leptopilina heterotoma parasitize and ingest their Drosophila hosts. 
+      They produce extracellular vesicles (EVs) in the venom that are packed with 
+      proteins, some of which perform immune suppressive functions. EV interactions 
+      with blood cells of host larvae are linked to hematopoietic depletion, immune 
+      suppression, and parasite success. But how EVs disperse within the host, enter 
+      and kill hematopoietic cells is not well understood. Using an antibody marker for 
+      L. heterotoma EVs, we show that these parasite-derived structures are readily 
+      distributed within the hosts' hemolymphatic system. EVs converge around the 
+      tightly clustered cells of the posterior signaling center (PSC) of the larval 
+      lymph gland, a small hematopoietic organ in Drosophila. The PSC serves as a 
+      source of developmental signals in naive animals. In wasp-infected animals, the 
+      PSC directs the differentiation of lymph gland progenitors into lamellocytes. 
+      These lamellocytes are needed to encapsulate the wasp egg and block parasite 
+      development. We found that L. heterotoma infection disassembles the PSC and PSC 
+      cells disperse into the disintegrating lymph gland lobes. Genetically manipulated 
+      PSC-less lymph glands remain non-responsive and largely intact in the face of L. 
+      heterotoma infection. We also show that the larval lymph gland progenitors use 
+      the endocytic machinery to internalize EVs. Once inside, L. heterotoma EVs damage 
+      the Rab7- and LAMP-positive late endocytic and phagolysosomal compartments. Rab5 
+      maintains hematopoietic and immune quiescence as Rab5 knockdown results in 
+      hematopoietic over-proliferation and ectopic lamellocyte differentiation. Thus, 
+      both aspects of anti-parasite immunity, i.e., (a) phagocytosis of the wasp's 
+      immune-suppressive EVs, and (b) progenitor differentiation for wasp egg 
+      encapsulation reside in the lymph gland. These results help explain why the lymph 
+      gland is specifically and precisely targeted for destruction. The parasite's 
+      simultaneous and multipronged approach to block cellular immunity not only 
+      eliminates blood cells, but also tactically blocks the genetic programming needed 
+      for supplementary hematopoietic differentiation necessary for host success. In 
+      addition to its known functions in hematopoiesis, our results highlight a 
+      previously unrecognized phagocytic role of the lymph gland in cellular immunity. 
+      EV-mediated virulence strategies described for L. heterotoma are likely to be 
+      shared by other parasitoid wasps; their understanding can improve the design and 
+      development of novel therapeutics and biopesticides as well as help protect 
+      biodiversity.
+FAU - Ramroop, Johnny R
+AU  - Ramroop JR
+AD  - Biology Department, The City College of the City University of New York, New 
+      York, New York, United States of America.
+AD  - PhD Program in Biology, The Graduate Center, New York, New York, United States of 
+      America.
+FAU - Heavner, Mary Ellen
+AU  - Heavner ME
+AUID- ORCID: 0000-0003-4625-4228
+AD  - Biology Department, The City College of the City University of New York, New 
+      York, New York, United States of America.
+AD  - PhD Program in Biochemistry, The Graduate Center, New York, New York, United 
+      States of America.
+FAU - Razzak, Zubaidul H
+AU  - Razzak ZH
+AUID- ORCID: 0000-0002-2507-9005
+AD  - Biology Department, The City College of the City University of New York, New 
+      York, New York, United States of America.
+FAU - Govind, Shubha
+AU  - Govind S
+AUID- ORCID: 0000-0002-6436-639X
+AD  - Biology Department, The City College of the City University of New York, New 
+      York, New York, United States of America.
+AD  - PhD Program in Biology, The Graduate Center, New York, New York, United States of 
+      America.
+AD  - PhD Program in Biochemistry, The Graduate Center, New York, New York, United 
+      States of America.
+LA  - eng
+GR  - F31 GM111052/GM/NIGMS NIH HHS/United States
+GR  - G12 MD007603/MD/NIMHD NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210528
+PL  - United States
+TA  - PLoS Pathog
+JT  - PLoS pathogens
+JID - 101238921
+RN  - 0 (Wasp Venoms)
+SB  - IM
+MH  - Animals
+MH  - Apoptosis
+MH  - Blood Cells/parasitology
+MH  - Cell Differentiation
+MH  - Drosophila/*parasitology
+MH  - Extracellular Vesicles/immunology
+MH  - Female
+MH  - Hematopoiesis
+MH  - *Immunity, Cellular
+MH  - Larva
+MH  - Macrophages/immunology/parasitology
+MH  - Male
+MH  - *Signal Transduction
+MH  - Wasp Venoms/*immunology
+MH  - Wasps/immunology/*physiology
+PMC - PMC8191917
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2021/05/29 06:00
+MHDA- 2021/10/13 06:00
+PMCR- 2021/05/28
+CRDT- 2021/05/28 17:25
+PHST- 2021/03/06 00:00 [received]
+PHST- 2021/05/05 00:00 [accepted]
+PHST- 2021/06/10 00:00 [revised]
+PHST- 2021/05/29 06:00 [pubmed]
+PHST- 2021/10/13 06:00 [medline]
+PHST- 2021/05/28 17:25 [entrez]
+PHST- 2021/05/28 00:00 [pmc-release]
+AID - PPATHOGENS-D-21-00502 [pii]
+AID - 10.1371/journal.ppat.1009615 [doi]
+PST - epublish
+SO  - PLoS Pathog. 2021 May 28;17(5):e1009615. doi: 10.1371/journal.ppat.1009615. 
+      eCollection 2021 May.

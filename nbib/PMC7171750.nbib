@@ -1,0 +1,117 @@
+PMID- 32312311
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210204
+LR  - 20210204
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 8
+IP  - 1
+DP  - 2020 Apr 20
+TI  - The influence of spaceflight on the astronaut salivary microbiome and the search 
+      for a microbiome biomarker for viral reactivation.
+PG  - 56
+LID - 10.1186/s40168-020-00830-z [doi]
+LID - 56
+AB  - BACKGROUND: Spaceflight impacts astronauts in many ways but little is known on 
+      how spaceflight affects the salivary microbiome and the consequences of these 
+      changes on astronaut health, such as viral reactivation. In order to understand 
+      this, the salivary microbiome was analyzed with 16S rRNA gene amplicon 
+      sequencing, and saliva viral titers were analyzed with quantitative polymerase 
+      chain reaction (qPCR) with primers specific for Epstein-Barr virus (EBV), herpes 
+      simplex virus (HSV), and varicella zoster virus (VZV) from 10 astronauts 
+      pre-flight, in-flight, and post-flight. RESULTS: Streptococcus was the most 
+      abundant organism in the saliva, making up 8% of the total organisms detected, 
+      and their diversity decreased during spaceflight. Other organisms that had 
+      statistically significant changes were Proteobacteria and Fusobacteria which 
+      increased during flight and Actinobacteria which decreased during flight. At the 
+      genus level, Catonella, Megasphera, and Actinobacillus were absent in more than 
+      half of saliva samples collected pre-flight but were then detected during flight. 
+      In those subjects that already had these genera pre-flight, their relative 
+      abundances increased during flight. Correlation analyses between the microbiome 
+      and viral titers revealed a positive correlation with Gracilibacteria, 
+      Absconditabacteria, and Abiotrophia and a negative correlation between 
+      Oribacterium, Veillonella, and Haemophilus. There was also a significant positive 
+      correlation between microbiome richness and EBV viral titers. CONCLUSIONS: This 
+      is the first study to look at how the salivary microbiome changes as a result of 
+      spaceflight and the search for bacterial biomarkers for viral reactivation. 
+      Further studies examining the role of specific organisms that were shown to be 
+      correlative and predictive in viral reactivation, a serious problem in astronauts 
+      during spaceflight, could lead to mitigation strategies to help prevent disease 
+      during both short and long duration space missions. Video abstract.
+FAU - Urbaniak, Camilla
+AU  - Urbaniak C
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      USA.
+FAU - Lorenzi, Hernan
+AU  - Lorenzi H
+AD  - Department of Infectious Diseases, J. Craig Venter Institute, Rockville, MD, USA.
+FAU - Thissen, James
+AU  - Thissen J
+AD  - Lawrence Livermore National Laboratory, Livermore, CA, USA.
+FAU - Jaing, Crystal
+AU  - Jaing C
+AD  - Lawrence Livermore National Laboratory, Livermore, CA, USA.
+FAU - Crucian, Brian
+AU  - Crucian B
+AD  - NASA Johnson Space Center, Houston, TX, USA.
+FAU - Sams, Clarence
+AU  - Sams C
+AD  - NASA Johnson Space Center, Houston, TX, USA.
+FAU - Pierson, Duane
+AU  - Pierson D
+AD  - NASA Johnson Space Center, Houston, TX, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      USA. kjvenkat@jpl.nasa.gov.
+FAU - Mehta, Satish
+AU  - Mehta S
+AD  - JES Tech, NASA Johnson Space Center, Houston, TX, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Video-Audio Media
+DEP - 20200420
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Biomarkers)
+SB  - IM
+MH  - Adult
+MH  - Astronauts
+MH  - Bacteria/classification/*isolation & purification
+MH  - Biomarkers/metabolism
+MH  - Humans
+MH  - Male
+MH  - *Microbiota
+MH  - *Saliva/microbiology/virology
+MH  - *Space Flight
+MH  - Stress, Physiological
+MH  - Viral Load
+MH  - *Virus Activation
+MH  - Viruses/*isolation & purification
+PMC - PMC7171750
+OTO - NOTNLM
+OT  - Astronaut microbiome
+OT  - International space station
+OT  - Salivary microbiome
+OT  - Spaceflight
+OT  - Viral reactivation
+COIS- The authors declare that they have no competing interests
+EDAT- 2020/04/22 06:00
+MHDA- 2021/02/05 06:00
+PMCR- 2020/04/20
+CRDT- 2020/04/22 06:00
+PHST- 2019/09/12 00:00 [received]
+PHST- 2020/03/18 00:00 [accepted]
+PHST- 2020/04/22 06:00 [entrez]
+PHST- 2020/04/22 06:00 [pubmed]
+PHST- 2021/02/05 06:00 [medline]
+PHST- 2020/04/20 00:00 [pmc-release]
+AID - 10.1186/s40168-020-00830-z [pii]
+AID - 830 [pii]
+AID - 10.1186/s40168-020-00830-z [doi]
+PST - epublish
+SO  - Microbiome. 2020 Apr 20;8(1):56. doi: 10.1186/s40168-020-00830-z.

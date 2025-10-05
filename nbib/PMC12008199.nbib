@@ -1,0 +1,126 @@
+PMID- 40251159
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250418
+LR  - 20250423
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 16
+IP  - 1
+DP  - 2025 Apr 19
+TI  - Mechanosensing antagonizes ethylene signaling to promote root gravitropism in 
+      rice.
+PG  - 3712
+LID - 10.1038/s41467-025-59047-z [doi]
+LID - 3712
+AB  - Root gravitropism relies on gravity perception by the root cap and requires 
+      tightly regulated phytohormone signaling. Here, we isolate a rice mutant that 
+      displays root coiling in hydroponics but normal gravitropic growth in soil. We 
+      identify COILING ROOT IN WATER 1 (CRW1) encoding an ETHYLENE-INSENSITIVE3 
+      (EIN3)-BINDING F-BOX PROTEIN (OsEBF1) as the causative gene for the mutant 
+      phenotype. We show that the OsCRW1-EIN3 LIKE 1 and 2 (OsEIL1/2)-ETHYLENE RESPONSE 
+      FACTOR 82 (OsERF82) module controls the production of reactive oxygen species in 
+      the root tip, subsequently impacting root cap stability, polar localization of 
+      PIN-FORMED 2 (OsPIN2), symmetric distribution of auxin, and ultimately 
+      gravitropic growth of roots. The OsEIL1/2-OsERF82 ethylene signaling module is 
+      effectively impeded by applying gentle mechanical resistance to root tips, 
+      including growing in water-saturated paddy soil. We further show that 
+      mechanosensing-induced calcium signaling is required and sufficient for 
+      antagonizing the ethylene signaling pathway. This study has revealed previously 
+      unanticipated interplay among ethylene, auxin, and mechanosensing in the control 
+      of plant gravitropism.
+CI  - (c) 2025. The Author(s).
+FAU - Wang, Han-Qing
+AU  - Wang HQ
+AUID- ORCID: 0000-0001-7653-3207
+AD  - State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, 
+      College of Resources and Environmental Sciences, Nanjing Agricultural University, 
+      Nanjing, 210095, China.
+FAU - Zhao, Xing-Yu
+AU  - Zhao XY
+AD  - State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, 
+      College of Resources and Environmental Sciences, Nanjing Agricultural University, 
+      Nanjing, 210095, China.
+FAU - Tang, Zhong
+AU  - Tang Z
+AD  - State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, 
+      College of Resources and Environmental Sciences, Nanjing Agricultural University, 
+      Nanjing, 210095, China.
+FAU - Huang, Xin-Yuan
+AU  - Huang XY
+AUID- ORCID: 0000-0002-3668-8260
+AD  - State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, 
+      College of Resources and Environmental Sciences, Nanjing Agricultural University, 
+      Nanjing, 210095, China.
+FAU - Wang, Peng
+AU  - Wang P
+AUID- ORCID: 0000-0001-8622-8767
+AD  - State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, 
+      College of Resources and Environmental Sciences, Nanjing Agricultural University, 
+      Nanjing, 210095, China.
+FAU - Zhang, Wenhua
+AU  - Zhang W
+AUID- ORCID: 0000-0003-3122-6152
+AD  - State Key Laboratory of Crop Genetics and Germplasm Enhancement and Utilization, 
+      College of Life Sciences, Nanjing Agricultural University, Nanjing, 210095, 
+      China.
+FAU - Zhang, Yunhui
+AU  - Zhang Y
+AD  - Institute of Germplasm Resources and Biotechnology, Jiangsu Academy of 
+      Agricultural Sciences, Nanjing, China.
+FAU - Luan, Sheng
+AU  - Luan S
+AUID- ORCID: 0000-0002-8375-8276
+AD  - Department of Plant and Microbial Biology, University of California, Berkeley, 
+      CA, 94720, USA.
+FAU - Zhao, Fang-Jie
+AU  - Zhao FJ
+AUID- ORCID: 0000-0002-0164-169X
+AD  - State Key Laboratory of Crop Genetics & Germplasm Enhancement and Utilization, 
+      College of Resources and Environmental Sciences, Nanjing Agricultural University, 
+      Nanjing, 210095, China. Fangjie.Zhao@njau.edu.cn.
+LA  - eng
+GR  - 42430704/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+PT  - Journal Article
+DEP - 20250419
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (Ethylenes)
+RN  - 91GW059KN7 (ethylene)
+RN  - 0 (Plant Proteins)
+RN  - 0 (Indoleacetic Acids)
+RN  - 0 (Reactive Oxygen Species)
+RN  - 0 (Plant Growth Regulators)
+SB  - IM
+MH  - *Oryza/genetics/metabolism/physiology/growth & development
+MH  - *Ethylenes/metabolism
+MH  - *Gravitropism/physiology/genetics
+MH  - *Plant Roots/metabolism/growth & development/genetics/physiology
+MH  - Plant Proteins/metabolism/genetics
+MH  - Signal Transduction
+MH  - Indoleacetic Acids/metabolism
+MH  - Gene Expression Regulation, Plant
+MH  - Mutation
+MH  - *Mechanotransduction, Cellular/physiology
+MH  - Reactive Oxygen Species/metabolism
+MH  - Plant Growth Regulators/metabolism
+PMC - PMC12008199
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2025/04/19 00:56
+MHDA- 2025/04/19 00:57
+PMCR- 2025/04/19
+CRDT- 2025/04/18 23:13
+PHST- 2024/10/25 00:00 [received]
+PHST- 2025/04/07 00:00 [accepted]
+PHST- 2025/04/19 00:57 [medline]
+PHST- 2025/04/19 00:56 [pubmed]
+PHST- 2025/04/18 23:13 [entrez]
+PHST- 2025/04/19 00:00 [pmc-release]
+AID - 10.1038/s41467-025-59047-z [pii]
+AID - 59047 [pii]
+AID - 10.1038/s41467-025-59047-z [doi]
+PST - epublish
+SO  - Nat Commun. 2025 Apr 19;16(1):3712. doi: 10.1038/s41467-025-59047-z.

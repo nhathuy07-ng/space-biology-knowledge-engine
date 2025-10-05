@@ -1,0 +1,107 @@
+PMID- 32047211
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210312
+LR  - 20210312
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2020 Feb 11
+TI  - Validation of a New Rodent Experimental System to Investigate Consequences of 
+      Long Duration Space Habitation.
+PG  - 2336
+LID - 10.1038/s41598-020-58898-4 [doi]
+LID - 2336
+AB  - Animal models are useful for exploring the health consequences of prolonged 
+      spaceflight. Capabilities were developed to perform experiments in low earth 
+      orbit with on-board sample recovery, thereby avoiding complications caused by 
+      return to Earth. For NASA's Rodent Research-1 mission, female mice (ten 32 wk 
+      C57BL/6NTac; ten 16 wk C57BL/6J) were launched on an unmanned vehicle, then 
+      resided on the International Space Station for 21/22d or 37d in microgravity. 
+      Mice were euthanized on-orbit, livers and spleens dissected, and remaining 
+      tissues frozen in situ for later analyses. Mice appeared healthy by daily video 
+      health checks and body, adrenal, and spleen weights of 37d-flight (FLT) mice did 
+      not differ from ground controls housed in flight hardware (GC), while thymus 
+      weights were 35% greater in FLT than GC. Mice exposed to 37d of spaceflight 
+      displayed elevated liver mass (33%) and select enzyme activities compared to GC, 
+      whereas 21/22d-FLT mice did not. FLT mice appeared more physically active than 
+      respective GC while soleus muscle showed expected atrophy. RNA and enzyme 
+      activity levels in tissues recovered on-orbit were of acceptable quality. Thus, 
+      this system establishes a new capability for conducting long-duration experiments 
+      in space, enables sample recovery on-orbit, and avoids triggering standard 
+      indices of chronic stress.
+FAU - Choi, Sungshin Y
+AU  - Choi SY
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Saravia-Butler, Amanda
+AU  - Saravia-Butler A
+AD  - Logyx, LLC, Mountain View, CA, USA.
+FAU - Shirazi-Fard, Yasaman
+AU  - Shirazi-Fard Y
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Leveson-Gower, Dennis
+AU  - Leveson-Gower D
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Stodieck, Louis S
+AU  - Stodieck LS
+AD  - BioServe Space Technologies, Department of Aerospace Engineering Sciences, 
+      University of Colorado, Boulder, CO, USA.
+FAU - Cadena, Samuel M
+AU  - Cadena SM
+AD  - Novartis Institutes for Biomedical Research, Cambridge, MA, USA.
+FAU - Beegle, Janet
+AU  - Beegle J
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Solis, Stephanie
+AU  - Solis S
+AD  - LifeSource Biomedical Services LLC, Mountain View, USA.
+FAU - Ronca, April
+AU  - Ronca A
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+AD  - Department of Obstetrics & Gynecology, Wake Forest Medical School, Winston-Salem, 
+      NC, USA.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. 
+      Ruth.K.Globus@NASA.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Validation Study
+DEP - 20200211
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+MH  - Animals
+MH  - *Body Weight
+MH  - Female
+MH  - Gene Expression Profiling
+MH  - Liver/*metabolism
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Organ Size
+MH  - *Space Flight
+MH  - Time Factors
+MH  - *Weightlessness
+PMC - PMC7012842
+COIS- S.M.C. declares financial competing interests as an employee of Novartis and 
+      personal financial interests as a stockholder of Novartis. S.M.C. declares no 
+      non-financial competing interests.
+EDAT- 2020/02/13 06:00
+MHDA- 2021/03/13 06:00
+PMCR- 2020/02/11
+CRDT- 2020/02/13 06:00
+PHST- 2019/04/03 00:00 [received]
+PHST- 2020/01/22 00:00 [accepted]
+PHST- 2020/02/13 06:00 [entrez]
+PHST- 2020/02/13 06:00 [pubmed]
+PHST- 2021/03/13 06:00 [medline]
+PHST- 2020/02/11 00:00 [pmc-release]
+AID - 10.1038/s41598-020-58898-4 [pii]
+AID - 58898 [pii]
+AID - 10.1038/s41598-020-58898-4 [doi]
+PST - epublish
+SO  - Sci Rep. 2020 Feb 11;10(1):2336. doi: 10.1038/s41598-020-58898-4.

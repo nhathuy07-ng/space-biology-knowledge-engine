@@ -1,0 +1,380 @@
+PMID- 38862516
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20250719
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Single-cell multi-ome and immune profiles of the Inspiration4 crew reveal 
+      conserved, cell-type, and sex-specific responses to spaceflight.
+PG  - 4954
+LID - 10.1038/s41467-024-49211-2 [doi]
+LID - 4954
+AB  - Spaceflight induces an immune response in astronauts. To better characterize this 
+      effect, we generated single-cell, multi-ome, cell-free RNA (cfRNA), biochemical, 
+      and hematology data for the SpaceX Inspiration4 (I4) mission crew. We found that 
+      18 cytokines/chemokines related to inflammation, aging, and muscle homeostasis 
+      changed after spaceflight. In I4 single-cell multi-omics data, we identified a 
+      "spaceflight signature" of gene expression characterized by enrichment in 
+      oxidative phosphorylation, UV response, immune function, and TCF21 pathways. We 
+      confirmed the presence of this signature in independent datasets, including the 
+      NASA Twins Study, the I4 skin spatial transcriptomics, and 817 NASA GeneLab mouse 
+      transcriptomes. Finally, we observed that (1) T cells showed an up-regulation of 
+      FOXP3, (2) MHC class I genes exhibited long-term suppression, and (3) 
+      infection-related immune pathways were associated with microbiome shifts. In 
+      summary, this study reveals conserved and distinct immune disruptions occurring 
+      and details a roadmap for potential countermeasures to preserve astronaut health.
+CI  - (c) 2024. The Author(s).
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+AD  - Center for STEM, University of Austin, Austin, TX, USA.
+AD  - BioAstra, Inc, New York, NY, USA.
+FAU - Dantas, Ezequiel
+AU  - Dantas E
+AUID- ORCID: 0000-0003-4934-4632
+AD  - Division of Endocrinology, Department of Medicine, Weill Cornell Medicine, New 
+      York, NY, 10065, USA.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+FAU - Fuentealba, Matias
+AU  - Fuentealba M
+AD  - Buck Artificial Intelligence Platform, Buck Institute for Research on Aging, 
+      Novato, CA, 94945, USA.
+FAU - Park, Jiwoon
+AU  - Park J
+AUID- ORCID: 0000-0003-0045-1429
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Narayanan, S Anand
+AU  - Narayanan SA
+AD  - Department of Health, Nutrition, and Food Sciences, Florida State University, 
+      Tallahassee, FL, USA.
+FAU - Wu, Fei
+AU  - Wu F
+AUID- ORCID: 0000-0002-8353-7676
+AD  - Buck Artificial Intelligence Platform, Buck Institute for Research on Aging, 
+      Novato, CA, 94945, USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AUID- ORCID: 0009-0009-7950-2866
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+FAU - Chin, Christopher R
+AU  - Chin CR
+AUID- ORCID: 0000-0002-2140-3197
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+AD  - Tri-Institutional Biology and Medicine Program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+AD  - Division of Hematology/Oncology, Department of Medicine, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Loy, Conor
+AU  - Loy C
+AD  - Cornell University, Meinig School of Biomedical Engineering, Ithaca, NY, 14850, 
+      USA.
+FAU - Mathyk, Begum
+AU  - Mathyk B
+AUID- ORCID: 0000-0001-9832-6284
+AD  - Department of Obstetrics and Gynecology, Division of Reproductive Endocrinology 
+      and Infertility, University of South Florida Morsani College of Medicine, Tampa, 
+      FL, USA.
+FAU - Klotz, Remi
+AU  - Klotz R
+AUID- ORCID: 0000-0003-2100-0635
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Ortiz, Veronica
+AU  - Ortiz V
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Nguyen, Khiem
+AU  - Nguyen K
+AD  - Buck Artificial Intelligence Platform, Buck Institute for Research on Aging, 
+      Novato, CA, 94945, USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+FAU - Houerbi, Nadia
+AU  - Houerbi N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Patras, Laura I
+AU  - Patras LI
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics, 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA.
+AD  - Department of Molecular Biology and Biotechnology, Center of Systems Biology, 
+      Biodiversity and Bioresources, Faculty of Biology and Geology, Babes-Bolyai 
+      University, Cluj-Napoca, Romania.
+FAU - Schanzer, Nathan
+AU  - Schanzer N
+AD  - School of Medicine, New York Medical College, Valhalla, NY, 10595, USA.
+FAU - Hutchinson, Gwyneth A
+AU  - Hutchinson GA
+AUID- ORCID: 0000-0001-9706-0461
+AD  - NASA Center for the Utilization of Biological Engineering in Space (CUBES), 
+      Berkeley, CA, 94720, USA.
+AD  - Department of Bioengineering, University of California, Berkeley, Berkeley, CA, 
+      94720, USA.
+AD  - Department of Bioengineering and Therapeutic Sciences, University of California, 
+      San Francisco, San Francisco, CA, 94158, USA.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Bhattacharya, Chandrima
+AU  - Bhattacharya C
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+AD  - Tri-Institutional Biology and Medicine Program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA.
+FAU - Mackay, Matthew
+AU  - Mackay M
+AD  - Tri-Institutional Biology and Medicine Program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Hirschberg, Jeremy Wain
+AU  - Hirschberg JW
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Kleinman, Ashley S
+AU  - Kleinman AS
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Schmidt, Julian C
+AU  - Schmidt JC
+AD  - Sovaris Aerospace, Boulder, CO, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO, USA.
+FAU - Schmidt, Caleb M
+AU  - Schmidt CM
+AD  - Sovaris Aerospace, Boulder, CO, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO, USA.
+AD  - Department of Systems Engineering, Colorado State University, Fort Collins, CO, 
+      USA.
+FAU - Schmidt, Michael A
+AU  - Schmidt MA
+AD  - Sovaris Aerospace, Boulder, CO, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, 02142, USA.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, 94035, USA.
+FAU - Matei, Irina
+AU  - Matei I
+AUID- ORCID: 0000-0002-5712-8430
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics, 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA.
+FAU - Lyden, David
+AU  - Lyden D
+AUID- ORCID: 0000-0003-0193-4131
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics, 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA.
+FAU - Mullane, Sean
+AU  - Mullane S
+AD  - Space Exploration Technologies Corporation (SpaceX), Hawthorne, CA, USA.
+FAU - Asadi, Amran
+AU  - Asadi A
+AD  - Space Exploration Technologies Corporation (SpaceX), Hawthorne, CA, USA.
+FAU - Lenz, Joan S
+AU  - Lenz JS
+AD  - Cornell University, Meinig School of Biomedical Engineering, Ithaca, NY, 14850, 
+      USA.
+FAU - Mzava, Omary
+AU  - Mzava O
+AD  - Cornell University, Meinig School of Biomedical Engineering, Ithaca, NY, 14850, 
+      USA.
+FAU - Yu, Min
+AU  - Yu M
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Ganesan, Saravanan
+AU  - Ganesan S
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+AD  - Division of Hematology/Oncology, Department of Medicine, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - De Vlaminck, Iwijn
+AU  - De Vlaminck I
+AUID- ORCID: 0000-0001-6085-7311
+AD  - Cornell University, Meinig School of Biomedical Engineering, Ithaca, NY, 14850, 
+      USA.
+FAU - Melnick, Ari M
+AU  - Melnick AM
+AUID- ORCID: 0000-0002-8074-2287
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+AD  - Division of Hematology/Oncology, Department of Medicine, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Barisic, Darko
+AU  - Barisic D
+AUID- ORCID: 0000-0001-7007-9138
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+AD  - Division of Hematology/Oncology, Department of Medicine, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Winer, Daniel A
+AU  - Winer DA
+AUID- ORCID: 0000-0002-8702-0957
+AD  - Buck Artificial Intelligence Platform, Buck Institute for Research on Aging, 
+      Novato, CA, 94945, USA.
+AD  - Leonard Davis School of Gerontology, University of Southern California, Los 
+      Angeles, CA, 90089, USA.
+AD  - Department of Immunology, University of Toronto, Toronto, ON, M5S 1A8, Canada.
+AD  - Division of Cellular & Molecular Biology, Toronto General Hospital Research 
+      Institute (TGHRI), University Health Network, Toronto, ON, M5G 1L7, Canada.
+AD  - Department of Laboratory Medicine and Pathobiology, University of Toronto, 
+      Toronto, ON, M5S 1A8, Canada.
+FAU - Zwart, Sara R
+AU  - Zwart SR
+AUID- ORCID: 0000-0001-8694-0180
+AD  - University of Texas Medical Branch, 301 University Blvd, Galveston, TX, 77555, 
+      USA.
+FAU - Crucian, Brian E
+AU  - Crucian BE
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Human Health and Performance Directorate, 2101 NASA Parkway, Houston, TX, 
+      77058, USA.
+FAU - Smith, Scott M
+AU  - Smith SM
+AUID- ORCID: 0000-0001-9313-7900
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Human Health and Performance Directorate, 2101 NASA Parkway, Houston, TX, 
+      77058, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, 94035, USA.
+FAU - Furman, David
+AU  - Furman D
+AUID- ORCID: 0000-0002-3654-9519
+AD  - Buck Artificial Intelligence Platform, Buck Institute for Research on Aging, 
+      Novato, CA, 94945, USA. dfurman@buckinstitute.org.
+AD  - Stanford 1000 Immunomes Project, Stanford School of Medicine, Stanford, CA, 
+      94306, USA. dfurman@buckinstitute.org.
+AD  - Instituto de Investigaciones en Medicina Traslacional (IIMT), Universidad 
+      Austral, CONICET, Pilar, Argentina. dfurman@buckinstitute.org.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      100221, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA. 
+      chm2042@med.cornell.edu.
+AD  - Tri-Institutional Biology and Medicine Program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA. chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - K99 CA246080/CA/NCI NIH HHS/United States
+GR  - 80NSSC22K0254/NASA | Johnson Space Center (JSC)/
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - NNH18ZTT001N-FG2/NASA | Johnson Space Center (JSC)/
+GR  - P01 CA214274/CA/NCI NIH HHS/United States
+GR  - NNX17AB26G/NASA | Johnson Space Center (JSC)/
+GR  - R35 CA220499/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (Cytokines)
+SB  - IM
+MH  - *Space Flight
+MH  - Animals
+MH  - Female
+MH  - Male
+MH  - *Single-Cell Analysis
+MH  - Humans
+MH  - Mice
+MH  - *Transcriptome
+MH  - Astronauts
+MH  - Cytokines/metabolism
+MH  - T-Lymphocytes/immunology
+MH  - Sex Factors
+MH  - Gene Expression Profiling
+MH  - Oxidative Phosphorylation
+PMC - PMC11166952
+COIS- B.T.T. is compensated for consulting with Seed Health on microbiome study design 
+      and holds an ownership stake in the former. E.E.A. is a consultant for Thorne 
+      HealthTech. D.L. and I.M. receive research grant support/funding from Atossa Inc. 
+      D.L. is on the Scientific Advisory Board of Aufbau Inc and receives research 
+      grant support/funding from Aufbau Inc SonderX. C.M.S., J.C.S., and M.A.S. hold 
+      shares in Sovaris Holdings, LLC. M.Y. is the founder and president of CanTraCer 
+      Biosciences Inc. D.A.W. and C.E.M. are co-founders of Cosmica Biosciences. J.P. 
+      is supported by Bumrungrad Internatioanl Hospital. A.M. has research funding from 
+      Jannsen, Epizyme, and Daiichi Sankyo and has consulted for Treeline, AstraZeneca 
+      and Epizyme. C.M. is compensated by Thorne HealthTech. Authors not listed here do 
+      not have competing interests.
+EDAT- 2024/06/12 00:41
+MHDA- 2024/06/12 00:42
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:17
+PHST- 2024/01/17 00:00 [received]
+PHST- 2024/05/28 00:00 [accepted]
+PHST- 2024/06/12 00:42 [medline]
+PHST- 2024/06/12 00:41 [pubmed]
+PHST- 2024/06/11 23:17 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-49211-2 [pii]
+AID - 49211 [pii]
+AID - 10.1038/s41467-024-49211-2 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4954. doi: 10.1038/s41467-024-49211-2.

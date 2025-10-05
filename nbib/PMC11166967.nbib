@@ -1,0 +1,214 @@
+PMID- 38862781
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240624
+IS  - 2730-664X (Electronic)
+IS  - 2730-664X (Linking)
+VI  - 4
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Transcriptomics analysis reveals molecular alterations underpinning spaceflight 
+      dermatology.
+PG  - 106
+LID - 10.1038/s43856-024-00532-9 [doi]
+LID - 106
+AB  - BACKGROUND: Spaceflight poses a unique set of challenges to humans and the 
+      hostile spaceflight environment can induce a wide range of increased health 
+      risks, including dermatological issues. The biology driving the frequency of skin 
+      issues in astronauts is currently not well understood. METHODS: To address this 
+      issue, we used a systems biology approach utilizing NASA's Open Science Data 
+      Repository (OSDR) on space flown murine transcriptomic datasets focused on the 
+      skin, biochemical profiles of 50 NASA astronauts and human transcriptomic 
+      datasets generated from blood and hair samples of JAXA astronauts, as well as 
+      blood samples obtained from the NASA Twins Study, and skin and blood samples from 
+      the first civilian commercial mission, Inspiration4. RESULTS: Key biological 
+      changes related to skin health, DNA damage & repair, and mitochondrial 
+      dysregulation are identified as potential drivers for skin health risks during 
+      spaceflight. Additionally, a machine learning model is utilized to determine gene 
+      pairings associated with spaceflight response in the skin. While we identified 
+      spaceflight-induced dysregulation, such as alterations in genes associated with 
+      skin barrier function and collagen formation, our results also highlight the 
+      remarkable ability for organisms to re-adapt back to Earth via post-flight 
+      re-tuning of gene expression. CONCLUSION: Our findings can guide future research 
+      on developing countermeasures for mitigating spaceflight-associated skin damage.
+CI  - (c) 2024. The Author(s).
+FAU - Cope, Henry
+AU  - Cope H
+AUID- ORCID: 0000-0002-4984-0567
+AD  - School of Medicine, University of Nottingham, Derby, DE22 3DT, UK.
+FAU - Elsborg, Jonas
+AU  - Elsborg J
+AUID- ORCID: 0000-0002-1283-6492
+AD  - Department of Energy Conversion and Storage, Technical University of Denmark, 
+      2800, Kongens Lyngby, Denmark.
+AD  - Abzu, Copenhagen, 2150, Denmark.
+FAU - Demharter, Samuel
+AU  - Demharter S
+AUID- ORCID: 0000-0001-7352-3994
+AD  - Abzu, Copenhagen, 2150, Denmark.
+FAU - McDonald, J Tyson
+AU  - McDonald JT
+AUID- ORCID: 0000-0003-4300-6827
+AD  - Department of Radiation Medicine, School of Medicine, Georgetown University, 
+      Washington D.C., WA, 20057, USA.
+FAU - Wernecke, Chiara
+AU  - Wernecke C
+AUID- ORCID: 0000-0001-5984-5858
+AD  - NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - Department of Aerospace and Geodesy, TUM School of Engineering and Design, 
+      Technical University of Munich, Munich, Germany.
+FAU - Parthasarathy, Hari
+AU  - Parthasarathy H
+AD  - NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - College of Engineering and Haas School of Business, University of California, 
+      Berkeley, Berkeley, CA, 94720, USA.
+FAU - Unadkat, Hriday
+AU  - Unadkat H
+AD  - NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - School of Engineering and Applied Science, Princeton University, Princeton, NJ, 
+      08540, USA.
+FAU - Chatrathi, Mira
+AU  - Chatrathi M
+AD  - NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - College of Letters and Science, University of California, Berkeley, Berkeley, CA, 
+      94720, USA.
+FAU - Claudio, Jennifer
+AU  - Claudio J
+AD  - NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett field, CA, USA.
+FAU - Reinsch, Sigrid
+AU  - Reinsch S
+AUID- ORCID: 0000-0002-6484-7521
+AD  - NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett field, CA, USA.
+FAU - Avci, Pinar
+AU  - Avci P
+AD  - Department of Dermatology and Allergy, University Hospital, LMU Munich, 80337, 
+      Munich, Germany.
+FAU - Zwart, Sara R
+AU  - Zwart SR
+AUID- ORCID: 0000-0001-8694-0180
+AD  - University of Texas Medical Branch, Galveston, TX, USA.
+FAU - Smith, Scott M
+AU  - Smith SM
+AUID- ORCID: 0000-0001-9313-7900
+AD  - Biomedical Research and Environmental Sciences Division, Human Health and 
+      Performance Directorate, NASA Johnson Space Center, Houston, TX, 77058, USA.
+FAU - Heer, Martina
+AU  - Heer M
+AD  - IU International University of Applied Sciences, Erfurt and University of Bonn, 
+      Bonn, Germany.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AUID- ORCID: 0000-0002-0276-8000
+AD  - Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, 
+      Japan.
+AD  - Department of Genome Biology, Institute of Medicine, University of Tsukuba, 
+      Ibaraki, 305-8575, Japan.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Kim, Jangkeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Chin, Christopher R
+AU  - Chin CR
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Park, Jiwoon
+AU  - Park J
+AUID- ORCID: 0000-0003-0045-1429
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - Laboratory of Virology and Infectious Disease, The Rockefeller University, New 
+      York, NY, 10065, USA.
+FAU - Schisler, Jonathan C
+AU  - Schisler JC
+AUID- ORCID: 0000-0001-7382-2783
+AD  - McAllister Heart Institute and Department of Pharmacology, The University of 
+      North Carolina at Chapel Hill, Chapel Hill, NC, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - Laboratory of Virology and Infectious Disease, The Rockefeller University, New 
+      York, NY, 10065, USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AUID- ORCID: 0000-0003-4425-9746
+AD  - School of Medicine, University of Nottingham, Derby, DE22 3DT, UK.
+AD  - Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic 
+      Medicine, Ohio University, Athens, OH, 45701, USA.
+FAU - Willis, Craig R G
+AU  - Willis CRG
+AD  - School of Chemistry and Biosciences, Faculty of Life Sciences, University of 
+      Bradford, Bradford, BD7 1DP, UK.
+FAU - Salam, Amr
+AU  - Salam A
+AUID- ORCID: 0000-0002-0907-2372
+AD  - St John's Institute of Dermatology, King's College London, Guy's and St Thomas' 
+      NHS Foundation Trust, Guy's Hospital, Great Maze Pond, London, SE1 9RT, UK.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett field, CA, USA. afshin.beheshti@nasa.gov.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA. afshin.beheshti@nasa.gov.
+LA  - eng
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - 80NSSC19K0883/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Commun Med (Lond)
+JT  - Communications medicine
+JID - 9918250414506676
+UOF - Res Sq. 2023 Feb 10:rs.3.rs-2367727. doi: 10.21203/rs.3.rs-2367727/v1. PMID: 
+      36798347
+PMC - PMC11166967
+OAB - Spaceflight is a hostile environment which can lead to health problems in 
+      astronauts, including in the skin. It is not currently well understood why these 
+      skin problems occur. Here, we analyzed data from the skin of space flown mice and 
+      astronauts to try and identify possible explanations for these skin problems. It 
+      appears that changes in the activation of genes related to damage to DNA, skin 
+      barrier health, and mitochondria (the energy-producing parts of cells) may play a 
+      role in these skin problems. Further research will be needed to confirm exactly 
+      how these changes influence skin health, which could lead to solutions for 
+      preventing and managing such issues in astronauts.
+OABL- eng
+COIS- J.E. and S.D. are affiliated with Abzu and Abzu is the developer of the QLattice, 
+      the symbolic regression-method used in this work. All other authors have no 
+      competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:32
+PHST- 2023/01/11 00:00 [received]
+PHST- 2024/05/23 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:32 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s43856-024-00532-9 [pii]
+AID - 532 [pii]
+AID - 10.1038/s43856-024-00532-9 [doi]
+PST - epublish
+SO  - Commun Med (Lond). 2024 Jun 11;4(1):106. doi: 10.1038/s43856-024-00532-9.

@@ -1,0 +1,125 @@
+PMID- 33004810
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210112
+LR  - 20250530
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2020 Oct 1
+TI  - NemaLife chip: a micropillar-based microfluidic culture device optimized for 
+      aging studies in crawling C. elegans.
+PG  - 16190
+LID - 10.1038/s41598-020-73002-6 [doi]
+LID - 16190
+AB  - In this study, we report a microfluidic device for the whole-life culture of the 
+      nematode Caenorhabditis elegans that allows the scoring of animal survival and 
+      health measures. This device referred to as the NemaLife chip features: (1) an 
+      optimized micropillar arena in which animals can crawl, (2) sieve channels that 
+      separate progeny and prevent the loss of adults from the arena during culture 
+      maintenance, and (3) ports that allow rapid accessibility for feeding the 
+      adult-only population and introducing reagents as needed. The pillar arena 
+      geometry was optimized to accommodate the growing body size during culture and 
+      emulate the body gait and locomotion of animals reared on agar. Likewise, feeding 
+      protocols were optimized to recapitulate longevity outcomes typical of standard 
+      plate growth. Key benefits of the NemaLife Chip include eliminating the need to 
+      perform repeated manual transfers of adults during survival assays, negating the 
+      need for progeny-blocking chemical interventions, and avoiding the swim-induced 
+      stress across lifespan in animals reared in liquid. We also show that the culture 
+      of animals in pillar-less microfluidic chambers reduces lifespan and introduces 
+      physiological stress by increasing the occurrence of age-related vulval integrity 
+      disorder. We validated our pillar-based device with longevity analyses of 
+      classical aging mutants (daf-2, age-1, eat-2, and daf-16) and animals subjected 
+      to RNAi knockdown of age-related genes (age-1 and daf-16). We also showed that 
+      healthspan measures such as pharyngeal pumping and tap-induced stimulated 
+      reversals can be scored across the lifespan in the NemaLife chip. Overall, the 
+      capacity to generate reliable lifespan and physiological data underscores the 
+      potential of the NemaLife chip to accelerate healthspan and lifespan 
+      investigations in C. elegans.
+FAU - Rahman, Mizanur
+AU  - Rahman M
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Edwards, Hunter
+AU  - Edwards H
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Birze, Nikolajs
+AU  - Birze N
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Gabrilska, Rebecca
+AU  - Gabrilska R
+AD  - Department of Surgery, Texas Tech University Health Sciences Center, Lubbock, TX, 
+      79409, USA.
+FAU - Rumbaugh, Kendra P
+AU  - Rumbaugh KP
+AD  - Department of Surgery, Texas Tech University Health Sciences Center, Lubbock, TX, 
+      79409, USA.
+FAU - Blawzdziewicz, Jerzy
+AU  - Blawzdziewicz J
+AD  - Department of Mechanical Engineering, Texas Tech University, Lubbock, TX, 79430, 
+      USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - Ohio Musculoskeletal and Neurological Institute and Department of Biomedical 
+      Sciences, Ohio University, Athens, OH, 45701, USA.
+FAU - Driscoll, Monica
+AU  - Driscoll M
+AD  - Department of Molecular Biology and Biochemistry, Rutgers University, Piscataway, 
+      NJ, 08854, USA.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA. siva.vanapalli@ttu.edu.
+LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - MR/R502364/1/MRC_/Medical Research Council/United Kingdom
+GR  - MR/K00414X/1/MRC_/Medical Research Council/United Kingdom
+GR  - R21 AG050503/AG/NIA NIH HHS/United States
+GR  - MR/P021220/1/MRC_/Medical Research Council/United Kingdom
+GR  - N015894/BB_/Biotechnology and Biological Sciences Research Council/United Kingdom
+GR  - VAC_/Versus Arthritis/United Kingdom
+GR  - DH_/Department of Health/United Kingdom
+GR  - R01 AG051995/AG/NIA NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20201001
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Reactive Oxygen Species)
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans/*growth & development/physiology
+MH  - Caenorhabditis elegans Proteins/genetics/*metabolism
+MH  - Lab-On-A-Chip Devices/*standards
+MH  - *Longevity
+MH  - Microfluidics/*instrumentation/methods
+MH  - Reactive Oxygen Species/metabolism
+MH  - Signal Transduction
+PMC - PMC7530743
+COIS- S.A.V. and M. R. are co-founders of the startup company NemaLife Inc. that aims 
+      to commercialize the microfluidic devices for C. elegans assays licensed from 
+      Texas Tech University. There are no conflicts to declare for the rest of the 
+      authors.
+EDAT- 2020/10/03 06:00
+MHDA- 2021/01/13 06:00
+PMCR- 2020/10/01
+CRDT- 2020/10/02 05:37
+PHST- 2020/03/15 00:00 [received]
+PHST- 2020/09/10 00:00 [accepted]
+PHST- 2020/10/02 05:37 [entrez]
+PHST- 2020/10/03 06:00 [pubmed]
+PHST- 2021/01/13 06:00 [medline]
+PHST- 2020/10/01 00:00 [pmc-release]
+AID - 10.1038/s41598-020-73002-6 [pii]
+AID - 73002 [pii]
+AID - 10.1038/s41598-020-73002-6 [doi]
+PST - epublish
+SO  - Sci Rep. 2020 Oct 1;10(1):16190. doi: 10.1038/s41598-020-73002-6.

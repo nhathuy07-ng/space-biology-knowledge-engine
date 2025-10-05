@@ -1,0 +1,127 @@
+PMID- 35788318
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220923
+LR  - 20230127
+IS  - 1460-2423 (Electronic)
+IS  - 0959-6658 (Print)
+IS  - 0959-6658 (Linking)
+VI  - 32
+IP  - 10
+DP  - 2022 Sep 19
+TI  - Inhibition of SARS-CoV-2 wild-type (Wuhan-Hu-1) and Delta (B.1.617.2) strains by 
+      marine sulfated glycans.
+PG  - 849-854
+LID - 10.1093/glycob/cwac042 [doi]
+AB  - The Coronavirus disease pandemic has steered the global therapeutic research 
+      efforts toward the discovery of potential anti-severe acute respiratory syndrome 
+      coronavirus (SARS-CoV-2) molecules. The role of the viral spike glycoprotein 
+      (S-protein) has been clearly established in SARS-CoV-2 infection through its 
+      capacity to bind to the host cell surface heparan sulfate proteoglycan (HSPG) and 
+      angiotensin-converting enzyme-2. The antiviral strategies targeting these 2 virus 
+      receptors are currently under intense investigation. However, the rapid evolution 
+      of the SARS-CoV-2 genome has resulted in numerous mutations in the S-protein 
+      posing a significant challenge for the design of S-protein-targeted inhibitors. 
+      As an example, the 2 key mutations in the S-protein receptor-binding domain 
+      (RBD), L452R, and T478K in the SARS-CoV-2 Delta variant (B.1.617.2) confer 
+      tighter binding to the host epithelial cells. Marine sulfated glycans (MSGs) 
+      demonstrate excellent inhibitory activity against SARS-CoV-2 via competitive 
+      disruption of the S-protein RBD-HSPG interactions and thus have the potential to 
+      be developed into effective prophylactic and therapeutic molecules. In this 
+      study, 7 different MSGs were evaluated for their anti-SARS-CoV-2 activity in a 
+      virus entry assay utilizing a SARS-CoV-2 pseudovirus coated with S-protein of the 
+      wild-type (Wuhan-Hu-1) or the Delta (B.1.617.2) strain. Although all tested MSGs 
+      showed strong inhibitory activity against both strains, no correlations between 
+      MSG structural features and virus inhibition could be drawn. Nevertheless, the 
+      current study provides evidence for the maintenance of inhibitory activity of 
+      MSGs against evolving SARS-CoV-2 strains.
+CI  - (c) The Author(s) 2022. Published by Oxford University Press.
+FAU - Dwivedi, Rohini
+AU  - Dwivedi R
+AD  - Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, 
+      USA.
+FAU - Sharma, Poonam
+AU  - Sharma P
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, MS 39216, USA.
+FAU - Farrag, Marwa
+AU  - Farrag M
+AD  - Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, 
+      USA.
+AD  - Department of Pharmacognosy, Faculty of Pharmacy, Assiut University, Assiut 
+      71515, Egypt.
+FAU - Kim, Seon Beom
+AU  - Kim SB
+AD  - Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, 
+      USA.
+FAU - Fassero, Lauren A
+AU  - Fassero LA
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, MS 39216, USA.
+FAU - Tandon, Ritesh
+AU  - Tandon R
+AD  - Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, 
+      USA.
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, MS 39216, USA.
+AD  - Department of Medicine, University of Mississippi Medical Center, Jackson, MS 
+      39216, USA.
+FAU - Pomin, Vitor H
+AU  - Pomin VH
+AUID- ORCID: 0000-0002-5015-8880
+AD  - Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, 
+      USA.
+AD  - Research Institute of Pharmaceutical Sciences, School of Pharmacy, University of 
+      Mississippi, Oxford, Mississippi, 38677, USA.
+LA  - eng
+GR  - P20 GM130460/GM/NIGMS NIH HHS/United States
+GR  - R01 DE031928/DE/NIDCR NIH HHS/United States
+GR  - R03 NS110996/NS/NINDS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PL  - England
+TA  - Glycobiology
+JT  - Glycobiology
+JID - 9104124
+RN  - 0 (Antiviral Agents)
+RN  - 0 (Heparan Sulfate Proteoglycans)
+RN  - 0 (Polysaccharides)
+RN  - 0 (Receptors, Virus)
+RN  - 0 (Spike Glycoprotein, Coronavirus)
+RN  - 0 (Sulfates)
+RN  - 0 (spike protein, SARS-CoV-2)
+RN  - SARS-CoV-2 variants
+SB  - IM
+MH  - *Antiviral Agents/pharmacology
+MH  - Heparan Sulfate Proteoglycans/metabolism
+MH  - Humans
+MH  - *Polysaccharides/pharmacology
+MH  - Receptors, Virus/metabolism
+MH  - *SARS-CoV-2/drug effects/genetics
+MH  - *Spike Glycoprotein, Coronavirus/antagonists & inhibitors
+MH  - *Sulfates/pharmacology
+MH  - *Virus Internalization/drug effects
+PMC - PMC9487896
+OTO - NOTNLM
+OT  - SARS-CoV-2
+OT  - fucosylated chondroitin sulfate
+OT  - nuclear magnetic resonance
+OT  - sulfated fucan
+OT  - viral inhibition
+EDAT- 2022/07/06 06:00
+MHDA- 2022/09/24 06:00
+PMCR- 2022/07/05
+CRDT- 2022/07/05 18:23
+PHST- 2022/02/21 00:00 [received]
+PHST- 2022/06/28 00:00 [revised]
+PHST- 2022/06/28 00:00 [accepted]
+PHST- 2022/07/06 06:00 [pubmed]
+PHST- 2022/09/24 06:00 [medline]
+PHST- 2022/07/05 18:23 [entrez]
+PHST- 2022/07/05 00:00 [pmc-release]
+AID - 6628847 [pii]
+AID - cwac042 [pii]
+AID - 10.1093/glycob/cwac042 [doi]
+PST - ppublish
+SO  - Glycobiology. 2022 Sep 19;32(10):849-854. doi: 10.1093/glycob/cwac042.

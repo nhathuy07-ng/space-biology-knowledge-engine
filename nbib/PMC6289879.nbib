@@ -1,0 +1,94 @@
+PMID- 30218537
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190806
+LR  - 20250103
+IS  - 1365-313X (Electronic)
+IS  - 0960-7412 (Print)
+IS  - 0960-7412 (Linking)
+VI  - 96
+IP  - 6
+DP  - 2018 Dec
+TI  - NADPH oxidase activity is required for ER stress survival in plants.
+PG  - 1106-1120
+LID - 10.1111/tpj.14091 [doi]
+AB  - In all eukaryotes, the unfolded protein response (UPR) relieves endoplasmic 
+      reticulum (ER) stress, which is a potentially lethal condition caused by the 
+      accumulation of misfolded proteins in the ER. In mammalian and yeast cells, 
+      reactive oxygen species (ROS) generated during ER stress attenuate the UPR, 
+      negatively impacting cell survival. In plants, the relationship between the UPR 
+      and ROS is less clear. Although ROS develop during ER stress, the sources of ROS 
+      linked to ER stress responses and the physiological impact of ROS generation on 
+      the survival from proteotoxic stress are yet unknown. Here we show that in 
+      Arabidopsis thaliana the respiratory burst oxidase homologs, RBOHD and RBOHF, 
+      contribute to the production of ROS during ER stress. We also demonstrate that 
+      during ER stress RBOHD and RBOHF are necessary to properly mount the adaptive UPR 
+      and overcome temporary and chronic ER stress situations. These results ascribe a 
+      cytoprotective role to RBOH-generated ROS in the defense from proteotoxic stress 
+      in an essential organelle, and support a plant-specific feature of the UPR 
+      management among eukaryotes.
+CI  - (c) 2018 The Authors The Plant Journal (c) 2018 John Wiley & Sons Ltd.
+FAU - Angelos, Evan
+AU  - Angelos E
+AUID- ORCID: 0000-0002-1335-5463
+AD  - MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State 
+      University, East Lansing, MI, 48824, USA.
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AUID- ORCID: 0000-0003-0580-8888
+AD  - MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State 
+      University, East Lansing, MI, 48824, USA.
+AD  - Department of Plant Biology, Michigan State University, East Lansing, MI, 48824, 
+      USA.
+AD  - Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, 
+      MI, 48824, USA.
+LA  - eng
+GR  - NNX12AN71G/NASA/NASA/United States
+GR  - NH/NIH HHS/United States
+GR  - T32 GM110523/GM/NIGMS NIH HHS/United States
+GR  - R01 GM101038/GM/NIGMS NIH HHS/United States
+GR  - R01-GM101038/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20181023
+PL  - England
+TA  - Plant J
+JT  - The Plant journal : for cell and molecular biology
+JID - 9207397
+RN  - 0 (Arabidopsis Proteins)
+RN  - BBX060AN9V (Hydrogen Peroxide)
+RN  - EC 1.6.- (AT5G47910 protein, Arabidopsis)
+RN  - EC 1.6.3.- (NADPH Oxidases)
+RN  - EC 1.6.3.1 (RbohF protein, Arabidopsis)
+MH  - Arabidopsis/*enzymology/metabolism
+MH  - Arabidopsis Proteins/*metabolism
+MH  - Cell Death
+MH  - *Endoplasmic Reticulum Stress
+MH  - Hydrogen Peroxide/metabolism
+MH  - NADPH Oxidases/*metabolism
+MH  - Unfolded Protein Response
+PMC - PMC6289879
+MID - NIHMS989173
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - RBOHD
+OT  - RBOHF
+OT  - ER stress
+OT  - Unfolded protein response
+OT  - reactive oxygen species
+COIS- The authors declare no conflicts of interest.
+EDAT- 2018/09/16 06:00
+MHDA- 2019/08/07 06:00
+PMCR- 2019/12/01
+CRDT- 2018/09/16 06:00
+PHST- 2018/03/28 00:00 [received]
+PHST- 2018/09/06 00:00 [revised]
+PHST- 2018/09/11 00:00 [accepted]
+PHST- 2018/09/16 06:00 [pubmed]
+PHST- 2019/08/07 06:00 [medline]
+PHST- 2018/09/16 06:00 [entrez]
+PHST- 2019/12/01 00:00 [pmc-release]
+AID - 10.1111/tpj.14091 [doi]
+PST - ppublish
+SO  - Plant J. 2018 Dec;96(6):1106-1120. doi: 10.1111/tpj.14091. Epub 2018 Oct 23.

@@ -1,0 +1,101 @@
+PMID- 34445793
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210915
+LR  - 20240403
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 22
+IP  - 16
+DP  - 2021 Aug 23
+TI  - Spaceflight Modulates the Expression of Key Oxidative Stress and Cell Cycle 
+      Related Genes in Heart.
+LID - 10.3390/ijms22169088 [doi]
+LID - 9088
+AB  - Spaceflight causes cardiovascular changes due to microgravity-induced 
+      redistribution of body fluids and musculoskeletal unloading. Cardiac 
+      deconditioning and atrophy on Earth are associated with altered Trp53 and 
+      oxidative stress-related pathways, but the effects of spaceflight on cardiac 
+      changes at the molecular level are less understood. We tested the hypothesis that 
+      spaceflight alters the expression of key genes related to stress response 
+      pathways, which may contribute to cardiovascular deconditioning during extended 
+      spaceflight. Mice were exposed to spaceflight for 15 days or maintained on Earth 
+      (ground control). Ventricle tissue was harvested starting ~3 h post-landing. We 
+      measured expression of select genes implicated in oxidative stress pathways and 
+      Trp53 signaling by quantitative PCR. Cardiac expression levels of 37 of 168 genes 
+      tested were altered after spaceflight. Spaceflight downregulated transcription 
+      factor, Nfe2l2 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a 
+      persistent increase in oxidative stress-related target genes. Spaceflight also 
+      substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, 
+      and downregulated the inflammatory response gene Tnf. There were no changes in 
+      apoptosis-related genes such as Trp53. Spaceflight altered the expression of 
+      genes regulating redox balance, cell cycle and senescence in cardiac tissue of 
+      mice. Thus, spaceflight may contribute to cardiac dysfunction due to oxidative 
+      stress.
+FAU - Kumar, Akhilesh
+AU  - Kumar A
+AD  - Space Biosciences Division, NASA Ames Research Center, Mail Stop 288-2, Moffett 
+      Field, CA 94035, USA.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Department of Biology, University of North Florida, Jacksonville, FL 32224, USA.
+FAU - Almeida, Eduardo A C
+AU  - Almeida EAC
+AD  - Space Biosciences Division, NASA Ames Research Center, Mail Stop 288-2, Moffett 
+      Field, CA 94035, USA.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Space Biosciences Division, NASA Ames Research Center, Mail Stop 288-2, Moffett 
+      Field, CA 94035, USA.
+LA  - eng
+GR  - NNH04ZUU005N/RAD2004-0000-0110/NASA Human Research Program/
+PT  - Journal Article
+DEP - 20210823
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Animals
+MH  - Apoptosis/genetics
+MH  - Cell Cycle/*genetics
+MH  - Female
+MH  - Gene Expression Regulation/*genetics
+MH  - Genes, cdc/*genetics
+MH  - Heart/*physiology
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Oxidation-Reduction
+MH  - Oxidative Stress/*genetics
+MH  - Signal Transduction/genetics
+MH  - Space Flight/methods
+MH  - Weightlessness
+PMC - PMC8396460
+OTO - NOTNLM
+OT  - Cdkn1a
+OT  - Myc
+OT  - NADPH oxidase
+OT  - Nfe2l2
+OT  - Ptgs2
+OT  - gene expression
+OT  - heart
+OT  - microgravity
+OT  - oxidative stress
+OT  - spaceflight
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/08/28 06:00
+MHDA- 2021/09/16 06:00
+PMCR- 2021/08/23
+CRDT- 2021/08/27 01:25
+PHST- 2021/07/15 00:00 [received]
+PHST- 2021/08/18 00:00 [revised]
+PHST- 2021/08/19 00:00 [accepted]
+PHST- 2021/08/27 01:25 [entrez]
+PHST- 2021/08/28 06:00 [pubmed]
+PHST- 2021/09/16 06:00 [medline]
+PHST- 2021/08/23 00:00 [pmc-release]
+AID - ijms22169088 [pii]
+AID - ijms-22-09088 [pii]
+AID - 10.3390/ijms22169088 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2021 Aug 23;22(16):9088. doi: 10.3390/ijms22169088.

@@ -1,0 +1,140 @@
+PMID- 36452864
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231012
+LR  - 20240908
+IS  - 2667-2375 (Electronic)
+IS  - 2667-2375 (Linking)
+VI  - 2
+IP  - 11
+DP  - 2022 Nov 21
+TI  - Challenges and considerations for single-cell and spatially resolved 
+      transcriptomics sample collection during spaceflight.
+PG  - 100325
+LID - 10.1016/j.crmeth.2022.100325 [doi]
+LID - 100325
+AB  - Single-cell RNA sequencing (scRNA-seq) and spatially resolved transcriptomics 
+      (SRT) have experienced rapid development in recent years. The findings of 
+      spaceflight-based scRNA-seq and SRT investigations are likely to improve our 
+      understanding of life in space and our comprehension of gene expression in 
+      various cell systems and tissue dynamics. However, compared to their Earth-based 
+      counterparts, gene expression experiments conducted in spaceflight have not 
+      experienced the same pace of development. Out of the hundreds of spaceflight gene 
+      expression datasets available, only a few used scRNA-seq and SRT. In this 
+      perspective piece, we explore the growing importance of scRNA-seq and SRT in 
+      space biology and discuss the challenges and considerations relevant to robust 
+      experimental design to enable growth of these methods in the field.
+CI  - (c) 2022 The Authors.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AD  - Weill Cornell Medicine, New York, NY, USA.
+AD  - Institute for Computational Biomedicine, New York, NY, USA.
+FAU - Das, Saswati
+AU  - Das S
+AD  - Department of Biochemistry, Atal Bihari Vajpayee Institute of Medical Sciences & 
+      Dr. Ram Manohar Lohia Hospital, New Delhi, India.
+FAU - Cope, Henry
+AU  - Cope H
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+FAU - Madrigal, Pedro
+AU  - Madrigal P
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute, 
+      EMBL-EBI, Wellcome Genome Campus, Hinxton, UK.
+FAU - Andrusivova, Zaneta
+AU  - Andrusivova Z
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+FAU - Frapard, Solene
+AU  - Frapard S
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+FAU - Klotz, Rebecca
+AU  - Klotz R
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Bezdan, Daniela
+AU  - Bezdan D
+AD  - Institute of Medical Genetics and Applied Genomics, University of Tubingen, 
+      Tubingen 72076, Germany.
+AD  - NGS Competence Center Tubingen (NCCT), University of Tubingen, Tubingen, German.
+AD  - yuri GmbH, Meckenbeuren, Germany.
+FAU - Gupta, Anjali
+AU  - Gupta A
+AD  - Axiom Space, Houston, TX, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Park, Jiwoon
+AU  - Park J
+AD  - Weill Cornell Medicine, New York, NY, USA.
+FAU - Chirko, Dawn
+AU  - Chirko D
+AD  - Weill Cornell Medicine, New York, NY, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Weill Cornell Medicine, New York, NY, USA.
+AD  - Institute for Computational Biomedicine, New York, NY, USA.
+AD  - The Feil Family Brain and Mind Research Institute, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, New York, NY, USA.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), Madrid 28040, Spain.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+AD  - Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio 
+      University, Athens, OH 45701, USA.
+FAU - Borg, Joseph
+AU  - Borg J
+AD  - Department of Applied Biomedical Science, Faculty of Health Sciences, University 
+      of Malta, Msida, Malta.
+FAU - Giacomello, Stefania
+AU  - Giacomello S
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Review
+DEP - 20221031
+PL  - United States
+TA  - Cell Rep Methods
+JT  - Cell reports methods
+JID - 9918227360606676
+MH  - *Transcriptome/genetics
+MH  - Sequence Analysis, RNA/methods
+MH  - Single-Cell Analysis/methods
+MH  - Gene Expression Profiling/methods
+MH  - *Space Flight
+PMC - PMC9701605
+OTO - NOTNLM
+OT  - RNA-sequencing
+OT  - single-cell
+OT  - spaceflight
+OT  - spatial
+OT  - spatially resolved transcriptomics
+OT  - transcriptomics
+EDAT- 2022/12/02 06:00
+MHDA- 2022/12/02 06:01
+PMCR- 2022/10/31
+CRDT- 2022/12/01 02:51
+PHST- 2022/12/01 02:51 [entrez]
+PHST- 2022/12/02 06:00 [pubmed]
+PHST- 2022/12/02 06:01 [medline]
+PHST- 2022/10/31 00:00 [pmc-release]
+AID - S2667-2375(22)00215-6 [pii]
+AID - 100325 [pii]
+AID - 10.1016/j.crmeth.2022.100325 [doi]
+PST - epublish
+SO  - Cell Rep Methods. 2022 Oct 31;2(11):100325. doi: 10.1016/j.crmeth.2022.100325. 
+      eCollection 2022 Nov 21.

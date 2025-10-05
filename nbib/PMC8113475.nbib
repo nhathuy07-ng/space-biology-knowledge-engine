@@ -1,0 +1,80 @@
+PMID- 33976230
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210515
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2021 May 11
+TI  - Rad-Bio-App: a discovery environment for biologists to explore 
+      spaceflight-related radiation exposures.
+PG  - 15
+LID - 10.1038/s41526-021-00143-x [doi]
+LID - 15
+AB  - In addition to microgravity, spaceflight simultaneously exposes biology to a 
+      suite of other stimuli. For example, in space, organisms experience ionizing 
+      radiation environments that significantly differ in both quality and quantity 
+      from those normally experienced on Earth. However, data on radiation exposure 
+      during space missions is often complex to access and to understand, limiting 
+      progress towards defining how radiation affects organisms against the unique 
+      background of spaceflight. To help address this challenge, we have developed the 
+      Rad-Bio-App. This web-accessible database imports radiation metadata from 
+      experiments archived in NASA's GeneLab data repository, and then allows the user 
+      to explore these experiments both in the context of their radiation exposure and 
+      through their other metadata and results. Rad-Bio-App provides an easy-to-use, 
+      graphically-driven environment to enable both radiation biologists and 
+      non-specialist researchers to visualize, and understand the impact of ionizing 
+      radiation on various biological systems in the context of spaceflight.
+FAU - Barker, Richard
+AU  - Barker R
+AUID- ORCID: 0000-0001-5681-9857
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI, USA. 
+      dr.richard.barker@gmail.com.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Mountain View, CA, USA.
+FAU - Miller, Jack
+AU  - Miller J
+AD  - Lawrence Berkeley National Laboratory, Berkeley, CA, USA.
+AD  - Wyle Labs, NASA Ames Research Center, Mountain View, CA, USA.
+FAU - Gebre, Samrawit G
+AU  - Gebre SG
+AD  - Wyle Labs, NASA Ames Research Center, Mountain View, CA, USA.
+FAU - Lombardino, Jonathan
+AU  - Lombardino J
+AD  - Microbiology Doctoral Training Program, University of Wisconsin-Madison, 
+      Microbial Sciences Building, Madison, WI, USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI, USA. 
+      sgilroy@wisc.edu.
+LA  - eng
+GR  - 80NSSC18K0132/NASA/NASA/United States
+GR  - 86NM0018D000/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20210511
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC8113475
+COIS- J.L., J.M. and S.V.C. are employed by the GeneLab program.
+EDAT- 2021/05/13 06:00
+MHDA- 2021/05/13 06:01
+PMCR- 2021/05/11
+CRDT- 2021/05/12 06:27
+PHST- 2020/07/21 00:00 [received]
+PHST- 2021/03/29 00:00 [accepted]
+PHST- 2021/05/12 06:27 [entrez]
+PHST- 2021/05/13 06:00 [pubmed]
+PHST- 2021/05/13 06:01 [medline]
+PHST- 2021/05/11 00:00 [pmc-release]
+AID - 10.1038/s41526-021-00143-x [pii]
+AID - 143 [pii]
+AID - 10.1038/s41526-021-00143-x [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2021 May 11;7(1):15. doi: 10.1038/s41526-021-00143-x.

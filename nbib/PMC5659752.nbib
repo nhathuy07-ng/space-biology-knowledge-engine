@@ -1,0 +1,136 @@
+PMID- 28889977
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180724
+LR  - 20200306
+IS  - 1879-0445 (Electronic)
+IS  - 0960-9822 (Print)
+IS  - 0960-9822 (Linking)
+VI  - 27
+IP  - 18
+DP  - 2017 Sep 25
+TI  - Novel Organelles with Elements of Bacterial and Eukaryotic Secretion Systems 
+      Weaponize Parasites of Drosophila.
+PG  - 2869-2877.e6
+LID - S0960-9822(17)31028-X [pii]
+LID - 10.1016/j.cub.2017.08.019 [doi]
+AB  - The evolutionary success of parasitoid wasps, a highly diverse group of insects 
+      widely used in biocontrol, depends on a variety of life history strategies in 
+      conflict with those of their hosts [1]. Drosophila melanogaster is a natural host 
+      of parasitic wasps of the genus Leptopilina. Attack by L. boulardi (Lb), a 
+      specialist wasp to flies of the melanogaster group, activates NF-kappaB-mediated 
+      humoral and cellular immunity. Inflammatory blood cells mobilize and encapsulate 
+      Lb eggs and embryos [2-5]. L. heterotoma (Lh), a generalist wasp, kills larval 
+      blood cells and actively suppresses immune responses. Spiked virus-like particles 
+      (VLPs) in wasp venom have clearly been linked to wasps' successful parasitism of 
+      Drosophila [6], but the composition of VLPs and their biotic nature have remained 
+      mysterious. Our proteomics studies reveal that VLPs lack viral coat proteins but 
+      possess a pharmacopoeia of (1) the eukaryotic vesicular transport system, (2) 
+      immunity, and (3) previously unknown proteins. These novel proteins distinguish 
+      Lh from Lb VLPs; notably, some proteins specific to Lh VLPs possess sequence 
+      similarities with bacterial secretion system proteins. Structure-informed 
+      analyses of an abundant Lh VLP surface and spike-tip protein, p40, reveal 
+      similarities to the needle-tip invasin proteins SipD and IpaD of Gram-negative 
+      bacterial type-3 secretion systems that breach immune barriers and deliver 
+      virulence factors into mammalian cells. Our studies suggest that Lh VLPs 
+      represent a new class of extracellular organelles and share pathways for protein 
+      delivery with both eukaryotic microvesicles and bacterial surface secretion 
+      systems. Given their mixed prokaryotic and eukaryotic properties, we propose the 
+      term mixed-strategy extracellular vesicle (MSEV) to replace VLP.
+CI  - Copyright (c) 2017 Elsevier Ltd. All rights reserved.
+FAU - Heavner, Mary Ellen
+AU  - Heavner ME
+AD  - Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; 
+      PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, 365 Fifth Avenue, New York, NY 10016, USA.
+FAU - Ramroop, Johnny
+AU  - Ramroop J
+AD  - Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; 
+      PhD Program in Biology, The Graduate Center of the City University of New York, 
+      365 Fifth Avenue, New York, NY 10016, USA.
+FAU - Gueguen, Gwenaelle
+AU  - Gueguen G
+AD  - Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA.
+FAU - Ramrattan, Girish
+AU  - Ramrattan G
+AD  - Biological Sciences, Hunter College, Park Avenue, New York, NY 10065, USA.
+FAU - Dolios, Georgia
+AU  - Dolios G
+AD  - Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, Madison 
+      Avenue, New York, NY 10029, USA.
+FAU - Scarpati, Michael
+AU  - Scarpati M
+AD  - PhD Program in Biology, The Graduate Center of the City University of New York, 
+      365 Fifth Avenue, New York, NY 10016, USA; Biology, Brooklyn College, Bedford 
+      Avenue, Brooklyn, NY 11210, USA.
+FAU - Kwiat, Jonathan
+AU  - Kwiat J
+AD  - Biology, Brooklyn College, Bedford Avenue, Brooklyn, NY 11210, USA.
+FAU - Bhattacharya, Sharmila
+AU  - Bhattacharya S
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Boulevard, 
+      Mountain View, CA 94035, USA.
+FAU - Wang, Rong
+AU  - Wang R
+AD  - Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, Madison 
+      Avenue, New York, NY 10029, USA.
+FAU - Singh, Shaneen
+AU  - Singh S
+AD  - PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, 365 Fifth Avenue, New York, NY 10016, USA; PhD Program in Biology, The 
+      Graduate Center of the City University of New York, 365 Fifth Avenue, New York, 
+      NY 10016, USA; Biology, Brooklyn College, Bedford Avenue, Brooklyn, NY 11210, 
+      USA.
+FAU - Govind, Shubha
+AU  - Govind S
+AD  - Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; 
+      PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, 365 Fifth Avenue, New York, NY 10016, USA; PhD Program in Biology, The 
+      Graduate Center of the City University of New York, 365 Fifth Avenue, New York, 
+      NY 10016, USA. Electronic address: sgovind@ccny.cuny.edu.
+LA  - eng
+GR  - F31 GM111052/GM/NIGMS NIH HHS/United States
+GR  - G12 MD007603/MD/NIMHD NIH HHS/United States
+PT  - Journal Article
+DEP - 20170907
+PL  - England
+TA  - Curr Biol
+JT  - Current biology : CB
+JID - 9107782
+SB  - IM
+MH  - Animals
+MH  - Drosophila melanogaster/growth & development/immunology/parasitology
+MH  - Host-Parasite Interactions/immunology/*physiology
+MH  - Larva/immunology/parasitology/physiology/virology
+MH  - Organelles/*classification
+MH  - Terminology as Topic
+MH  - Wasps/growth & development/immunology/physiology/virology
+PMC - PMC5659752
+MID - NIHMS899633
+OTO - NOTNLM
+OT  - Drosophila
+OT  - T3 secretion system
+OT  - hemocytes
+OT  - immune suppression
+OT  - mixed-strategy extracellular vesicles
+OT  - parasitoid wasps
+OT  - proteomics
+OT  - secretion systems
+OT  - venom
+OT  - virus-like particles
+EDAT- 2017/09/12 06:00
+MHDA- 2018/07/25 06:00
+PMCR- 2018/09/25
+CRDT- 2017/09/12 06:00
+PHST- 2017/04/08 00:00 [received]
+PHST- 2017/07/03 00:00 [revised]
+PHST- 2017/08/10 00:00 [accepted]
+PHST- 2017/09/12 06:00 [pubmed]
+PHST- 2018/07/25 06:00 [medline]
+PHST- 2017/09/12 06:00 [entrez]
+PHST- 2018/09/25 00:00 [pmc-release]
+AID - S0960-9822(17)31028-X [pii]
+AID - 10.1016/j.cub.2017.08.019 [doi]
+PST - ppublish
+SO  - Curr Biol. 2017 Sep 25;27(18):2869-2877.e6. doi: 10.1016/j.cub.2017.08.019. Epub 
+      2017 Sep 7.

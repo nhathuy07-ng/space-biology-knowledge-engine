@@ -1,0 +1,121 @@
+PMID- 31676506
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200608
+LR  - 20240327
+IS  - 2160-1836 (Electronic)
+IS  - 2160-1836 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2020 Jan 7
+TI  - Immune Suppressive Extracellular Vesicle Proteins of Leptopilina heterotoma Are 
+      Encoded in the Wasp Genome.
+PG  - 1-12
+LID - 10.1534/g3.119.400349 [doi]
+AB  - Leptopilina heterotoma are obligate parasitoid wasps that develop in the body of 
+      their Drosophila hosts. During oviposition, female wasps introduce venom into the 
+      larval hosts' body cavity. The venom contains discrete, 300 nm-wide, 
+      mixed-strategy extracellular vesicles (MSEVs), until recently referred to as 
+      virus-like particles. While the crucial immune suppressive functions of L. 
+      heterotoma MSEVs have remained undisputed, their biotic nature and origin still 
+      remain controversial. In recent proteomics analyses of L. heterotoma MSEVs, we 
+      identified 161 proteins in three classes: conserved eukaryotic proteins, 
+      infection and immunity related proteins, and proteins without clear annotation. 
+      Here we report 246 additional proteins from the L. heterotoma MSEV proteome. An 
+      enrichment analysis of the entire proteome supports vesicular nature of these 
+      structures. Sequences for more than 90% of these proteins are present in the 
+      whole-body transcriptome. Sequencing and de novo assembly of the 460 Mb-sized L. 
+      heterotoma genome revealed 90% of MSEV proteins have coding regions within the 
+      genomic scaffolds. Altogether, these results explain the stable association of 
+      MSEVs with their wasps, and like other wasp structures, their vertical 
+      inheritance. While our results do not rule out a viral origin of MSEVs, they 
+      suggest that a similar strategy for co-opting cellular machinery for immune 
+      suppression may be shared by other wasps to gain advantage over their hosts. 
+      These results are relevant to our understanding of the evolution of figitid and 
+      related wasp species.
+CI  - Copyright (c) 2020 Wey et al.
+FAU - Wey, Brian
+AU  - Wey B
+AUID- ORCID: 0000-0003-0895-5584
+AD  - Biology Department, The City College of New York, 160 Convent Avenue, New York, 
+      10031.
+AD  - PhD Program in Biology, The Graduate Center of the City University of New York.
+FAU - Heavner, Mary Ellen
+AU  - Heavner ME
+AD  - Biology Department, The City College of New York, 160 Convent Avenue, New York, 
+      10031.
+AD  - PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, 365 Fifth Avenue, New York, 10016.
+AD  - Laboratory of Host-Pathogen Biology, Rockefeller University, 1230 York Ave, New 
+      York, 10065.
+FAU - Wittmeyer, Kameron T
+AU  - Wittmeyer KT
+AUID- ORCID: 0000-0003-2461-3488
+AD  - USDA-ARS, Beneficial Insect Introductions Research Unit, Newark, DE 19713, and.
+FAU - Briese, Thomas
+AU  - Briese T
+AUID- ORCID: 0000-0002-4819-8963
+AD  - Center of Infection and Immunity, and Department of Epidemiology, Mailman School 
+      of Public Health, Columbia University, New York, 10032.
+FAU - Hopper, Keith R
+AU  - Hopper KR
+AUID- ORCID: 0000-0002-8197-2519
+AD  - USDA-ARS, Beneficial Insect Introductions Research Unit, Newark, DE 19713, and.
+FAU - Govind, Shubha
+AU  - Govind S
+AUID- ORCID: 0000-0002-6436-639X
+AD  - Biology Department, The City College of New York, 160 Convent Avenue, New York, 
+      10031, sgovind@ccny.cuny.edu.
+AD  - PhD Program in Biology, The Graduate Center of the City University of New York.
+AD  - PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, 365 Fifth Avenue, New York, 10016.
+LA  - eng
+GR  - F31 GM111052/GM/NIGMS NIH HHS/United States
+GR  - G12 MD007603/MD/NIMHD NIH HHS/United States
+GR  - P20 GM103446/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200107
+PL  - England
+TA  - G3 (Bethesda)
+JT  - G3 (Bethesda, Md.)
+JID - 101566598
+RN  - 0 (Insect Proteins)
+RN  - 0 (Proteome)
+RN  - 0 (Wasp Venoms)
+SB  - IM
+MH  - Animals
+MH  - Drosophila/immunology/parasitology
+MH  - Extracellular Vesicles/*genetics/metabolism
+MH  - Female
+MH  - Insect Proteins/*genetics/metabolism
+MH  - Male
+MH  - Proteome/genetics/metabolism
+MH  - Transcriptome
+MH  - Wasp Venoms/*genetics/metabolism
+MH  - Wasps/*genetics/pathogenicity
+PMC - PMC6945029
+OTO - NOTNLM
+OT  - Drosophila
+OT  - Extracellular vesicle
+OT  - Leptopilina heterotoma
+OT  - VLP
+OT  - endoparasitoid wasp
+OT  - host-parasite
+OT  - immune suppression
+OT  - organelle
+OT  - whole genome sequencing
+EDAT- 2019/11/05 06:00
+MHDA- 2020/06/09 06:00
+PMCR- 2019/11/01
+CRDT- 2019/11/03 06:00
+PHST- 2019/11/05 06:00 [pubmed]
+PHST- 2020/06/09 06:00 [medline]
+PHST- 2019/11/03 06:00 [entrez]
+PHST- 2019/11/01 00:00 [pmc-release]
+AID - g3.119.400349 [pii]
+AID - GGG_400349 [pii]
+AID - 10.1534/g3.119.400349 [doi]
+PST - epublish
+SO  - G3 (Bethesda). 2020 Jan 7;10(1):1-12. doi: 10.1534/g3.119.400349.

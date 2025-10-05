@@ -1,0 +1,186 @@
+PMID- 40243802
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250417
+LR  - 20250423
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 26
+IP  - 7
+DP  - 2025 Mar 27
+TI  - Molecular Mechanism of Microgravity-Induced Intestinal Flora Dysbiosis on the 
+      Abnormalities of Liver and Brain Metabolism.
+LID - 10.3390/ijms26073094 [doi]
+LID - 3094
+AB  - Space flight has many adverse effects on the physiological functions of 
+      astronauts. Certain similarities have been observed in some physiological 
+      processes of rodents and astronauts in space, although there are also 
+      differences. These similarities make rodents helpful models for initial 
+      investigations into space-induced physiological changes. This study uses a 
+      3D-Clinostat to simulate microgravity and explores the role of microgravity in 
+      space flight-induced liver and brain abnormalities by comparing changes in the 
+      gut microbiota, serum metabolites, and the function and physiological 
+      biochemistry of liver and brain tissues between the simulated microgravity (SMG) 
+      group mice and the wild type (WT) group mice. The study, based on 
+      hematoxylin-eosin (HE) staining, 16S sequencing technology, and non-targeted 
+      metabolomics analysis, shows that the gut tissue morphology of the SMG group mice 
+      is abnormal, and the structure of the gut microbiota and the serum metabolite 
+      profile are imbalanced. Furthermore, using PICRUST 2 technology, we have 
+      predicted the functions of the gut microbiota and serum metabolites, and the 
+      results indicate that the liver metabolism and functions (including lipid 
+      metabolism, amino acid metabolism, and sugar metabolism, etc.) of the SMG group 
+      mice are disrupted, and the brain tissue metabolism and functions (including 
+      neurotransmitters and hormone secretion, etc.) are abnormal, suggesting a close 
+      relationship between microgravity and liver metabolic dysfunction and brain 
+      dysfunction. Additionally, the high similarity in the structure of the gut 
+      microbiota and serum metabolite profile between the fecal microbiota transplant 
+      (FMT) group mice and the SMG group mice, and the physiological and biochemical 
+      differences in liver and brain tissues compared to the WT group mice, suggest 
+      that microgravity induces imbalances in the gut microbiota, which in turn 
+      triggers abnormalities in liver and brain metabolism and function. Finally, 
+      through MetaMapp analysis and Pearson correlation analysis, we found that valeric 
+      acid, a metabolite of gut microbiota, is more likely to be the key metabolite 
+      that relates to microgravity-induced gut microbiota abnormalities, disorders of 
+      amino acid and lipid metabolism, and further induced metabolic or functional 
+      disorders in the liver and brain. This study has significant practical 
+      application value for deepening the understanding of the adaptability of living 
+      organisms in the space environment.
+FAU - Xiong, Yi
+AU  - Xiong Y
+AD  - School of Chemistry and Chemical Engineering, Harbin Institute of Technology, 
+      Harbin 150001, China.
+AD  - National and Local Joint Engineering Laboratory for Synthesis, Harbin Institute 
+      of Technology, Harbin 150001, China.
+AD  - School of Medicine and Health, Harbin Institute of Technology, Harbin 150001, 
+      China.
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+FAU - Guo, Jianguo
+AU  - Guo J
+AD  - National Human Diseases Animal Model Resource Center, National Center of 
+      Technology Innovation for Animal Model, State Key Laboratory of Respiratory 
+      Health and Multimorbidity, NHC Key Laboratory of Comparative Medicine, Beijing 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Beijing Engineering Research Center for Experimental Animal Models of Human 
+      Critical Diseases, Institute of Laboratory Animal Science, CAMS & PUMC, Beijing 
+      100021, China.
+FAU - Yu, Wenchen
+AU  - Yu W
+AD  - School of Chemistry and Chemical Engineering, Harbin Institute of Technology, 
+      Harbin 150001, China.
+AD  - National and Local Joint Engineering Laboratory for Synthesis, Harbin Institute 
+      of Technology, Harbin 150001, China.
+AD  - School of Medicine and Health, Harbin Institute of Technology, Harbin 150001, 
+      China.
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+FAU - Zeng, Deyong
+AU  - Zeng D
+AD  - National and Local Joint Engineering Laboratory for Synthesis, Harbin Institute 
+      of Technology, Harbin 150001, China.
+AD  - School of Medicine and Health, Harbin Institute of Technology, Harbin 150001, 
+      China.
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+FAU - Song, Chenchen
+AU  - Song C
+AD  - National Human Diseases Animal Model Resource Center, National Center of 
+      Technology Innovation for Animal Model, State Key Laboratory of Respiratory 
+      Health and Multimorbidity, NHC Key Laboratory of Comparative Medicine, Beijing 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Beijing Engineering Research Center for Experimental Animal Models of Human 
+      Critical Diseases, Institute of Laboratory Animal Science, CAMS & PUMC, Beijing 
+      100021, China.
+FAU - Zhou, Li
+AU  - Zhou L
+AD  - National Human Diseases Animal Model Resource Center, National Center of 
+      Technology Innovation for Animal Model, State Key Laboratory of Respiratory 
+      Health and Multimorbidity, NHC Key Laboratory of Comparative Medicine, Beijing 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Beijing Engineering Research Center for Experimental Animal Models of Human 
+      Critical Diseases, Institute of Laboratory Animal Science, CAMS & PUMC, Beijing 
+      100021, China.
+FAU - Anatolyevna, Nadtochii Liudmila
+AU  - Anatolyevna NL
+AUID- ORCID: 0000-0002-4678-8177
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+AD  - School of Life Sciences, International Research Centre Biotechnologies of the 
+      Third Millennium, ITMO University, St. Petersburg 197101, Russia.
+FAU - Baranenko, Denis
+AU  - Baranenko D
+AUID- ORCID: 0000-0002-9284-4379
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+AD  - School of Life Sciences, International Research Centre Biotechnologies of the 
+      Third Millennium, ITMO University, St. Petersburg 197101, Russia.
+FAU - Xiao, Dan
+AU  - Xiao D
+AD  - National and Local Joint Engineering Laboratory for Synthesis, Harbin Institute 
+      of Technology, Harbin 150001, China.
+AD  - School of Medicine and Health, Harbin Institute of Technology, Harbin 150001, 
+      China.
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+FAU - Zhou, Yingyu
+AU  - Zhou Y
+AD  - National and Local Joint Engineering Laboratory for Synthesis, Harbin Institute 
+      of Technology, Harbin 150001, China.
+AD  - School of Medicine and Health, Harbin Institute of Technology, Harbin 150001, 
+      China.
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+FAU - Lu, Weihong
+AU  - Lu W
+AUID- ORCID: 0000-0002-1051-4043
+AD  - National and Local Joint Engineering Laboratory for Synthesis, Harbin Institute 
+      of Technology, Harbin 150001, China.
+AD  - School of Medicine and Health, Harbin Institute of Technology, Harbin 150001, 
+      China.
+AD  - Zhengzhou Research Institute, Harbin Institute of Technology, Zhengzhou 450000, 
+      China.
+LA  - eng
+PT  - Journal Article
+DEP - 20250327
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Animals
+MH  - *Gastrointestinal Microbiome/physiology
+MH  - *Liver/metabolism/pathology
+MH  - *Brain/metabolism
+MH  - *Dysbiosis/metabolism/microbiology/etiology
+MH  - Mice
+MH  - *Weightlessness/adverse effects
+MH  - Male
+MH  - Space Flight
+MH  - Weightlessness Simulation/adverse effects
+MH  - Mice, Inbred C57BL
+MH  - Metabolomics/methods
+PMC - PMC11988970
+OTO - NOTNLM
+OT  - 3D-Clinostat
+OT  - brain
+OT  - gut microbiota
+OT  - liver
+OT  - metabolic dysfunction
+OT  - microgravity
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/04/17 12:26
+MHDA- 2025/04/17 12:27
+PMCR- 2025/03/27
+CRDT- 2025/04/17 10:15
+PHST- 2025/01/16 00:00 [received]
+PHST- 2025/03/06 00:00 [revised]
+PHST- 2025/03/21 00:00 [accepted]
+PHST- 2025/04/17 12:27 [medline]
+PHST- 2025/04/17 12:26 [pubmed]
+PHST- 2025/04/17 10:15 [entrez]
+PHST- 2025/03/27 00:00 [pmc-release]
+AID - ijms26073094 [pii]
+AID - ijms-26-03094 [pii]
+AID - 10.3390/ijms26073094 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2025 Mar 27;26(7):3094. doi: 10.3390/ijms26073094.

@@ -1,0 +1,99 @@
+PMID- 38989048
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240712
+IS  - 1664-042X (Print)
+IS  - 1664-042X (Electronic)
+IS  - 1664-042X (Linking)
+VI  - 15
+DP  - 2024
+TI  - Upregulation of Amy1 in the salivary glands of mice exposed to a lunar gravity 
+      environment using the multiple artificial gravity research system.
+PG  - 1417719
+LID - 10.3389/fphys.2024.1417719 [doi]
+LID - 1417719
+AB  - Introduction: Space is a unique environment characterized by isolation from 
+      community life and exposure to circadian misalignment, microgravity, and space 
+      radiation. These multiple differences from those experienced on the earth may 
+      cause systemic and local tissue stress. Autonomic nerves, including sympathetic 
+      and parasympathetic nerves, regulate functions in multiple organs. Saliva is 
+      secreted from the salivary gland, which is regulated by autonomic nerves, and 
+      plays several important roles in the oral cavity and digestive processes. The 
+      balance of the autonomic nervous system in the seromucous glands, such as the 
+      submandibular glands, precisely controls serous and mucous saliva. Psychological 
+      stress, radiation damage, and other triggers can cause an imbalance in salivary 
+      secretion systems. A previous study reported that amylase is a stress marker in 
+      behavioral medicine and space flight crews; however, the detailed mechanisms 
+      underlying amylase regulation in the space environment are still unknown. 
+      Methods: In this study, we aimed to elucidate how lunar gravity (1/6 g) changes 
+      mRNA expression patterns in the salivary gland. Using a multiple artificial 
+      gravity research system during space flight in the International Space Station, 
+      we studied the effects of two different gravitational levels, lunar and Earth 
+      gravity, on the submandibular glands of mice. All mice survived, returned to 
+      Earth from space, and their submandibular glands were collected 2 days after 
+      landing. Results: We found that lunar gravity induced the expression of the 
+      salivary amylase gene Amy1; however, no increase in Aqp5 and Ano1, which regulate 
+      water secretion, was observed. In addition, genes involved in the exocrine 
+      system, such as vesicle-associated membrane protein 8 (Vamp8) and small G 
+      proteins, including Rap1 and Rab families, were upregulated under lunar gravity. 
+      Conclusion: These results imply that lunar gravity upregulates salivary amylase 
+      secretion via Rap/Rab signaling and exocytosis via Vamp8. Our study highlights 
+      Amy1 as a potential candidate marker for stress regulation in salivary glands in 
+      the lunar gravity environment.
+CI  - Copyright (c) 2024 Ouchi, Kono, Satou, Kurashima, Yamaguchi, Kimura and Shibukawa.
+FAU - Ouchi, Takehito
+AU  - Ouchi T
+AD  - Department of Physiology, Tokyo Dental College, Tokyo, Japan.
+FAU - Kono, Kyosuke
+AU  - Kono K
+AD  - Department of Physiology, Tokyo Dental College, Tokyo, Japan.
+FAU - Satou, Ryouichi
+AU  - Satou R
+AD  - Department of Epidemiology and Public Health, Tokyo Dental College, Tokyo, Japan.
+FAU - Kurashima, Ryuya
+AU  - Kurashima R
+AD  - Department of Physiology, Tokyo Dental College, Tokyo, Japan.
+FAU - Yamaguchi, Koji
+AU  - Yamaguchi K
+AD  - NeSTRA (Next-Generation Space System Technology Research Association), Yokohama, 
+      Japan.
+FAU - Kimura, Maki
+AU  - Kimura M
+AD  - Department of Physiology, Tokyo Dental College, Tokyo, Japan.
+FAU - Shibukawa, Yoshiyuki
+AU  - Shibukawa Y
+AD  - Department of Physiology, Tokyo Dental College, Tokyo, Japan.
+LA  - eng
+PT  - Journal Article
+DEP - 20240626
+PL  - Switzerland
+TA  - Front Physiol
+JT  - Frontiers in physiology
+JID - 101549006
+PMC - PMC11233762
+OTO - NOTNLM
+OT  - amy1
+OT  - lunar gravity
+OT  - microarray
+OT  - salivary gland
+OT  - small G protein
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest. The author(s) declared that they were an editorial board 
+      member of Frontiers, at the time of submission. This had no impact on the peer 
+      review process and the final decision.
+EDAT- 2024/07/11 06:42
+MHDA- 2024/07/11 06:43
+PMCR- 2024/06/26
+CRDT- 2024/07/11 04:34
+PHST- 2024/04/15 00:00 [received]
+PHST- 2024/06/04 00:00 [accepted]
+PHST- 2024/07/11 06:43 [medline]
+PHST- 2024/07/11 06:42 [pubmed]
+PHST- 2024/07/11 04:34 [entrez]
+PHST- 2024/06/26 00:00 [pmc-release]
+AID - 1417719 [pii]
+AID - 10.3389/fphys.2024.1417719 [doi]
+PST - epublish
+SO  - Front Physiol. 2024 Jun 26;15:1417719. doi: 10.3389/fphys.2024.1417719. 
+      eCollection 2024.

@@ -1,0 +1,109 @@
+PMID- 35302846
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240923
+IS  - 2375-2548 (Electronic)
+IS  - 2375-2548 (Linking)
+VI  - 8
+IP  - 11
+DP  - 2022 Mar 18
+TI  - Piezo1 regulates the regenerative capacity of skeletal muscles via orchestration 
+      of stem cell morphological states.
+PG  - eabn0485
+LID - 10.1126/sciadv.abn0485 [doi]
+LID - eabn0485
+AB  - Muscle stem cells (MuSCs) are essential for tissue homeostasis and regeneration, 
+      but the potential contribution of MuSC morphology to in vivo function remains 
+      unknown. Here, we demonstrate that quiescent MuSCs are morphologically 
+      heterogeneous and exhibit different patterns of cellular protrusions. We 
+      classified quiescent MuSCs into three functionally distinct stem cell states: 
+      responsive, intermediate, and sensory. We demonstrate that the shift between 
+      different stem cell states promotes regeneration and is regulated by the sensing 
+      protein Piezo1. Pharmacological activation of Piezo1 is sufficient to prime MuSCs 
+      toward more responsive cells. Piezo1 deletion in MuSCs shifts the distribution 
+      toward less responsive cells, mimicking the disease phenotype we find in 
+      dystrophic muscles. We further demonstrate that Piezo1 reactivation ameliorates 
+      the MuSC morphological and regenerative defects of dystrophic muscles. These 
+      findings advance our fundamental understanding of how stem cells respond to 
+      injury and identify Piezo1 as a key regulator for adjusting stem cell states 
+      essential for regeneration.
+FAU - Ma, Nuoying
+AU  - Ma N
+AUID- ORCID: 0000-0003-4562-9892
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+AD  - Bioengineering Graduate Program, University of Pennsylvania, Philadelphia, PA 
+      19104, USA.
+FAU - Chen, Delia
+AU  - Chen D
+AUID- ORCID: 0000-0003-1889-8720
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Lee, Ji-Hyung
+AU  - Lee JH
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Kuri, Paola
+AU  - Kuri P
+AUID- ORCID: 0000-0003-4219-8417
+AD  - Department of Dermatology, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Hernandez, Edward Blake
+AU  - Hernandez EB
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Kocan, Jacob
+AU  - Kocan J
+AUID- ORCID: 0000-0002-2754-8549
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Mahmood, Hamd
+AU  - Mahmood H
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Tichy, Elisia D
+AU  - Tichy ED
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Rompolas, Panteleimon
+AU  - Rompolas P
+AUID- ORCID: 0000-0001-9135-7651
+AD  - Department of Dermatology, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+AD  - Department of Cell and Developmental Biology, Perelman School of Medicine, 
+      University of Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Mourkioti, Foteini
+AU  - Mourkioti F
+AUID- ORCID: 0000-0002-7119-6640
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+AD  - Department of Cell and Developmental Biology, Perelman School of Medicine, 
+      University of Pennsylvania, Philadelphia, PA 19104, USA.
+AD  - Penn Institute for Regenerative Medicine, Musculoskeletal Program, Perelman 
+      School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA.
+LA  - eng
+GR  - R01 AR075914/AR/NIAMS NIH HHS/United States
+GR  - R01 EY030599/EY/NEI NIH HHS/United States
+GR  - R01 HL146662/HL/NHLBI NIH HHS/United States
+GR  - S10 OD021633/OD/NIH HHS/United States
+PT  - Journal Article
+DEP - 20220318
+PL  - United States
+TA  - Sci Adv
+JT  - Science advances
+JID - 101653440
+SB  - IM
+PMC - PMC8932657
+EDAT- 2022/03/19 06:00
+MHDA- 2022/03/19 06:01
+PMCR- 2022/03/18
+CRDT- 2022/03/18 17:15
+PHST- 2022/03/18 17:15 [entrez]
+PHST- 2022/03/19 06:00 [pubmed]
+PHST- 2022/03/19 06:01 [medline]
+PHST- 2022/03/18 00:00 [pmc-release]
+AID - abn0485 [pii]
+AID - 10.1126/sciadv.abn0485 [doi]
+PST - ppublish
+SO  - Sci Adv. 2022 Mar 18;8(11):eabn0485. doi: 10.1126/sciadv.abn0485. Epub 2022 Mar 
+      18.

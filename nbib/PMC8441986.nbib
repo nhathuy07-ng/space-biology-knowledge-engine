@@ -1,0 +1,242 @@
+PMID- 33242410
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211108
+LR  - 20240404
+IS  - 2211-1247 (Electronic)
+VI  - 33
+IP  - 10
+DP  - 2020 Dec 8
+TI  - Circulating miRNA Spaceflight Signature Reveals Targets for Countermeasure 
+      Development.
+PG  - 108448
+LID - S2211-1247(20)31437-6 [pii]
+LID - 10.1016/j.celrep.2020.108448 [doi]
+AB  - We have identified and validated a spaceflight-associated microRNA (miRNA) 
+      signature that is shared by rodents and humans in response to simulated, 
+      short-duration and long-duration spaceflight. Previous studies have identified 
+      miRNAs that regulate rodent responses to spaceflight in low-Earth orbit, and we 
+      have confirmed the expression of these proposed spaceflight-associated miRNAs in 
+      rodents reacting to simulated spaceflight conditions. Moreover, astronaut samples 
+      from the NASA Twins Study confirmed these expression signatures in miRNA 
+      sequencing, single-cell RNA sequencing (scRNA-seq), and single-cell assay for 
+      transposase accessible chromatin (scATAC-seq) data. Additionally, a subset of 
+      these miRNAs (miR-125, miR-16, and let-7a) was found to regulate vascular damage 
+      caused by simulated deep space radiation. To demonstrate the physiological 
+      relevance of key spaceflight-associated miRNAs, we utilized antagomirs to inhibit 
+      their expression and successfully rescue simulated deep-space-radiation-mediated 
+      damage in human 3D vascular constructs.
+CI  - Copyright (c) 2020 The Authors. Published by Elsevier Inc. All rights reserved.
+FAU - Malkani, Sherina
+AU  - Malkani S
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA 94035, USA.
+FAU - Chin, Christopher R
+AU  - Chin CR
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Cekanaviciute, Egle
+AU  - Cekanaviciute E
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Mortreux, Marie
+AU  - Mortreux M
+AD  - Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical 
+      School, Boston, MA 02215, USA.
+FAU - Okinula, Hazeem
+AU  - Okinula H
+AD  - Center for Radiological Research, Columbia University, New York, NY 10032, USA.
+FAU - Tarbier, Marcel
+AU  - Tarbier M
+AD  - Science for Life Laboratory, Department of Molecular Biosciences, the Wenner-Gren 
+      Institute, Stockholm University, Stockholm, Sweden.
+FAU - Schreurs, Ann-Sofie
+AU  - Schreurs AS
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Shirazi-Fard, Yasaman
+AU  - Shirazi-Fard Y
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Rodriguez, Deyra N
+AU  - Rodriguez DN
+AD  - New England Biolabs, Ipswich, MA, USA.
+FAU - Sexton, Brittany S
+AU  - Sexton BS
+AD  - New England Biolabs, Ipswich, MA, USA.
+FAU - Butler, Daniel
+AU  - Butler D
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Verma, Akanksha
+AU  - Verma A
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Bezdan, Daniela
+AU  - Bezdan D
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA; Institute 
+      of Medical Virology and Epidemiology of Viral Diseases, University Hospital, 
+      Tubingen, Germany.
+FAU - Durmaz, Ceyda
+AU  - Durmaz C
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Melnick, Ari
+AU  - Melnick A
+AD  - Department of Medicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Li, Sheng
+AU  - Li S
+AD  - The Jackson Laboratories, Farmington, CT, USA.
+FAU - Garrett-Bakelman, Francine
+AU  - Garrett-Bakelman F
+AD  - Department of Medicine, Weill Cornell Medicine, New York, NY, USA; Department of 
+      Medicine, University of Virginia School of Medicine, Charlottesville, VA, USA; 
+      Department of Biochemistry and Molecular Genetics, University of Virginia School 
+      of Medicine, Charlottesville, VA, USA.
+FAU - Fromm, Bastian
+AU  - Fromm B
+AD  - Science for Life Laboratory, Department of Molecular Biosciences, the Wenner-Gren 
+      Institute, Stockholm University, Stockholm, Sweden.
+FAU - Afshinnekoo, Ebrahim
+AU  - Afshinnekoo E
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Langhorst, Brad W
+AU  - Langhorst BW
+AD  - New England Biolabs, Ipswich, MA, USA.
+FAU - Dimalanta, Eileen T
+AU  - Dimalanta ET
+AD  - New England Biolabs, Ipswich, MA, USA.
+FAU - Cheng-Campbell, Margareth
+AU  - Cheng-Campbell M
+AD  - Center for Biotechnology & Interdisciplinary Studies, Rensselaer Polytechnic 
+      Institute, Troy, NY 12180, USA.
+FAU - Blaber, Elizabeth
+AU  - Blaber E
+AD  - Center for Biotechnology & Interdisciplinary Studies, Rensselaer Polytechnic 
+      Institute, Troy, NY 12180, USA; Universities Space Research Association, Space 
+      Biosciences Division, NASA Ames Research Center, Mountain View, CA 94035, USA.
+FAU - Schisler, Jonathan C
+AU  - Schisler JC
+AD  - McAllister Heart Institute, Department of Pharmacology, and Department of 
+      Pathology and Lab Medicine, The University of North Carolina at Chapel Hill, 
+      Chapel Hill, NC 27599, USA.
+FAU - Vanderburg, Charles
+AU  - Vanderburg C
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA 02142, USA.
+FAU - Friedlander, Marc R
+AU  - Friedlander MR
+AD  - Science for Life Laboratory, Department of Molecular Biosciences, the Wenner-Gren 
+      Institute, Stockholm University, Stockholm, Sweden.
+FAU - McDonald, J Tyson
+AU  - McDonald JT
+AD  - Department of Radiation Medicine, Georgetown University School of Medicine, 
+      Washington DC 20007, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Rutkove, Seward
+AU  - Rutkove S
+AD  - Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical 
+      School, Boston, MA 02215, USA.
+FAU - Grabham, Peter
+AU  - Grabham P
+AD  - Center for Radiological Research, Columbia University, New York, NY 10032, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA; The 
+      WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, USA; The Feil Family Brain and Mind Research Institute, Weill Cornell 
+      Medicine, New York, NY, USA. Electronic address: chm2042@med.cornell.edu.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA; Stanley Center for Psychiatric Research, Broad Institute of MIT and 
+      Harvard, Cambridge, MA 02142, USA. Electronic address: afshin.beheshti@nasa.gov.
+LA  - eng
+GR  - R01 AG066710/AG/NIA NIH HHS/United States
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20201125
+PL  - United States
+TA  - Cell Rep
+JT  - Cell reports
+JID - 101573691
+RN  - 0 (Circulating MicroRNA)
+RN  - 0 (MicroRNAs)
+SB  - IM
+MH  - Animals
+MH  - Circulating MicroRNA/*genetics
+MH  - Female
+MH  - Gene Expression
+MH  - Gene Expression Profiling/methods
+MH  - Humans
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred BALB C
+MH  - MicroRNAs/*genetics
+MH  - Middle Aged
+MH  - Rats
+MH  - Sequence Analysis, RNA/methods
+MH  - Space Flight
+MH  - Transcriptome/genetics
+MH  - Weightlessness/*adverse effects
+MH  - Weightlessness Simulation/methods
+PMC - PMC8441986
+MID - NIHMS1653539
+OTO - NOTNLM
+OT  - NASA
+OT  - Twins Study
+OT  - antagomirs
+OT  - miRNA-seq
+OT  - microRNA
+OT  - microgravity
+OT  - scATAC-seq
+OT  - scRNA-seq
+OT  - space radiation
+OT  - spaceflight
+COIS- Declaration of Interests The authors declare no competing interests.
+EDAT- 2020/11/27 06:00
+MHDA- 2021/11/09 06:00
+PMCR- 2021/09/15
+CRDT- 2020/11/26 20:07
+PHST- 2020/06/18 00:00 [received]
+PHST- 2020/11/02 00:00 [revised]
+PHST- 2020/11/06 00:00 [accepted]
+PHST- 2020/11/27 06:00 [pubmed]
+PHST- 2021/11/09 06:00 [medline]
+PHST- 2020/11/26 20:07 [entrez]
+PHST- 2021/09/15 00:00 [pmc-release]
+AID - S2211-1247(20)31437-6 [pii]
+AID - 10.1016/j.celrep.2020.108448 [doi]
+PST - ppublish
+SO  - Cell Rep. 2020 Dec 8;33(10):108448. doi: 10.1016/j.celrep.2020.108448. Epub 2020 
+      Nov 25.

@@ -1,0 +1,114 @@
+PMID- 25024843
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20140715
+LR  - 20211021
+IS  - 2044-5040 (Print)
+IS  - 2044-5040 (Electronic)
+IS  - 2044-5040 (Linking)
+VI  - 4
+DP  - 2014
+TI  - Absence of gamma-sarcoglycan alters the response of p70S6 kinase to mechanical 
+      perturbation in murine skeletal muscle.
+PG  - 13
+LID - 10.1186/2044-5040-4-13 [doi]
+AB  - BACKGROUND: The dystrophin glycoprotein complex (DGC) is located at the 
+      sarcolemma of muscle fibers, providing structural integrity. Mutations in and 
+      loss of DGC proteins cause a spectrum of muscular dystrophies. When only the 
+      sarcoglycan subcomplex is absent, muscles display severe myofiber degeneration, 
+      but little susceptibility to contractile damage, suggesting that disease occurs 
+      not by structural deficits but through aberrant signaling, namely, loss of normal 
+      mechanotransduction signaling through the sarcoglycan complex. We extended our 
+      previous studies on mechanosensitive, gamma-sarcoglycan-dependent ERK1/2 
+      phosphorylation, to determine whether additional pathways are altered with the 
+      loss of gamma-sarcoglycan. METHODS: We examined mechanotransduction in the presence 
+      and absence of gamma-sarcoglycan, using C2C12 myotubes, and primary cultures and 
+      isolated muscles from C57Bl/6 (C57) and gamma-sarcoglycan-null (gamma-SG(-/-)) mice. All 
+      were subjected to cyclic passive stretch. Signaling protein phosphorylation was 
+      determined by immunoblotting of lysates from stretched and non-stretched samples. 
+      Calcium dependence was assessed by maintaining muscles in calcium-free or 
+      tetracaine-supplemented Ringer's solution. Dependence on mTOR was determined by 
+      stretching isolated muscles in the presence or absence of rapamycin. RESULTS: 
+      C2C12 myotube stretch caused a robust increase in P-p70S6K, but decreased P-FAK 
+      and P-ERK2. Neither Akt nor ERK1 were responsive to passive stretch. Similar but 
+      non-significant trends were observed in C57 primary cultures in response to 
+      stretch, and gamma-SG(-/-) cultures displayed no p70S6K response. In contrast, in 
+      isolated muscles, p70S6K was mechanically responsive. Basal p70S6K activation was 
+      elevated in muscles of gamma-SG(-/-) mice, in a calcium-independent manner. p70S6K 
+      activation increased with stretch in both C57 and gamma-SG(-/-) isolated muscles, and 
+      was sustained in gamma-SG(-/-) muscles, unlike the transient response in C57 muscles. 
+      Rapamycin treatment blocked all of p70S6K activation in stretched C57 muscles, 
+      and reduced downstream S6RP phosphorylation. However, even though rapamycin 
+      treatment decreased p70S6K activation in stretched gamma-SG(-/-) muscles, S6RP 
+      phosphorylation remained elevated. CONCLUSIONS: p70S6K is an important component 
+      of gamma-sarcoglycan-dependent mechanotransduction in skeletal muscle. Our results 
+      suggest that loss of gamma-sarcoglycan uncouples the response of p70S6K to stretch 
+      and implies that gamma-sarcoglycan is important for inactivation of this pathway. 
+      Overall, we assert that altered load-sensing mechanisms exist in muscular 
+      dystrophies where the sarcoglycans are absent.
+FAU - Moorwood, Catherine
+AU  - Moorwood C
+AD  - Department of Anatomy and Cell Biology, School of Dental Medicine, University of 
+      Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University 
+      of Pennsylvania, Philadelphia, PA, USA.
+FAU - Philippou, Anastassios
+AU  - Philippou A
+AD  - Department of Anatomy and Cell Biology, School of Dental Medicine, University of 
+      Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University 
+      of Pennsylvania, Philadelphia, PA, USA ; Current address: Department of 
+      Physiology, Medical School, National and Kapodistrian University of Athens, 
+      Goudi, Athens, Greece.
+FAU - Spinazzola, Janelle
+AU  - Spinazzola J
+AD  - Department of Anatomy and Cell Biology, School of Dental Medicine, University of 
+      Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University 
+      of Pennsylvania, Philadelphia, PA, USA.
+FAU - Keyser, Benjamin
+AU  - Keyser B
+AD  - Department of Anatomy and Cell Biology, School of Dental Medicine, University of 
+      Pennsylvania, Philadelphia, PA, USA.
+FAU - Macarak, Edward J
+AU  - Macarak EJ
+AD  - Department of Anatomy and Cell Biology, School of Dental Medicine, University of 
+      Pennsylvania, Philadelphia, PA, USA ; Current address: Department of Dermatology 
+      and Cutaneous Biology, Jefferson University College of Medicine, Philadelphia, 
+      PA, USA.
+FAU - Barton, Elisabeth R
+AU  - Barton ER
+AD  - Department of Anatomy and Cell Biology, School of Dental Medicine, University of 
+      Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University 
+      of Pennsylvania, Philadelphia, PA, USA.
+LA  - eng
+GR  - U54 AR052646/AR/NIAMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20140701
+PL  - England
+TA  - Skelet Muscle
+JT  - Skeletal muscle
+JID - 101561193
+PMC - PMC4095884
+OTO - NOTNLM
+OT  - ERK1/2
+OT  - Limb girdle muscular dystrophy
+OT  - Load-sensing
+OT  - Mechano-sensing
+OT  - Mechanotransduction
+OT  - S6K
+OT  - Sarcoglycan
+OT  - Sarcoglycanopathies
+OT  - p70S6 kinase
+OT  - p70S6K
+EDAT- 2014/07/16 06:00
+MHDA- 2014/07/16 06:01
+PMCR- 2014/07/01
+CRDT- 2014/07/16 06:00
+PHST- 2014/03/25 00:00 [received]
+PHST- 2014/05/29 00:00 [accepted]
+PHST- 2014/07/16 06:00 [entrez]
+PHST- 2014/07/16 06:00 [pubmed]
+PHST- 2014/07/16 06:01 [medline]
+PHST- 2014/07/01 00:00 [pmc-release]
+AID - 2044-5040-4-13 [pii]
+AID - 10.1186/2044-5040-4-13 [doi]
+PST - epublish
+SO  - Skelet Muscle. 2014 Jul 1;4:13. doi: 10.1186/2044-5040-4-13. eCollection 2014.

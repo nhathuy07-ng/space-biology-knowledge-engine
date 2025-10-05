@@ -1,0 +1,96 @@
+PMID- 36499021
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20221216
+LR  - 20221222
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 23
+IP  - 23
+DP  - 2022 Nov 24
+TI  - A New Role of NAP1L1 in Megakaryocytes and Human Platelets.
+LID - 10.3390/ijms232314694 [doi]
+LID - 14694
+AB  - Platelets (PLTs) are anucleate and considered incapable of nuclear functions. 
+      Contrastingly, nuclear proteins were detected in human PLTs. For most of these 
+      proteins, it is unclear if nuclear or alternatively assigned functions are 
+      performed, a question we wanted to address for nuclear assembly protein 1like 1 
+      (NAP1L1). Using a wide array of molecular methods, including RNAseq, co-IP, 
+      overexpression and functional assays, we explored expression pattern and 
+      functionality of NAP1L1 in PLTs, and CD34(+)-derived megakaryocytes (MKs). NAP1L1 
+      is expressed in PLTs and MKs. Co-IP experiments revealed that 
+      dihydrolipolylysine-residue acetyltransferase (DLAT encoded protein PDC-E2, ODP2) 
+      dynamically interacts with NAP1L1. PDC-E2 is part of the mitochondrial 
+      pyruvate-dehydrogenase (PDH) multi-enzyme complex, playing a crucial role in 
+      maintaining cellular respiration, and promoting ATP-synthesis via the respiratory 
+      chain. Since altered mitochondrial function is a hallmark of infectious 
+      syndromes, we analyzed PDH activity in PLTs from septic patients demonstrating 
+      increased activity, paralleling NAP1L1 expression levels. MKs PDH activity 
+      decreased following an LPS-challenge. Furthermore, overexpression of NAP1L1 
+      significantly altered the ability of MKs to form proplatelet extensions, 
+      diminishing thrombopoiesis. These results indicate that NAP1L1 performs in other 
+      than nucleosome-assembly functions in PTLs and MKs, binding a key mitochondrial 
+      protein as a potential chaperone, and gatekeeper, influencing PDH activity and 
+      thrombopoiesis.
+FAU - Freitag, Martin
+AU  - Freitag M
+AUID- ORCID: 0000-0003-2649-5710
+AD  - Department of Cardiac Surgery, Heart Center Leipzig-University Hospital, 04289 
+      Leipzig, Germany.
+FAU - Schwertz, Hansjorg
+AU  - Schwertz H
+AD  - Molecular Medicine Program, University of Utah, Salt Lake City, UT 84112, USA.
+AD  - Division of Occupational Medicine, University of Utah, Salt Lake City, UT 84112, 
+      USA.
+AD  - Occupational Medicine at Billings Clinic Bozeman, Bozeman, MT 59715, USA.
+LA  - eng
+GR  - Lichtenberg-Professor/Volkswagen Foundation/
+GR  - 80NSSC22K0255/NASA/NASA/United States
+GR  - MF_HJ-FVMM-FVCM-2014_06051/Molecular Medicine at the University of Greifswald/
+PT  - Journal Article
+DEP - 20221124
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Nuclear Proteins)
+RN  - 0 (Antigens, CD34)
+RN  - 0 (NAP1L1 protein, human)
+RN  - 0 (Nucleosome Assembly Protein 1)
+SB  - IM
+MH  - Humans
+MH  - *Nuclear Proteins/metabolism
+MH  - *Megakaryocytes/metabolism
+MH  - Blood Platelets/metabolism
+MH  - Thrombopoiesis
+MH  - Antigens, CD34/metabolism
+MH  - Nucleosome Assembly Protein 1/metabolism
+PMC - PMC9737020
+OTO - NOTNLM
+OT  - DLAT
+OT  - NAP1L1
+OT  - ODP2
+OT  - PDC-E2
+OT  - co-immunoprecipitation
+OT  - megakaryocytes
+OT  - overexpression
+OT  - platelets
+OT  - protein interactions
+OT  - sepsis
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/12/12 06:00
+MHDA- 2022/12/15 06:00
+PMCR- 2022/11/24
+CRDT- 2022/12/11 01:17
+PHST- 2022/10/12 00:00 [received]
+PHST- 2022/11/18 00:00 [revised]
+PHST- 2022/11/21 00:00 [accepted]
+PHST- 2022/12/11 01:17 [entrez]
+PHST- 2022/12/12 06:00 [pubmed]
+PHST- 2022/12/15 06:00 [medline]
+PHST- 2022/11/24 00:00 [pmc-release]
+AID - ijms232314694 [pii]
+AID - ijms-23-14694 [pii]
+AID - 10.3390/ijms232314694 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2022 Nov 24;23(23):14694. doi: 10.3390/ijms232314694.

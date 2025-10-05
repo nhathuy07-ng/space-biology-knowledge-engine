@@ -1,0 +1,107 @@
+PMID- 36143436
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220928
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 9
+DP  - 2022 Sep 8
+TI  - Simulated Micro-, Lunar, and Martian Gravities on Earth-Effects on Escherichia 
+      coli Growth, Phenotype, and Sensitivity to Antibiotics.
+LID - 10.3390/life12091399 [doi]
+LID - 1399
+AB  - Bacterial behavior has been studied under microgravity conditions, but very 
+      little is known about it under lunar and Martian gravitational regimes. An 
+      Earth-based approach was designed and implemented using inclined clinostats and 
+      an in-house-developed code to determine the optimal clinorotation angular speed 
+      for bacterial liquid cultures of 5 RPM. With this setup, growth dynamics, 
+      phenotypic changes, and sensitivity to antibiotics (minimum inhibitory 
+      concentration (MIC) of two different classes of antibiotics) for three 
+      Escherichia coli strains (including uropathogenic) were examined under simulated 
+      micro-, lunar, and Martian gravities. The results included increased growth under 
+      simulated micro- and lunar gravities for some strains, and higher concentrations 
+      of antibiotics needed under simulated lunar gravity with respect to simulated 
+      micro- and Martian gravities. Clinostat-produced results can be considered 
+      suggestive but not determinative of what might be expected in altered gravity, as 
+      there is still a need to systematically verify these simulation devices' ability 
+      to accurately replicate phenomena observed in space. Nevertheless, this approach 
+      serves as a baseline to start interrogating key cellular and molecular aspects 
+      relevant to microbial processes on the lunar and Martian surfaces.
+FAU - Allen, Lily A
+AU  - Allen LA
+AD  - BioServe Space Technologies, University of Colorado Boulder, Boulder, CO 80309, 
+      USA.
+AD  - Smead Aerospace Engineering Sciences Department, University of Colorado Boulder, 
+      Boulder, CO 80309, USA.
+FAU - Kalani, Amir H
+AU  - Kalani AH
+AUID- ORCID: 0000-0002-5418-7961
+AD  - Molecular, Cellular and Developmental Biology Department, University of Colorado 
+      Boulder, Boulder, CO 80309, USA.
+FAU - Estante, Frederico
+AU  - Estante F
+AD  - Smead Aerospace Engineering Sciences Department, University of Colorado Boulder, 
+      Boulder, CO 80309, USA.
+FAU - Rosengren, Aaron J
+AU  - Rosengren AJ
+AD  - Department of Mechanical and Aerospace Engineering, University of California San 
+      Diego, San Diego, CA 92093, USA.
+FAU - Stodieck, Louis
+AU  - Stodieck L
+AUID- ORCID: 0000-0001-9867-5644
+AD  - BioServe Space Technologies, University of Colorado Boulder, Boulder, CO 80309, 
+      USA.
+AD  - Smead Aerospace Engineering Sciences Department, University of Colorado Boulder, 
+      Boulder, CO 80309, USA.
+FAU - Klaus, David
+AU  - Klaus D
+AD  - Smead Aerospace Engineering Sciences Department, University of Colorado Boulder, 
+      Boulder, CO 80309, USA.
+FAU - Zea, Luis
+AU  - Zea L
+AD  - BioServe Space Technologies, University of Colorado Boulder, Boulder, CO 80309, 
+      USA.
+AD  - Smead Aerospace Engineering Sciences Department, University of Colorado Boulder, 
+      Boulder, CO 80309, USA.
+LA  - eng
+GR  - 80NSSC18K1468/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20220908
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9502502
+OTO - NOTNLM
+OT  - MIC
+OT  - UTI
+OT  - aggregation
+OT  - cell size
+OT  - ciprofloxacin
+OT  - clinostat
+OT  - gentamicin
+OT  - minimum inhibitory concentration
+OT  - rpoS
+OT  - spaceflight
+OT  - urinary tract infection
+COIS- The authors declare no conflict of interest. The funders had no role in the 
+      design of the study; in the collection, analyses, or interpretation of data; in 
+      the writing of the manuscript; or in the decision to publish the results.
+EDAT- 2022/09/24 06:00
+MHDA- 2022/09/24 06:01
+PMCR- 2022/09/08
+CRDT- 2022/09/23 01:30
+PHST- 2022/08/12 00:00 [received]
+PHST- 2022/08/25 00:00 [revised]
+PHST- 2022/08/29 00:00 [accepted]
+PHST- 2022/09/23 01:30 [entrez]
+PHST- 2022/09/24 06:00 [pubmed]
+PHST- 2022/09/24 06:01 [medline]
+PHST- 2022/09/08 00:00 [pmc-release]
+AID - life12091399 [pii]
+AID - life-12-01399 [pii]
+AID - 10.3390/life12091399 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Sep 8;12(9):1399. doi: 10.3390/life12091399.

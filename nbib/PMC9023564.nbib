@@ -1,0 +1,129 @@
+PMID- 35449136
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220425
+LR  - 20250530
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 13
+IP  - 1
+DP  - 2022 Apr 21
+TI  - Emergence of novel cephalopod gene regulation and expression through large-scale 
+      genome reorganization.
+PG  - 2172
+LID - 10.1038/s41467-022-29694-7 [doi]
+LID - 2172
+AB  - Coleoid cephalopods (squid, cuttlefish, octopus) have the largest nervous system 
+      among invertebrates that together with many lineage-specific morphological traits 
+      enables complex behaviors. The genomic basis underlying these innovations remains 
+      unknown. Using comparative and functional genomics in the model squid Euprymna 
+      scolopes, we reveal the unique genomic, topological, and regulatory organization 
+      of cephalopod genomes. We show that coleoid cephalopod genomes have been 
+      extensively restructured compared to other animals, leading to the emergence of 
+      hundreds of tightly linked and evolutionary unique gene clusters 
+      (microsyntenies). Such novel microsyntenies correspond to topological 
+      compartments with a distinct regulatory structure and contribute to complex 
+      expression patterns. In particular, we identify a set of microsyntenies 
+      associated with cephalopod innovations (MACIs) broadly enriched in cephalopod 
+      nervous system expression. We posit that the emergence of MACIs was instrumental 
+      to cephalopod nervous system evolution and propose that microsyntenic profiling 
+      will be central to understanding cephalopod innovations.
+CI  - (c) 2022. The Author(s).
+FAU - Schmidbaur, Hannah
+AU  - Schmidbaur H
+AUID- ORCID: 0000-0002-0099-7491
+AD  - Department of Neurosciences and Developmental Biology, University of Vienna, 
+      Vienna, Austria.
+FAU - Kawaguchi, Akane
+AU  - Kawaguchi A
+AD  - Institute for Molecular Pathology, Vienna, Austria.
+FAU - Clarence, Tereza
+AU  - Clarence T
+AD  - Biomolecular Modelling Laboratory, The Francis Crick Institute, London, UK.
+FAU - Fu, Xiao
+AU  - Fu X
+AUID- ORCID: 0000-0002-8611-891X
+AD  - Biomolecular Modelling Laboratory, The Francis Crick Institute, London, UK.
+FAU - Hoang, Oi Pui
+AU  - Hoang OP
+AD  - Department of Neurosciences and Developmental Biology, University of Vienna, 
+      Vienna, Austria.
+FAU - Zimmermann, Bob
+AU  - Zimmermann B
+AUID- ORCID: 0000-0003-2354-0408
+AD  - Department of Neurosciences and Developmental Biology, University of Vienna, 
+      Vienna, Austria.
+FAU - Ritschard, Elena A
+AU  - Ritschard EA
+AD  - Department of Neurosciences and Developmental Biology, University of Vienna, 
+      Vienna, Austria.
+AD  - Department of Biology and Evolution of Marine Organisms, Stazione Zoologica Anton 
+      Dohrn, Naples, Italy.
+FAU - Weissenbacher, Anton
+AU  - Weissenbacher A
+AD  - Vienna Zoo, Maxingstrasse 13b, 1130, Vienna, Austria.
+FAU - Foster, Jamie S
+AU  - Foster JS
+AUID- ORCID: 0000-0001-8603-4006
+AD  - Department of Microbiology and Cell Science, University of Florida, Space Life 
+      Science Lab, Merritt Island, FL, USA.
+FAU - Nyholm, Spencer V
+AU  - Nyholm SV
+AD  - Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT, 
+      USA.
+FAU - Bates, Paul A
+AU  - Bates PA
+AUID- ORCID: 0000-0003-0621-0925
+AD  - Biomolecular Modelling Laboratory, The Francis Crick Institute, London, UK.
+FAU - Albertin, Caroline B
+AU  - Albertin CB
+AUID- ORCID: 0000-0003-0933-7665
+AD  - Bell Center for Regenerative Biology and Tissue Engineering, Marine Biological 
+      Laboratory, Woods Hole, MA, USA. calbertin@mbl.edu.
+FAU - Tanaka, Elly
+AU  - Tanaka E
+AUID- ORCID: 0000-0003-4240-2158
+AD  - Institute for Molecular Pathology, Vienna, Austria. elly.tanaka@imp.ac.at.
+FAU - Simakov, Oleg
+AU  - Simakov O
+AUID- ORCID: 0000-0002-3585-4511
+AD  - Department of Neurosciences and Developmental Biology, University of Vienna, 
+      Vienna, Austria. oleg.simakov@univie.ac.at.
+LA  - eng
+GR  - FC001003/MRC_/Medical Research Council/United Kingdom
+GR  - FC001003/WT_/Wellcome Trust/United Kingdom
+GR  - FC001003/WT_/Wellcome Trust/United Kingdom
+GR  - P 30686/FWF_/Austrian Science Fund FWF/Austria
+GR  - FC0001003/CRUK_/Cancer Research UK/United Kingdom
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20220421
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - Animals
+MH  - *Cephalopoda/genetics
+MH  - Decapodiformes/genetics
+MH  - Genome/genetics
+MH  - Genomics
+MH  - Invertebrates/genetics
+PMC - PMC9023564
+COIS- The authors declare no competing interests.
+EDAT- 2022/04/23 06:00
+MHDA- 2022/04/26 06:00
+PMCR- 2022/04/21
+CRDT- 2022/04/22 05:21
+PHST- 2020/08/19 00:00 [received]
+PHST- 2022/03/28 00:00 [accepted]
+PHST- 2022/04/22 05:21 [entrez]
+PHST- 2022/04/23 06:00 [pubmed]
+PHST- 2022/04/26 06:00 [medline]
+PHST- 2022/04/21 00:00 [pmc-release]
+AID - 10.1038/s41467-022-29694-7 [pii]
+AID - 29694 [pii]
+AID - 10.1038/s41467-022-29694-7 [doi]
+PST - epublish
+SO  - Nat Commun. 2022 Apr 21;13(1):2172. doi: 10.1038/s41467-022-29694-7.

@@ -1,0 +1,99 @@
+PMID- 32625217
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200928
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 11
+DP  - 2020
+TI  - Hardware Validation of the Advanced Plant Habitat on ISS: Canopy Photosynthesis 
+      in Reduced Gravity.
+PG  - 673
+LID - 10.3389/fpls.2020.00673 [doi]
+LID - 673
+AB  - The Advanced Plant Habitat (APH) is the largest research plant growth facility 
+      deployed on the International Space Station (ISS). APH is a fully enclosed, 
+      closed-loop plant life support system with an environmentally controlled growth 
+      chamber designed for conducting both fundamental and applied plant research 
+      during experiments extending as long as 135 days. APH was delivered to the ISS in 
+      parts aboard two commercial resupply missions: OA-7 in April 2017 and SpaceX-11 
+      in June 2017, and was assembled and installed in the Japanese Experiment Module 
+      Kibo in November 2018. We report here on a 7-week-long hardware validation test 
+      that utilized a root module planted with both Arabidopsis (cv. Col 0) and wheat 
+      (cv. Apogee) plants. The validation test examined the APH's ability to control 
+      light intensity, spectral quality, humidity, CO(2) concentration, photoperiod, 
+      temperature, and root zone moisture using commanding from ground facilities at 
+      the Kennedy Space Center (KSC). The test also demonstrated the execution of 
+      programmed experiment profiles that scheduled: (1) changes in environmental 
+      combinations (e.g., a daily photoperiod at constant relative humidity), (2) 
+      predetermined photographic events using the three APH cameras [overhead, 
+      sideview, and sideview near-infrared (NIR)], and (3) execution of experimental 
+      sequences during the life cycle of a crop (e.g., measure photosynthetic CO(2) 
+      drawdown experiments). Arabidopsis and wheat were grown in microgravity to 
+      demonstrate crew procedures, planting protocols and watering schemes within APH. 
+      The ability of APH to contain plant debris was assessed during the harvest of 
+      mature Arabidopsis plants. Wheat provided a large evaporative load that tested 
+      root zone moisture control and the recovery of transpired water by condensation. 
+      The wheat canopy was also used to validate the ability of APH to measure gas 
+      exchange of plants from non-invasive gas exchange measurements (i.e., canopy 
+      photosynthesis and respiration). These features were evaluated by executing 
+      experiment profiles that utilized the CO(2) drawdown technique to measure daily 
+      rates of canopy photosynthesis and dark-period CO(2) increase for respiration. 
+      This hardware validation test confirmed that APH can measure fundamental plant 
+      responses to spaceflight conditions.
+CI  - Copyright (c) 2020 Monje, Richards, Carver, Dimapilis, Levine, Dufour and Onate.
+FAU - Monje, Oscar
+AU  - Monje O
+AD  - AECOM Management Services Inc., LASSO, Kennedy Space Center, Merritt Island, FL, 
+      United States.
+FAU - Richards, Jeffrey T
+AU  - Richards JT
+AD  - AECOM Management Services Inc., LASSO, Kennedy Space Center, Merritt Island, FL, 
+      United States.
+FAU - Carver, John A
+AU  - Carver JA
+AD  - TOSC, Jacobs Technology, Kennedy Space Center, Merritt Island, FL, United States.
+FAU - Dimapilis, Dinah I
+AU  - Dimapilis DI
+AD  - NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States.
+FAU - Levine, Howard G
+AU  - Levine HG
+AD  - NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States.
+FAU - Dufour, Nicole F
+AU  - Dufour NF
+AD  - NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States.
+FAU - Onate, Bryan G
+AU  - Onate BG
+AD  - NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20200618
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC7314936
+OTO - NOTNLM
+OT  - Apogee Wheat
+OT  - Arabidopsis
+OT  - ISS spaceflight environment
+OT  - NASA APH
+OT  - canopy photosynthesis
+OT  - controlled environment agriculture
+OT  - elevated CO2
+OT  - microgravity
+EDAT- 2020/07/07 06:00
+MHDA- 2020/07/07 06:01
+PMCR- 2020/01/01
+CRDT- 2020/07/07 06:00
+PHST- 2019/12/02 00:00 [received]
+PHST- 2020/04/29 00:00 [accepted]
+PHST- 2020/07/07 06:00 [entrez]
+PHST- 2020/07/07 06:00 [pubmed]
+PHST- 2020/07/07 06:01 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2020.00673 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2020 Jun 18;11:673. doi: 10.3389/fpls.2020.00673. eCollection 
+      2020.

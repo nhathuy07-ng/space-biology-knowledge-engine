@@ -1,0 +1,113 @@
+PMID- 22238616
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20120514
+LR  - 20250529
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2012
+TI  - New insights into the bacterial fitness-associated mechanisms revealed by the 
+      characterization of large plasmids of an avian pathogenic E. coli.
+PG  - e29481
+LID - 10.1371/journal.pone.0029481 [doi]
+LID - e29481
+AB  - Extra-intestinal pathogenic E. coli (ExPEC), including avian pathogenic E. coli 
+      (APEC), pose a considerable threat to both human and animal health, with illness 
+      causing substantial economic loss. APEC strain chi7122 (O78ratioK80ratioH9), containing 
+      three large plasmids [pChi7122-1 (IncFIB/FIIA-FIC), pChi7122-2 (IncFII), and 
+      pChi7122-3 (IncI(2))]; and a small plasmid pChi7122-4 (ColE2-like), has been used 
+      for many years as a model strain to study the molecular mechanisms of ExPEC 
+      pathogenicity and zoonotic potential. We previously sequenced and characterized 
+      the plasmid pChi7122-1 and determined its importance in systemic APEC infection; 
+      however the roles of the other pChi7122 plasmids were still ambiguous. Herein we 
+      present the sequence of the remaining pChi7122 plasmids, confirming that 
+      pChi7122-2 and pChi7122-3 encode an ABC iron transport system (eitABCD) and a 
+      putative type IV fimbriae respectively, whereas pChi7122-4 is a cryptic plasmid. 
+      New features were also identified, including a gene cluster on pChi7122-2 that is 
+      not present in other E. coli strains but is found in Salmonella serovars and is 
+      predicted to encode the sugars catabolic pathways. In vitro evaluation of the 
+      APEC chi7122 derivative strains with the three large plasmids, either individually 
+      or in combinations, provided new insights into the role of plasmids in biofilm 
+      formation, bile and acid tolerance, and the interaction of E. coli strains with 
+      3-D cultures of intestinal epithelial cells. In this study, we show that the 
+      nature and combinations of plasmids, as well as the background of the host 
+      strains, have an effect on these phenomena. Our data reveal new insights into the 
+      role of extra-chromosomal sequences in fitness and diversity of ExPEC in their 
+      phenotypes.
+FAU - Mellata, Melha
+AU  - Mellata M
+AD  - The Biodesign Institute, Arizona State University, Tempe, Arizona, United States 
+      of America. melha.mellata@asu.edu
+FAU - Maddux, Jacob T
+AU  - Maddux JT
+FAU - Nam, Timothy
+AU  - Nam T
+FAU - Thomson, Nicholas
+AU  - Thomson N
+FAU - Hauser, Heidi
+AU  - Hauser H
+FAU - Stevens, Mark P
+AU  - Stevens MP
+FAU - Mukhopadhyay, Suman
+AU  - Mukhopadhyay S
+FAU - Sarker, Shameema
+AU  - Sarker S
+FAU - Crabbe, Aurelie
+AU  - Crabbe A
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+FAU - Santander, Javier
+AU  - Santander J
+FAU - Curtiss, Roy 3rd
+AU  - Curtiss R 3rd
+LA  - eng
+GR  - BB/E001661/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - BBS/E/D/20320000/BB_/Biotechnology and Biological Sciences Research 
+      Council/United Kingdom
+GR  - R21 AI090416/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20120104
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (DNA, Bacterial)
+RN  - 0 (Virulence Factors)
+SB  - IM
+MH  - Animals
+MH  - Antigenic Variation/genetics
+MH  - Base Sequence
+MH  - Birds/genetics/*microbiology
+MH  - Chickens/genetics/microbiology
+MH  - DNA, Bacterial/genetics
+MH  - Escherichia coli/*genetics/pathogenicity
+MH  - Escherichia coli Infections/genetics/veterinary
+MH  - Genetic Fitness/*genetics
+MH  - Immune Evasion/genetics
+MH  - Models, Biological
+MH  - Models, Molecular
+MH  - Molecular Sequence Data
+MH  - Plasmids/analysis/*genetics
+MH  - Poultry Diseases/genetics/microbiology
+MH  - Virulence Factors/chemistry/genetics
+PMC - PMC3251573
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2012/01/13 06:00
+MHDA- 2012/05/15 06:00
+PMCR- 2012/01/04
+CRDT- 2012/01/13 06:00
+PHST- 2011/06/20 00:00 [received]
+PHST- 2011/11/29 00:00 [accepted]
+PHST- 2012/01/13 06:00 [entrez]
+PHST- 2012/01/13 06:00 [pubmed]
+PHST- 2012/05/15 06:00 [medline]
+PHST- 2012/01/04 00:00 [pmc-release]
+AID - PONE-D-11-11077 [pii]
+AID - 10.1371/journal.pone.0029481 [doi]
+PST - ppublish
+SO  - PLoS One. 2012;7(1):e29481. doi: 10.1371/journal.pone.0029481. Epub 2012 Jan 4.

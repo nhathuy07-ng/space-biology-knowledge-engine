@@ -1,0 +1,102 @@
+PMID- 28662188
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171002
+LR  - 20220330
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 12
+IP  - 6
+DP  - 2017
+TI  - Genetic dissection of the Arabidopsis spaceflight transcriptome: Are some 
+      responses dispensable for the physiological adaptation of plants to spaceflight?
+PG  - e0180186
+LID - 10.1371/journal.pone.0180186 [doi]
+LID - e0180186
+AB  - Experimentation on the International Space Station has reached the stage where 
+      repeated and nuanced transcriptome studies are beginning to illuminate the 
+      structural and metabolic differences between plants grown in space compared to 
+      plants on the Earth. Genes that are important in establishing the spaceflight 
+      responses are being identified, their roles in spaceflight physiological 
+      adaptation are increasingly understood, and the fact that different genotypes 
+      adapt differently is recognized. However, the basic question of whether these 
+      spaceflight responses are actually required for survival has yet to be posed, and 
+      the fundamental notion that spaceflight responses may be non-adaptive has yet to 
+      be explored. Therefore the experiments presented here were designed to ask if 
+      portions of the plant spaceflight response can be genetically removed without 
+      causing loss of spaceflight survival and without causing increased stress 
+      responses. The CARA experiment compared the spaceflight transcriptome responses 
+      in the root tips of two Arabidopsis ecotypes, Col-0 and WS, as well as that of a 
+      PhyD mutant of Col-0. When grown with the ambient light of the ISS, phyD plants 
+      displayed a significantly reduced spaceflight transcriptome response compared to 
+      Col-0, suggesting that altering the activity of a single gene can actually 
+      improve spaceflight adaptation by reducing the transcriptome cost of 
+      physiological adaptation. The WS genotype showed an even simpler spaceflight 
+      transcriptome response in the ambient light of the ISS, more broadly indicating 
+      that the plant genotype can be manipulated to reduce the cost of spaceflight 
+      adaptation, as measured by transcriptional response. These differential genotypic 
+      responses suggest that genetic manipulation could further reduce, or perhaps 
+      eliminate the metabolic cost of spaceflight adaptation. When plants were 
+      germinated and then left in the dark on the ISS, the WS genotype actually mounted 
+      a larger transcriptome response than Col-0, suggesting that the in-space light 
+      environment affects physiological adaptation, which implies that manipulating the 
+      local habitat can also substantially impact the metabolic cost of spaceflight 
+      adaptation.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AUID- ORCID: 0000-0003-2211-2604
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, 
+      Florida, United States of America.
+FAU - Sng, Natasha J
+AU  - Sng NJ
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, 
+      Florida, United States of America.
+FAU - Zupanska, Agata K
+AU  - Zupanska AK
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, 
+      Florida, United States of America.
+FAU - Krishnamurthy, Aparna
+AU  - Krishnamurthy A
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, 
+      Florida, United States of America.
+FAU - Schultz, Eric R
+AU  - Schultz ER
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, 
+      Florida, United States of America.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, 
+      Florida, United States of America.
+AD  - Interdisciplinary Center for Biotechnology and Research, University of Florida, 
+      Gainesville, Florida, United States of America.
+LA  - eng
+PT  - Journal Article
+DEP - 20170629
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+SB  - IM
+MH  - Adaptation, Physiological/*genetics
+MH  - Arabidopsis/*genetics/*physiology
+MH  - Genes, Plant
+MH  - Germination
+MH  - *Space Flight
+MH  - *Transcriptome
+PMC - PMC5491145
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2017/07/01 06:00
+MHDA- 2017/10/03 06:00
+PMCR- 2017/06/29
+CRDT- 2017/06/30 06:00
+PHST- 2017/04/27 00:00 [received]
+PHST- 2017/06/12 00:00 [accepted]
+PHST- 2017/06/30 06:00 [entrez]
+PHST- 2017/07/01 06:00 [pubmed]
+PHST- 2017/10/03 06:00 [medline]
+PHST- 2017/06/29 00:00 [pmc-release]
+AID - PONE-D-17-16327 [pii]
+AID - 10.1371/journal.pone.0180186 [doi]
+PST - epublish
+SO  - PLoS One. 2017 Jun 29;12(6):e0180186. doi: 10.1371/journal.pone.0180186. 
+      eCollection 2017.

@@ -1,0 +1,119 @@
+PMID- 32348348
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200715
+LR  - 20200715
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 15
+IP  - 4
+DP  - 2020
+TI  - Crewmember microbiome may influence microbial composition of ISS habitable 
+      surfaces.
+PG  - e0231838
+LID - 10.1371/journal.pone.0231838 [doi]
+LID - e0231838
+AB  - The International Space Station (ISS) is a complex built environment physically 
+      isolated from Earth. Assessing the interplay between the microbial community of 
+      the ISS and its crew is important for preventing biomedical and structural 
+      complications for long term human spaceflight missions. In this study, we 
+      describe one crewmember's microbial profile from body swabs of mouth, nose, ear, 
+      skin and saliva that were collected at eight different time points pre-, during 
+      and post-flight. Additionally, environmental surface samples from eight different 
+      habitable locations in the ISS were collected from two flights. Environmental 
+      samples from one flight were collected by the crewmember and samples from the 
+      next flight were collected after the crewmember departed. The microbial 
+      composition in both environment and crewmember samples was measured using shotgun 
+      metagenomic sequencing and processed using the Livermore Metagenomics Analysis 
+      Toolkit. Ordination of sample to sample distances showed that of the eight crew 
+      body sites analyzed, skin, nostril, and ear samples are more similar in microbial 
+      composition to the ISS surfaces than mouth and saliva samples; and that the 
+      microbial composition of the crewmember's skin samples are more closely related 
+      to the ISS surface samples collected by the crewmember on the same flight than 
+      ISS surface samples collected by other crewmembers on different flights. In these 
+      collections, species alpha diversity in saliva samples appears to decrease during 
+      flight and rebound after returning to Earth. This is the first study to compare 
+      the ISS microbiome to a crewmember's microbiome via shotgun metagenomic 
+      sequencing. We observed that the microbiome of the surfaces inside the ISS 
+      resemble those of the crew's skin. These data support future crew and ISS 
+      microbial surveillance efforts and the design of preventive measures to maintain 
+      crew habitat onboard spacecraft destined for long term space travel.
+FAU - Avila-Herrera, Aram
+AU  - Avila-Herrera A
+AD  - Computating Directorate, Lawrence Livermore National Laboratory, Livermore, 
+      California, United States of America.
+FAU - Thissen, James
+AU  - Thissen J
+AD  - Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, California, United States of America.
+FAU - Urbaniak, Camilla
+AU  - Urbaniak C
+AD  - Biotechnology and Planetary Protection Group, NASA Jet Propulsion Laboratory, 
+      Pasadena, California, United States of America.
+FAU - Be, Nicholas A
+AU  - Be NA
+AD  - Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, California, United States of America.
+FAU - Smith, David J
+AU  - Smith DJ
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AD  - KBRwyle, NASA Ames Research Center, Moffett Field, California, United States of 
+      America.
+AD  - Department of Pharmaceutical Chemistry, University of California San Francisco, 
+      San Francisco, California, United States of America.
+FAU - Mehta, Satish
+AU  - Mehta S
+AD  - Microbiology Lab, Wyle Laboratories, NASA Johnson Space Center, Houston, Texas, 
+      United States of America.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, NASA Jet Propulsion Laboratory, 
+      Pasadena, California, United States of America.
+FAU - Jaing, Crystal
+AU  - Jaing C
+AUID- ORCID: 0000-0001-9933-3005
+AD  - Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, California, United States of America.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200429
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (DNA, Bacterial)
+SB  - IM
+MH  - *Astronauts
+MH  - DNA, Bacterial/genetics/isolation & purification
+MH  - *Ecological Systems, Closed
+MH  - Environmental Monitoring/methods
+MH  - Humans
+MH  - Metagenome/genetics
+MH  - Microbiota/*genetics
+MH  - Saliva/microbiology
+MH  - Skin/microbiology
+MH  - Space Flight/*instrumentation
+MH  - *Spacecraft
+MH  - Time Factors
+PMC - PMC7190111
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2020/04/30 06:00
+MHDA- 2020/07/16 06:00
+PMCR- 2020/04/29
+CRDT- 2020/04/30 06:00
+PHST- 2019/12/30 00:00 [received]
+PHST- 2020/04/01 00:00 [accepted]
+PHST- 2020/04/30 06:00 [entrez]
+PHST- 2020/04/30 06:00 [pubmed]
+PHST- 2020/07/16 06:00 [medline]
+PHST- 2020/04/29 00:00 [pmc-release]
+AID - PONE-D-19-35981 [pii]
+AID - 10.1371/journal.pone.0231838 [doi]
+PST - epublish
+SO  - PLoS One. 2020 Apr 29;15(4):e0231838. doi: 10.1371/journal.pone.0231838. 
+      eCollection 2020.

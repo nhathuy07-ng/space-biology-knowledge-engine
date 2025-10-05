@@ -1,0 +1,219 @@
+PMID- 38862573
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240615
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 14
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Aging and putative frailty biomarkers are altered by spaceflight.
+PG  - 13098
+LID - 10.1038/s41598-024-57948-5 [doi]
+LID - 13098
+AB  - Human space exploration poses inherent risks to astronauts' health, leading to 
+      molecular changes that can significantly impact their well-being. These 
+      alterations encompass genomic instability, mitochondrial dysfunction, increased 
+      inflammation, homeostatic dysregulation, and various epigenomic changes. 
+      Remarkably, these changes bear similarities to those observed during the aging 
+      process on Earth. However, our understanding of the connection between these 
+      molecular shifts and disease development in space remains limited. Frailty 
+      syndrome, a clinical syndrome associated with biological aging, has not been 
+      comprehensively investigated during spaceflight. To bridge this knowledge gap, we 
+      leveraged murine data obtained from NASA's GeneLab, along with astronaut data 
+      gathered from the JAXA and Inspiration4 missions. Our objective was to assess the 
+      presence of biological markers and pathways related to frailty, aging, and 
+      sarcopenia within the spaceflight context. Through our analysis, we identified 
+      notable changes in gene expression patterns that may be indicative of the 
+      development of a frailty-like condition during space missions. These findings 
+      suggest that the parallels between spaceflight and the aging process may extend 
+      to encompass frailty as well. Consequently, further investigations exploring the 
+      utility of a frailty index in monitoring astronaut health appear to be warranted.
+CI  - (c) 2024. The Author(s).
+FAU - Camera, Andrea
+AU  - Camera A
+AD  - Intitute of Basic Medical Sciences, University of Oslo, Oslo, Norway.
+FAU - Tabetah, Marshall
+AU  - Tabetah M
+AD  - Department of Agricultural and Biological Engineering, Purdue University, West 
+      Lafayette, IN, 47907, USA.
+FAU - Castaneda, Veronica
+AU  - Castaneda V
+AD  - Faculty of Medicine, Universidad de los Andes, Santiago, Chile.
+FAU - Kim, JangKeun
+AU  - Kim J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Galsinh, Aman Singh
+AU  - Galsinh AS
+AD  - School of Medicine, Medical Sciences and Nutrition, University of Aberdeen, 
+      Aberdeen, AB24 3FX, UK.
+FAU - Haro-Vinueza, Alissen
+AU  - Haro-Vinueza A
+AD  - Biologia, Colegio de Ciencias Biologicas y Ambientales COCIBA, Universidad San 
+      Francisco de Quito USFQ, Quito, Ecuador.
+FAU - Salinas, Ivonne
+AU  - Salinas I
+AD  - Escuela de Medicina, Colegio de Ciencias de La Salud COCSA, Universidad San 
+      Francisco de Quito USFQ, Quito, Ecuador.
+FAU - Seylani, Allen
+AU  - Seylani A
+AD  - Riverside-School of Medicine, University of California, Riverside, CA, USA.
+FAU - Arif, Shehbeel
+AU  - Arif S
+AD  - Center for Data-Driven Discovery in Biomedicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+AD  - Division of Neurosurgery, Children's Hospital of Philadelphia, Philadelphia, PA, 
+      USA.
+FAU - Das, Saswati
+AU  - Das S
+AD  - Atal Bihari Vajpayee Institute of Medical Sciences, Dr. Ram Manohar Lohia 
+      Hospital, New Delhi, India.
+FAU - Mori, Marcelo A
+AU  - Mori MA
+AD  - Department of Biochemistry and Tissue Biology, Institute of Biology, Universidade 
+      Estadual de Campinas, Campinas, SP, Brazil.
+AD  - Obesity and Comorbidities Research Center (OCRC), Universidade Estadual de 
+      Campinas, Campinas, SP, Brazil.
+FAU - Carano, Anthony
+AU  - Carano A
+AD  - Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic 
+      Medicine, Ohio University, Athens, OH, 45701, USA.
+FAU - de Oliveira, Lorraine Christine
+AU  - de Oliveira LC
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+AD  - Federal University of Sao Paulo (UNIFESP), Sao Paulo, Brazil.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AD  - Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, 
+      Japan.
+AD  - Department of Genome Biology, Faculty of Medicine, University of Tsukuba, 
+      Ibaraki, 305-8575, Japan.
+FAU - Barker, Richard
+AU  - Barker R
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI, USA.
+FAU - Zaksas, Victoria
+AU  - Zaksas V
+AD  - Center for Translational Data Science, University of Chicago, Chicago, IL, 60637, 
+      USA.
+AD  - Clever Research Lab, Springfield, IL, 62704, USA.
+FAU - Goel, Chirag
+AU  - Goel C
+AD  - Northwestern University Feinberg School of Medicine, Chicago, IL, 60611, USA.
+FAU - Dimokidis, Eleni
+AU  - Dimokidis E
+AD  - Amazon Web Services, Osaka, Kita Ward, Japan.
+FAU - Taylor, Deanne M
+AU  - Taylor DM
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia, Philadelphia, PA, 19041, USA.
+AD  - Department of Pediatrics, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA, 19104, USA.
+FAU - Jeong, Jisu
+AU  - Jeong J
+AD  - Translational-Transdisciplinary Research Center, Clinical Research Institute, 
+      Kyung Hee University Hospital at Gangdong, School of Medicine, Kyung Hee 
+      University, Seoul, South Korea.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Porterfield, D Marshall
+AU  - Porterfield DM
+AD  - Department of Agricultural and Biological Engineering, Purdue University, West 
+      Lafayette, IN, 47907, USA.
+FAU - Diaz, Juan Esteban
+AU  - Diaz JE
+AD  - Data Science Institute, School of Business, Universidad San Francisco de Quito 
+      USFQ, Quito, Ecuador.
+FAU - Caicedo, Andres
+AU  - Caicedo A
+AD  - Instituto de Investigaciones en Biomedicina iBioMed, Universidad San Francisco de 
+      Quito USFQ, Quito, Ecuador.
+AD  - Mito-Act Research Consortium, Quito, Ecuador.
+AD  - Colegio de Ciencias de la Salud, Escuela de Medicina, Universidad San Francisco 
+      de Quito USFQ, Quito, Ecuador.
+FAU - Schisler, Jonathan C
+AU  - Schisler JC
+AD  - McAllister Heart Institute and Department of Pharmacology, The University of 
+      North Carolina at Chapel Hill, Chapel Hill, NC, USA.
+FAU - Laiakis, Evagelia C
+AU  - Laiakis EC
+AD  - Department of Oncology, Department of Biochemistry and Molecular and Cellular 
+      Biology, Georgetown University, Washington, DC, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Kim, Man S
+AU  - Kim MS
+AD  - Translational-Transdisciplinary Research Center, Clinical Research Institute, 
+      Kyung Hee University Hospital at Gangdong, School of Medicine, Kyung Hee 
+      University, Seoul, South Korea.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AD  - Blue Marble Space Institute of Science, Exobiology Branch, NASA Ames Research 
+      Center, Moffett Field, CA, USA.
+AD  - Space Research Within Reach, San Francisco, CA, USA.
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic 
+      Medicine, Ohio University, Athens, OH, 45701, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA. afshin.beheshti@nasa.gov.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA. afshin.beheshti@nasa.gov.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - 2022R1F1A1071814/National Research Foundation of Korea/
+GR  - NSSC22K0278/NASA/NASA/United States
+GR  - 2022- 21220897/ANID-Subdireccion de Capital Humano/Doctorado Nacional/
+GR  - 80NSSC19K0883/NASA/NASA/United States
+GR  - P01 CA214274/CA/NCI NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+RN  - 0 (Biomarkers)
+SB  - IM
+MH  - *Space Flight
+MH  - *Frailty
+MH  - *Biomarkers
+MH  - *Aging/genetics
+MH  - Animals
+MH  - Mice
+MH  - Humans
+MH  - Astronauts
+MH  - Male
+MH  - Weightlessness/adverse effects
+MH  - Sarcopenia/metabolism
+PMC - PMC11166946
+COIS- The authors declare no competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:21
+PHST- 2023/07/31 00:00 [received]
+PHST- 2024/03/23 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:21 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41598-024-57948-5 [pii]
+AID - 57948 [pii]
+AID - 10.1038/s41598-024-57948-5 [doi]
+PST - epublish
+SO  - Sci Rep. 2024 Jun 11;14(1):13098. doi: 10.1038/s41598-024-57948-5.

@@ -1,0 +1,93 @@
+PMID- 33080015
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210126
+LR  - 20210126
+IS  - 1362-4962 (Electronic)
+IS  - 0305-1048 (Print)
+IS  - 0305-1048 (Linking)
+VI  - 49
+IP  - D1
+DP  - 2021 Jan 8
+TI  - NASA GeneLab: interfaces for the exploration of space omics data.
+PG  - D1515-D1522
+LID - 10.1093/nar/gkaa887 [doi]
+AB  - The mission of NASA's GeneLab database (https://genelab.nasa.gov/) is to collect, 
+      curate, and provide access to the genomic, transcriptomic, proteomic and 
+      metabolomic (so-called 'omics') data from biospecimens flown in space or exposed 
+      to simulated space stressors, maximizing their utilization. This large collection 
+      of data enables the exploration of molecular network responses to space 
+      environments using a systems biology approach. We review here the various 
+      components of the GeneLab platform, including the new data repository web 
+      interface, and the GeneLab Online Data Entry (GEODE) web portal, which will 
+      support the expansion of the database in the future to include companion 
+      non-omics assay data. We discuss our design for GEODE, particularly how it 
+      promotes investigators providing more accurate metadata, reducing the curation 
+      effort required of GeneLab staff. We also introduce here a new GeneLab 
+      Application Programming Interface (API) specifically designed to support tools 
+      for the visualization of processed omics data. We review the outreach efforts by 
+      GeneLab to utilize the spaceflight data in the repository to generate novel 
+      discoveries and develop new hypotheses, including spearheading data analysis 
+      working groups, and a high school student training program. All these efforts are 
+      aimed ultimately at supporting precision risk management for human space 
+      exploration.
+CI  - (c) The Author(s) 2020. Published by Oxford University Press on behalf of Nucleic 
+      Acids Research.
+FAU - Berrios, Daniel C
+AU  - Berrios DC
+AD  - USRA/NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Galazka, Jonathan
+AU  - Galazka J
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Grigorev, Kirill
+AU  - Grigorev K
+AD  - Weill Cornell Medicine, New York, NY 10065, USA.
+FAU - Gebre, Samrawit
+AU  - Gebre S
+AD  - KBR/NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - England
+TA  - Nucleic Acids Res
+JT  - Nucleic acids research
+JID - 0411011
+SB  - IM
+MH  - Animals
+MH  - Astronauts
+MH  - Bacteria/genetics/metabolism
+MH  - *Databases, Genetic
+MH  - Fishes/genetics/metabolism
+MH  - Gene Expression Regulation
+MH  - *Genome
+MH  - Humans
+MH  - Information Dissemination
+MH  - Insecta/genetics/metabolism
+MH  - Internet
+MH  - Mice
+MH  - Nematoda/genetics/metabolism
+MH  - Plants/genetics/metabolism
+MH  - *Software
+MH  - Space Flight
+MH  - *Weightlessness
+MH  - Weightlessness Simulation
+PMC - PMC7778922
+EDAT- 2020/10/21 06:00
+MHDA- 2021/01/27 06:00
+PMCR- 2020/10/20
+CRDT- 2020/10/20 17:10
+PHST- 2020/10/06 00:00 [accepted]
+PHST- 2020/09/16 00:00 [revised]
+PHST- 2020/08/21 00:00 [received]
+PHST- 2020/10/21 06:00 [pubmed]
+PHST- 2021/01/27 06:00 [medline]
+PHST- 2020/10/20 17:10 [entrez]
+PHST- 2020/10/20 00:00 [pmc-release]
+AID - 5932845 [pii]
+AID - gkaa887 [pii]
+AID - 10.1093/nar/gkaa887 [doi]
+PST - ppublish
+SO  - Nucleic Acids Res. 2021 Jan 8;49(D1):D1515-D1522. doi: 10.1093/nar/gkaa887.

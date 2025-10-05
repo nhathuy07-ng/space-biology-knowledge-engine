@@ -1,0 +1,90 @@
+PMID- 20435763
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20100907
+LR  - 20211020
+IS  - 1098-5336 (Electronic)
+IS  - 0099-2240 (Print)
+IS  - 0099-2240 (Linking)
+VI  - 76
+IP  - 13
+DP  - 2010 Jul
+TI  - New device for high-throughput viability screening of flow biofilms.
+PG  - 4136-42
+LID - 10.1128/AEM.03065-09 [doi]
+AB  - Control of biofilms requires rapid methods to identify compounds effective 
+      against them and to isolate resistance-compromised mutants for identifying genes 
+      involved in enhanced biofilm resistance. While rapid screening methods for 
+      microtiter plate well ("static") biofilms are available, there are no methods for 
+      such screening of continuous flow biofilms ("flow biofilms"). Since the latter 
+      biofilms more closely approximate natural biofilms, development of a 
+      high-throughput (HTP) method for screening them is desirable. We describe here a 
+      new method using a device comprised of microfluidic channels and a distributed 
+      pneumatic pump (BioFlux) that provides fluid flow to 96 individual biofilms. This 
+      device allows fine control of continuous or intermittent fluid flow over a broad 
+      range of flow rates, and the use of a standard well plate format provides 
+      compatibility with plate readers. We show that use of green fluorescent protein 
+      (GFP)-expressing bacteria, staining with propidium iodide, and measurement of 
+      fluorescence with a plate reader permit rapid and accurate determination of 
+      biofilm viability. The biofilm viability measured with the plate reader agreed 
+      with that determined using plate counts, as well as with the results of 
+      fluorescence microscope image analysis. Using BioFlux and the plate reader, we 
+      were able to rapidly screen the effects of several antimicrobials on the 
+      viability of Pseudomonas aeruginosa PAO1 flow biofilms.
+FAU - Benoit, Michael R
+AU  - Benoit MR
+AD  - Microbiology & Immunology Department, Stanford University, Stanford, CA 
+      94305-5124, USA.
+FAU - Conant, Carolyn G
+AU  - Conant CG
+FAU - Ionescu-Zanetti, Cristian
+AU  - Ionescu-Zanetti C
+FAU - Schwartz, Michael
+AU  - Schwartz M
+FAU - Matin, A
+AU  - Matin A
+LA  - eng
+GR  - F32 GM077827/GM/NIGMS NIH HHS/United States
+GR  - R43 GM083384/GM/NIGMS NIH HHS/United States
+GR  - 1R43GM083384-01A1/GM/NIGMS NIH HHS/United States
+GR  - F32-GM077827/GM/NIGMS NIH HHS/United States
+PT  - Evaluation Study
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20100430
+PL  - United States
+TA  - Appl Environ Microbiol
+JT  - Applied and environmental microbiology
+JID - 7605801
+RN  - 0 (Anti-Bacterial Agents)
+RN  - 147336-22-9 (Green Fluorescent Proteins)
+SB  - IM
+MH  - Anti-Bacterial Agents/*pharmacology
+MH  - Biofilms/*drug effects/growth & development
+MH  - Colony Count, Microbial
+MH  - Green Fluorescent Proteins/metabolism
+MH  - High-Throughput Screening Assays/*instrumentation/methods
+MH  - Humans
+MH  - Microbial Sensitivity Tests
+MH  - *Microbial Viability
+MH  - Microfluidic Analytical Techniques/*instrumentation
+MH  - Microscopy, Fluorescence
+MH  - Pseudomonas aeruginosa/*drug effects/physiology
+MH  - Pseudomonas fluorescens/physiology
+MH  - Uropathogenic Escherichia coli/physiology
+PMC - PMC2897429
+EDAT- 2010/05/04 06:00
+MHDA- 2010/09/08 06:00
+PMCR- 2011/01/01
+CRDT- 2010/05/04 06:00
+PHST- 2010/05/04 06:00 [entrez]
+PHST- 2010/05/04 06:00 [pubmed]
+PHST- 2010/09/08 06:00 [medline]
+PHST- 2011/01/01 00:00 [pmc-release]
+AID - AEM.03065-09 [pii]
+AID - 3065-09 [pii]
+AID - 10.1128/AEM.03065-09 [doi]
+PST - ppublish
+SO  - Appl Environ Microbiol. 2010 Jul;76(13):4136-42. doi: 10.1128/AEM.03065-09. Epub 
+      2010 Apr 30.

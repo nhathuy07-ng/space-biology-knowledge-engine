@@ -1,0 +1,99 @@
+PMID- 38796644
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240525
+LR  - 20241216
+IS  - 2399-3642 (Electronic)
+IS  - 2399-3642 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2024 May 25
+TI  - Tardigrade secretory proteins protect biological structures from desiccation.
+PG  - 633
+LID - 10.1038/s42003-024-06336-w [doi]
+LID - 633
+AB  - Tardigrades, microscopic animals that survive a broad range of environmental 
+      stresses, express a unique set of proteins termed tardigrade-specific 
+      intrinsically disordered proteins (TDPs). TDPs are often expressed at high levels 
+      in tardigrades upon desiccation, and appear to mediate stress adaptation. Here, 
+      we focus on the proteins belonging to the secreted family of tardigrade proteins 
+      termed secretory-abundant heat soluble ("SAHS") proteins, and investigate their 
+      ability to protect diverse biological structures. Recombinantly expressed SAHS 
+      proteins prevent desiccated liposomes from fusion, and enhance desiccation 
+      tolerance of E. coli and Rhizobium tropici upon extracellular application. 
+      Molecular dynamics simulation and comparative structural analysis suggest a model 
+      by which SAHS proteins may undergo a structural transition upon desiccation, in 
+      which removal of water and solutes from a large internal cavity in SAHS proteins 
+      destabilizes the beta-sheet structure. These results highlight the potential 
+      application of SAHS proteins as stabilizing molecules for preservation of cells.
+CI  - (c) 2024. The Author(s).
+FAU - Lim, Samuel
+AU  - Lim S
+AD  - Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA.
+AD  - Wyss Institute for Biologically Inspired Engineering at Harvard University, 
+      Boston, MA, 02115, USA.
+FAU - Reilly, Charles B
+AU  - Reilly CB
+AD  - Wyss Institute for Biologically Inspired Engineering at Harvard University, 
+      Boston, MA, 02115, USA.
+FAU - Barghouti, Zeina
+AU  - Barghouti Z
+AUID- ORCID: 0000-0002-8970-4041
+AD  - Department of Mechanical Engineering, Massachusetts Institute of Technology, 
+      Cambridge, MA, 02139, USA.
+FAU - Marelli, Benedetto
+AU  - Marelli B
+AUID- ORCID: 0000-0001-5311-6961
+AD  - Department of Civil and Environmental Engineering, Massachusetts Institute of 
+      Technology, Cambridge, MA, 02139, USA.
+FAU - Way, Jeffrey C
+AU  - Way JC
+AD  - Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA.
+AD  - Wyss Institute for Biologically Inspired Engineering at Harvard University, 
+      Boston, MA, 02115, USA.
+FAU - Silver, Pamela A
+AU  - Silver PA
+AUID- ORCID: 0000-0002-7856-4071
+AD  - Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA. 
+      pamela_silver@hms.harvard.edu.
+AD  - Wyss Institute for Biologically Inspired Engineering at Harvard University, 
+      Boston, MA, 02115, USA. pamela_silver@hms.harvard.edu.
+LA  - eng
+GR  - W911NF-19-2-0017/United States Department of Defense | Defense Advanced Research 
+      Projects Agency (DARPA)/
+GR  - CMMI-1752172/National Science Foundation (NSF)/
+GR  - Graduate Research Fellowship Program/National Science Foundation (NSF)/
+GR  - N000141912317/United States Department of Defense | United States Navy | Office 
+      of Naval Research (ONR)/
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20240525
+PL  - England
+TA  - Commun Biol
+JT  - Communications biology
+JID - 101719179
+RN  - 0 (Intrinsically Disordered Proteins)
+SB  - IM
+MH  - *Tardigrada/metabolism
+MH  - Animals
+MH  - *Desiccation
+MH  - *Intrinsically Disordered Proteins/chemistry/metabolism/genetics
+MH  - Molecular Dynamics Simulation
+MH  - Escherichia coli/metabolism/genetics
+PMC - PMC11127935
+COIS- The authors declare no competing interests.
+EDAT- 2024/05/26 18:11
+MHDA- 2024/05/26 18:12
+PMCR- 2024/05/25
+CRDT- 2024/05/25 23:30
+PHST- 2023/12/05 00:00 [received]
+PHST- 2024/05/15 00:00 [accepted]
+PHST- 2024/05/26 18:12 [medline]
+PHST- 2024/05/26 18:11 [pubmed]
+PHST- 2024/05/25 23:30 [entrez]
+PHST- 2024/05/25 00:00 [pmc-release]
+AID - 10.1038/s42003-024-06336-w [pii]
+AID - 6336 [pii]
+AID - 10.1038/s42003-024-06336-w [doi]
+PST - epublish
+SO  - Commun Biol. 2024 May 25;7(1):633. doi: 10.1038/s42003-024-06336-w.

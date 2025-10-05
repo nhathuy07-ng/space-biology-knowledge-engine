@@ -1,0 +1,135 @@
+PMID- 33224136
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210503
+LR  - 20210503
+IS  - 1664-3224 (Electronic)
+IS  - 1664-3224 (Linking)
+VI  - 11
+DP  - 2020
+TI  - Neutrophil-to-Lymphocyte Ratio: A Biomarker to Monitor the Immune Status of 
+      Astronauts.
+PG  - 564950
+LID - 10.3389/fimmu.2020.564950 [doi]
+LID - 564950
+AB  - A comprehensive understanding of spaceflight factors involved in immune 
+      dysfunction and the evaluation of biomarkers to assess in-flight astronaut health 
+      are essential goals for NASA. An elevated neutrophil-to-lymphocyte ratio (NLR) is 
+      a potential biomarker candidate, as leukocyte differentials are altered during 
+      spaceflight. In the reduced gravity environment of space, rodents and astronauts 
+      displayed elevated NLR and granulocyte-to-lymphocyte ratios (GLR), respectively. 
+      To simulate microgravity using two well-established ground-based models, we 
+      cultured human whole blood-leukocytes in high-aspect rotating wall vessels 
+      (HARV-RWV) and used hindlimb unloaded (HU) mice. Both HARV-RWV simulation of 
+      leukocytes and HU-exposed mice showed elevated NLR profiles comparable to 
+      spaceflight exposed samples. To assess mechanisms involved, we found the 
+      simulated microgravity HARV-RWV model resulted in an imbalance of redox processes 
+      and activation of myeloperoxidase-producing inflammatory neutrophils, while 
+      antioxidant treatment reversed these effects. In the simulated microgravity HU 
+      model, mitochondrial catalase-transgenic mice that have reduced oxidative stress 
+      responses showed reduced neutrophil counts, NLR, and a dampened release of 
+      selective inflammatory cytokines compared to wildtype HU mice, suggesting 
+      simulated microgravity induced oxidative stress responses that triggered 
+      inflammation. In brief, both spaceflight and simulated microgravity models caused 
+      elevated NLR, indicating this as a potential biomarker for future in-flight 
+      immune health monitoring.
+CI  - Copyright (c) 2020 Paul, Mhatre, Cekanaviciute, Schreurs, Tahimic, Globus, Anand, 
+      Crucian and Bhattacharya.
+FAU - Paul, Amber M
+AU  - Paul AM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+AD  - Universities Space Research Association, Columbia, MD, United States.
+FAU - Mhatre, Siddhita D
+AU  - Mhatre SD
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+AD  - COSMIAC Research Center, University of New Mexico, Albuquerque, NM, United 
+      States.
+AD  - KBR, Houston, TX, United States.
+FAU - Cekanaviciute, Egle
+AU  - Cekanaviciute E
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+FAU - Schreurs, Ann-Sofie
+AU  - Schreurs AS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+AD  - COSMIAC Research Center, University of New Mexico, Albuquerque, NM, United 
+      States.
+AD  - Department of Biology, University of North Florida, Jacksonville, FL, United 
+      States.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+FAU - Anand, Sulekha
+AU  - Anand S
+AD  - Department of Biological Sciences, San Jose State University, San Jose, CA, 
+      United States.
+FAU - Crucian, Brian E
+AU  - Crucian BE
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Science 
+      Center, Houston, TX, United States.
+FAU - Bhattacharya, Sharmila
+AU  - Bhattacharya S
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United 
+      States.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20201102
+PL  - Switzerland
+TA  - Front Immunol
+JT  - Frontiers in immunology
+JID - 101560960
+RN  - 0 (Biomarkers)
+RN  - 0 (Cytokines)
+SB  - IM
+MH  - Animals
+MH  - *Astronauts
+MH  - Biomarkers
+MH  - Blood Donors
+MH  - Cells, Cultured
+MH  - Cytokines/metabolism
+MH  - Female
+MH  - Granulocytes/*immunology
+MH  - *Health Status
+MH  - Humans
+MH  - Inflammation/immunology
+MH  - Lymphocytes/*immunology
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Mice, Transgenic
+MH  - Neutrophils/*immunology
+MH  - Oxidative Stress
+MH  - Space Flight
+MH  - Weightlessness Simulation
+PMC - PMC7667275
+OTO - NOTNLM
+OT  - NLR
+OT  - inflammation
+OT  - neutrophils
+OT  - oxidative stress response
+OT  - simulated microgravity
+OT  - spaceflight
+EDAT- 2020/11/24 06:00
+MHDA- 2021/05/04 06:00
+PMCR- 2020/01/01
+CRDT- 2020/11/23 05:37
+PHST- 2020/05/23 00:00 [received]
+PHST- 2020/10/12 00:00 [accepted]
+PHST- 2020/11/23 05:37 [entrez]
+PHST- 2020/11/24 06:00 [pubmed]
+PHST- 2021/05/04 06:00 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - 10.3389/fimmu.2020.564950 [doi]
+PST - epublish
+SO  - Front Immunol. 2020 Nov 2;11:564950. doi: 10.3389/fimmu.2020.564950. eCollection 
+      2020.

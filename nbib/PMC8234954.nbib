@@ -1,0 +1,109 @@
+PMID- 34205326
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210921
+LR  - 20231102
+IS  - 2073-4425 (Electronic)
+IS  - 2073-4425 (Linking)
+VI  - 12
+IP  - 6
+DP  - 2021 Jun 19
+TI  - Detection of Genes in Arabidopsis thaliana L. Responding to DNA Damage from 
+      Radiation and Other Stressors in Spaceflight.
+LID - 10.3390/genes12060938 [doi]
+LID - 938
+AB  - Ionizing radiation present in extraterrestrial environment is an important factor 
+      that affects plants grown in spaceflight. Pearson correlation-based gene 
+      regulatory network inferencing from transcriptional responses of the plant 
+      Arabidopsis thaliana L. grown in real and simulated spaceflight conditions 
+      acquired by GeneLab, followed by topological and spectral analysis of the 
+      networks is performed. Gene regulatory subnetworks are extracted for DNA damage 
+      response processes. Analysis of radiation-induced ATR/ATM protein-protein 
+      interactions in Arabidopsis reveals interaction profile similarities under low 
+      radiation doses suggesting novel mechanisms of DNA damage response involving 
+      non-radiation-induced genes regulating other stress responses in spaceflight. The 
+      Jaccard similarity index shows that the genes AT2G31320, AT4G21070, AT2G46610, 
+      and AT3G27060 perform similar functions under low doses of radiation. The 
+      incremental association Markov blanket method reveals non-radiation-induced genes 
+      linking DNA damage response to root growth and plant development. Eighteen 
+      radiation-induced genes and sixteen non-radiation-induced gene players have been 
+      identified from the ATR/ATM protein interaction complexes involved in heat, salt, 
+      water, osmotic stress responses, and plant organogenesis. Network analysis and 
+      logistic regression ranking detected AT3G27060, AT1G07500, AT5G66140, and 
+      AT3G21280 as key gene players involved in DNA repair processes. High atomic 
+      weight, high energy, and gamma photon radiation result in higher intensity of DNA 
+      damage response in the plant resulting in elevated values for several network 
+      measures such as spectral gap and girth. Nineteen flavonoid and carotenoid 
+      pigment activations involved in pigment biosynthesis processes are identified in 
+      low radiation dose total light spaceflight environment but are not found to have 
+      significant regulations under very high radiation dose environment.
+FAU - Manian, Vidya
+AU  - Manian V
+AUID- ORCID: 0000-0003-3834-8857
+AD  - Department of Electrical & Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+AD  - Bioengineering, University of Puerto Rico, Mayaguez, PR 00681-9000, USA.
+FAU - Orozco-Sandoval, Jairo
+AU  - Orozco-Sandoval J
+AUID- ORCID: 0000-0001-5438-1177
+AD  - Department of Electrical & Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+FAU - Diaz-Martinez, Victor
+AU  - Diaz-Martinez V
+AD  - Department of Electrical & Computer Engineering, University of Puerto Rico, 
+      Mayaguez, PR 00681-9000, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210619
+PL  - Switzerland
+TA  - Genes (Basel)
+JT  - Genes
+JID - 101551097
+RN  - 0 (ATM protein, Arabidopsis)
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Flavonoids)
+RN  - 36-88-4 (Carotenoids)
+RN  - EC 2.7.1.- (ATR protein, Arabidopsis)
+RN  - EC 2.7.11.1 (Ataxia Telangiectasia Mutated Proteins)
+SB  - IM
+MH  - Arabidopsis
+MH  - Arabidopsis Proteins/genetics/metabolism
+MH  - Ataxia Telangiectasia Mutated Proteins/*genetics/metabolism
+MH  - Carotenoids/metabolism
+MH  - DNA Damage
+MH  - Flavonoids/metabolism
+MH  - *Gene Expression Regulation, Plant
+MH  - Gene Regulatory Networks
+MH  - Radiation, Ionizing
+MH  - *Space Flight
+MH  - *Stress, Physiological
+MH  - Transcriptome
+PMC - PMC8234954
+OTO - NOTNLM
+OT  - Jaccard similarity index
+OT  - Markov blanket
+OT  - Pearson correlation
+OT  - causal relation
+OT  - flavonoids and carotenoids
+OT  - ionizing radiation
+OT  - logistic regression
+OT  - non-radiation-induced genes
+OT  - topological and algebraic spectral network analysis
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/07/03 06:00
+MHDA- 2021/09/22 06:00
+PMCR- 2021/06/19
+CRDT- 2021/07/02 01:24
+PHST- 2021/05/03 00:00 [received]
+PHST- 2021/06/09 00:00 [revised]
+PHST- 2021/06/16 00:00 [accepted]
+PHST- 2021/07/02 01:24 [entrez]
+PHST- 2021/07/03 06:00 [pubmed]
+PHST- 2021/09/22 06:00 [medline]
+PHST- 2021/06/19 00:00 [pmc-release]
+AID - genes12060938 [pii]
+AID - genes-12-00938 [pii]
+AID - 10.3390/genes12060938 [doi]
+PST - epublish
+SO  - Genes (Basel). 2021 Jun 19;12(6):938. doi: 10.3390/genes12060938.

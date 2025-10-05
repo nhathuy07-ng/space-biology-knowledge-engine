@@ -1,0 +1,92 @@
+PMID- 31867033
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240723
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 10
+DP  - 2019
+TI  - Comparison of Microgravity Analogs to Spaceflight in Studies of Plant Growth and 
+      Development.
+PG  - 1577
+LID - 10.3389/fpls.2019.01577 [doi]
+LID - 1577
+AB  - Life on Earth has evolved under the influence of gravity. This force has played 
+      an important role in shaping development and morphology from the molecular level 
+      to the whole organism. Although aquatic life experiences reduced gravity effects, 
+      land plants have evolved under a 1-g environment. Understanding gravitational 
+      effects requires changing the magnitude of this force. One method of eliminating 
+      gravity''s influence is to enter into a free-fall orbit around the planet, 
+      thereby achieving a balance between centripetal force of gravity and the 
+      centrifugal force of the moving object. This balance is often mistakenly referred 
+      to as microgravity, but is best described as weightlessness. In addition to 
+      actually compensating gravity, instruments such as clinostats, random-positioning 
+      machines (RPM), and magnetic levitation devices have been used to eliminate 
+      effects of constant gravity on plant growth and development. However, these 
+      platforms do not reduce gravity but constantly change its direction. Despite 
+      these fundamental differences, there are few studies that have investigated the 
+      comparability between these platforms and weightlessness. Here, we provide a 
+      review of the strengths and weaknesses of these analogs for the study of plant 
+      growth and development compared to spaceflight experiments. We also consider 
+      reduced or partial gravity effects via spaceflight and analog methods. While 
+      these analogs are useful, the fidelity of the results relative to spaceflight 
+      depends on biological parameters and environmental conditions that cannot be 
+      simulated in ground-based studies.
+CI  - Copyright (c) 2019 Kiss, Wolverton, Wyatt, Hasenstein and van Loon.
+FAU - Kiss, John Z
+AU  - Kiss JZ
+AD  - Department of Biology, University of North Carolina-Greensboro, Greensboro, NC, 
+      United States.
+FAU - Wolverton, Chris
+AU  - Wolverton C
+AD  - Department of Botany & Microbiology, Ohio Wesleyan University, Delaware, OH, 
+      United States.
+FAU - Wyatt, Sarah E
+AU  - Wyatt SE
+AD  - Molecular and Cellular Biology Program, Department of Environmental & Plant 
+      Biology, Ohio University, Athens, OH, United States.
+FAU - Hasenstein, Karl H
+AU  - Hasenstein KH
+AD  - Biology Department, University of Louisiana at Lafayette, Lafayette, LA, United 
+      States.
+FAU - van Loon, Jack J W A
+AU  - van Loon JJWA
+AD  - DESC (Dutch Experiment Support Center), Department of Oral and Maxillofacial 
+      Surgery/Oral Pathology, Amsterdam University Medical Center, Amsterdam, 
+      Netherlands.
+AD  - Academic Centre for Dentistry Amsterdam (ACTA), VU-University, Amsterdam, 
+      Netherlands.
+AD  - European Space Agency (ESA) Technology Center (ESTEC), Life & Physical Science, 
+      Instrumentation and Life Support Laboratory, TEC-MMG, Noordwijk, Netherlands.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20191206
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC6908503
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - clinostat
+OT  - plant growth
+OT  - random positioning machine
+OT  - reduced gravity
+OT  - simulated microgravity
+OT  - spaceflight experiments
+EDAT- 2019/12/24 06:00
+MHDA- 2019/12/24 06:01
+PMCR- 2019/01/01
+CRDT- 2019/12/24 06:00
+PHST- 2019/07/19 00:00 [received]
+PHST- 2019/11/12 00:00 [accepted]
+PHST- 2019/12/24 06:00 [entrez]
+PHST- 2019/12/24 06:00 [pubmed]
+PHST- 2019/12/24 06:01 [medline]
+PHST- 2019/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2019.01577 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2019 Dec 6;10:1577. doi: 10.3389/fpls.2019.01577. eCollection 
+      2019.

@@ -1,0 +1,167 @@
+PMID- 30635418
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190503
+LR  - 20250530
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 116
+IP  - 8
+DP  - 2019 Feb 19
+TI  - Symbiotic organs shaped by distinct modes of genome evolution in cephalopods.
+PG  - 3030-3035
+LID - 10.1073/pnas.1817322116 [doi]
+AB  - Microbes have been critical drivers of evolutionary innovation in animals. To 
+      understand the processes that influence the origin of specialized symbiotic 
+      organs, we report the sequencing and analysis of the genome of Euprymna scolopes, 
+      a model cephalopod with richly characterized host-microbe interactions. We 
+      identified large-scale genomic reorganization shared between E. scolopes and 
+      Octopus bimaculoides and posit that this reorganization has contributed to the 
+      evolution of cephalopod complexity. To reveal genomic signatures of host-symbiont 
+      interactions, we focused on two specialized organs of E. scolopes: the light 
+      organ, which harbors a monoculture of Vibrio fischeri, and the accessory 
+      nidamental gland (ANG), a reproductive organ containing a bacterial consortium. 
+      Our findings suggest that the two symbiotic organs within E. scolopes originated 
+      by different evolutionary mechanisms. Transcripts expressed in these 
+      microbe-associated tissues displayed their own unique signatures in both coding 
+      sequences and the surrounding regulatory regions. Compared with other tissues, 
+      the light organ showed an abundance of genes associated with immunity and 
+      mediating light, whereas the ANG was enriched in orphan genes known only from E. 
+      scolopes Together, these analyses provide evidence for different patterns of 
+      genomic evolution of symbiotic organs within a single host.
+CI  - Copyright (c) 2019 the Author(s). Published by PNAS.
+FAU - Belcaid, Mahdi
+AU  - Belcaid M
+AD  - Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822.
+FAU - Casaburi, Giorgio
+AU  - Casaburi G
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL 32953.
+FAU - McAnulty, Sarah J
+AU  - McAnulty SJ
+AD  - Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 
+      06269.
+FAU - Schmidbaur, Hannah
+AU  - Schmidbaur H
+AD  - Department of Molecular Evolution and Development, University of Vienna, 1090 
+      Vienna, Austria.
+FAU - Suria, Andrea M
+AU  - Suria AM
+AD  - Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 
+      06269.
+FAU - Moriano-Gutierrez, Silvia
+AU  - Moriano-Gutierrez S
+AD  - Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822.
+FAU - Pankey, M Sabrina
+AU  - Pankey MS
+AD  - Ecology, Evolution, and Marine Biology Department, University of California, 
+      Santa Barbara, CA 93106.
+FAU - Oakley, Todd H
+AU  - Oakley TH
+AUID- ORCID: 0000-0002-4478-915X
+AD  - Ecology, Evolution, and Marine Biology Department, University of California, 
+      Santa Barbara, CA 93106.
+FAU - Kremer, Natacha
+AU  - Kremer N
+AD  - Laboratoire de Biometrie et Biologie Evolutive, Universite de Lyon, Claude 
+      Bernard University Lyon 1, CNRS, UMR 5558, 69100 Villeurbanne, France.
+FAU - Koch, Eric J
+AU  - Koch EJ
+AD  - Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822.
+FAU - Collins, Andrew J
+AU  - Collins AJ
+AD  - Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 
+      06269.
+FAU - Nguyen, Hoan
+AU  - Nguyen H
+AD  - Jackson Laboratory for Genomic Medicine, Farmington, CT 06032.
+FAU - Lek, Sai
+AU  - Lek S
+AD  - Jackson Laboratory for Genomic Medicine, Farmington, CT 06032.
+FAU - Goncharenko-Foster, Irina
+AU  - Goncharenko-Foster I
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL 32953.
+FAU - Minx, Patrick
+AU  - Minx P
+AD  - McDonnell Genome Institute, Washington University, St. Louis, MO 63108.
+FAU - Sodergren, Erica
+AU  - Sodergren E
+AD  - Jackson Laboratory for Genomic Medicine, Farmington, CT 06032.
+FAU - Weinstock, George
+AU  - Weinstock G
+AD  - Jackson Laboratory for Genomic Medicine, Farmington, CT 06032.
+FAU - Rokhsar, Daniel S
+AU  - Rokhsar DS
+AD  - Molecular Genetics Unit, Okinawa Institute of Science and Technology, Okinawa 
+      904-0495, Japan.
+AD  - Department of Molecular and Cell Biology, University of California, Berkeley, CA 
+      94720.
+AD  - Department of Energy, Joint Genome Institute, Walnut Creek, CA 94598.
+FAU - McFall-Ngai, Margaret
+AU  - McFall-Ngai M
+AD  - Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822.
+FAU - Simakov, Oleg
+AU  - Simakov O
+AD  - Department of Molecular Evolution and Development, University of Vienna, 1090 
+      Vienna, Austria; oleg.simakov@univie.ac.at jfoster@ufl.edu 
+      spencer.nyholm@uconn.edu.
+AD  - Molecular Genetics Unit, Okinawa Institute of Science and Technology, Okinawa 
+      904-0495, Japan.
+FAU - Foster, Jamie S
+AU  - Foster JS
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL 32953; oleg.simakov@univie.ac.at jfoster@ufl.edu 
+      spencer.nyholm@uconn.edu.
+FAU - Nyholm, Spencer V
+AU  - Nyholm SV
+AD  - Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 
+      06269; oleg.simakov@univie.ac.at jfoster@ufl.edu spencer.nyholm@uconn.edu.
+LA  - eng
+GR  - P 30686/FWF_/Austrian Science Fund FWF/Austria
+GR  - R01 AI050661/AI/NIAID NIH HHS/United States
+GR  - R01 OD011024/OD/NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190111
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+SB  - IM
+CIN - Proc Natl Acad Sci U S A. 2019 Feb 19;116(8):2799-2801. doi: 
+      10.1073/pnas.1822166116. PMID: 30674665
+MH  - Aliivibrio fischeri/genetics/isolation & purification
+MH  - Animals
+MH  - Bacteria/classification/genetics/*isolation & purification
+MH  - Cephalopoda/genetics/microbiology
+MH  - Decapodiformes/genetics/microbiology
+MH  - Genome/genetics
+MH  - Host Microbial Interactions/*genetics
+MH  - Octopodiformes/genetics/*microbiology
+MH  - Symbiosis/*genetics
+PMC - PMC6386654
+OTO - NOTNLM
+OT  - cephalopods
+OT  - evolution
+OT  - genomics
+OT  - symbiosis
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2019/01/13 06:00
+MHDA- 2019/05/06 06:00
+PMCR- 2019/01/11
+CRDT- 2019/01/13 06:00
+PHST- 2019/01/13 06:00 [pubmed]
+PHST- 2019/05/06 06:00 [medline]
+PHST- 2019/01/13 06:00 [entrez]
+PHST- 2019/01/11 00:00 [pmc-release]
+AID - 1817322116 [pii]
+AID - 201817322 [pii]
+AID - 10.1073/pnas.1817322116 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2019 Feb 19;116(8):3030-3035. doi: 
+      10.1073/pnas.1817322116. Epub 2019 Jan 11.

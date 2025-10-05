@@ -1,0 +1,106 @@
+PMID- 28561779
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180312
+LR  - 20190113
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 18
+IP  - 6
+DP  - 2017 May 31
+TI  - Transcriptomics, NF-kappaB Pathway, and Their Potential Spaceflight-Related Health 
+      Consequences.
+LID - 10.3390/ijms18061166 [doi]
+LID - 1166
+AB  - In space, living organisms are exposed to multiple stress factors including 
+      microgravity and space radiation. For humans, these harmful environmental factors 
+      have been known to cause negative health impacts such as bone loss and immune 
+      dysfunction. Understanding the mechanisms by which spaceflight impacts human 
+      health at the molecular level is critical not only for accurately assessing the 
+      risks associated with spaceflight, but also for developing effective 
+      countermeasures. Over the years, a number of studies have been conducted under 
+      real or simulated space conditions. RNA and protein levels in cellular and animal 
+      models have been targeted in order to identify pathways affected by spaceflight. 
+      Of the many pathways responsive to the space environment, the nuclear factor 
+      kappa-light-chain-enhancer of activated B cells (NF-kappaB) network appears to 
+      commonly be affected across many different cell types under the true or simulated 
+      spaceflight conditions. NF-kappaB is of particular interest, as it is associated with 
+      many of the spaceflight-related health consequences. This review intends to 
+      summarize the transcriptomics studies that identified NF-kappaB as a responsive 
+      pathway to ground-based simulated microgravity or the true spaceflight condition. 
+      These studies were carried out using either human cell or animal models. In 
+      addition, the review summarizes the studies that focused specifically on NF-kappaB 
+      pathway in specific cell types or organ tissues as related to the known 
+      spaceflight-related health risks including immune dysfunction, bone loss, muscle 
+      atrophy, central nerve system (CNS) dysfunction, and risks associated with space 
+      radiation. Whether the NF-kappaB pathway is activated or inhibited in space is 
+      dependent on the cell type, but the potential health impact appeared to be always 
+      negative. It is argued that more studies on NF-kappaB should be conducted to fully 
+      understand this particular pathway for the benefit of crew health in space.
+FAU - Zhang, Ye
+AU  - Zhang Y
+AD  - NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. ye.zhang-1@nasa.gov.
+FAU - Moreno-Villanueva, Maria
+AU  - Moreno-Villanueva M
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. 
+      maria.moreno-villanueva@uni-konstanz.de.
+AD  - University of Konstanz, 78464 Konstanz, Germany. 
+      maria.moreno-villanueva@uni-konstanz.de.
+FAU - Krieger, Stephanie
+AU  - Krieger S
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. stephanie.s.krieger@nasa.gov.
+AD  - KBR Wyle, Houston, TX 77058, USA. stephanie.s.krieger@nasa.gov.
+FAU - Ramesh, Govindarajan T
+AU  - Ramesh GT
+AD  - Norfolk State University, Norfolk, VA 23504, USA. gtramesh@nsu.edu.
+FAU - Neelam, Srujana
+AU  - Neelam S
+AD  - NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. 
+      srujana.neelam@nasa.gov.
+AD  - University Space Research Association, Columbia, MD 21046, USA. 
+      srujana.neelam@nasa.gov.
+FAU - Wu, Honglu
+AU  - Wu H
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. honglu.wu-1@nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20170531
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (NF-kappa B)
+SB  - IM
+MH  - Animals
+MH  - Gene Regulatory Networks
+MH  - *Health Status
+MH  - Humans
+MH  - NF-kappa B/*genetics/metabolism
+MH  - Signal Transduction/*genetics
+MH  - Space Flight/*methods
+MH  - *Transcriptome
+MH  - Weightlessness Simulation/*methods
+PMC - PMC5485990
+OTO - NOTNLM
+OT  - NF-kappaB pathway
+OT  - human disease
+OT  - spaceflight
+OT  - transcriptome
+COIS- The authors declare no conflict of interest.
+EDAT- 2017/06/01 06:00
+MHDA- 2018/03/13 06:00
+PMCR- 2017/06/01
+CRDT- 2017/06/01 06:00
+PHST- 2017/03/01 00:00 [received]
+PHST- 2017/05/22 00:00 [revised]
+PHST- 2017/05/23 00:00 [accepted]
+PHST- 2017/06/01 06:00 [entrez]
+PHST- 2017/06/01 06:00 [pubmed]
+PHST- 2018/03/13 06:00 [medline]
+PHST- 2017/06/01 00:00 [pmc-release]
+AID - ijms18061166 [pii]
+AID - ijms-18-01166 [pii]
+AID - 10.3390/ijms18061166 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2017 May 31;18(6):1166. doi: 10.3390/ijms18061166.

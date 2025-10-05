@@ -1,0 +1,119 @@
+PMID- 28693587
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180118
+LR  - 20240326
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 5
+IP  - 1
+DP  - 2017 Jul 11
+TI  - Human presence impacts fungal diversity of inflated lunar/Mars analog habitat.
+PG  - 62
+LID - 10.1186/s40168-017-0280-8 [doi]
+LID - 62
+AB  - BACKGROUND: An inflatable lunar/Mars analog habitat (ILMAH), simulated closed 
+      system isolated by HEPA filtration, mimics International Space Station (ISS) 
+      conditions and future human habitation on other planets except for the exchange 
+      of air between outdoor and indoor environments. The ILMAH was primarily 
+      commissioned to measure physiological, psychological, and immunological 
+      characteristics of human inhabiting in isolation, but it was also available for 
+      other studies such as examining its microbiological aspects. Characterizing and 
+      understanding possible changes and succession of fungal species is of high 
+      importance since fungi are not only hazardous to inhabitants but also deteriorate 
+      the habitats. Observing the mycobiome changes in the presence of human will 
+      enable developing appropriate countermeasures with reference to crew health in a 
+      future closed habitat. RESULTS: Succession of fungi was characterized utilizing 
+      both traditional and state-of-the-art molecular techniques during the 30-day 
+      human occupation of the ILMAH. Surface samples were collected at various time 
+      points and locations to observe both the total and viable fungal populations of 
+      common environmental and opportunistic pathogenic species. To estimate the 
+      cultivable fungal population, potato dextrose agar plate counts method was 
+      utilized. The internal transcribed spacer region-based iTag Illumina sequencing 
+      was employed to measure the community structure and fluctuation of the mycobiome 
+      over time in various locations. Treatment of samples with propidium monoazide 
+      (PMA; a DNA intercalating dye for selective detection of viable microbial 
+      populations) had a significant effect on the microbial diversity compared to 
+      non-PMA-treated samples. Statistical analysis confirmed that viable fungal 
+      community structure changed (increase in diversity and decrease in fungal burden) 
+      over the occupation time. Samples collected at day 20 showed distinct fungal 
+      profiles from samples collected at any other time point (before or after). Viable 
+      fungal families like Davidiellaceae, Teratosphaeriaceae, Pleosporales, and 
+      Pleosporaceae were shown to increase during the occupation time. CONCLUSIONS: The 
+      results of this study revealed that the overall fungal diversity in the closed 
+      habitat changed during human presence; therefore, it is crucial to properly 
+      maintain a closed habitat to preserve it from deteriorating and keep it safe for 
+      its inhabitants. Differences in community profiles were observed when 
+      statistically treated, especially of the mycobiome of samples collected at day 
+      20. On a genus level Epiccocum, Alternaria, Pleosporales, Davidiella, and 
+      Cryptococcus showed increased abundance over the occupation time.
+FAU - Blachowicz, A
+AU  - Blachowicz A
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 
+      91109, USA.
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA, 90089, USA.
+FAU - Mayer, T
+AU  - Mayer T
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 
+      91109, USA.
+FAU - Bashir, M
+AU  - Bashir M
+AD  - Division of Endocrinology and Metabolism, Medical University Graz, Graz, Austria.
+FAU - Pieber, T R
+AU  - Pieber TR
+AD  - Division of Endocrinology and Metabolism, Medical University Graz, Graz, Austria.
+FAU - De Leon, P
+AU  - De Leon P
+AD  - Department of Space Studies, University of North Dakota, Grand Forks, ND, 58202, 
+      USA.
+FAU - Venkateswaran, K
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 
+      91109, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20170711
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (DNA, Fungal)
+RN  - 0 (RNA, Fungal)
+SB  - IM
+MH  - DNA, Fungal
+MH  - Fungi/classification/genetics/*physiology
+MH  - Genetic Variation
+MH  - Humans
+MH  - *Mars
+MH  - *Moon
+MH  - Mycobiome/genetics/*physiology
+MH  - RNA, Fungal
+MH  - Sequence Analysis, DNA
+MH  - *Space Simulation
+PMC - PMC5504618
+OTO - NOTNLM
+OT  - Closed habitat
+OT  - Mycobiome
+OT  - Succession
+OT  - Surface
+EDAT- 2017/07/12 06:00
+MHDA- 2018/01/19 06:00
+PMCR- 2017/07/11
+CRDT- 2017/07/12 06:00
+PHST- 2017/03/07 00:00 [received]
+PHST- 2017/06/02 00:00 [accepted]
+PHST- 2017/07/12 06:00 [entrez]
+PHST- 2017/07/12 06:00 [pubmed]
+PHST- 2018/01/19 06:00 [medline]
+PHST- 2017/07/11 00:00 [pmc-release]
+AID - 10.1186/s40168-017-0280-8 [pii]
+AID - 280 [pii]
+AID - 10.1186/s40168-017-0280-8 [doi]
+PST - epublish
+SO  - Microbiome. 2017 Jul 11;5(1):62. doi: 10.1186/s40168-017-0280-8.

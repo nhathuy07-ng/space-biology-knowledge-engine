@@ -1,0 +1,126 @@
+PMID- 40141326
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250514
+LR  - 20250514
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 26
+IP  - 6
+DP  - 2025 Mar 17
+TI  - Genome-Wide Analysis of the PERK Gene Family in Brassica napus L. and Their 
+      Potential Roles in Clubroot Disease.
+LID - 10.3390/ijms26062685 [doi]
+LID - 2685
+AB  - The proline-rich extensin-like receptor kinase (PERK) gene family is crucial to 
+      various molecular and cellular processes in plants. We identified 50 PERK genes 
+      in Brassica napus to explore their evolutionary dynamics, structural diversity, 
+      and functional roles. These genes were grouped into four classes and unevenly 
+      distributed across 18 chromosomes. Phylogenetic studies and Ka/Ks ratios revealed 
+      purifying selection during the evolution process. They exhibited significant 
+      diversification in gene length, molecular weight, and isoelectric points, 
+      suggesting specialized function. Gene structure and motif analyses revealed 
+      variations among the BnPERK family members, with conserved tyrosine kinase 
+      domains suggesting functional importance. Cis-element analysis predicted the 
+      involvement in hormone signaling and stress responses. Expression profiling 
+      showed diverse patterns across tissues and hormone treatments, highlighting 
+      potential roles in growth regulation and hormone signaling. Protein-protein 
+      interaction networks suggested BnPERK proteins interact with a wide array of 
+      proteins, implicating them in multiple biological processes. The transcriptional 
+      downregulation of four BnPERK genes upon Plasmodiophora brassicae infection 
+      implied a role in clubroot disease response. Furthermore, the Arabidopsis perk9 
+      mutant displayed relieved disease severity and enhanced basal immune response, 
+      suggesting the negative role of PERK9 in plant immunity. The study highlighted 
+      the potential role of BnPERKs in crop improvement strategies against clubroot 
+      disease.
+FAU - Zhang, Zeyu
+AU  - Zhang Z
+AUID- ORCID: 0009-0003-6034-2416
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Fu, Tongyu
+AU  - Fu T
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Zhou, Cong
+AU  - Zhou C
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Liu, Fan
+AU  - Liu F
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Zeng, Lingyi
+AU  - Zeng L
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Ren, Li
+AU  - Ren L
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Tong, Chaobo
+AU  - Tong C
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Liu, Lijiang
+AU  - Liu L
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+FAU - Xu, Li
+AU  - Xu L
+AD  - The Key Laboratory of Biology and Genetic Improvement of Oil Crops, The Ministry 
+      of Agriculture and Rural Affairs of the PRC, Oil Crops Research Institute, 
+      Chinese Academy of Agricultural Sciences, Wuhan 430062, China.
+LA  - eng
+GR  - 2023YFF1000700/National Key Research and Development Program of China/
+GR  - 32370693/National Natural Science Foundation of China/
+PT  - Journal Article
+DEP - 20250317
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Plant Proteins)
+SB  - IM
+MH  - *Brassica napus/genetics/parasitology
+MH  - Phylogeny
+MH  - Gene Expression Regulation, Plant
+MH  - *Plant Diseases/genetics/parasitology
+MH  - *Multigene Family
+MH  - *Plant Proteins/genetics/metabolism
+MH  - Genome-Wide Association Study
+MH  - Gene Expression Profiling
+MH  - Plasmodiophorida/pathogenicity
+MH  - Protein Interaction Maps
+PMC - PMC11942576
+OTO - NOTNLM
+OT  - Brassica napus
+OT  - PERK gene family
+OT  - clubroot disease
+OT  - hormones
+OT  - receptor-like kinase
+COIS- The authors declare no conflict of interest.
+EDAT- 2025/03/27 06:28
+MHDA- 2025/03/27 06:29
+PMCR- 2025/03/17
+CRDT- 2025/03/27 01:06
+PHST- 2024/12/28 00:00 [received]
+PHST- 2025/03/02 00:00 [revised]
+PHST- 2025/03/11 00:00 [accepted]
+PHST- 2025/03/27 06:29 [medline]
+PHST- 2025/03/27 06:28 [pubmed]
+PHST- 2025/03/27 01:06 [entrez]
+PHST- 2025/03/17 00:00 [pmc-release]
+AID - ijms26062685 [pii]
+AID - ijms-26-02685 [pii]
+AID - 10.3390/ijms26062685 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2025 Mar 17;26(6):2685. doi: 10.3390/ijms26062685.

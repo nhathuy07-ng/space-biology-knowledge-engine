@@ -1,0 +1,111 @@
+PMID- 31399081
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200526
+LR  - 20231013
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2019 Aug 9
+TI  - Reproducible changes in the gut microbiome suggest a shift in microbial and host 
+      metabolism during spaceflight.
+PG  - 113
+LID - 10.1186/s40168-019-0724-4 [doi]
+LID - 113
+AB  - BACKGROUND: Space environment imposes a range of challenges to mammalian 
+      physiology and the gut microbiota, and interactions between the two are thought 
+      to be important in mammalian health in space. While previous findings have 
+      demonstrated a change in the gut microbial community structure during 
+      spaceflight, specific environmental factors that alter the gut microbiome and the 
+      functional relevance of the microbiome changes during spaceflight remain elusive. 
+      METHODS: We profiled the microbiome using 16S rRNA gene amplicon sequencing in 
+      fecal samples collected from mice after a 37-day spaceflight onboard the 
+      International Space Station. We developed an analytical tool, named STARMAPs 
+      (Similarity Test for Accordant and Reproducible Microbiome Abundance Patterns), 
+      to compare microbiome changes reported here to other relevant datasets. We also 
+      integrated the gut microbiome data with the publically available transcriptomic 
+      data in the liver of the same animals for a systems-level analysis. RESULTS: We 
+      report an elevated microbiome alpha diversity and an altered microbial community 
+      structure that were associated with spaceflight environment. Using STARMAPs, we 
+      found the observed microbiome changes shared similarity with data reported in 
+      mice flown in a previous space shuttle mission, suggesting reproducibility of the 
+      effects of spaceflight on the gut microbiome. However, such changes were not 
+      comparable with those induced by space-type radiation in Earth-based studies. We 
+      found spaceflight led to significantly altered taxon abundance in one order, one 
+      family, five genera, and six species of microbes. This was accompanied by a 
+      change in the inferred microbial gene abundance that suggests an altered capacity 
+      in energy metabolism. Finally, we identified host genes whose expression in the 
+      liver were concordantly altered with the inferred gut microbial gene content, 
+      particularly highlighting a relationship between host genes involved in protein 
+      metabolism and microbial genes involved in putrescine degradation. CONCLUSIONS: 
+      These observations shed light on the specific environmental factors that 
+      contributed to a robust effect on the gut microbiome during spaceflight with 
+      important implications for mammalian metabolism. Our findings represent a key 
+      step toward a better understanding the role of the gut microbiome in mammalian 
+      health during spaceflight and provide a basis for future efforts to develop 
+      microbiota-based countermeasures that mitigate risks to crew health during 
+      long-term human space expeditions.
+FAU - Jiang, Peng
+AU  - Jiang P
+AD  - Center for Sleep and Circadian Biology, Department of Neurobiology, Northwestern 
+      University, Evanston, IL, USA.
+FAU - Green, Stefan J
+AU  - Green SJ
+AD  - Sequencing Core, Research Resources Center, University of Illinois at Chicago, 
+      Chicago, IL, USA.
+FAU - Chlipala, George E
+AU  - Chlipala GE
+AD  - Sequencing Core, Research Resources Center, University of Illinois at Chicago, 
+      Chicago, IL, USA.
+FAU - Turek, Fred W
+AU  - Turek FW
+AD  - Center for Sleep and Circadian Biology, Department of Neurobiology, Northwestern 
+      University, Evanston, IL, USA.
+FAU - Vitaterna, Martha Hotz
+AU  - Vitaterna MH
+AUID- ORCID: 0000-0001-6243-2093
+AD  - Center for Sleep and Circadian Biology, Department of Neurobiology, Northwestern 
+      University, Evanston, IL, USA. m-vitaterna@northwestern.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190809
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (RNA, Ribosomal, 16S)
+SB  - IM
+MH  - Animals
+MH  - Bacteria/genetics/*isolation & purification
+MH  - Feces/*microbiology
+MH  - Female
+MH  - Gastrointestinal Microbiome/*genetics
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - RNA, Ribosomal, 16S/genetics
+MH  - *Space Flight
+PMC - PMC6689164
+OTO - NOTNLM
+OT  - 16S rRNA amplicon sequencing
+OT  - Cosmic radiation
+OT  - Microgravity
+OT  - RNA-seq
+OT  - Space environment
+COIS- The authors declare that they have no competing interests.
+EDAT- 2019/08/11 06:00
+MHDA- 2020/05/27 06:00
+PMCR- 2019/08/09
+CRDT- 2019/08/11 06:00
+PHST- 2019/01/18 00:00 [received]
+PHST- 2019/07/23 00:00 [accepted]
+PHST- 2019/08/11 06:00 [entrez]
+PHST- 2019/08/11 06:00 [pubmed]
+PHST- 2020/05/27 06:00 [medline]
+PHST- 2019/08/09 00:00 [pmc-release]
+AID - 10.1186/s40168-019-0724-4 [pii]
+AID - 724 [pii]
+AID - 10.1186/s40168-019-0724-4 [doi]
+PST - epublish
+SO  - Microbiome. 2019 Aug 9;7(1):113. doi: 10.1186/s40168-019-0724-4.

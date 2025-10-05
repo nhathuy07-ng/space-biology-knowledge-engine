@@ -1,0 +1,133 @@
+PMID- 29523714
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190125
+LR  - 20191008
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 177
+IP  - 1
+DP  - 2018 May
+TI  - Reduced Arogenate Dehydratase Expression: Ramifications for Photosynthesis and 
+      Metabolism.
+PG  - 115-131
+LID - 10.1104/pp.17.01766 [doi]
+AB  - Arogenate dehydratase (ADT) catalyzes the final step of phenylalanine (Phe) 
+      biosynthesis. Previous work showed that ADT-deficient Arabidopsis (Arabidopsis 
+      thaliana) mutants had significantly reduced lignin contents, with stronger 
+      reductions in lines that had deficiencies in more ADT isoforms. Here, by 
+      analyzing Arabidopsis ADT mutants using our phenomics facility and 
+      ultra-performance liquid chromatography-mass spectrometry-based metabolomics, we 
+      describe the effects of the modulation of ADT on photosynthetic parameters and 
+      secondary metabolism. Our data indicate that a reduced carbon flux into Phe 
+      biosynthesis in ADT mutants impairs the consumption of photosynthetically 
+      produced ATP, leading to an increased ATP/ADP ratio, the overaccumulation of 
+      transitory starch, and lower electron transport rates. The effect on electron 
+      transport rates is caused by an increase in proton motive force across the 
+      thylakoid membrane that down-regulates photosystem II activity by the high-energy 
+      quenching mechanism. Furthermore, quantitation of secondary metabolites in ADT 
+      mutants revealed reduced flavonoid, phenylpropanoid, lignan, and glucosinolate 
+      contents, including glucosinolates that are not derived from aromatic amino 
+      acids, and significantly increased contents of putative galactolipids and 
+      apocarotenoids. Additionally, we used real-time atmospheric monitoring mass 
+      spectrometry to compare respiration and carbon fixation rates between the wild 
+      type and adt3/4/5/6, our most extreme ADT knockout mutant, which revealed no 
+      significant difference in both night- and day-adapted plants. Overall, these data 
+      reveal the profound effects of altered ADT activity and Phe metabolism on 
+      secondary metabolites and photosynthesis with implications for plant improvement.
+CI  - (c) 2018 American Society of Plant Biologists. All Rights Reserved.
+FAU - Hohner, Ricarda
+AU  - Hohner R
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+FAU - Marques, Joaquim V
+AU  - Marques JV
+AUID- ORCID: 0000-0003-1275-0637
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+FAU - Ito, Tetsuro
+AU  - Ito T
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+FAU - Amakura, Yoshiaki
+AU  - Amakura Y
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+FAU - Budgeon, Alan D Jr
+AU  - Budgeon AD Jr
+AUID- ORCID: 0000-0002-4251-4267
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+FAU - Weitz, Karl
+AU  - Weitz K
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+AD  - Environmental Molecular Sciences Laboratory, Pacific Northwest National 
+      Laboratory, Richland, Washington 99352.
+FAU - Hixson, Kim K
+AU  - Hixson KK
+AUID- ORCID: 0000-0003-3915-7040
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+AD  - Environmental Molecular Sciences Laboratory, Pacific Northwest National 
+      Laboratory, Richland, Washington 99352.
+FAU - Davin, Laurence B
+AU  - Davin LB
+AUID- ORCID: 0000-0002-3248-6485
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164.
+FAU - Kirchhoff, Helmut
+AU  - Kirchhoff H
+AUID- ORCID: 0000-0001-5874-3681
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164 kirchhh@wsu.edu lewisn@wsu.edu.
+FAU - Lewis, Norman G
+AU  - Lewis NG
+AUID- ORCID: 0000-0001-5742-032X
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164 kirchhh@wsu.edu lewisn@wsu.edu.
+LA  - eng
+GR  - T32 GM008336/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20180309
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - 0 (Arabidopsis Proteins)
+RN  - 142M471B3J (Carbon Dioxide)
+RN  - EC 4.2.1.- (Hydro-Lyases)
+RN  - EC 4.2.1.- (pretyrosine dehydratase)
+SB  - IM
+MH  - Arabidopsis/metabolism/*physiology
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Carbon Dioxide/metabolism
+MH  - Chromatography, Liquid/methods
+MH  - Gene Expression Regulation, Plant
+MH  - Gene Knockout Techniques
+MH  - Hydro-Lyases/genetics/*metabolism
+MH  - Mass Spectrometry/methods
+MH  - Metabolomics/methods
+MH  - Mutation
+MH  - Photoperiod
+MH  - Photosynthesis/*physiology
+MH  - Secondary Metabolism/genetics
+PMC - PMC5933128
+EDAT- 2018/03/11 06:00
+MHDA- 2019/01/27 06:00
+PMCR- 2018/03/09
+CRDT- 2018/03/11 06:00
+PHST- 2017/12/21 00:00 [received]
+PHST- 2018/02/28 00:00 [accepted]
+PHST- 2018/03/11 06:00 [pubmed]
+PHST- 2019/01/27 06:00 [medline]
+PHST- 2018/03/11 06:00 [entrez]
+PHST- 2018/03/09 00:00 [pmc-release]
+AID - pp.17.01766 [pii]
+AID - PP2017RA01766DR1 [pii]
+AID - 10.1104/pp.17.01766 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2018 May;177(1):115-131. doi: 10.1104/pp.17.01766. Epub 2018 Mar 
+      9.

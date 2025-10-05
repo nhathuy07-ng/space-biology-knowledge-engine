@@ -1,0 +1,120 @@
+PMID- 32443669
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210216
+LR  - 20240328
+IS  - 2072-6643 (Electronic)
+IS  - 2072-6643 (Linking)
+VI  - 12
+IP  - 5
+DP  - 2020 May 20
+TI  - Tart Cherry Increases Lifespan in Caenorhabditis elegans by Altering Metabolic 
+      Signaling Pathways.
+LID - 10.3390/nu12051482 [doi]
+LID - 1482
+AB  - Aging and healthspan are determined by both environmental and genetic factors. 
+      The insulin/insulin-like growth factor-1(IGF-1) pathway is a key mediator of 
+      aging in Caenorhabditis elegans and mammals. Specifically, DAF-2 signaling, an 
+      ortholog of human IGF, controls DAF-16/FOXO transcription factor, a master 
+      regulator of metabolism and longevity. Moreover, mitochondrial dysfunction and 
+      oxidative stress are both linked to aging. We propose that daily supplementation 
+      of tart cherry extract (TCE), rich in anthocyanins with antioxidant properties 
+      may exert dual benefits for mitochondrial function and oxidative stress, 
+      resulting in beneficial effects on aging in C. elegans. We found that TCE 
+      supplementation at 6 mug or 12 mug/mL, increased (p < 0.05) the mean lifespan of 
+      wild type N2 worms, respectively, when compared to untreated control worms. 
+      Consistent with these findings, TCE upregulated (p < 0.05) expression of 
+      longevity-related genes such as daf-16 and aak-2 (but not daf-2 or akt-1 genes) 
+      and genes related to oxidative stress such as sod-2. Further, we showed that TCE 
+      supplementation increased spare respiration in N2 worms. However, TCE did not 
+      change the mean lifespan of daf-16 and aak-2 mutant worms. In conclusion, our 
+      findings indicate that TCE confers healthspan benefits in C. elegans through 
+      enhanced mitochondrial function and reduced oxidative stress, mainly via the 
+      DAF-16 pathway.
+FAU - Jayarathne, Shasika
+AU  - Jayarathne S
+AD  - Department of Nutritional Sciences, Obesity Research Institute, Texas Tech 
+      University, Lubbock, TX 79409, USA.
+FAU - Ramalingam, Latha
+AU  - Ramalingam L
+AD  - Department of Nutritional Sciences, Obesity Research Institute, Texas Tech 
+      University, Lubbock, TX 79409, USA.
+FAU - Edwards, Hunter
+AU  - Edwards H
+AD  - Department of Biological Sciences, Texas Tech University, Lubbock, TX 79409, USA.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AUID- ORCID: 0000-0001-6036-1949
+AD  - Department of Biological Sciences, Texas Tech University, Lubbock, TX 79409, USA.
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Moustaid-Moussa, Naima
+AU  - Moustaid-Moussa N
+AUID- ORCID: 0000-0002-7508-8030
+AD  - Department of Nutritional Sciences, Obesity Research Institute, Texas Tech 
+      University, Lubbock, TX 79409, USA.
+LA  - eng
+GR  - 2018-07980/U.S. Department of Agriculture/
+GR  - 2014-07216/U.S. Department of Agriculture/
+PT  - Journal Article
+DEP - 20200520
+PL  - Switzerland
+TA  - Nutrients
+JT  - Nutrients
+JID - 101521595
+RN  - 0 (Anthocyanins)
+RN  - 0 (Antioxidants)
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Forkhead Transcription Factors)
+RN  - 0 (Plant Extracts)
+RN  - 0 (daf-16 protein, C elegans)
+RN  - 67763-96-6 (Insulin-Like Growth Factor I)
+RN  - EC 2.7.11.1 (Protein Serine-Threonine Kinases)
+RN  - EC 2.7.11.31 (AAK-2 protein, C elegans)
+RN  - EC 2.7.11.31 (AMP-Activated Protein Kinases)
+SB  - IM
+MH  - AMP-Activated Protein Kinases
+MH  - Aging/*drug effects/genetics
+MH  - Animals
+MH  - Anthocyanins/metabolism
+MH  - Antioxidants/metabolism
+MH  - Caenorhabditis elegans/genetics/*physiology
+MH  - Caenorhabditis elegans Proteins/genetics/metabolism
+MH  - Forkhead Transcription Factors/genetics/metabolism
+MH  - Fruit/*chemistry
+MH  - Gene Expression Regulation/drug effects
+MH  - Insulin-Like Growth Factor I/metabolism
+MH  - Longevity/*drug effects/genetics
+MH  - Metabolic Networks and Pathways/*drug effects/genetics
+MH  - Oxidative Stress
+MH  - Plant Extracts/*pharmacology
+MH  - Protein Serine-Threonine Kinases/genetics/metabolism
+MH  - Prunus avium/*chemistry
+MH  - Signal Transduction/*drug effects
+PMC - PMC7285199
+OTO - NOTNLM
+OT  - C. elegans
+OT  - aging
+OT  - daf-16
+OT  - lifespan
+OT  - oxidative stress
+OT  - tart cherry
+COIS- S.A.V. is co-founder of the startup company NemaLife Inc. that commercializes the 
+      microfluidic devices used in this study. Other authors declare no conflicts of 
+      interest.
+EDAT- 2020/05/24 06:00
+MHDA- 2021/02/17 06:00
+PMCR- 2020/05/01
+CRDT- 2020/05/24 06:00
+PHST- 2020/03/24 00:00 [received]
+PHST- 2020/05/01 00:00 [revised]
+PHST- 2020/05/15 00:00 [accepted]
+PHST- 2020/05/24 06:00 [entrez]
+PHST- 2020/05/24 06:00 [pubmed]
+PHST- 2021/02/17 06:00 [medline]
+PHST- 2020/05/01 00:00 [pmc-release]
+AID - nu12051482 [pii]
+AID - nutrients-12-01482 [pii]
+AID - 10.3390/nu12051482 [doi]
+PST - epublish
+SO  - Nutrients. 2020 May 20;12(5):1482. doi: 10.3390/nu12051482.

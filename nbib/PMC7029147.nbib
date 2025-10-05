@@ -1,0 +1,155 @@
+PMID- 32071276
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20201021
+LR  - 20210727
+IS  - 2150-7511 (Electronic)
+VI  - 11
+IP  - 1
+DP  - 2020 Feb 18
+TI  - Contributions of Spore Secondary Metabolites to UV-C Protection and Virulence 
+      Vary in Different Aspergillus fumigatus Strains.
+LID - 10.1128/mBio.03415-19 [doi]
+LID - e03415-19
+AB  - Fungi are versatile organisms which thrive in hostile environments, including the 
+      International Space Station (ISS). Several isolates of the human pathogen 
+      Aspergillus fumigatus have been found contaminating the ISS, an environment with 
+      increased exposure to UV radiation. Secondary metabolites (SMs) in spores, such 
+      as melanins, have been shown to protect spores from UV radiation in other fungi. 
+      To test the hypothesis that melanin and other known spore SMs provide UV 
+      protection to A. fumigatus isolates, we subjected SM spore mutants to UV-C 
+      radiation. We found that 1,8-dihydroxynaphthalene (DHN)-melanin mutants of two 
+      clinical A. fumigatus strains (Af293 and CEA17) but not an ISS-isolated strain 
+      (IF1SW-F4) were more sensitive to UV-C than their respective wild-type (WT) 
+      strains. Because DHN-melanin has been shown to shield A. fumigatus from the host 
+      immune system, we examined all DHN mutants for virulence in the zebrafish model 
+      of invasive aspergillosis. Following recent studies highlighting the pathogenic 
+      variability of different A. fumigatus isolates, we found DHN-melanin to be a 
+      virulence factor in CEA17 and IF1SW-F4 but not Af293. Three additional spore 
+      metabolites were examined in Af293, where fumiquinazoline also showed 
+      UV-C-protective properties, but two other spore metabolites, monomethylsulochrin 
+      and fumigaclavine, provided no UV-C-protective properties. Virulence tests of 
+      these three SM spore mutants indicated a slight increase in virulence of the 
+      monomethylsulochrin deletion strain. Taken together, this work suggests 
+      differential roles of specific spore metabolites across Aspergillus isolates and 
+      by types of environmental stress.IMPORTANCE Fungal spores contain secondary 
+      metabolites that can protect them from a multitude of abiotic and biotic 
+      stresses. Conidia (asexual spores) of the human pathogen Aspergillus fumigatus 
+      synthesize several metabolites, including melanin, which has been reported to be 
+      important for virulence in this species and to be protective against UV radiation 
+      in other fungi. Here, we investigate the role of melanin in diverse isolates of 
+      A. fumigatus and find variability in its ability to protect spores from UV-C 
+      radiation or impact virulence in a zebrafish model of invasive aspergillosis in 
+      two clinical strains and one ISS strain. Further, we assess the role of other 
+      spore metabolites in a clinical strain of A. fumigatus and identify 
+      fumiquinazoline as an additional UV-C-protective molecule but not a virulence 
+      determinant. The results show differential roles of secondary metabolites in 
+      spore protection dependent on the environmental stress and strain of A. fumigatus 
+      As protection from elevated levels of radiation is of paramount importance for 
+      future human outer space explorations, the discovery of small molecules with 
+      radiation-protective potential may result in developing novel safety measures for 
+      astronauts.
+CI  - Copyright (c) 2020 Blachowicz et al.
+FAU - Blachowicz, Adriana
+AU  - Blachowicz A
+AUID- ORCID: 0000-0001-9027-5670
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, California, USA.
+FAU - Raffa, Nicholas
+AU  - Raffa N
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Bok, Jin Woo
+AU  - Bok JW
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Choera, Tsokyi
+AU  - Choera T
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Knox, Benjamin
+AU  - Knox B
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Lim, Fang Yun
+AU  - Lim FY
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Huttenlocher, Anna
+AU  - Huttenlocher A
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA.
+AD  - Department of Pediatrics, University of Wisconsin-Madison, Madison, Wisconsin, 
+      USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, California, USA.
+AD  - Department of Chemistry, Dornsife College of Letters, Arts, and Sciences, 
+      University of Southern California, Los Angeles, California, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+FAU - Keller, Nancy P
+AU  - Keller NP
+AUID- ORCID: 0000-0002-4386-9473
+AD  - Department of Medical Microbiology and Immunology, University of 
+      Wisconsin-Madison, Madison, Wisconsin, USA npkeller@wisc.edu.
+AD  - Department of Bacteriology, University of Wisconsin-Madison, Madison, Wisconsin, 
+      USA.
+LA  - eng
+GR  - T32 GM008349/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200218
+PL  - United States
+TA  - mBio
+JT  - mBio
+JID - 101519231
+RN  - 0 (1,8-dihydroxynaphthalene melanin)
+RN  - 0 (Fungal Proteins)
+RN  - 0 (Melanins)
+RN  - 0 (Naphthols)
+RN  - 0 (Radiation-Protective Agents)
+RN  - 0 (Virulence Factors)
+SB  - IM
+MH  - Animals
+MH  - Aspergillosis/microbiology
+MH  - Aspergillus fumigatus/*metabolism/*radiation effects
+MH  - Disease Models, Animal
+MH  - Fungal Proteins/metabolism
+MH  - Melanins/genetics
+MH  - Mutation
+MH  - Naphthols
+MH  - Radiation-Protective Agents/pharmacology
+MH  - Secondary Metabolism/genetics/*physiology/*radiation effects
+MH  - Spores, Fungal/genetics/*metabolism/*radiation effects
+MH  - Ultraviolet Rays/*adverse effects
+MH  - Virulence/radiation effects
+MH  - Virulence Factors/metabolism/*radiation effects
+MH  - Zebrafish
+PMC - PMC7029147
+OTO - NOTNLM
+OT  - Aspergillus fumigatus
+OT  - UV-C
+OT  - melanin
+OT  - secondary metabolite
+OT  - space station
+OT  - spore
+OT  - virulence determinants
+EDAT- 2020/02/20 06:00
+MHDA- 2020/10/22 06:00
+PMCR- 2020/02/18
+CRDT- 2020/02/20 06:00
+PHST- 2020/02/20 06:00 [entrez]
+PHST- 2020/02/20 06:00 [pubmed]
+PHST- 2020/10/22 06:00 [medline]
+PHST- 2020/02/18 00:00 [pmc-release]
+AID - mBio.03415-19 [pii]
+AID - mBio03415-19 [pii]
+AID - 10.1128/mBio.03415-19 [doi]
+PST - epublish
+SO  - mBio. 2020 Feb 18;11(1):e03415-19. doi: 10.1128/mBio.03415-19.

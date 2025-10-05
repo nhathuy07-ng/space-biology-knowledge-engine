@@ -1,0 +1,155 @@
+PMID- 38862496
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240615
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Direct RNA sequencing of astronaut blood reveals spaceflight-associated m6A 
+      increases and hematopoietic transcriptional responses.
+PG  - 4950
+LID - 10.1038/s41467-024-48929-3 [doi]
+LID - 4950
+AB  - The advent of civilian spaceflight challenges scientists to precisely describe 
+      the effects of spaceflight on human physiology, particularly at the molecular and 
+      cellular level. Newer, nanopore-based sequencing technologies can quantitatively 
+      map changes in chemical structure and expression at single molecule resolution 
+      across entire isoforms. We perform long-read, direct RNA nanopore sequencing, as 
+      well as Ultima high-coverage RNA-sequencing, of whole blood sampled 
+      longitudinally from four SpaceX Inspiration4 astronauts at seven timepoints, 
+      spanning pre-flight, day of return, and post-flight recovery. We report key 
+      genetic pathways, including changes in erythrocyte regulation, stress induction, 
+      and immune changes affected by spaceflight. We also present the first m(6)A 
+      methylation profiles for a human space mission, suggesting a significant spike in 
+      m(6)A levels immediately post-flight. These data and results represent the first 
+      longitudinal long-read RNA profiles and RNA modification maps for each gene for 
+      astronauts, improving our understanding of the human transcriptome's dynamic 
+      response to spaceflight.
+CI  - (c) 2024. The Author(s).
+FAU - Grigorev, Kirill
+AU  - Grigorev K
+AUID- ORCID: 0000-0003-3628-0123
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Nelson, Theodore M
+AU  - Nelson TM
+AUID- ORCID: 0000-0002-8600-0444
+AD  - Department of Microbiology and Immunology, Vagelos College of Physicians and 
+      Surgeons, Columbia University Irving Medical Center, New York, NY, 10032, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Center for STEM, University of Austin, Austin, TX, USA.
+AD  - BioAstra, Inc, New York, NY, USA.
+FAU - Houerbi, Nadia
+AU  - Houerbi N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AUID- ORCID: 0009-0009-7950-2866
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Thierry-Mieg, Jean
+AU  - Thierry-Mieg J
+AUID- ORCID: 0000-0002-0396-6789
+AD  - National Center for Biotechnology Information (NCBI), National Library of 
+      Medicine, NIH, Bethesda, MD, 20894, USA.
+FAU - Thierry-Mieg, Danielle
+AU  - Thierry-Mieg D
+AD  - National Center for Biotechnology Information (NCBI), National Library of 
+      Medicine, NIH, Bethesda, MD, 20894, USA.
+FAU - Melnick, Ari M
+AU  - Melnick AM
+AUID- ORCID: 0000-0002-8074-2287
+AD  - Department of Medicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - Space Exploration Technologies Corporation (SpaceX), Hawthorne, CA, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - WorldQuant Initiative for Quantitative Prediction, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 63231-63-0 (RNA)
+SB  - IM
+MH  - Humans
+MH  - *Space Flight
+MH  - *Astronauts
+MH  - *Sequence Analysis, RNA/methods
+MH  - Transcriptome/genetics
+MH  - Weightlessness
+MH  - Male
+MH  - Hematopoiesis/genetics
+MH  - Nanopore Sequencing/methods
+MH  - Adult
+MH  - RNA/genetics/blood
+MH  - Methylation
+MH  - Middle Aged
+PMC - PMC11166648
+COIS- C.E.M. is a co-founder of Cosmica Biosciences. The remaining authors declare no 
+      competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:15
+PHST- 2023/03/29 00:00 [received]
+PHST- 2024/05/17 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:15 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-48929-3 [pii]
+AID - 48929 [pii]
+AID - 10.1038/s41467-024-48929-3 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4950. doi: 10.1038/s41467-024-48929-3.

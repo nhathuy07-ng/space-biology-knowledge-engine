@@ -1,0 +1,95 @@
+PMID- 33325797
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211015
+LR  - 20220304
+IS  - 1557-8070 (Electronic)
+IS  - 1531-1074 (Print)
+IS  - 1557-8070 (Linking)
+VI  - 21
+IP  - 3
+DP  - 2021 Mar
+TI  - Relevance of the Unfolded Protein Response to Spaceflight-Induced Transcriptional 
+      Reprogramming in Arabidopsis.
+PG  - 367-380
+LID - 10.1089/ast.2020.2313 [doi]
+AB  - Plants are primary producers of food and oxygen on Earth and will likewise be 
+      indispensable to the establishment of large-scale sustainable ecosystems and 
+      human survival in space. To contribute to the understanding of how plants respond 
+      to spaceflight stress, we examined the significance of the unfolded protein 
+      response (UPR), a conserved signaling cascade that responds to a number of 
+      unfavorable environmental stresses, in the model plant Arabidopsis thaliana. To 
+      do so, we performed a large-scale comparative transcriptome profiling in wild 
+      type and various UPR-defective mutants during the SpaceX-CRS12 mission to the 
+      International Space Station. We established that orbital culture substantially 
+      alters the expression of hundreds of stress-related genes compared with ground 
+      control conditions. Although expression of those genes varied in the UPR mutants 
+      on the ground, it was largely similar across the genotypes in the spaceflight 
+      condition. Our results have yielded new information on how plants respond to 
+      growth in orbit and support the hypothesis that spaceflight induces the 
+      activation of signaling pathways that compensate for the loss of UPR regulators 
+      in the control of downstream transcriptional regulatory networks.
+FAU - Angelos, Evan
+AU  - Angelos E
+AD  - MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State 
+      University, East Lansing, Michigan, USA.
+FAU - Ko, Dae Kwan
+AU  - Ko DK
+AD  - MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State 
+      University, East Lansing, Michigan, USA.
+AD  - Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, 
+      Michigan, USA.
+FAU - Zemelis-Durfee, Starla
+AU  - Zemelis-Durfee S
+AD  - MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State 
+      University, East Lansing, Michigan, USA.
+AD  - Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, 
+      Michigan, USA.
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AD  - MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State 
+      University, East Lansing, Michigan, USA.
+AD  - Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, 
+      Michigan, USA.
+AD  - Department of Plant Biology, Michigan State University, East Lansing, Michigan, 
+      USA.
+LA  - eng
+GR  - R35 GM136637/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20201215
+PL  - United States
+TA  - Astrobiology
+JT  - Astrobiology
+JID - 101088083
+RN  - 0 (Arabidopsis Proteins)
+SB  - IM
+MH  - *Arabidopsis/genetics
+MH  - *Arabidopsis Proteins/genetics
+MH  - Ecosystem
+MH  - Gene Expression Regulation, Plant
+MH  - Humans
+MH  - *Space Flight
+MH  - Unfolded Protein Response/genetics
+MH  - *Weightlessness
+PMC - PMC7987364
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - Microgravity.
+OT  - Spaceflight
+OT  - Unfolded protein response
+COIS- No competing financial interests exist.
+EDAT- 2020/12/17 06:00
+MHDA- 2021/10/16 06:00
+PMCR- 2022/03/01
+CRDT- 2020/12/16 12:10
+PHST- 2020/12/17 06:00 [pubmed]
+PHST- 2021/10/16 06:00 [medline]
+PHST- 2020/12/16 12:10 [entrez]
+PHST- 2022/03/01 00:00 [pmc-release]
+AID - 10.1089/ast.2020.2313 [pii]
+AID - 10.1089/ast.2020.2313 [doi]
+PST - ppublish
+SO  - Astrobiology. 2021 Mar;21(3):367-380. doi: 10.1089/ast.2020.2313. Epub 2020 Dec 
+      15.

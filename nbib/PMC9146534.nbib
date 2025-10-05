@@ -1,0 +1,112 @@
+PMID- 35630155
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220716
+IS  - 2072-666X (Print)
+IS  - 2072-666X (Electronic)
+IS  - 2072-666X (Linking)
+VI  - 13
+IP  - 5
+DP  - 2022 Apr 28
+TI  - Three-Dimensional Kidney-on-a-Chip Assessment of Contrast-Induced Kidney Injury: 
+      Osmolality and Viscosity.
+LID - 10.3390/mi13050688 [doi]
+LID - 688
+AB  - Increased viscosity of concentrated contrast media (CM) in the renal tubules can 
+      perturb renal hemodynamics and have a detrimental effect on tubular epithelial 
+      cells. However, the effects of viscosity on contrast-induced nephropathy (CIN) 
+      remain poorly understood. Conventional in vitro culture studies do not reflect 
+      the rheological properties of CM. Therefore, we investigated the effects of CM 
+      viscosity on renal tubules using a kidney-on-a-chip and two different types of 
+      CM. Renal proximal tubule epithelial cells (RPTEC) were cultured in a 
+      three-dimensional microfluidic culture platform under bidirectional fluid shear 
+      stress. We treated the RPTEC with two types of CM: low- (LOCM, iopromide) and 
+      iso-osmolar contrast media (IOCM, iodixanol). Renal tubular cell injury induced 
+      by LOCM and IOCM was examined under different iodine concentrations (50-250 
+      mgI/mL) and shear-stress conditions. LOCM showed a significant dose-dependent 
+      cytotoxic effect, which was significantly higher than that of IOCM under static 
+      and low-to-moderate shear stress conditions. However, high shear-stress resulted 
+      in reduced cell viability in IOCM; no difference between IOCM and LOCM was found 
+      under high shear-stress conditions. The cytotoxic effects were pronounced at a 
+      mean shear stress of 1 dyn/cm(2) or higher. The high viscosity of IOCM slowed the 
+      fluid flow rate and augmented fluid shear-stress. We suggest an alternative in 
+      vitro model of CIN using the three-dimensional kidney-on-a-chip. Our results 
+      indicate a vital role of viscosity-induced nephrotoxicity under high shear-stress 
+      conditions, contrary to the findings of conventional in vitro studies.
+FAU - Kim, Kipyo
+AU  - Kim K
+AD  - Division of Nephrology and Hypertension, Department of Internal Medicine, Inha 
+      University College of Medicine, Incheon 22332, Korea.
+FAU - Jeong, Beomgyun
+AU  - Jeong B
+AD  - Research Center for Materials Analysis, Korea Basic Science Institute, Daejeon 
+      34133, Korea.
+FAU - Lee, Yun-Mi
+AU  - Lee YM
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+FAU - Son, Hyung-Eun
+AU  - Son HE
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+FAU - Ryu, Ji-Young
+AU  - Ryu JY
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+FAU - Park, Seokwoo
+AU  - Park S
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+AD  - Department of Biomedical Sciences, Seoul National University College of Medicine, 
+      Seoul 03080, Korea.
+FAU - Jeong, Jong Cheol
+AU  - Jeong JC
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+FAU - Chin, Ho Jun
+AU  - Chin HJ
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+AD  - Department of Internal Medicine, Seoul National University College of Medicine, 
+      Seoul 03080, Korea.
+FAU - Kim, Sejoong
+AU  - Kim S
+AUID- ORCID: 0000-0002-7238-9962
+AD  - Department of Internal Medicine, Seoul National University Bundang Hospital, 
+      Seongnam 13620, Korea.
+AD  - Department of Internal Medicine, Seoul National University College of Medicine, 
+      Seoul 03080, Korea.
+LA  - eng
+GR  - 2019R1A2C1085411/National Research Foundation of Korea/
+GR  - Chong Kun Dang 2018/Korean Society of Nephrology/
+GR  - 13-2018-003/SNUBH Research Fund/
+GR  - 20008413/Ministry of Trade, Industry and Energy/
+PT  - Journal Article
+DEP - 20220428
+PL  - Switzerland
+TA  - Micromachines (Basel)
+JT  - Micromachines
+JID - 101640903
+PMC - PMC9146534
+OTO - NOTNLM
+OT  - acute kidney injury
+OT  - contrast media
+OT  - contrast-induced nephropathy
+OT  - kidney-on-a-chip
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/05/29 06:00
+MHDA- 2022/05/29 06:01
+PMCR- 2022/04/28
+CRDT- 2022/05/28 01:31
+PHST- 2022/03/24 00:00 [received]
+PHST- 2022/04/22 00:00 [revised]
+PHST- 2022/04/27 00:00 [accepted]
+PHST- 2022/05/28 01:31 [entrez]
+PHST- 2022/05/29 06:00 [pubmed]
+PHST- 2022/05/29 06:01 [medline]
+PHST- 2022/04/28 00:00 [pmc-release]
+AID - mi13050688 [pii]
+AID - micromachines-13-00688 [pii]
+AID - 10.3390/mi13050688 [doi]
+PST - epublish
+SO  - Micromachines (Basel). 2022 Apr 28;13(5):688. doi: 10.3390/mi13050688.

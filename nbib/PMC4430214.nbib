@@ -1,0 +1,118 @@
+PMID- 25970640
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160205
+LR  - 20181113
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 10
+IP  - 5
+DP  - 2015
+TI  - Post-Spaceflight (STS-135) Mouse Splenocytes Demonstrate Altered Activation 
+      Properties and Surface Molecule Expression.
+PG  - e0124380
+LID - 10.1371/journal.pone.0124380 [doi]
+LID - e0124380
+AB  - Alterations in immune function have been documented during or post-spaceflight 
+      and in ground based models of microgravity. Identification of immune parameters 
+      that are dysregulated during spaceflight is an important step in mitigating crew 
+      health risks during deep space missions. The in vitro analysis of leukocyte 
+      activity post-spaceflight in both human and animal species is primarily focused 
+      on lymphocytic function. This report completes a broader spectrum analysis of 
+      mouse lymphocyte and monocyte changes post 13 days orbital flight (mission 
+      STS-135). Analysis includes an examination in surface markers for cell 
+      activation, and antigen presentation and co-stimulatory molecules. Cytokine 
+      production was measured after stimulation with T-cell mitogen or TLR-2, TLR-4, or 
+      TLR-5 agonists. Splenocyte surface marker analysis immediate post-spaceflight and 
+      after in vitro culture demonstrated unique changes in phenotypic populations 
+      between the flight mice and matched treatment ground controls. Post-spaceflight 
+      splenocytes (flight splenocytes) had lower expression intensity of CD4+CD25+ and 
+      CD8+CD25+ cells, lower percentage of CD11c+MHC II+ cells, and higher percentage 
+      of CD11c+MHC I+ populations compared to ground controls. The flight splenocytes 
+      demonstrated an increase in phagocytic activity. Stimulation with ConA led to 
+      decrease in CD4+ population but increased CD4+CD25+ cells compared to ground 
+      controls. Culturing with TLR agonists led to a decrease in CD11c+ population in 
+      splenocytes isolated from flight mice compared to ground controls. Consequently, 
+      flight splenocytes with or without TLR-agonist stimulation showed a decrease in 
+      CD11c+MHC I+, CD11c+MHC II+, and CD11c+CD86+ cells compared to ground controls. 
+      Production of IFN-gamma was decreased and IL-2 was increased from ConA stimulated 
+      flight splenocytes. This study demonstrated that expression of surface molecules 
+      can be affected by conditions of spaceflight and impaired responsiveness persists 
+      under culture conditions in vitro.
+FAU - Hwang, Shen-An
+AU  - Hwang SA
+AD  - Department of Pathology and Laboratory Medicine, University of Texas Medical 
+      School at Houston, Houston, Texas, United States of America.
+FAU - Crucian, Brian
+AU  - Crucian B
+AD  - Division of Biomedical and Environmental Sciences, NASA Johnson Space Center, 
+      Houston, Texas, United States of America.
+FAU - Sams, Clarence
+AU  - Sams C
+AD  - Space and Clinical Operations Division, NASA Johnson Space Center, Houston, 
+      Texas, United States of America.
+FAU - Actor, Jeffrey K
+AU  - Actor JK
+AD  - Department of Pathology and Laboratory Medicine, University of Texas Medical 
+      School at Houston, Houston, Texas, United States of America.
+LA  - eng
+PT  - Journal Article
+DEP - 20150513
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Antigens, CD)
+RN  - 0 (Interleukin-2)
+RN  - 0 (Lipopolysaccharides)
+RN  - 0 (Tlr2 protein, mouse)
+RN  - 0 (Tlr4 protein, mouse)
+RN  - 0 (Toll-Like Receptor 2)
+RN  - 0 (Toll-Like Receptor 4)
+RN  - 0 (Toll-Like Receptor 5)
+RN  - 11028-71-0 (Concanavalin A)
+RN  - 12777-81-0 (Flagellin)
+RN  - 82115-62-6 (Interferon-gamma)
+RN  - 9010-72-4 (Zymosan)
+SB  - IM
+MH  - Animals
+MH  - Antigens, CD/genetics/immunology
+MH  - Concanavalin A/pharmacology
+MH  - Flagellin/pharmacology
+MH  - Gene Expression Regulation
+MH  - Humans
+MH  - *Immunity, Innate
+MH  - Interferon-gamma/biosynthesis/immunology
+MH  - Interleukin-2/biosynthesis/immunology
+MH  - Lipopolysaccharides/pharmacology
+MH  - Lymphocyte Activation/drug effects
+MH  - Lymphocytes/*cytology/drug effects/immunology
+MH  - Mice
+MH  - Monocytes/*cytology/drug effects/immunology
+MH  - Phagocytosis/drug effects
+MH  - Primary Cell Culture
+MH  - Signal Transduction
+MH  - *Space Flight
+MH  - Spleen/*cytology/drug effects/immunology
+MH  - Toll-Like Receptor 2/agonists/genetics/immunology
+MH  - Toll-Like Receptor 4/agonists/genetics/immunology
+MH  - Toll-Like Receptor 5/agonists/genetics/immunology
+MH  - *Weightlessness
+MH  - Zymosan/pharmacology
+PMC - PMC4430214
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2015/05/15 06:00
+MHDA- 2016/02/06 06:00
+PMCR- 2015/05/13
+CRDT- 2015/05/14 06:00
+PHST- 2015/01/09 00:00 [received]
+PHST- 2015/03/02 00:00 [accepted]
+PHST- 2015/05/14 06:00 [entrez]
+PHST- 2015/05/15 06:00 [pubmed]
+PHST- 2016/02/06 06:00 [medline]
+PHST- 2015/05/13 00:00 [pmc-release]
+AID - PONE-D-14-58400 [pii]
+AID - 10.1371/journal.pone.0124380 [doi]
+PST - epublish
+SO  - PLoS One. 2015 May 13;10(5):e0124380. doi: 10.1371/journal.pone.0124380. 
+      eCollection 2015.

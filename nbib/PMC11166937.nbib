@@ -1,0 +1,214 @@
+PMID- 38862487
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240615
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Single-cell analysis identifies conserved features of immune dysfunction in 
+      simulated microgravity and spaceflight.
+PG  - 4795
+LID - 10.1038/s41467-023-42013-y [doi]
+LID - 4795
+AB  - Microgravity is associated with immunological dysfunction, though the mechanisms 
+      are poorly understood. Here, using single-cell analysis of human peripheral blood 
+      mononuclear cells (PBMCs) exposed to short term (25 hours) simulated 
+      microgravity, we characterize altered genes and pathways at basal and stimulated 
+      states with a Toll-like Receptor-7/8 agonist. We validate single-cell analysis by 
+      RNA sequencing and super-resolution microscopy, and against data from the 
+      Inspiration-4 (I4) mission, JAXA (Cell-Free Epigenome) mission, Twins study, and 
+      spleens from mice on the International Space Station. Overall, microgravity 
+      alters specific pathways for optimal immunity, including the cytoskeleton, 
+      interferon signaling, pyroptosis, temperature-shock, innate inflammation (e.g., 
+      Coronavirus pathogenesis pathway and IL-6 signaling), nuclear receptors, and 
+      sirtuin signaling. Microgravity directs monocyte inflammatory parameters, and 
+      impairs T cell and NK cell functionality. Using machine learning, we identify 
+      numerous compounds linking microgravity to immune cell transcription, and 
+      demonstrate that the flavonol, quercetin, can reverse most abnormal pathways. 
+      These results define immune cell alterations in microgravity, and provide 
+      opportunities for countermeasures to maintain normal immunity in space.
+CI  - (c) 2024. The Author(s).
+FAU - Wu, Fei
+AU  - Wu F
+AUID- ORCID: 0000-0002-8353-7676
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Du, Huixun
+AU  - Du H
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+AD  - Leonard Davis School of Gerontology, University of Southern California, Los 
+      Angeles, CA, 90089, USA.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10021, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10021, USA.
+FAU - Makhijani, Priya
+AU  - Makhijani P
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+AD  - Department of Immunology, University of Toronto, Toronto, ON, M5S 1A8, Canada.
+FAU - Martin, Nicolas
+AU  - Martin N
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Lerner, Chad A
+AU  - Lerner CA
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Nguyen, Khiem
+AU  - Nguyen K
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Baechle, Jordan
+AU  - Baechle J
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Valentino, Taylor R
+AU  - Valentino TR
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Fuentealba, Matias
+AU  - Fuentealba M
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Bartleson, Juliet M
+AU  - Bartleson JM
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Halaweh, Heather
+AU  - Halaweh H
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Winer, Shawn
+AU  - Winer S
+AD  - Department of Laboratory Medicine and Pathobiology, University of Toronto, 
+      Toronto, ON, M5S 1A8, Canada.
+AD  - Pathology and Laboratory Medicine, Mount Sinai Hospital, Toronto, ON, Canada.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10021, USA.
+FAU - Garrett-Bakelman, Francine
+AU  - Garrett-Bakelman F
+AUID- ORCID: 0000-0002-4771-628X
+AD  - Department of Medicine, University of Virginia, Charlottesville, VA, USA.
+AD  - Department of Biochemistry and Molecular Genetics, University of Virginia, 
+      Charlottesville, VA, USA.
+FAU - Sayed, Nazish
+AU  - Sayed N
+AUID- ORCID: 0000-0002-8229-721X
+AD  - Stanford Cardiovascular Institute, Stanford University School of Medicine, 
+      Stanford, CA, 94305, USA.
+FAU - Melov, Simon
+AU  - Melov S
+AUID- ORCID: 0000-0001-8554-2834
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AUID- ORCID: 0000-0002-0276-8000
+AD  - Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, 
+      Japan.
+AD  - Department of Genome Biology, Faculty of Medicine, University of Tsukuba, 
+      Ibaraki, 305-8575, Japan.
+FAU - Gerencser, Akos A
+AU  - Gerencser AA
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Kasler, Herbert G
+AU  - Kasler HG
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, 94043, USA.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, 02142, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10021, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA. 
+      chm2042@med.cornell.edu.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+FAU - Furman, David
+AU  - Furman D
+AUID- ORCID: 0000-0002-3654-9519
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA. 
+      DFurman@buckinstitute.org.
+AD  - Stanford 1000 Immunomes Project, Stanford University School of Medicine, 
+      Stanford, CA, USA. DFurman@buckinstitute.org.
+AD  - Institute for Research in Translational Medicine, Universidad Austral, CONICET, 
+      Pilar, Buenos Aires, Argentina. DFurman@buckinstitute.org.
+FAU - Winer, Daniel A
+AU  - Winer DA
+AUID- ORCID: 0000-0002-8702-0957
+AD  - Buck Institute for Research on Aging, Novato, CA, 94945, USA. 
+      dwiner@buckinstitute.org.
+AD  - Leonard Davis School of Gerontology, University of Southern California, Los 
+      Angeles, CA, 90089, USA. dwiner@buckinstitute.org.
+AD  - Department of Immunology, University of Toronto, Toronto, ON, M5S 1A8, Canada. 
+      dwiner@buckinstitute.org.
+AD  - Department of Laboratory Medicine and Pathobiology, University of Toronto, 
+      Toronto, ON, M5S 1A8, Canada. dwiner@buckinstitute.org.
+AD  - Division of Cellular & Molecular Biology, Toronto General Hospital Research 
+      Institute (TGHRI), University Health Network, Toronto, ON, M5G 1L7, Canada. 
+      dwiner@buckinstitute.org.
+LA  - eng
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - T32 AG000266/AG/NIA NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 9IKM0I5T1E (Quercetin)
+SB  - IM
+MH  - Animals
+MH  - Female
+MH  - Humans
+MH  - Male
+MH  - Mice
+MH  - Immunity, Innate
+MH  - Inflammation/immunology
+MH  - Killer Cells, Natural/immunology
+MH  - *Leukocytes, Mononuclear/immunology/metabolism
+MH  - Machine Learning
+MH  - Mice, Inbred C57BL
+MH  - Quercetin/pharmacology
+MH  - Signal Transduction
+MH  - *Single-Cell Analysis
+MH  - *Space Flight
+MH  - T-Lymphocytes/immunology
+MH  - Weightlessness
+MH  - *Weightlessness Simulation
+PMC - PMC11166937
+COIS- D.F. is a founder of Edifice Health, a company that utilizes inflammatory 
+      biomarkers (e.g., iAge) to predict age-related diseases. D.F., C.E.M., and D.A.W. 
+      are co-founders of Cosmica Biosciences, a company that studies altered biological 
+      aging in spaceflight exposures. J.B. and F.W. are stakeholders in Cosmica 
+      Biosciences. A.A.G. has a financial interest in Image Analyst Software, which 
+      makes the software Image Analyst MKII used here for image analysis. The Buck 
+      Institute (F.W., H.D., J.B., D.F., D.A.W.) has filed a patent application 
+      (application number: 63/520,327) on using simulated microgravity to mimic and 
+      counter aging and spaceflight effects in cells based on data from this 
+      manuscript. The remaining authors declare no competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:15
+PHST- 2022/12/06 00:00 [received]
+PHST- 2023/09/27 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:15 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-023-42013-y [pii]
+AID - 42013 [pii]
+AID - 10.1038/s41467-023-42013-y [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4795. doi: 10.1038/s41467-023-42013-y.

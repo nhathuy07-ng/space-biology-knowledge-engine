@@ -1,0 +1,77 @@
+PMID- 38750067
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240515
+LR  - 20240518
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 May 15
+TI  - Microbial adaptation to spaceflight is correlated with bacteriophage-encoded 
+      functions.
+PG  - 3474
+LID - 10.1038/s41467-023-42104-w [doi]
+LID - 3474
+AB  - Evidence from the International Space Station suggests microbial populations are 
+      rapidly adapting to the spacecraft environment; however, the mechanism of this 
+      adaptation is not understood. Bacteriophages are prolific mediators of bacterial 
+      adaptation on Earth. Here we survey 245 genomes sequenced from bacterial strains 
+      isolated on the International Space Station for dormant (lysogenic) 
+      bacteriophages. Our analysis indicates phage-associated genes are significantly 
+      different between spaceflight strains and their terrestrial counterparts. In 
+      addition, we identify 283 complete prophages, those that could initiate bacterial 
+      lysis and infect additional hosts, of which 21% are novel. These prophage regions 
+      encode functions that correlate with increased persistence in extreme 
+      environments, such as spaceflight, to include antimicrobial resistance and 
+      virulence, DNA damage repair, and dormancy. Our results correlate microbial 
+      adaptation in spaceflight to bacteriophage-encoded functions that may impact 
+      human health in spaceflight.
+CI  - (c) 2024. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Irby, Iris
+AU  - Irby I
+AUID- ORCID: 0000-0002-7371-4317
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - School of Biological Sciences, Georgia Institute of Technology, Atlanta, GA, USA.
+FAU - Broddrick, Jared T
+AU  - Broddrick JT
+AUID- ORCID: 0000-0003-4871-4822
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA. jared.t.broddrick@nasa.gov.
+LA  - eng
+GR  - HRP MTSBI/National Aeronautics and Space Administration (NASA)/
+GR  - SLSTP/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20240515
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - *Space Flight
+MH  - *Bacteria/virology/genetics
+MH  - *Bacteriophages/genetics/physiology
+MH  - *Adaptation, Physiological
+MH  - Prophages/genetics/physiology
+MH  - Humans
+MH  - Virulence/genetics
+MH  - Genome, Bacterial/genetics
+PMC - PMC11096397
+COIS- The authors declare no competing interests.
+EDAT- 2024/05/16 00:44
+MHDA- 2024/05/16 00:45
+PMCR- 2024/05/15
+CRDT- 2024/05/15 23:18
+PHST- 2023/02/25 00:00 [received]
+PHST- 2023/09/27 00:00 [accepted]
+PHST- 2024/05/16 00:45 [medline]
+PHST- 2024/05/16 00:44 [pubmed]
+PHST- 2024/05/15 23:18 [entrez]
+PHST- 2024/05/15 00:00 [pmc-release]
+AID - 10.1038/s41467-023-42104-w [pii]
+AID - 42104 [pii]
+AID - 10.1038/s41467-023-42104-w [doi]
+PST - epublish
+SO  - Nat Commun. 2024 May 15;15(1):3474. doi: 10.1038/s41467-023-42104-w.

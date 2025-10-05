@@ -1,0 +1,77 @@
+PMID- 36676149
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230816
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 13
+IP  - 1
+DP  - 2023 Jan 10
+TI  - A Compact Imaging Platform for Conducting C. elegans Phenotypic Assays on Earth 
+      and in Spaceflight.
+LID - 10.3390/life13010200 [doi]
+LID - 200
+AB  - The model organism Caenorhabditis elegans is used in a variety of applications 
+      ranging from fundamental biological studies, to drug screening, to disease 
+      modeling, and to space-biology investigations. These applications rely on 
+      conducting whole-organism phenotypic assays involving animal behavior and 
+      locomotion. In this study, we report a 3D printed compact imaging platform (CIP) 
+      that is integrated with a smart-device camera for the whole-organism phenotyping 
+      of C. elegans. The CIP has no external optical elements and does not require 
+      mechanical focusing, simplifying the optical configuration. The small footprint 
+      of the system powered with a standard USB provides capabilities ranging from 
+      plug-and-play, to parallel operation, and to housing it in incubators for 
+      temperature control. We demonstrate on Earth the compatibility of the CIP with 
+      different C. elegans substrates, including agar plates, liquid droplets on glass 
+      slides and microfluidic chips. We validate the system with behavioral and 
+      thrashing assays and show that the phenotypic readouts are in good agreement with 
+      the literature data. We conduct a pilot study with mutants and show that the 
+      phenotypic data collected from the CIP distinguishes these mutants. Finally, we 
+      discuss how the simplicity and versatility offered by CIP makes it amenable to 
+      future C. elegans investigations on the International Space Station, where 
+      science experiments are constrained by system size, payload weight and crew time. 
+      Overall, the compactness, portability and ease-of-use makes the CIP desirable for 
+      research and educational outreach applications on Earth and in space.
+FAU - Anupom, Taslim
+AU  - Anupom T
+AUID- ORCID: 0000-0001-8944-9004
+AD  - Electrical Engineering, Texas Tech University, Lubbock, TX 79409, USA.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AUID- ORCID: 0000-0001-6036-1949
+AD  - Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA.
+LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - NNX15AL16G/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20230110
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9862956
+OTO - NOTNLM
+OT  - C. elegans
+OT  - microfluidics
+OT  - phenotyping
+OT  - spaceflight imaging
+COIS- Siva Vanapalli is a co-founder of NemaLife Inc. that is commercializing C. 
+      elegans assays. Siva Vanapalli and Taslim Anupom are named inventors on a patent 
+      application involving the imaging system and the microfluidic chip.
+EDAT- 2023/01/22 06:00
+MHDA- 2023/01/22 06:01
+PMCR- 2023/01/10
+CRDT- 2023/01/21 01:34
+PHST- 2022/07/12 00:00 [received]
+PHST- 2022/12/11 00:00 [revised]
+PHST- 2022/12/30 00:00 [accepted]
+PHST- 2023/01/21 01:34 [entrez]
+PHST- 2023/01/22 06:00 [pubmed]
+PHST- 2023/01/22 06:01 [medline]
+PHST- 2023/01/10 00:00 [pmc-release]
+AID - life13010200 [pii]
+AID - life-13-00200 [pii]
+AID - 10.3390/life13010200 [doi]
+PST - epublish
+SO  - Life (Basel). 2023 Jan 10;13(1):200. doi: 10.3390/life13010200.

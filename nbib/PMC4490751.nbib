@@ -1,0 +1,138 @@
+PMID- 25734366
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160304
+LR  - 20181113
+IS  - 1557-7465 (Electronic)
+IS  - 1079-9907 (Print)
+IS  - 1079-9907 (Linking)
+VI  - 35
+IP  - 6
+DP  - 2015 Jun
+TI  - Ionizing Radiation Stimulates Expression of Pro-Osteoclastogenic Genes in Marrow 
+      and Skeletal Tissue.
+PG  - 480-7
+LID - 10.1089/jir.2014.0152 [doi]
+AB  - Exposure to ionizing radiation can cause rapid mineral loss and increase 
+      bone-resorbing osteoclasts within metabolically active, cancellous bone tissue 
+      leading to structural deficits. To better understand mechanisms involved in 
+      rapid, radiation-induced bone loss, we determined the influence of total body 
+      irradiation on expression of select cytokines known both to stimulate 
+      osteoclastogenesis and contribute to inflammatory bone disease. Adult (16 week), 
+      male C57BL/6J mice were exposed to either 2 Gy gamma rays ((137)Cs, 0.8 Gy/min) 
+      or heavy ions ((56)Fe, 600MeV, 0.50-1.1 Gy/min); this dose corresponds to either 
+      a single fraction of radiotherapy (typical total dose is >/=10 Gy) or accumulates 
+      over long-duration interplanetary missions. Serum, marrow, and mineralized tissue 
+      were harvested 4 h-7 days later. Gamma irradiation caused a prompt (2.6-fold 
+      within 4 h) and persistent (peaking at 4.1-fold within 1 day) rise in the 
+      expression of the obligate osteoclastogenic cytokine, receptor activator of 
+      nuclear factor kappa-B ligand (Rankl), within marrow cells over controls. 
+      Similarly, Rankl expression peaked in marrow cells within 3 days of iron exposure 
+      (9.2-fold). Changes in Rankl expression induced by gamma irradiation preceded and 
+      overlapped with a rise in expression of other pro-osteoclastic cytokines in 
+      marrow (eg, monocyte chemotactic protein-1 increased by 11.9-fold, and tumor 
+      necrosis factor-alpha increased by 1.7-fold over controls). The ratio, Rankl/Opg, 
+      in marrow increased by 1.8-fold, a net pro-resorption balance. In the marrow, 
+      expression of the antioxidant transcription factor, Nfe2l2, strongly correlated 
+      with expression levels of Nfatc1, Csf1, Tnf, and Rankl. Radiation exposure 
+      increased a serum marker of bone resorption (tartrate-resistant acid phosphatase) 
+      and led to cancellous bone loss (16% decrement after 1 week). We conclude that 
+      total body irradiation (gamma or heavy-ion) caused temporal elevations in the 
+      concentrations of specific genes expressed within marrow and mineralized tissue 
+      related to bone resorption, including select cytokines that lead to 
+      osteoclastogenesis and elevated resorption; this is likely to account for rapid 
+      and progressive deterioration of cancellous microarchitecture following exposure 
+      to ionizing radiation.
+FAU - Alwood, Joshua S
+AU  - Alwood JS
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Shahnazari, Mohammad
+AU  - Shahnazari M
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Chicana, Betsabel
+AU  - Chicana B
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Schreurs, A S
+AU  - Schreurs AS
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Kumar, Akhilesh
+AU  - Kumar A
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Bartolini, Alana
+AU  - Bartolini A
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Shirazi-Fard, Yasaman
+AU  - Shirazi-Fard Y
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Bone and Signaling Laboratory , Space Biosciences Division, NASA Ames Research 
+      Center, Moffett Field, California.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20150303
+PL  - United States
+TA  - J Interferon Cytokine Res
+JT  - Journal of interferon & cytokine research : the official journal of the 
+      International Society for Interferon and Cytokine Research
+JID - 9507088
+RN  - 0 (Ccl2 protein, mouse)
+RN  - 0 (Chemokine CCL2)
+RN  - 0 (Isoenzymes)
+RN  - 0 (NF-E2-Related Factor 2)
+RN  - 0 (NFATC Transcription Factors)
+RN  - 0 (Nfatc1 protein, mouse)
+RN  - 0 (Nfe2l2 protein, mouse)
+RN  - 0 (Osteoprotegerin)
+RN  - 0 (RANK Ligand)
+RN  - 0 (Tnfrsf11b protein, mouse)
+RN  - 0 (Tnfsf11 protein, mouse)
+RN  - 0 (Tumor Necrosis Factor-alpha)
+RN  - 81627-83-0 (Macrophage Colony-Stimulating Factor)
+RN  - EC 3.1.3.2 (Acid Phosphatase)
+RN  - EC 3.1.3.2 (Tartrate-Resistant Acid Phosphatase)
+SB  - IM
+MH  - Acid Phosphatase/genetics/metabolism
+MH  - Animals
+MH  - Bone Marrow/metabolism/pathology/*radiation effects
+MH  - Bone Resorption/*genetics/metabolism/pathology
+MH  - Bone and Bones/metabolism/pathology/*radiation effects
+MH  - Chemokine CCL2/genetics/metabolism
+MH  - Gamma Rays/*adverse effects
+MH  - Gene Expression Regulation
+MH  - Isoenzymes/genetics/metabolism
+MH  - Macrophage Colony-Stimulating Factor/genetics/metabolism
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - NF-E2-Related Factor 2/genetics/metabolism
+MH  - NFATC Transcription Factors/genetics/metabolism
+MH  - Osteoclasts/metabolism/pathology/*radiation effects
+MH  - Osteoprotegerin/genetics/metabolism
+MH  - RANK Ligand/genetics/metabolism
+MH  - Signal Transduction
+MH  - Tartrate-Resistant Acid Phosphatase
+MH  - Tumor Necrosis Factor-alpha/genetics/metabolism
+MH  - Whole-Body Irradiation
+PMC - PMC4490751
+EDAT- 2015/03/04 06:00
+MHDA- 2016/03/05 06:00
+PMCR- 2015/06/01
+CRDT- 2015/03/04 06:00
+PHST- 2015/03/04 06:00 [entrez]
+PHST- 2015/03/04 06:00 [pubmed]
+PHST- 2016/03/05 06:00 [medline]
+PHST- 2015/06/01 00:00 [pmc-release]
+AID - 10.1089/jir.2014.0152 [pii]
+AID - 10.1089/jir.2014.0152 [doi]
+PST - ppublish
+SO  - J Interferon Cytokine Res. 2015 Jun;35(6):480-7. doi: 10.1089/jir.2014.0152. Epub 
+      2015 Mar 3.

@@ -1,0 +1,114 @@
+PMID- 29524209
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190626
+LR  - 20250530
+IS  - 1096-9861 (Electronic)
+IS  - 0021-9967 (Print)
+IS  - 0021-9967 (Linking)
+VI  - 526
+IP  - 9
+DP  - 2018 Jun 15
+TI  - Morphology of the utricular otolith organ in the toadfish, Opsanus tau.
+PG  - 1571-1588
+LID - 10.1002/cne.24429 [doi]
+AB  - The utricle provides the vestibular reflex pathways with the sensory codes of 
+      inertial acceleration of self-motion and head orientation with respect to gravity 
+      to control balance and equilibrium. Here we present an anatomical description of 
+      this structure in the adult oyster toadfish and establish a morphological basis 
+      for interpretation of subsequent functional studies. Light, scanning, and 
+      transmission electron microscopy techniques were applied to visualize the sensory 
+      epithelium at varying levels of detail, its neural innervation and its synaptic 
+      organization. Scanning electron microscopy was used to visualize otolith mass and 
+      morphological polarization patterns of hair cells. Afferent nerve fibers were 
+      visualized following labeling with biocytin, and light microscope images were 
+      used to make three-dimensional (3-D) reconstructions of individual labeled 
+      afferents to identify dendritic morphology with respect to epithelial location. 
+      Transmission electron micrographs were compiled to create a serial 3-D 
+      reconstruction of a labeled afferent over a segment of its dendritic field and to 
+      examine the cell-afferent synaptic contacts. Major observations are: a 
+      well-defined striola, medial and lateral extra-striolar regions with a zonal 
+      organization of hair bundles; prominent lacinia projecting laterally; dependence 
+      of hair cell density on macular location; narrow afferent dendritic fields that 
+      follow the hair bundle polarization; synaptic specializations issued by afferents 
+      are typically directed towards a limited number of 7-13 hair cells, but larger 
+      dendritic fields in the medial extra-striola can be associated with > 20 hair 
+      cells also; and hair cell synaptic bodies can be confined to only an individual 
+      afferent or can synapse upon several afferents.
+CI  - (c) 2018 Wiley Periodicals, Inc.
+FAU - Boyle, Richard
+AU  - Boyle R
+AUID- ORCID: 0000-0001-9305-5024
+AD  - Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, 
+      California, 94035-1000.
+FAU - Ehsanian, Reza
+AU  - Ehsanian R
+AD  - Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, 
+      California, 94035-1000.
+FAU - Mofrad, Alireza
+AU  - Mofrad A
+AD  - Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, 
+      California, 94035-1000.
+FAU - Popova, Yekaterina
+AU  - Popova Y
+AD  - Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, 
+      California, 94035-1000.
+FAU - Varelas, Joseph
+AU  - Varelas J
+AD  - Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, 
+      California, 94035-1000.
+AD  - University of California, Santa Cruz, California, 95064.
+LA  - eng
+GR  - N-999999/ImNASA/Intramural NASA/United States
+GR  - P01 DC001837/DC/NIDCD NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20180323
+PL  - United States
+TA  - J Comp Neurol
+JT  - The Journal of comparative neurology
+JID - 0406041
+RN  - G6D6147J22 (biocytin)
+RN  - K3Z4F929H6 (Lysine)
+SB  - IM
+MH  - Afferent Pathways/*physiology/ultrastructure
+MH  - Animals
+MH  - Batrachoidiformes/*anatomy & histology
+MH  - Hair Cells, Auditory/*cytology
+MH  - Imaging, Three-Dimensional
+MH  - Lysine/analogs & derivatives/metabolism
+MH  - Microscopy, Electron
+MH  - Otolithic Membrane/*anatomy & histology/ultrastructure
+MH  - Presynaptic Terminals/*physiology/ultrastructure
+MH  - Saccule and Utricle/*anatomy & histology
+MH  - Tomography
+PMC - PMC5899691
+MID - NIHMS949763
+OTO - NOTNLM
+OT  - RRID:AB_2336827 Vector Lab
+OT  - RRID:SCR_001775 Neurolucida
+OT  - RRID:SCR_014199 Adobe downward arrow Photoshop downward arrow
+OT  - afferent
+OT  - biocytin
+OT  - hair cell
+OT  - macula
+OT  - scanning electron microscopy
+OT  - transmission electron microscopy
+OT  - vestibular
+COIS- Conflict of interest The authors declare that they have no conflict of interests.
+EDAT- 2018/03/11 06:00
+MHDA- 2019/06/27 06:00
+PMCR- 2019/06/15
+CRDT- 2018/03/11 06:00
+PHST- 2017/12/20 00:00 [received]
+PHST- 2018/02/18 00:00 [revised]
+PHST- 2018/02/26 00:00 [accepted]
+PHST- 2018/03/11 06:00 [pubmed]
+PHST- 2019/06/27 06:00 [medline]
+PHST- 2018/03/11 06:00 [entrez]
+PHST- 2019/06/15 00:00 [pmc-release]
+AID - 10.1002/cne.24429 [doi]
+PST - ppublish
+SO  - J Comp Neurol. 2018 Jun 15;526(9):1571-1588. doi: 10.1002/cne.24429. Epub 2018 
+      Mar 23.

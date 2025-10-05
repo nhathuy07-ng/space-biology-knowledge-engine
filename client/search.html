@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Results</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+
+
+    <script>
+        let queryString = sessionStorage.getItem("q")
+        let returnAll = sessionStorage.getItem("retAll")
+        let titleOnly = sessionStorage.getItem("titleOnly")
+        let topicsString = sessionStorage.getItem("topics")
+
+        function backtohome() {
+            window.location = "index.html"
+        }
+
+        function goToAnalyzePage(id, title, authors) {
+            sessionStorage.setItem("toAnalyze", id)
+            sessionStorage.setItem("title", title)
+            sessionStorage.setItem("authors", authors)
+            window.location = "analyze.html"
+        }
+        
+        async function fullTextSearch() {
+            const response = axios.get('/explore/full_text_query/', {
+              params: {
+                'q': queryString,
+                'title_only': titleOnly == "true",
+                'return_all': returnAll == "true"
+              },
+              headers: {
+                'accept': 'application/json'
+              }
+            }).then(
+                (response) => {
+                    const resp = response.data.m
+                    let listcontainer = document.getElementById("listviewer")
+                    listcontainer.innerHTML = ""
+                    for (let e of resp) {
+                        let au = []
+                        for (let author of e.authors) {
+                            au.push(`${author.split(", ")[1]} ${author.split(", ")[0]}`)
+                        }
+                        const html_string = `
+                        <div style="margin: 15px; border-radius: 5px; border: 1px solid grey; padding: 15px">
+                            <p style="color: grey" id="pmcid">#${e.pmcid}</p>
+                            <h5 id="article-title" style="font-weight: bold">${e.title}</h5>
+                            <p>by ${au.join(", ")}</p>
+                            <button class="btn btn-outline-primary" onclick="goToAnalyzePage('${e.pmcid}', '${e.title}', '${au.join(', ')}')">Analyze</button>
+                            <button class="btn btn-outline-secondary">
+
+                            <a style="color: inherit; text-decoration: none" href='https://www.ncbi.nlm.nih.gov/pmc/articles/PMC${e.pmcid}/' target="_blank">Read</a>
+                            </button>
+                        </div>
+                    `
+                        let el = document.createElement("div")
+                        el.innerHTML = html_string
+                        listcontainer.appendChild(el)
+
+                    }
+
+                }
+            )
+        }
+
+        document.addEventListener("DOMContentLoaded", async function () {
+            document.getElementById("search-result-placeholder").innerText = queryString
+            statusText = ""
+            statusTextLine2 = ""
+            if (returnAll == "true") {
+                statusText += "Showing <b>all</b> results. "
+            } else {
+                statusText += "Showing up to <b>50</b> first results. "
+            }
+
+            if (titleOnly == "true") {
+                statusText += "Deep search <b>OFF</b>. "
+            } else {
+                statusText += "Deep search <b>ON</b>. "
+            }
+
+            if (topicsString.trim() != "") {
+                statusTextLine2 = `Limiting to topics: <b>${topicsString}</b>`
+            }
+
+            document.getElementById("statusline1").innerHTML = statusText
+            document.getElementById("statusline2").innerHTML = statusTextLine2
+
+            await fullTextSearch()
+
+        })
+
+
+
+    </script>
+
+</head>
+<body>
+    <div style="padding: 15px">
+        <button onclick="backtohome()" class="btn btn-primary" style="margin-bottom: 15px"><< Back</button>
+        <h3 id="search-result-title">
+            Search results for <i id="search-result-placeholder"></i>
+        </h3>
+        <p style="margin-bottom: 5px; color: gray" id="statusline1"></p>
+        <p style="color: gray" id="statusline2"></p>
+    </div>
+
+    <div id="listviewer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid" width="200" height="200" style="shape-rendering: auto; display: block; background: rgb(255, 255, 255);" xmlns:xlink="http://www.w3.org/1999/xlink"><g><circle stroke-dasharray="164.93361431346415 56.97787143782138" r="35" stroke-width="10" stroke="#5b6be1" fill="none" cy="50" cx="50">
+  <animateTransform keyTimes="0;1" values="0 50 50;360 50 50" dur="1s" repeatCount="indefinite" type="rotate" attributeName="transform"></animateTransform>
+</circle><g></g></g><!-- [ldio] generated by https://loading.io --></svg>
+    </div>
+
+
+</body>
+</html>

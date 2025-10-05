@@ -1,0 +1,200 @@
+PMID- 38862479
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240614
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Spatially resolved multiomics on the neuronal effects induced by spaceflight in 
+      mice.
+PG  - 4778
+LID - 10.1038/s41467-024-48916-8 [doi]
+LID - 4778
+AB  - Impairment of the central nervous system (CNS) poses a significant health risk 
+      for astronauts during long-duration space missions. In this study, we employed an 
+      innovative approach by integrating single-cell multiomics (transcriptomics and 
+      chromatin accessibility) with spatial transcriptomics to elucidate the impact of 
+      spaceflight on the mouse brain in female mice. Our comparative analysis between 
+      ground control and spaceflight-exposed animals revealed significant alterations 
+      in essential brain processes including neurogenesis, synaptogenesis and synaptic 
+      transmission, particularly affecting the cortex, hippocampus, striatum and 
+      neuroendocrine structures. Additionally, we observed astrocyte activation and 
+      signs of immune dysfunction. At the pathway level, some spaceflight-induced 
+      changes in the brain exhibit similarities with neurodegenerative disorders, 
+      marked by oxidative stress and protein misfolding. Our integrated spatial 
+      multiomics approach serves as a stepping stone towards understanding 
+      spaceflight-induced CNS impairments at the level of individual brain regions and 
+      cell types, and provides a basis for comparison in future spaceflight studies. 
+      For broader scientific impact, all datasets from this study are available through 
+      an interactive data portal, as well as the National Aeronautics and Space 
+      Administration (NASA) Open Science Data Repository (OSDR).
+CI  - (c) 2024. The Author(s).
+FAU - Masarapu, Yuvarani
+AU  - Masarapu Y
+AUID- ORCID: 0000-0002-3267-2085
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+FAU - Cekanaviciute, Egle
+AU  - Cekanaviciute E
+AUID- ORCID: 0000-0003-3306-1806
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA, 94035, USA.
+FAU - Andrusivova, Zaneta
+AU  - Andrusivova Z
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+FAU - Westholm, Jakub O
+AU  - Westholm JO
+AUID- ORCID: 0000-0002-6849-6220
+AD  - National Bioinformatics Infrastructure Sweden, Department of Biochemistry and 
+      Biophysics, Stockholm University, Science for Life Laboratory, Stockholm, Sweden.
+FAU - Bjorklund, Asa
+AU  - Bjorklund A
+AUID- ORCID: 0000-0003-2224-7090
+AD  - Department of Cell and Molecular Biology, National Bioinformatics Infrastructure 
+      Sweden, Science for Life Laboratory, Uppsala University, Uppsala, Sweden.
+FAU - Fallegger, Robin
+AU  - Fallegger R
+AUID- ORCID: 0000-0003-3264-6028
+AD  - Heidelberg University, Faculty of Medicine, and Heidelberg University Hospital, 
+      Institute for Computational Biomedicine, Bioquant, Heidelberg, Germany.
+FAU - Badia-I-Mompel, Pau
+AU  - Badia-I-Mompel P
+AUID- ORCID: 0000-0002-1004-3923
+AD  - Heidelberg University, Faculty of Medicine, and Heidelberg University Hospital, 
+      Institute for Computational Biomedicine, Bioquant, Heidelberg, Germany.
+AD  - GSK, Cellzome, Heidelberg, Germany.
+FAU - Boyko, Valery
+AU  - Boyko V
+AUID- ORCID: 0000-0002-3724-9294
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA, 94035, USA.
+AD  - Bionetics, Yorktown, VA, USA.
+FAU - Vasisht, Shubha
+AU  - Vasisht S
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia Research Institute, Philadelphia, PA, USA.
+FAU - Saravia-Butler, Amanda
+AU  - Saravia-Butler A
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      Mountain View, CA, 94035, USA.
+FAU - Gebre, Samrawit
+AU  - Gebre S
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA, 94035, USA.
+FAU - Lazar, Eniko
+AU  - Lazar E
+AUID- ORCID: 0000-0001-8664-7531
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+AD  - Department of Cell and Molecular Biology, Karolinska Institute, Stockholm, 
+      Sweden.
+FAU - Graziano, Marta
+AU  - Graziano M
+AD  - Department of Neuroscience, Karolinska Institutet, Biomedicum, Solna, Sweden.
+FAU - Frapard, Solene
+AU  - Frapard S
+AUID- ORCID: 0000-0002-2649-7225
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden.
+FAU - Hinshaw, Robert G
+AU  - Hinshaw RG
+AUID- ORCID: 0000-0003-0060-7753
+AD  - NASA Postdoctoral Program - Oak Ridge Associated Universities, NASA Ames Research 
+      Center, Moffett Field, Mountain View, CA, 94035, USA.
+FAU - Bergmann, Olaf
+AU  - Bergmann O
+AUID- ORCID: 0000-0003-1065-4107
+AD  - Department of Cell and Molecular Biology, Karolinska Institute, Stockholm, 
+      Sweden.
+AD  - Pharmacology and Toxicology, Department of Pharmacology and Toxicology University 
+      Medical Center Goettingen, Goettingen, Germany.
+FAU - Taylor, Deanne M
+AU  - Taylor DM
+AUID- ORCID: 0000-0002-3302-4610
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia Research Institute, Philadelphia, PA, USA.
+AD  - Department of Pediatrics, The University of Pennsylvania Perelman School of 
+      Medicine, Philadelphia, PA, 19104, USA.
+FAU - Wallace, Douglas C
+AU  - Wallace DC
+AUID- ORCID: 0000-0002-7480-8278
+AD  - Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of 
+      Philadelphia and Department of Pediatrics, Division of Human Genetics, The 
+      University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, 19104, 
+      USA.
+FAU - Sylven, Christer
+AU  - Sylven C
+AD  - Department of Medicine, Karolinska Institute, Huddinge, Sweden.
+FAU - Meletis, Konstantinos
+AU  - Meletis K
+AUID- ORCID: 0000-0001-5665-4781
+AD  - Department of Neuroscience, Karolinska Institutet, Biomedicum, Solna, Sweden.
+FAU - Saez-Rodriguez, Julio
+AU  - Saez-Rodriguez J
+AUID- ORCID: 0000-0002-8552-8976
+AD  - Heidelberg University, Faculty of Medicine, and Heidelberg University Hospital, 
+      Institute for Computational Biomedicine, Bioquant, Heidelberg, Germany.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AUID- ORCID: 0000-0002-4153-0249
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA, 94035, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA, 94035, USA. sylvain.v.costes@nasa.gov.
+FAU - Giacomello, Stefania
+AU  - Giacomello S
+AUID- ORCID: 0000-0003-0738-1574
+AD  - Science for Life Laboratory, Department of Gene Technology, KTH Royal Institute 
+      of Technology, Stockholm, Sweden. stefania.giacomello@scilifelab.se.
+LA  - eng
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - Animals
+MH  - *Space Flight
+MH  - Mice
+MH  - Female
+MH  - *Brain/metabolism/pathology
+MH  - *Neurons/metabolism
+MH  - Transcriptome
+MH  - Neurogenesis
+MH  - Single-Cell Analysis
+MH  - Mice, Inbred C57BL
+MH  - Synaptic Transmission
+MH  - Weightlessness/adverse effects
+MH  - Astrocytes/metabolism
+MH  - Oxidative Stress
+MH  - Gene Expression Profiling
+MH  - Multiomics
+PMC - PMC11166911
+COIS- ZA, SF and SG are scientific advisors to 10x Genomics Inc, which holds IP rights 
+      to the ST technology. SG holds 10X Genomics stocks. JSR reports funding from GSK, 
+      Pfizer and Sanofi and fees/honoraria from Travere Therapeutics, Stadapharm, 
+      Astex, Owkin, Pfizer and Grunenthal. All other authors declare no competing 
+      interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:14
+PHST- 2023/05/23 00:00 [received]
+PHST- 2024/05/17 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:14 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-48916-8 [pii]
+AID - 48916 [pii]
+AID - 10.1038/s41467-024-48916-8 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4778. doi: 10.1038/s41467-024-48916-8.

@@ -1,0 +1,94 @@
+PMID- 23051695
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20131114
+LR  - 20211021
+IS  - 1751-7370 (Electronic)
+IS  - 1751-7362 (Print)
+IS  - 1751-7362 (Linking)
+VI  - 7
+IP  - 2
+DP  - 2013 Feb
+TI  - New perspectives on viable microbial communities in low-biomass cleanroom 
+      environments.
+PG  - 312-24
+LID - 10.1038/ismej.2012.114 [doi]
+AB  - The advent of phylogenetic DNA microarrays and high-throughput pyrosequencing 
+      technologies has dramatically increased the resolution and accuracy of detection 
+      of distinct microbial lineages in mixed microbial assemblages. Despite an 
+      expanding array of approaches for detecting microbes in a given sample, rapid and 
+      robust means of assessing the differential viability of these cells, as a 
+      function of phylogenetic lineage, remain elusive. In this study, pre-PCR 
+      propidium monoazide (PMA) treatment was coupled with downstream pyrosequencing 
+      and PhyloChip DNA microarray analyses to better understand the frequency, 
+      diversity and distribution of viable bacteria in spacecraft assembly cleanrooms. 
+      Sample fractions not treated with PMA, which were indicative of the presence of 
+      both live and dead cells, yielded a great abundance of highly diverse bacterial 
+      pyrosequences. In contrast, only 1% to 10% of all of the pyrosequencing reads, 
+      arising from a few robust bacterial lineages, originated from sample fractions 
+      that had been pre-treated with PMA. The results of PhyloChip analyses of 
+      PMA-treated and -untreated sample fractions were in agreement with those of 
+      pyrosequencing. The viable bacterial population detected in cleanrooms devoid of 
+      spacecraft hardware was far more diverse than that observed in cleanrooms that 
+      housed mission-critical spacecraft hardware. The latter was dominated by hardy, 
+      robust organisms previously reported to survive in oligotrophic cleanroom 
+      environments. Presented here are the findings of the first ever comprehensive 
+      effort to assess the viability of cells in low-biomass environmental samples, and 
+      correlate differential viability with phylogenetic affiliation.
+FAU - Vaishampayan, Parag
+AU  - Vaishampayan P
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA 91109, USA.
+FAU - Probst, Alexander J
+AU  - Probst AJ
+FAU - La Duc, Myron T
+AU  - La Duc MT
+FAU - Bargoma, Emilee
+AU  - Bargoma E
+FAU - Benardini, James N
+AU  - Benardini JN
+FAU - Andersen, Gary L
+AU  - Andersen GL
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20121011
+PL  - England
+TA  - ISME J
+JT  - The ISME journal
+JID - 101301086
+RN  - 0 (Azides)
+RN  - 0 (DNA, Bacterial)
+RN  - 0 (RNA, Ribosomal, 16S)
+RN  - 0 (propidium monoazide)
+RN  - 36015-30-2 (Propidium)
+SB  - IM
+MH  - Azides
+MH  - Bacteria/classification/genetics/*isolation & purification
+MH  - Biomass
+MH  - DNA, Bacterial/analysis
+MH  - *Environment, Controlled
+MH  - Environmental Microbiology
+MH  - Microbial Viability
+MH  - Oligonucleotide Array Sequence Analysis
+MH  - *Phylogeny
+MH  - Polymerase Chain Reaction
+MH  - Propidium/analogs & derivatives
+MH  - RNA, Ribosomal, 16S/analysis
+MH  - Spacecraft
+PMC - PMC3554398
+EDAT- 2012/10/12 06:00
+MHDA- 2013/11/15 06:00
+PMCR- 2014/02/01
+CRDT- 2012/10/12 06:00
+PHST- 2012/10/12 06:00 [entrez]
+PHST- 2012/10/12 06:00 [pubmed]
+PHST- 2013/11/15 06:00 [medline]
+PHST- 2014/02/01 00:00 [pmc-release]
+AID - ismej2012114 [pii]
+AID - 10.1038/ismej.2012.114 [doi]
+PST - ppublish
+SO  - ISME J. 2013 Feb;7(2):312-24. doi: 10.1038/ismej.2012.114. Epub 2012 Oct 11.

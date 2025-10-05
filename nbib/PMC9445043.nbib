@@ -1,0 +1,75 @@
+PMID- 36064795
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220910
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 8
+IP  - 1
+DP  - 2022 Sep 6
+TI  - Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the 
+      Wortmannin-induced vacuole fusion in root cells.
+PG  - 38
+LID - 10.1038/s41526-022-00226-3 [doi]
+LID - 38
+AB  - The spaceflight environment of the International Space Station poses a multitude 
+      of stresses on plant growth including reduced gravity. Plants exposed to 
+      microgravity and other conditions on the ISS display root skewing, changes in 
+      gene expression and protein abundance that may result in changes in cell wall 
+      composition, antioxidant accumulation and modification of growth anisotropy. 
+      Systematic studies that address the effects of microgravity on cellular 
+      organelles are lacking but altered numbers and sizes of vacuoles have been 
+      detected in previous flights. The prominent size of plant vacuoles makes them 
+      ideal models to study organelle dynamics in space. Here, we used Arabidopsis 
+      zigzag-1 (zig-1) as a sensitized genotype to study the effect of microgravity on 
+      plant vacuole fusion. Wortmannin was used to induce vacuole fusion in seedlings 
+      and a formaldehyde-based fixation protocol was developed to visualize plant 
+      vacuole morphology after sample return, using confocal microscopy. Our results 
+      indicate that microgravity enhances the zig-1 phenotype by reducing hypocotyl 
+      growth and vacuole fusion in some cells. This study demonstrates the feasibility 
+      of chemical inhibitor treatments for plant cell biology experiments in space.
+CI  - (c) 2022. The Author(s).
+FAU - Wang, Mengying
+AU  - Wang M
+AUID- ORCID: 0000-0002-6955-6811
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Danz, Katherine
+AU  - Danz K
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Ly, Vanessa
+AU  - Ly V
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Rojas-Pierce, Marcela
+AU  - Rojas-Pierce M
+AUID- ORCID: 0000-0003-1051-1827
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA. mrojasp@ncsu.edu.
+LA  - eng
+GR  - 80NSSC19K0145/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20220906
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC9445043
+COIS- The authors declare no competing interests.
+EDAT- 2022/09/07 06:00
+MHDA- 2022/09/07 06:01
+PMCR- 2022/09/06
+CRDT- 2022/09/06 00:07
+PHST- 2022/04/01 00:00 [received]
+PHST- 2022/08/23 00:00 [accepted]
+PHST- 2022/09/06 00:07 [entrez]
+PHST- 2022/09/07 06:00 [pubmed]
+PHST- 2022/09/07 06:01 [medline]
+PHST- 2022/09/06 00:00 [pmc-release]
+AID - 10.1038/s41526-022-00226-3 [pii]
+AID - 226 [pii]
+AID - 10.1038/s41526-022-00226-3 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2022 Sep 6;8(1):38. doi: 10.1038/s41526-022-00226-3.

@@ -1,0 +1,92 @@
+PMID- 36294919
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20221030
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 10
+DP  - 2022 Sep 24
+TI  - Red Light Enhances Plant Adaptation to Spaceflight and Mars g-Levels.
+LID - 10.3390/life12101484 [doi]
+LID - 1484
+AB  - Understanding how plants respond and adapt to extraterrestrial conditions is 
+      essential for space exploration initiatives. Deleterious effects of the space 
+      environment on plant development have been reported, such as the unbalance of 
+      cell growth and proliferation in the root meristem, or gene expression 
+      reprogramming. However, plants are capable of surviving and completing the 
+      seed-to-seed life cycle under microgravity. A key research challenge is to 
+      identify environmental cues, such as light, which could compensate the negative 
+      effects of microgravity. Understanding the crosstalk between light and gravity 
+      sensing in space was the major objective of the NASA-ESA Seedling Growth series 
+      of spaceflight experiments (2013-2018). Different g-levels were used, with 
+      special attention to micro-g, Mars-g, and Earth-g. In spaceflight seedlings 
+      illuminated for 4 days with a white light photoperiod and then photostimulated 
+      with red light for 2 days, transcriptomic studies showed, first, that red light 
+      partially reverted the gene reprogramming induced by microgravity, and that the 
+      combination of microgravity and photoactivation was not recognized by seedlings 
+      as stressful. Two mutant lines of the nucleolar protein nucleolin exhibited 
+      differential requirements in response to red light photoactivation. This 
+      observation opens the way to directed-mutagenesis strategies in crop design to be 
+      used in space colonization. Further transcriptomic studies at different g-levels 
+      showed elevated plastid and mitochondrial genome expression in microgravity, 
+      associated with disturbed nucleus-organelle communication, and the upregulation 
+      of genes encoding auxin and cytokinin hormonal pathways. At the Mars g-level, 
+      genes of hormone pathways related to stress response were activated, together 
+      with some transcription factors specifically related to acclimation, suggesting 
+      that seedlings grown in partial-g are able to acclimate by modulating genome 
+      expression in routes related to space-environment-associated stress.
+FAU - Medina, Francisco-Javier
+AU  - Medina FJ
+AUID- ORCID: 0000-0002-0866-7710
+AD  - Centro de Investigaciones Biologicas Margarita Salas-CSIC, 28040 Madrid, Spain.
+FAU - Manzano, Aranzazu
+AU  - Manzano A
+AUID- ORCID: 0000-0002-0150-0803
+AD  - Centro de Investigaciones Biologicas Margarita Salas-CSIC, 28040 Madrid, Spain.
+FAU - Herranz, Raul
+AU  - Herranz R
+AUID- ORCID: 0000-0002-0246-9449
+AD  - Centro de Investigaciones Biologicas Margarita Salas-CSIC, 28040 Madrid, Spain.
+FAU - Kiss, John Z
+AU  - Kiss JZ
+AUID- ORCID: 0000-0003-1326-127X
+AD  - Department of Biology, University of North Carolina at Greensboro, Greensboro, NC 
+      27402-6170, USA.
+LA  - eng
+GR  - #RTI2018-099309-B-I00/Agencia Estatal de Investigacion, Spain/
+GR  - #ESP2015-64323-R/Agencia Estatal de Investigacion, Spain/
+GR  - #80NSSC17K0546/NASA/NASA/United States
+PT  - Journal Article
+PT  - Review
+DEP - 20220924
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9605285
+OTO - NOTNLM
+OT  - light
+OT  - microgravity
+OT  - plant growth
+OT  - root meristem
+OT  - spaceflight
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/10/28 06:00
+MHDA- 2022/10/28 06:01
+PMCR- 2022/09/24
+CRDT- 2022/10/27 01:33
+PHST- 2022/08/25 00:00 [received]
+PHST- 2022/09/14 00:00 [revised]
+PHST- 2022/09/20 00:00 [accepted]
+PHST- 2022/10/27 01:33 [entrez]
+PHST- 2022/10/28 06:00 [pubmed]
+PHST- 2022/10/28 06:01 [medline]
+PHST- 2022/09/24 00:00 [pmc-release]
+AID - life12101484 [pii]
+AID - life-12-01484 [pii]
+AID - 10.3390/life12101484 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Sep 24;12(10):1484. doi: 10.3390/life12101484.

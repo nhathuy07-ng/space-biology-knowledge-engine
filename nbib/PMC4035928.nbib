@@ -1,0 +1,102 @@
+PMID- 24706854
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20140624
+LR  - 20220310
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 111
+IP  - 17
+DP  - 2014 Apr 29
+TI  - Salt stress-induced Ca2+ waves are associated with rapid, long-distance 
+      root-to-shoot signaling in plants.
+PG  - 6497-502
+LID - 10.1073/pnas.1319955111 [doi]
+AB  - Their sessile lifestyle means that plants have to be exquisitely sensitive to 
+      their environment, integrating many signals to appropriate developmental and 
+      physiological responses. Stimuli ranging from wounding and pathogen attack to the 
+      distribution of water and nutrients in the soil are frequently presented in a 
+      localized manner but responses are often elicited throughout the plant. Such 
+      systemic signaling is thought to operate through the redistribution of a host of 
+      chemical regulators including peptides, RNAs, ions, metabolites, and hormones. 
+      However, there are hints of a much more rapid communication network that has been 
+      proposed to involve signals ranging from action and system potentials to reactive 
+      oxygen species. We now show that plants also possess a rapid stress signaling 
+      system based on Ca(2+) waves that propagate through the plant at rates of up to  approximately  
+      400 microm/s. In the case of local salt stress to the Arabidopsis thaliana root, 
+      Ca(2+) wave propagation is channeled through the cortex and endodermal cell 
+      layers and this movement is dependent on the vacuolar ion channel TPC1. We also 
+      provide evidence that the Ca(2+) wave/TPC1 system likely elicits systemic 
+      molecular responses in target organs and may contribute to whole-plant stress 
+      tolerance. These results suggest that, although plants do not have a nervous 
+      system, they do possess a sensory network that uses ion fluxes moving through 
+      defined cell types to rapidly transmit information between distant sites within 
+      the organism.
+FAU - Choi, Won-Gyu
+AU  - Choi WG
+AD  - Department of Botany, University of Wisconsin, Madison, WI 53706.
+FAU - Toyota, Masatsugu
+AU  - Toyota M
+FAU - Kim, Su-Hwa
+AU  - Kim SH
+FAU - Hilleary, Richard
+AU  - Hilleary R
+FAU - Gilroy, Simon
+AU  - Gilroy S
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20140324
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Calcium Channel Blockers)
+RN  - 0 (Calcium Channels)
+RN  - 0 (RNA, Messenger)
+RN  - 0 (TPC1 protein, Arabidopsis)
+RN  - 451W47IQ8X (Sodium Chloride)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+CIN - Proc Natl Acad Sci U S A. 2014 Apr 29;111(17):6126-7. doi: 
+      10.1073/pnas.1404895111. PMID: 24737890
+MH  - Arabidopsis/drug effects/genetics/*metabolism
+MH  - Arabidopsis Proteins/metabolism
+MH  - Calcium/metabolism
+MH  - Calcium Channel Blockers/pharmacology
+MH  - Calcium Channels
+MH  - Calcium Signaling/*drug effects/genetics
+MH  - Cytoplasm/drug effects/metabolism
+MH  - Gene Expression Regulation, Plant/drug effects
+MH  - Genes, Plant/genetics
+MH  - Meristem/drug effects/metabolism
+MH  - Mutation/genetics
+MH  - Plant Roots/drug effects/*metabolism
+MH  - Plant Shoots/drug effects/*metabolism
+MH  - RNA, Messenger/genetics/metabolism
+MH  - Seedlings/drug effects/genetics
+MH  - Sodium Chloride/*pharmacology
+MH  - Stress, Physiological/*drug effects/genetics
+MH  - Vacuoles/drug effects/metabolism
+PMC - PMC4035928
+OTO - NOTNLM
+OT  - Ca2+ signaling
+OT  - Two Pore Channel 1
+OT  - Yellow Cameleon
+COIS- The authors declare no conflict of interest.
+EDAT- 2014/04/08 06:00
+MHDA- 2014/06/25 06:00
+PMCR- 2014/10/29
+CRDT- 2014/04/08 06:00
+PHST- 2014/04/08 06:00 [entrez]
+PHST- 2014/04/08 06:00 [pubmed]
+PHST- 2014/06/25 06:00 [medline]
+PHST- 2014/10/29 00:00 [pmc-release]
+AID - 1319955111 [pii]
+AID - 201319955 [pii]
+AID - 10.1073/pnas.1319955111 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2014 Apr 29;111(17):6497-502. doi: 
+      10.1073/pnas.1319955111. Epub 2014 Mar 24.

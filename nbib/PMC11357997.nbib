@@ -1,0 +1,397 @@
+PMID- 38862026
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240829
+LR  - 20250811
+IS  - 1476-4687 (Electronic)
+IS  - 0028-0836 (Print)
+IS  - 0028-0836 (Linking)
+VI  - 632
+IP  - 8027
+DP  - 2024 Aug
+TI  - Molecular and physiological changes in the SpaceX Inspiration4 civilian crew.
+PG  - 1155-1164
+LID - 10.1038/s41586-024-07648-x [doi]
+AB  - Human spaceflight has historically been managed by government agencies, such 
+      as in the NASA Twins Study(1), but new commercial spaceflight opportunities have 
+      opened spaceflight to a broader population. In 2021, the SpaceX Inspiration4 
+      mission launched the first all-civilian crew to low Earth orbit, which included 
+      the youngest American astronaut (aged 29), new in-flight experimental 
+      technologies (handheld ultrasound imaging, smartwatch wearables and immune 
+      profiling), ocular alignment measurements and new protocols for in-depth, 
+      multi-omic molecular and cellular profiling. Here we report the primary findings 
+      from the 3-day spaceflight mission, which induced a broad range of physiological 
+      and stress responses, neurovestibular changes indexed by ocular misalignment, and 
+      altered neurocognitive functioning, some of which match those of long-term 
+      spaceflight(2), but almost all of which did not differ from baseline (pre-flight) 
+      after return to Earth. Overall, these preliminary civilian spaceflight data 
+      suggest that short-duration missions do not pose a significant health risk, and 
+      moreover present a rich opportunity to measure the earliest phases of adaptation 
+      to spaceflight in the human body at anatomical, cellular, physiological and 
+      cognitive levels. Finally, these methods and results lay the foundation for an 
+      open, rapidly expanding biomedical database for astronauts(3), which can inform 
+      countermeasure development for both private and government-sponsored space 
+      missions.
+CI  - (c) 2024. The Author(s).
+FAU - Jones, Christopher W
+AU  - Jones CW
+AUID- ORCID: 0000-0002-8173-721X
+AD  - Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department 
+      of Psychiatry, University of Pennsylvania Perelman School of Medicine, 
+      Philadelphia, PA, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - Center for STEM, University of Austin, Austin, TX, USA.
+FAU - Lacombe, Jerome
+AU  - Lacombe J
+AD  - Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, 
+      University of Arizona, Phoenix, AZ, USA.
+AD  - Department of Basic Medical Sciences, College of Medicine Phoenix, University of 
+      Arizona, Phoenix, AZ, USA.
+FAU - Ecker, Adrian J
+AU  - Ecker AJ
+AD  - Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department 
+      of Psychiatry, University of Pennsylvania Perelman School of Medicine, 
+      Philadelphia, PA, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Ryon, Krista
+AU  - Ryon K
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Tierney, Braden
+AU  - Tierney B
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Park, Jiwoon
+AU  - Park J
+AUID- ORCID: 0000-0003-0045-1429
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Nelson, Theodore M
+AU  - Nelson TM
+AUID- ORCID: 0000-0002-8600-0444
+AD  - Department of Microbiology & Immunology, Vagelos College of Physicians & 
+      Surgeons, Columbia University Irving Medical Center, New York, NY, USA.
+FAU - Suhail Mohamad, Mir
+AU  - Suhail Mohamad M
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Byhaqui, Syed Gufran Ahmad
+AU  - Byhaqui SGA
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Aslam, Burhan
+AU  - Aslam B
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Tali, Ummer Akbar
+AU  - Tali UA
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Nisa, Liaqun
+AU  - Nisa L
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Menon, Priya V
+AU  - Menon PV
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Patel, Chintan O
+AU  - Patel CO
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Khan, Sharib A
+AU  - Khan SA
+AD  - TrialX Inc., New York, NY, USA.
+FAU - Ebert, Doug J
+AU  - Ebert DJ
+AD  - KBR, Science & Space, Houston, TX, USA.
+FAU - Everson, Aaron
+AU  - Everson A
+AD  - KBR, Science & Space, Houston, TX, USA.
+FAU - Schubert, Michael C
+AU  - Schubert MC
+AD  - Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University 
+      School of Medicine, Baltimore, MD, USA.
+FAU - Ali, Nabila N
+AU  - Ali NN
+AD  - Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University 
+      School of Medicine, Baltimore, MD, USA.
+FAU - Sarma, Mallika S
+AU  - Sarma MS
+AUID- ORCID: 0000-0002-6693-9382
+AD  - Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University 
+      School of Medicine, Baltimore, MD, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Houerbi, Nadia
+AU  - Houerbi N
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Grigorev, Kirill
+AU  - Grigorev K
+AUID- ORCID: 0000-0003-3628-0123
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Garcia Medina, J Sebastian
+AU  - Garcia Medina JS
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Summers, Alexander J
+AU  - Summers AJ
+AUID- ORCID: 0000-0002-7372-0610
+AD  - Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, 
+      University of Arizona, Phoenix, AZ, USA.
+FAU - Gu, Jian
+AU  - Gu J
+AD  - Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, 
+      University of Arizona, Phoenix, AZ, USA.
+AD  - Department of Basic Medical Sciences, College of Medicine Phoenix, University of 
+      Arizona, Phoenix, AZ, USA.
+FAU - Altin, John A
+AU  - Altin JA
+AD  - The Translational Genomics Research Institute (TGen), Phoenix, AZ, USA.
+FAU - Fattahi, Ali
+AU  - Fattahi A
+AUID- ORCID: 0000-0001-8226-5835
+AD  - Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, 
+      University of Arizona, Phoenix, AZ, USA.
+FAU - Hirzallah, Mohammad I
+AU  - Hirzallah MI
+AUID- ORCID: 0000-0003-0542-8025
+AD  - Departments of Neurology and Neurosurgery, Baylor College of Medicine, Houston, 
+      TX, USA.
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+FAU - Wu, Jimmy H
+AU  - Wu JH
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+AD  - The Translational Research Institute for Space Health (TRISH), Houston, TX, USA.
+FAU - Stahn, Alexander C
+AU  - Stahn AC
+AUID- ORCID: 0000-0002-4030-4944
+AD  - Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department 
+      of Psychiatry, University of Pennsylvania Perelman School of Medicine, 
+      Philadelphia, PA, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+FAU - Klotz, Remi
+AU  - Klotz R
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Ortiz, Veronica
+AU  - Ortiz V
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Yu, Min
+AU  - Yu M
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Patras, Laura
+AU  - Patras L
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Department of Molecular Biology and Biotechnology, Center of Systems Biology, 
+      Biodiversity and Bioresources, Faculty of Biology and Geology, Babes-Bolyai 
+      University, Cluj-Napoca, Romania.
+FAU - Matei, Irina
+AU  - Matei I
+AUID- ORCID: 0000-0002-5712-8430
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA.
+FAU - Lyden, David
+AU  - Lyden D
+AUID- ORCID: 0000-0003-0193-4131
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA.
+FAU - Melnick, Ari
+AU  - Melnick A
+AUID- ORCID: 0000-0002-8074-2287
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+FAU - Banerjee, Neil
+AU  - Banerjee N
+AUID- ORCID: 0000-0002-6825-917X
+AD  - SpaceX, Hawthorne, CA, USA.
+FAU - Mullane, Sean
+AU  - Mullane S
+AD  - SpaceX, Hawthorne, CA, USA.
+FAU - Kleinman, Ashley S
+AU  - Kleinman AS
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Loesche, Michael
+AU  - Loesche M
+AD  - SpaceX, Hawthorne, CA, USA.
+FAU - Menon, Anil S
+AU  - Menon AS
+AUID- ORCID: 0000-0002-6886-3553
+AD  - University of Texas, Department of Emergency Medicine, Houston, TX, USA.
+FAU - Donoviel, Dorit B
+AU  - Donoviel DB
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+AD  - The Translational Research Institute for Space Health (TRISH), Houston, TX, USA.
+FAU - Urquieta, Emmanuel
+AU  - Urquieta E
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+AD  - The Translational Research Institute for Space Health (TRISH), Houston, TX, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - SpaceX, Hawthorne, CA, USA.
+FAU - Sargsyan, Ashot E
+AU  - Sargsyan AE
+AD  - KBR, Science & Space, Houston, TX, USA.
+FAU - Shelhamer, Mark
+AU  - Shelhamer M
+AD  - Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University 
+      School of Medicine, Baltimore, MD, USA.
+FAU - Zenhausern, Frederic
+AU  - Zenhausern F
+AD  - Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, 
+      University of Arizona, Phoenix, AZ, USA.
+AD  - Department of Basic Medical Sciences, College of Medicine Phoenix, University of 
+      Arizona, Phoenix, AZ, USA.
+AD  - The Translational Genomics Research Institute (TGen), Phoenix, AZ, USA.
+AD  - Department of Biomedical Engineering, University of Arizona, Tucson, AZ, USA.
+FAU - Bershad, Eric M
+AU  - Bershad EM
+AD  - Departments of Neurology and Neurosurgery, Baylor College of Medicine, Houston, 
+      TX, USA.
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+FAU - Basner, Mathias
+AU  - Basner M
+AUID- ORCID: 0000-0002-8453-0812
+AD  - Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department 
+      of Psychiatry, University of Pennsylvania Perelman School of Medicine, 
+      Philadelphia, PA, USA. basner@pennmedicine.upenn.edu.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New 
+      York, NY, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - Z01 AT000001/ImNIH/Intramural NIH HHS/United States
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - U01 AI148307/AI/NIAID NIH HHS/United States
+GR  - U54 AG089334/AG/NIA NIH HHS/United States
+GR  - U24 AI152172/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nature
+JT  - Nature
+JID - 0410462
+SB  - IM
+MH  - Adult
+MH  - Female
+MH  - Humans
+MH  - Male
+MH  - *Astronauts
+MH  - Cognition/physiology
+MH  - *Space Flight
+MH  - Stress, Physiological/physiology
+MH  - Time Factors
+MH  - Weightlessness/adverse effects
+MH  - Monitoring, Physiologic
+MH  - Multiomics
+MH  - *Adaptation, Physiological/physiology
+MH  - Databases as Topic
+PMC - PMC11357997
+COIS- C.E.M. is a co-founder of BioAstra. The remaining authors declare no competing 
+      interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/08/31 09:51
+PMCR- 2024/06/11
+CRDT- 2024/06/11 19:16
+PHST- 2023/02/03 00:00 [received]
+PHST- 2024/06/03 00:00 [accepted]
+PHST- 2024/08/31 09:51 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 19:16 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41586-024-07648-x [pii]
+AID - 7648 [pii]
+AID - 10.1038/s41586-024-07648-x [doi]
+PST - ppublish
+SO  - Nature. 2024 Aug;632(8027):1155-1164. doi: 10.1038/s41586-024-07648-x. Epub 2024 
+      Jun 11.

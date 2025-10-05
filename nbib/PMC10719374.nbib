@@ -1,0 +1,112 @@
+PMID- 38092777
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231216
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 9
+IP  - 1
+DP  - 2023 Dec 13
+TI  - Explainable machine learning identifies multi-omics signatures of muscle response 
+      to spaceflight in mice.
+PG  - 90
+LID - 10.1038/s41526-023-00337-5 [doi]
+LID - 90
+AB  - The adverse effects of microgravity exposure on mammalian physiology during 
+      spaceflight necessitate a deep understanding of the underlying mechanisms to 
+      develop effective countermeasures. One such concern is muscle atrophy, which is 
+      partly attributed to the dysregulation of calcium levels due to abnormalities in 
+      SERCA pump functioning. To identify potential biomarkers for this condition, 
+      multi-omics data and physiological data available on the NASA Open Science Data 
+      Repository (osdr.nasa.gov) were used, and machine learning methods were employed. 
+      Specifically, we used multi-omics (transcriptomic, proteomic, and DNA 
+      methylation) data and calcium reuptake data collected from C57BL/6 J mouse soleus 
+      and tibialis anterior tissues during several 30+ day-long missions on the 
+      international space station. The QLattice symbolic regression algorithm was 
+      introduced to generate highly explainable models that predict either experimental 
+      conditions or calcium reuptake levels based on multi-omics features. The list of 
+      candidate models established by QLattice was used to identify key features 
+      contributing to the predictive capability of these models, with Acyp1 and Rps7 
+      proteins found to be the most predictive biomarkers related to the resilience of 
+      the tibialis anterior muscle in space. These findings could serve as targets for 
+      future interventions aiming to reduce the extent of muscle atrophy during space 
+      travel.
+CI  - (c) 2023. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Li, Kevin
+AU  - Li K
+AUID- ORCID: 0009-0005-4990-0071
+AD  - KBR, Moffett Field, CA, USA.
+AD  - NASA Space Life Sciences Training Program, Moffett Field, CA, USA.
+FAU - Desai, Riya
+AU  - Desai R
+AD  - College of Letters and Science, University of California at Davis, Davis, CA, 
+      USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - KBR, Moffett Field, CA, USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Steele, Joel Ricky
+AU  - Steele JR
+AUID- ORCID: 0000-0002-3070-9761
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, 3800, Australia.
+AD  - Blue Marble Space, Seattle, WA, USA.
+FAU - Machado, Meera
+AU  - Machado M
+AD  - Abzu ApS, Copenhagen, Denmark.
+FAU - Demharter, Samuel
+AU  - Demharter S
+AUID- ORCID: 0000-0001-7352-3994
+AD  - Abzu ApS, Copenhagen, Denmark.
+FAU - Hoarfrost, Adrienne
+AU  - Hoarfrost A
+AUID- ORCID: 0000-0003-1006-9661
+AD  - Department of Marine Sciences, University of Georgia, Athens, GA, USA.
+FAU - Braun, Jessica L
+AU  - Braun JL
+AUID- ORCID: 0000-0002-9196-0757
+AD  - Department of Kinesiology, Centre for Bone and Muscle Health, Brock University, 
+      St. Catharines, Canada.
+FAU - Fajardo, Val A
+AU  - Fajardo VA
+AUID- ORCID: 0000-0003-4500-3347
+AD  - Department of Kinesiology, Centre for Bone and Muscle Health, Brock University, 
+      St. Catharines, Canada.
+FAU - Sanders, Lauren M
+AU  - Sanders LM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. 
+      lauren.m.sanders@nasa.gov.
+AD  - Blue Marble Space, Seattle, WA, USA. lauren.m.sanders@nasa.gov.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. 
+      sylvain.v.costes@nasa.gov.
+LA  - eng
+PT  - Journal Article
+DEP - 20231213
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC10719374
+COIS- The authors declare no competing interests.
+EDAT- 2023/12/14 00:42
+MHDA- 2023/12/14 00:43
+PMCR- 2023/12/13
+CRDT- 2023/12/13 23:21
+PHST- 2023/04/15 00:00 [received]
+PHST- 2023/11/21 00:00 [accepted]
+PHST- 2023/12/14 00:43 [medline]
+PHST- 2023/12/14 00:42 [pubmed]
+PHST- 2023/12/13 23:21 [entrez]
+PHST- 2023/12/13 00:00 [pmc-release]
+AID - 10.1038/s41526-023-00337-5 [pii]
+AID - 337 [pii]
+AID - 10.1038/s41526-023-00337-5 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2023 Dec 13;9(1):90. doi: 10.1038/s41526-023-00337-5.

@@ -1,0 +1,87 @@
+PMID- 30417036
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200930
+IS  - 2352-1872 (Print)
+IS  - 2352-1872 (Electronic)
+IS  - 2352-1872 (Linking)
+VI  - 9
+DP  - 2018 Dec
+TI  - High-precision method for cyclic loading of small-animal vertebrae to assess bone 
+      quality.
+PG  - 165-172
+LID - 10.1016/j.bonr.2018.10.002 [doi]
+AB  - One potentially important bone quality characteristic is the response of bone to 
+      cyclic (repetitive) mechanical loading. In small animals, such as in rats and 
+      mice, cyclic loading experiments are particularly challenging to perform in a 
+      precise manner due to the small size of the bones and difficult-to-eliminate 
+      machine compliance. Addressing this issue, we developed a precise method for ex 
+      vivo cyclic compressive loading of isolated mouse vertebral bodies. The method 
+      has three key characteristics: 3D-printed support jigs for machining 
+      plano-parallel surfaces of the tiny vertebrae; pivotable loading platens to 
+      ensure uniform contact and loading of specimen surfaces; and specimen-specific 
+      micro-CT-based finite element analysis to measure stiffness to prescribe force 
+      levels that produce the same specified level of strain for all test specimens. To 
+      demonstrate utility, we measured fatigue life for three groups (n = 5-6 per 
+      group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against 
+      two methods commonly used in the literature. We found reduced scatter of the 
+      mechanical behavior for this new method compared to the literature methods. In 
+      particular, for a controlled level of strain, the standard deviation of the 
+      measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; 
+      p < 0.01). The improved precision for this new method for biomechanical testing 
+      of small-animal vertebrae may help elucidate aspects of bone quality.
+FAU - Pendleton, Megan M
+AU  - Pendleton MM
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA.
+FAU - Sadoughi, Saghi
+AU  - Sadoughi S
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA.
+FAU - Li, Alfred
+AU  - Li A
+AD  - Endocrine Research Unit, University of California and Veteran Affairs Medical 
+      Center, San Francisco, CA, USA.
+FAU - O'Connell, Grace D
+AU  - O'Connell GD
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA.
+AD  - Department of Orthopaedic Surgery, University of California, San Francisco, CA, 
+      USA.
+FAU - Alwood, Joshua S
+AU  - Alwood JS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Keaveny, Tony M
+AU  - Keaveny TM
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA.
+AD  - Department of Bioengineering, University of California, Berkeley, CA, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20181027
+PL  - United States
+TA  - Bone Rep
+JT  - Bone reports
+JID - 101646176
+PMC - PMC6222041
+OTO - NOTNLM
+OT  - Bone mechanics
+OT  - Bone quality
+OT  - Fatigue
+OT  - Mouse
+OT  - Vertebrae
+EDAT- 2018/11/13 06:00
+MHDA- 2018/11/13 06:01
+PMCR- 2018/10/27
+CRDT- 2018/11/13 06:00
+PHST- 2018/10/09 00:00 [received]
+PHST- 2018/10/17 00:00 [accepted]
+PHST- 2018/11/13 06:00 [entrez]
+PHST- 2018/11/13 06:00 [pubmed]
+PHST- 2018/11/13 06:01 [medline]
+PHST- 2018/10/27 00:00 [pmc-release]
+AID - S2352-1872(18)30053-6 [pii]
+AID - 10.1016/j.bonr.2018.10.002 [doi]
+PST - epublish
+SO  - Bone Rep. 2018 Oct 27;9:165-172. doi: 10.1016/j.bonr.2018.10.002. eCollection 
+      2018 Dec.

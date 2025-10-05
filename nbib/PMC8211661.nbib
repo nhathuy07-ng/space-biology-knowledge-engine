@@ -1,0 +1,87 @@
+PMID- 34140518
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2021 Jun 17
+TI  - Evaluating the lettuce metatranscriptome with MinION sequencing for future 
+      spaceflight food production applications.
+PG  - 22
+LID - 10.1038/s41526-021-00151-x [doi]
+LID - 22
+AB  - Healthy plants are vital for successful, long-duration missions in space, as they 
+      provide the crew with life support, food production, and psychological benefits. 
+      The microorganisms that associate with plant tissues play a critical role in 
+      improving plant health and production. To that end, we developed a methodology to 
+      investigate the transcriptional activities of the microbiome of red romaine 
+      lettuce, a key salad crop that was grown under International Space Station 
+      (ISS)-like conditions. Microbial transcripts enriched from host-microbe total RNA 
+      were sequenced using the Oxford Nanopore MinION sequencing platform. Results show 
+      that this enrichment approach was highly reproducible and could be an effective 
+      approach for the on-site detection of microbial transcriptional activity. Our 
+      results demonstrate the feasibility of using metatranscriptomics of enriched 
+      microbial RNA as a potential method for on-site monitoring of the transcriptional 
+      activity of crop microbiomes, thereby helping to facilitate and maintain plant 
+      health for on-orbit space food production.
+FAU - Haveman, Natasha J
+AU  - Haveman NJ
+AUID- ORCID: 0000-0001-7083-5925
+AD  - Department of Microbiology and Cell Science, University of Florida, Space Life 
+      Science Lab, Merritt Island, FL, USA.
+FAU - Khodadad, Christina L M
+AU  - Khodadad CLM
+AUID- ORCID: 0000-0003-0435-2292
+AD  - Amentum Services, Inc., LASSO, Kennedy Space Center, Merritt Island, FL, USA.
+FAU - Dixit, Anirudha R
+AU  - Dixit AR
+AD  - Amentum Services, Inc., LASSO, Kennedy Space Center, Merritt Island, FL, USA.
+FAU - Louyakis, Artemis S
+AU  - Louyakis AS
+AUID- ORCID: 0000-0003-4893-258X
+AD  - Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT, 
+      USA.
+FAU - Massa, Gioia D
+AU  - Massa GD
+AUID- ORCID: 0000-0002-0694-3208
+AD  - Space Crop Production Team, Kennedy Space Center, Merritt Island, FL, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      Pasadena, CA, USA.
+FAU - Foster, Jamie S
+AU  - Foster JS
+AUID- ORCID: 0000-0001-8603-4006
+AD  - Department of Microbiology and Cell Science, University of Florida, Space Life 
+      Science Lab, Merritt Island, FL, USA. jfoster@ufl.edu.
+LA  - eng
+GR  - 80NSSC19K0520/NSSC/Shared Services Center NASA/United States
+GR  - NNH12ZTT001N/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC19K0520/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20210617
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC8211661
+COIS- The authors declare no competing interests.
+EDAT- 2021/06/19 06:00
+MHDA- 2021/06/19 06:01
+PMCR- 2021/06/17
+CRDT- 2021/06/18 06:08
+PHST- 2020/11/30 00:00 [received]
+PHST- 2021/06/03 00:00 [accepted]
+PHST- 2021/06/18 06:08 [entrez]
+PHST- 2021/06/19 06:00 [pubmed]
+PHST- 2021/06/19 06:01 [medline]
+PHST- 2021/06/17 00:00 [pmc-release]
+AID - 10.1038/s41526-021-00151-x [pii]
+AID - 151 [pii]
+AID - 10.1038/s41526-021-00151-x [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2021 Jun 17;7(1):22. doi: 10.1038/s41526-021-00151-x.

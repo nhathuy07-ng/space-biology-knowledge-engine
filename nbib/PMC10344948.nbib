@@ -1,0 +1,89 @@
+PMID- 37456835
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230718
+IS  - 2589-0042 (Electronic)
+IS  - 2589-0042 (Linking)
+VI  - 26
+IP  - 7
+DP  - 2023 Jul 21
+TI  - Caenorhabditis elegans in microgravity: An omics perspective.
+PG  - 107189
+LID - 10.1016/j.isci.2023.107189 [doi]
+LID - 107189
+AB  - The application of omics to study Caenorhabditis elegans (C. elegans) in the 
+      context of spaceflight is increasing, illuminating the wide-ranging biological 
+      impacts of spaceflight on physiology. In this review, we highlight the 
+      application of omics, including transcriptomics, genomics, proteomics, 
+      multi-omics, and integrated omics in the study of spaceflown C. elegans, and 
+      discuss the impact, use, and future direction of this branch of research. We 
+      highlight the variety of molecular alterations that occur in response to 
+      spaceflight, most notably changes in metabolic and neuromuscular gene regulation. 
+      These transcriptional features are reproducible and evident across many 
+      spaceflown species (e.g., mice and astronauts), supporting the use of C. elegans 
+      as a model organism to study spaceflight physiology with translational capital. 
+      Integrating tissue-specific, spatial, and multi-omics approaches, which 
+      quantitatively link molecular responses to phenotypic adaptations, will 
+      facilitate the identification of candidate regulatory molecules for therapeutic 
+      intervention and thus represents the next frontiers in C. elegans space omics 
+      research.
+CI  - (c) 2023 The Authors.
+FAU - Scott, Amanda
+AU  - Scott A
+AD  - Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio 
+      University, Athens, OH, USA.
+FAU - Willis, Craig R G
+AU  - Willis CRG
+AD  - School of Chemistry and Biosciences, Faculty of Life Sciences, University of 
+      Bradford, Bradford, UK.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AD  - Transborder Medical Research Center and Department of Genome Biology, Faculty of 
+      Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan.
+FAU - Higashitani, Atsushi
+AU  - Higashitani A
+AD  - Graduate School of Life Sciences, Tohoku University, Sendai, Japan.
+FAU - Etheridge, Timothy
+AU  - Etheridge T
+AD  - Department of Sport and Health Sciences, College of Life and Environmental 
+      Sciences, University of Exeter, Exeter, UK.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio 
+      University, Athens, OH, USA.
+AD  - Ohio Musculoskeletal and Neurological Institute, Ohio University, Athens, OH, 
+      USA.
+FAU - Deane, Colleen S
+AU  - Deane CS
+AD  - Department of Sport and Health Sciences, College of Life and Environmental 
+      Sciences, University of Exeter, Exeter, UK.
+AD  - Human Development & Health, Faculty of Medicine, University of Southampton, 
+      Southampton General Hospital, Southampton, UK.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20230620
+PL  - United States
+TA  - iScience
+JT  - iScience
+JID - 101724038
+PMC - PMC10344948
+OTO - NOTNLM
+OT  - Model organism
+OT  - Omics
+OT  - Space sciences
+COIS- The authors declare no conflicts of interest.
+EDAT- 2023/07/17 06:42
+MHDA- 2023/07/17 06:43
+PMCR- 2023/06/20
+CRDT- 2023/07/17 04:30
+PHST- 2023/07/17 06:43 [medline]
+PHST- 2023/07/17 06:42 [pubmed]
+PHST- 2023/07/17 04:30 [entrez]
+PHST- 2023/06/20 00:00 [pmc-release]
+AID - S2589-0042(23)01266-X [pii]
+AID - 107189 [pii]
+AID - 10.1016/j.isci.2023.107189 [doi]
+PST - epublish
+SO  - iScience. 2023 Jun 20;26(7):107189. doi: 10.1016/j.isci.2023.107189. eCollection 
+      2023 Jul 21.

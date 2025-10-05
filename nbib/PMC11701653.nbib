@@ -1,0 +1,96 @@
+PMID- 39558178
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250108
+LR  - 20250116
+IS  - 1362-4962 (Electronic)
+IS  - 0305-1048 (Print)
+IS  - 0305-1048 (Linking)
+VI  - 53
+IP  - D1
+DP  - 2025 Jan 6
+TI  - NASA open science data repository: open science for life in space.
+PG  - D1697-D1710
+LID - 10.1093/nar/gkae1116 [doi]
+AB  - Space biology and health data are critical for the success of deep space missions 
+      and sustainable human presence off-world. At the core of effectively managing 
+      biomedical risks is the commitment to open science principles, which ensure that 
+      data are findable, accessible, interoperable, reusable, reproducible and 
+      maximally open. The 2021 integration of the Ames Life Sciences Data Archive with 
+      GeneLab to establish the NASA Open Science Data Repository significantly enhanced 
+      access to a wide range of life sciences, biomedical-clinical and mission 
+      telemetry data alongside existing 'omics data from GeneLab. This paper describes 
+      the new database, its architecture and new data streams supporting diverse data 
+      types and enhancing data submission, retrieval and analysis. Features include the 
+      biological data management environment for improved data submission, a new user 
+      interface, controlled data access, an enhanced API and comprehensive public 
+      visualization tools for environmental telemetry, radiation dosimetry data and 
+      'omics analyses. By fostering global collaboration through its analysis working 
+      groups and training programs, the open science data repository promotes 
+      widespread engagement in space biology, ensuring transparency and inclusivity in 
+      research. It supports the global scientific community in advancing our 
+      understanding of spaceflight's impact on biological systems, ensuring humans will 
+      thrive in future deep space missions.
+CI  - Published by Oxford University Press on behalf of Nucleic Acids Research 2024.
+FAU - Gebre, Samrawit G
+AU  - Gebre SG
+AUID- ORCID: 0000-0002-8963-4856
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA 94035, USA.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AUID- ORCID: 0000-0001-7505-2743
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA 94035, USA.
+FAU - Lopez, Danielle K
+AU  - Lopez DK
+AUID- ORCID: 0009-0008-3348-3041
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA 94035, USA.
+FAU - Sanders, Lauren M
+AU  - Sanders LM
+AUID- ORCID: 0000-0001-9393-0861
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+LA  - eng
+GR  - NASA/NASA/United States
+PT  - Journal Article
+PL  - England
+TA  - Nucleic Acids Res
+JT  - Nucleic acids research
+JID - 0411011
+SB  - IM
+MH  - *United States National Aeronautics and Space Administration
+MH  - United States
+MH  - Humans
+MH  - *Space Flight
+MH  - Databases, Factual
+MH  - Biological Science Disciplines
+MH  - User-Computer Interface
+PMC - PMC11701653
+EDAT- 2024/11/19 00:22
+MHDA- 2025/01/08 12:23
+PMCR- 2024/11/18
+CRDT- 2024/11/18 23:52
+PHST- 2024/10/28 00:00 [accepted]
+PHST- 2024/10/11 00:00 [revised]
+PHST- 2024/09/06 00:00 [received]
+PHST- 2025/01/08 12:23 [medline]
+PHST- 2024/11/19 00:22 [pubmed]
+PHST- 2024/11/18 23:52 [entrez]
+PHST- 2024/11/18 00:00 [pmc-release]
+AID - 7903386 [pii]
+AID - gkae1116 [pii]
+AID - 10.1093/nar/gkae1116 [doi]
+PST - ppublish
+SO  - Nucleic Acids Res. 2025 Jan 6;53(D1):D1697-D1710. doi: 10.1093/nar/gkae1116.

@@ -1,0 +1,100 @@
+PMID- 37109532
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240917
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 13
+IP  - 4
+DP  - 2023 Apr 13
+TI  - Morphology of Penicillium rubens Biofilms Formed in Space.
+LID - 10.3390/life13041001 [doi]
+LID - 1001
+AB  - Fungi biofilms have been found growing on spacecraft surfaces such as windows, 
+      piping, cables, etc. The contamination of these surfaces with fungi, although 
+      undesirable, is highly difficult to avoid. While several biofilm forming species, 
+      including Penicillium rubens, have been identified in spacecraft, the effect of 
+      microgravity on fungal biofilm formation is unknown. This study sent seven 
+      material surfaces (Stainless Steel 316, Aluminum Alloy, Titanium Alloy, Carbon 
+      Fiber, Quartz, Silicone, and Nanograss) inoculated with spores of P. rubens to 
+      the International Space Station and allowed biofilms to form for 10, 15, and 20 
+      days to understand the effects of microgravity on biofilm morphology and growth. 
+      In general, microgravity did not induce changes in the shape of biofilms, nor did 
+      it affect growth in terms of biomass, thickness, and surface area coverage. 
+      However, microgravity increased or decreased biofilm formation in some cases, and 
+      this was incubation-time- and material-dependent. Nanograss was the material with 
+      significantly less biofilm formation, both in microgravity and on Earth, and it 
+      could potentially be interfering with hyphal adhesion and/or spore germination. 
+      Additionally, a decrease in biofilm formation at 20 days, potentially due to 
+      nutrient depletion, was seen in some space and Earth samples and was 
+      material-dependent.
+FAU - Hupka, Megan
+AU  - Hupka M
+AD  - Molecular, Cellular, and Developmental Biology Department, University of Colorado 
+      Boulder, Boulder, CO 80309, USA.
+FAU - Kedia, Raj
+AU  - Kedia R
+AD  - Smead Aerospace Engineering Sciences Department, University of Colorado, Boulder, 
+      CO 80309, USA.
+FAU - Schauer, Rylee
+AU  - Schauer R
+AD  - BioServe Space Technologies, Aerospace Engineering Sciences Department, 
+      University of Colorado, Boulder, CO 80309, USA.
+FAU - Shepard, Brooke
+AU  - Shepard B
+AD  - Molecular, Cellular, and Developmental Biology Department, University of Colorado 
+      Boulder, Boulder, CO 80309, USA.
+FAU - Granados-Presa, Maria
+AU  - Granados-Presa M
+AUID- ORCID: 0009-0004-3256-6495
+AD  - Universidad del Valle de Guatemala, Guatemala City 01015, Guatemala.
+FAU - Vande Hei, Mark
+AU  - Vande Hei M
+AD  - Johnson Space Center, NASA, Houston, TX 77058, USA.
+FAU - Flores, Pamela
+AU  - Flores P
+AUID- ORCID: 0000-0003-4878-9429
+AD  - Molecular, Cellular, and Developmental Biology Department, University of Colorado 
+      Boulder, Boulder, CO 80309, USA.
+AD  - BioServe Space Technologies, Aerospace Engineering Sciences Department, 
+      University of Colorado, Boulder, CO 80309, USA.
+FAU - Zea, Luis
+AU  - Zea L
+AUID- ORCID: 0000-0002-4301-9620
+AD  - BioServe Space Technologies, Aerospace Engineering Sciences Department, 
+      University of Colorado, Boulder, CO 80309, USA.
+LA  - eng
+GR  - 80NSSC17K0036/NASA/NASA/United States
+GR  - 80NSSC21K1950/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20230413
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC10144393
+OTO - NOTNLM
+OT  - International Space Station
+OT  - Penicillium chrysogenum
+OT  - fungal biofilm
+OT  - microgravity
+OT  - microscopy
+OT  - spacecraft
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/04/28 06:42
+MHDA- 2023/04/28 06:43
+PMCR- 2023/04/13
+CRDT- 2023/04/28 01:34
+PHST- 2023/02/28 00:00 [received]
+PHST- 2023/03/23 00:00 [revised]
+PHST- 2023/04/10 00:00 [accepted]
+PHST- 2023/04/28 06:43 [medline]
+PHST- 2023/04/28 06:42 [pubmed]
+PHST- 2023/04/28 01:34 [entrez]
+PHST- 2023/04/13 00:00 [pmc-release]
+AID - life13041001 [pii]
+AID - life-13-01001 [pii]
+AID - 10.3390/life13041001 [doi]
+PST - epublish
+SO  - Life (Basel). 2023 Apr 13;13(4):1001. doi: 10.3390/life13041001.

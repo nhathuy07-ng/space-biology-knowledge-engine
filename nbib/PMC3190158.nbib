@@ -1,0 +1,81 @@
+PMID- 21739498
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20120425
+LR  - 20211020
+IS  - 1469-896X (Electronic)
+IS  - 0961-8368 (Print)
+IS  - 0961-8368 (Linking)
+VI  - 20
+IP  - 9
+DP  - 2011 Sep
+TI  - The oligomeric state of the truncated mechanosensitive channel of large 
+      conductance shows no variance in vivo.
+PG  - 1638-42
+LID - 10.1002/pro.686 [doi]
+AB  - The mechanosensitive channel of large conductance (MscL) from E. coli serves as 
+      an emergency release valve allowing the cell to survive acute osmotic downshock. 
+      It is one of the best studied mechanosensitive channels and serves as a paradigm 
+      for how a protein can sense and respond to membrane tension. Two MscL crystal 
+      structures of the orthologs M. tuberculosis and S. aureus have been solved 
+      showing pentameric and tetrameric structures, respectively. Several studies 
+      followed to understand whether the discrepancy in their stoichiometry was a 
+      species difference or a consequence of the protein manipulation for 
+      crystallization. Two independent studies now agree that the full-length S. aureus 
+      MscL is actually a pentamer, not tetramer. While detergents appear to play a role 
+      in modifying the oligomeric state of the protein, a cytoplasmic helical bundle 
+      has also been implicated. Here, we evaluate the role of the C-terminal region of 
+      S. aureus MscL in the oligomerization of the channel in native membranes by using 
+      an in vivo disulfide-trapping technique. We find that the oligomeric state of S. 
+      aureus MscLs with different C-terminal truncations, including the one used to 
+      obtain the tetrameric S. aureus MscL crystal structure, are pentamers in vivo. 
+      Thus, the C-terminal domain of the S. aureus protein only plays a critical role 
+      in the oligomeric state of the SaMscL protein when it is solubilized in 
+      detergent.
+CI  - Copyright (c) 2011 The Protein Society.
+FAU - Iscla, Irene
+AU  - Iscla I
+AD  - Department of Physiology, University of Texas Southwestern Medical Center, 
+      Dallas, Texas, USA.
+FAU - Wray, Robin
+AU  - Wray R
+FAU - Blount, Paul
+AU  - Blount P
+LA  - eng
+GR  - R01 GM061028/GM/NIGMS NIH HHS/United States
+GR  - GM61028/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20110719
+PL  - United States
+TA  - Protein Sci
+JT  - Protein science : a publication of the Protein Society
+JID - 9211750
+RN  - 0 (Bacterial Proteins)
+RN  - 0 (Escherichia coli Proteins)
+RN  - 0 (Ion Channels)
+RN  - 0 (MscL protein, E coli)
+SB  - IM
+MH  - Bacterial Proteins/*chemistry/*metabolism
+MH  - Escherichia coli Proteins/chemistry/metabolism
+MH  - Ion Channels/*chemistry/*metabolism
+MH  - Mycobacterium tuberculosis/metabolism
+MH  - Protein Multimerization
+MH  - Staphylococcus aureus/metabolism
+PMC - PMC3190158
+EDAT- 2011/07/09 06:00
+MHDA- 2012/04/26 06:00
+PMCR- 2012/09/01
+CRDT- 2011/07/09 06:00
+PHST- 2011/05/12 00:00 [received]
+PHST- 2011/06/20 00:00 [revised]
+PHST- 2011/06/21 00:00 [accepted]
+PHST- 2011/07/09 06:00 [entrez]
+PHST- 2011/07/09 06:00 [pubmed]
+PHST- 2012/04/26 06:00 [medline]
+PHST- 2012/09/01 00:00 [pmc-release]
+AID - 10.1002/pro.686 [doi]
+PST - ppublish
+SO  - Protein Sci. 2011 Sep;20(9):1638-42. doi: 10.1002/pro.686. Epub 2011 Jul 19.

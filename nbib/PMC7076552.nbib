@@ -1,0 +1,94 @@
+PMID- 32265943
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200928
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 11
+DP  - 2020
+TI  - Test of Arabidopsis Space Transcriptome: A Discovery Environment to Explore 
+      Multiple Plant Biology Spaceflight Experiments.
+PG  - 147
+LID - 10.3389/fpls.2020.00147 [doi]
+LID - 147
+AB  - Recent advances in the routine access to space along with increasing 
+      opportunities to perform plant growth experiments on board the International 
+      Space Station have led to an ever-increasing body of transcriptomic, proteomic, 
+      and epigenomic data from plants experiencing spaceflight. These datasets hold 
+      great promise to help understand how plant biology reacts to this unique 
+      environment. However, analyses that mine across such expanses of data are often 
+      complex to implement, being impeded by the sheer number of potential comparisons 
+      that are possible. Complexities in how the output of these multiple parallel 
+      analyses can be presented to the researcher in an accessible and intuitive form 
+      provides further barriers to such research. Recent developments in computational 
+      systems biology have led to rapid advances in interactive data visualization 
+      environments designed to perform just such tasks. However, to date none of these 
+      tools have been tailored to the analysis of the broad-ranging plant biology 
+      spaceflight data. We have therefore developed the Test Of Arabidopsis Space 
+      Transcriptome (TOAST) database 
+      (https://astrobiology.botany.wisc.edu/astrobotany-toast) to address this gap in 
+      our capabilities. TOAST is a relational database that uses the Qlik database 
+      management software to link plant biology, spaceflight-related omics datasets, 
+      and their associated metadata. This environment helps visualize relationships 
+      across multiple levels of experiments in an easy to use gene-centric platform. 
+      TOAST draws on data from The US National Aeronautics and Space Administration's 
+      (NASA's) GeneLab and other data repositories and also connects results to a suite 
+      of web-based analytical tools to facilitate further investigation of responses to 
+      spaceflight and related stresses. The TOAST graphical user interface allows for 
+      quick comparisons between plant spaceflight experiments using real-time, 
+      gene-specific queries, or by using functional gene ontology, Kyoto Encyclopedia 
+      of Genes and Genomes pathway, or other filtering systems to explore genetic 
+      networks of interest. Testing of the database shows that TOAST confirms patterns 
+      of gene expression already highlighted in the literature, such as revealing the 
+      modulation of oxidative stress-related responses across multiple plant 
+      spaceflight experiments. However, this data exploration environment can also 
+      drive new insights into patterns of spaceflight responsive gene expression. For 
+      example, TOAST analyses highlight changes to mitochondrial function as likely 
+      shared responses in many plant spaceflight experiments.
+CI  - Copyright (c) 2020 Barker, Lombardino, Rasmussen and Gilroy.
+FAU - Barker, Richard
+AU  - Barker R
+AD  - Department of Botany, University of Wisconsin, Madison, WI, United States.
+FAU - Lombardino, Jonathan
+AU  - Lombardino J
+AD  - Department of Botany, University of Wisconsin, Madison, WI, United States.
+AD  - Microbiology Doctoral Training Program, University of Wisconsin, Madison, WI, 
+      United States.
+FAU - Rasmussen, Kai
+AU  - Rasmussen K
+AD  - Department of Botany, University of Wisconsin, Madison, WI, United States.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - Department of Botany, University of Wisconsin, Madison, WI, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20200304
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC7076552
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - Qlik
+OT  - RNAseq
+OT  - bioinformatics
+OT  - microarray
+OT  - proteomics
+OT  - spaceflight
+OT  - transcriptomics
+EDAT- 2020/04/09 06:00
+MHDA- 2020/04/09 06:01
+PMCR- 2020/01/01
+CRDT- 2020/04/09 06:00
+PHST- 2019/11/18 00:00 [received]
+PHST- 2020/01/30 00:00 [accepted]
+PHST- 2020/04/09 06:00 [entrez]
+PHST- 2020/04/09 06:00 [pubmed]
+PHST- 2020/04/09 06:01 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2020.00147 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2020 Mar 4;11:147. doi: 10.3389/fpls.2020.00147. eCollection 
+      2020.

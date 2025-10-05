@@ -1,0 +1,140 @@
+PMID- 30274169
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190117
+LR  - 20201117
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 19
+IP  - 10
+DP  - 2018 Sep 28
+TI  - Reactivation of Latent Epstein-Barr Virus: A Comparison after Exposure to Gamma, 
+      Proton, Carbon, and Iron Radiation.
+LID - 10.3390/ijms19102961 [doi]
+LID - 2961
+AB  - Among the many stressors astronauts are exposed to during spaceflight, cosmic 
+      radiation may lead to various serious health effects. Specifically, space 
+      radiation may contribute to decreased immunity, which has been documented in 
+      astronauts during short- and long-duration missions, as evidenced by several 
+      changes in cellular immunity and plasma cytokine levels. Reactivation of latent 
+      herpes viruses, either directly from radiation of latently infected cells and/or 
+      from perturbation of the immune system, may result in disease in astronauts. 
+      Epstein‒Barr virus (EBV) is one of the eight human herpes viruses known to infect 
+      more than 90% of human adults and persists for the life of the host without 
+      normally causing adverse effects. Reactivation of several latent viruses in 
+      astronauts is well documented, although the mechanism of reactivation is not well 
+      understood. We studied the effect of four different types of radiation, (1) 
+      (137)Cs gamma rays, (2) 150-MeV protons, (3) 600 MeV/n carbon ions, and (4) 600 
+      MeV/n iron ions on the activation of lytic gene transcription and of reactivation 
+      of EBV in a latently infected cell line (Akata) at doses of 0.1, 0.5, 1.0, and 
+      2.0 Gy. The data showed that for all doses used in this study, lytic gene 
+      transcription was induced and median viral loads were significantly higher for 
+      all types of radiation than in corresponding control samples, with the increases 
+      detected as early as four days post-exposure and generally tapering off at later 
+      time points. The viability and size of EBV-infected Akata cells were highly 
+      variable and exhibited approximately the same trend in time for all radiation 
+      types at 0.1, 0.5, 1.0, and 2.0 Gy. This work shows that reactivation of viruses 
+      can occur due to the effect of different types of radiation on latently infected 
+      cells in the absence of changes or cytokines produced in the immune system. In 
+      general, gamma rays are more effective than protons, carbon ions, and iron ions 
+      in inducing latent virus reactivation, though these high-energy particles did 
+      induce more sustained and later reactivation of EBV lytic gene transcription. 
+      These findings also challenge the common relative biological effectiveness 
+      concept that is often used in radiobiology for other end points.
+FAU - Mehta, Satish K
+AU  - Mehta SK
+AUID- ORCID: 0000-0003-4198-3261
+AD  - KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. satish.k.mehta@nasa.gov.
+FAU - Bloom, David C
+AU  - Bloom DC
+AD  - Department of Molecular Genetics & Microbiology, University of Florida, 
+      Gainesville, FL 32610, USA. dbloom@UFL.EDU.
+FAU - Plante, Ianik
+AU  - Plante I
+AD  - KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. ianik.plante-1@nasa.gov.
+FAU - Stowe, Raymond
+AU  - Stowe R
+AD  - Microgen Laboratoires, La Marque, TX 77568, USA. rpstowe@microgenlabs.com.
+FAU - Feiveson, Alan H
+AU  - Feiveson AH
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. alan.h.feiveson@nasa.gov.
+FAU - Renner, Ashlie
+AU  - Renner A
+AD  - Microgen Laboratoires, La Marque, TX 77568, USA. ashlin.renner@gmail.com.
+FAU - Dhummakupt, Adit
+AU  - Dhummakupt A
+AD  - Department of Molecular Genetics & Microbiology, University of Florida, 
+      Gainesville, FL 32610, USA. adhummakupt@gmail.com.
+FAU - Markan, Dhruv
+AU  - Markan D
+AD  - Albert Einstein College of Medicine, Bronx, NY 10461, USA. dmarkan23@gmail.com.
+FAU - Zhang, Ye
+AU  - Zhang Y
+AD  - NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. ye.zhang-1@nasa.gov.
+FAU - Wu, Honglu
+AU  - Wu H
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. honglu.wu-1@nasa.gov.
+FAU - Scoles, Blaire
+AU  - Scoles B
+AD  - Department of Molecular Genetics & Microbiology, University of Florida, 
+      Gainesville, FL 32610, USA. blaire.scoles@gmail.com.
+FAU - Cohen, Jeffrey I
+AU  - Cohen JI
+AD  - Laboratory of Infectious Diseases, National Institutes of Health, Bethesda, MD 
+      20892, USA. JCOHEN@niaid.nih.gov.
+FAU - Crucian, Brian
+AU  - Crucian B
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. brian.crucian-1@nasa.gov.
+FAU - Pierson, Duane L
+AU  - Pierson DL
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA. duane.l.pierson@nasa.gov.
+LA  - eng
+GR  - T32 AI007110/AI/NIAID NIH HHS/United States
+GR  - Mehta, Satish Kumar; NNH12ZTT001N/Johnson Space Center/
+PT  - Journal Article
+DEP - 20180928
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Protons)
+RN  - 0 (RNA, Messenger)
+RN  - 7440-44-0 (Carbon)
+RN  - E1UOL152H7 (Iron)
+SB  - IM
+MH  - Carbon/*chemistry
+MH  - Cell Line
+MH  - Cell Size/radiation effects
+MH  - Cell Survival/radiation effects
+MH  - *Gamma Rays
+MH  - Herpesvirus 4, Human/*physiology/*radiation effects
+MH  - Humans
+MH  - Iron/*chemistry
+MH  - Photons
+MH  - *Protons
+MH  - RNA, Messenger/genetics/metabolism
+MH  - Viral Load/radiation effects
+MH  - Virus Activation/*radiation effects
+MH  - Virus Latency/*radiation effects
+PMC - PMC6213004
+OTO - NOTNLM
+OT  - Epstein‒Barr virus
+OT  - space radiation
+OT  - virus reactivation
+COIS- The authors declare no conflict of interest.
+EDAT- 2018/10/03 06:00
+MHDA- 2019/01/18 06:00
+PMCR- 2018/10/01
+CRDT- 2018/10/03 06:00
+PHST- 2018/08/15 00:00 [received]
+PHST- 2018/09/23 00:00 [revised]
+PHST- 2018/09/26 00:00 [accepted]
+PHST- 2018/10/03 06:00 [entrez]
+PHST- 2018/10/03 06:00 [pubmed]
+PHST- 2019/01/18 06:00 [medline]
+PHST- 2018/10/01 00:00 [pmc-release]
+AID - ijms19102961 [pii]
+AID - ijms-19-02961 [pii]
+AID - 10.3390/ijms19102961 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2018 Sep 28;19(10):2961. doi: 10.3390/ijms19102961.

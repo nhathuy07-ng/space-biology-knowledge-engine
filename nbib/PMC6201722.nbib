@@ -1,0 +1,89 @@
+PMID- 30386712
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231004
+IS  - 2168-0450 (Print)
+IS  - 2168-0450 (Electronic)
+IS  - 2168-0450 (Linking)
+VI  - 6
+IP  - 10
+DP  - 2018 Oct
+TI  - Utilization of single-image normalized difference vegetation index (SI-NDVI) for 
+      early plant stress detection.
+PG  - e01186
+LID - 10.1002/aps3.1186 [doi]
+LID - e01186
+AB  - PREMISE OF THE STUDY: An imaging system was refined to monitor the health of 
+      vegetation grown in controlled conditions using spectral reflectance patterns. To 
+      measure plant health, the single-image normalized difference vegetation index 
+      (SI-NDVI) compares leaf reflectance in visible and near-infrared light spectrums. 
+      METHODS AND RESULTS: The SI-NDVI imaging system was characterized to assess plant 
+      responses to stress before visual detection during controlled stress assays. 
+      Images were analyzed using Fiji image processing software and Microsoft Excel to 
+      create qualitative false color images and quantitative graphs to detect plant 
+      stress. CONCLUSIONS: Stress was detected in Arabidopsis thaliana seedlings within 
+      15 min of salinity application using SI-NDVI analysis, before stress was visible. 
+      Stress was also observed during ammonium nitrate treatment of Eruca sativa plants 
+      before visual detection. Early detection of plant stress is possible using 
+      SI-NDVI imaging, which is both simpler to use and more cost efficient than 
+      traditional dual-image NDVI or hyper-spectral imaging.
+FAU - Beisel, Nicole S
+AU  - Beisel NS
+AD  - Plant Molecular and Cellular Biology Program University of Florida Gainesville 
+      Florida USA.
+FAU - Callaham, Jordan B
+AU  - Callaham JB
+AD  - Department of Horticultural Sciences University of Florida Gainesville Florida 
+      USA.
+FAU - Sng, Natasha J
+AU  - Sng NJ
+AD  - Plant Molecular and Cellular Biology Program University of Florida Gainesville 
+      Florida USA.
+FAU - Taylor, Dylan J
+AU  - Taylor DJ
+AD  - Department of Horticultural Sciences University of Florida Gainesville Florida 
+      USA.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AUID- ORCID: 0000-0003-2211-2604
+AD  - Plant Molecular and Cellular Biology Program University of Florida Gainesville 
+      Florida USA.
+AD  - Department of Horticultural Sciences University of Florida Gainesville Florida 
+      USA.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AUID- ORCID: 0000-0003-4178-764X
+AD  - Plant Molecular and Cellular Biology Program University of Florida Gainesville 
+      Florida USA.
+AD  - Department of Horticultural Sciences University of Florida Gainesville Florida 
+      USA.
+AD  - Interdisciplinary Center for Biotechnology Research University of Florida 
+      Gainesville Florida USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20181019
+PL  - United States
+TA  - Appl Plant Sci
+JT  - Applications in plant sciences
+JID - 101590473
+PMC - PMC6201722
+OTO - NOTNLM
+OT  - early stress detection
+OT  - imaging
+OT  - plant health monitoring
+OT  - vegetation index
+EDAT- 2018/11/06 06:00
+MHDA- 2018/11/06 06:01
+PMCR- 2018/10/19
+CRDT- 2018/11/03 06:00
+PHST- 2018/04/16 00:00 [received]
+PHST- 2018/09/11 00:00 [accepted]
+PHST- 2018/11/03 06:00 [entrez]
+PHST- 2018/11/06 06:00 [pubmed]
+PHST- 2018/11/06 06:01 [medline]
+PHST- 2018/10/19 00:00 [pmc-release]
+AID - APS31186 [pii]
+AID - 10.1002/aps3.1186 [doi]
+PST - epublish
+SO  - Appl Plant Sci. 2018 Oct 19;6(10):e01186. doi: 10.1002/aps3.1186. eCollection 
+      2018 Oct.

@@ -1,0 +1,125 @@
+PMID- 36938359
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230321
+IS  - 2590-2075 (Electronic)
+IS  - 2590-2075 (Linking)
+VI  - 5
+DP  - 2023 Dec
+TI  - Microbial isolation and characterization from two flex lines from the urine 
+      processor assembly onboard the international space station.
+PG  - 100108
+LID - 10.1016/j.bioflm.2023.100108 [doi]
+LID - 100108
+AB  - Urine, humidity condensate, and other sources of non-potable water are processed 
+      onboard the International Space Station (ISS) by the Water Recovery System (WRS) 
+      yielding potable water. While some means of microbial control are in place, 
+      including a phosphoric acid/hexavalent chromium urine pretreatment solution, many 
+      areas within the WRS are not available for routine microbial monitoring. Due to 
+      refurbishment needs, two flex lines from the Urine Processor Assembly (UPA) 
+      within the WRS were removed and returned to Earth. The water from within these 
+      lines, as well as flush water, was microbially evaluated. Culture and 
+      culture-independent analysis revealed the presence of Burkholderia, 
+      Paraburkholderia, and Leifsonia. Fungal culture also identified Fusarium and 
+      Lecythophora. Hybrid de novo genome analysis of the five distinct Burkholderia 
+      isolates identified them as B. contaminans, while the two Paraburkholderia 
+      isolates were identified as P. fungorum. Chromate-resistance gene clusters were 
+      identified through pangenomic analysis that differentiated these genomes from 
+      previously studied isolates recovered from the point-of-use potable water 
+      dispenser and/or current NCBI references, indicating that unique populations 
+      exist within distinct niches in the WRS. Beyond genomic analysis, fixed samples 
+      directly from the lines were imaged by environmental scanning electron 
+      microscopy, which detailed networks of fungal-bacterial biofilms. This is the 
+      first evidence of biofilm formation within flex lines from the UPA onboard the 
+      ISS. For all bacteria isolated, biofilm potential was further characterized, with 
+      the B. contaminans isolates demonstrating the most considerable biofilm 
+      formation. Moreover, the genomes of the B. contaminans revealed secondary 
+      metabolite gene clusters associated with quorum sensing, biofilm formation, 
+      antifungal compounds, and hemolysins. The potential production of these gene 
+      cluster metabolites was phenotypically evaluated through biofilm, 
+      bacterial-fungal interaction, and hemolytic assays. Collectively, these data 
+      identify the UPA flex lines as a unique ecological niche and novel area of 
+      biofilm growth within the WRS. Further investigation of these organisms and their 
+      resistance profiles will enable engineering controls directed toward biofilm 
+      prevention in future space station water systems.
+CI  - (c) 2023 Published by Elsevier B.V.
+FAU - Nguyen, Hang Ngoc
+AU  - Nguyen HN
+AD  - JES Tech, Houston, TX, USA.
+FAU - Sharp, G Marie
+AU  - Sharp GM
+AD  - KBR, Houston, TX, USA.
+FAU - Stahl-Rommel, Sarah
+AU  - Stahl-Rommel S
+AD  - JES Tech, Houston, TX, USA.
+FAU - Velez Justiniano, Yo-Ann
+AU  - Velez Justiniano YA
+AD  - Space Systems Department, NASA Marshall Space Flight Center, Huntsville, AL, USA.
+FAU - Castro, Christian L
+AU  - Castro CL
+AD  - JES Tech, Houston, TX, USA.
+FAU - Nelman-Gonzalez, Mayra
+AU  - Nelman-Gonzalez M
+AD  - KBR, Houston, TX, USA.
+FAU - O'Rourke, Aubrie
+AU  - O'Rourke A
+AD  - Exploration Research and Technology, NASA Kennedy Space Center, Merritt Island, 
+      FL, USA.
+FAU - Lee, Michael D
+AU  - Lee MD
+AD  - KBR, Moffett Field, CA, USA.
+FAU - Williamson, Jill
+AU  - Williamson J
+AD  - Space Systems Department, NASA Marshall Space Flight Center, Huntsville, AL, USA.
+FAU - McCool, Chelsea
+AU  - McCool C
+AD  - Jacobs, Huntsville, AL, USA.
+FAU - Crucian, Brian
+AU  - Crucian B
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX, USA.
+FAU - Clark, Kenneth W
+AU  - Clark KW
+AD  - JES Tech, Houston, TX, USA.
+FAU - Jain, Miten
+AU  - Jain M
+AD  - Department of Bioengineering, Department of Physics, Northeastern University, 
+      Boston, MA, USA.
+FAU - Castro-Wallace, Sarah L
+AU  - Castro-Wallace SL
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20230302
+PL  - Netherlands
+TA  - Biofilm
+JT  - Biofilm
+JID - 101764202
+PMC - PMC10020673
+OTO - NOTNLM
+OT  - Biofilms
+OT  - Environmental microbiology
+OT  - International space station
+OT  - Pangenome
+OT  - Spaceflight
+COIS- The authors declare that there are no known competing finical interests or 
+      personal relationships that could influence the data or conclusions reported 
+      here. All authors have confirmed and verified.
+EDAT- 2023/03/21 06:00
+MHDA- 2023/03/21 06:01
+PMCR- 2023/03/02
+CRDT- 2023/03/20 04:17
+PHST- 2022/10/28 00:00 [received]
+PHST- 2023/01/13 00:00 [revised]
+PHST- 2023/02/16 00:00 [accepted]
+PHST- 2023/03/20 04:17 [entrez]
+PHST- 2023/03/21 06:00 [pubmed]
+PHST- 2023/03/21 06:01 [medline]
+PHST- 2023/03/02 00:00 [pmc-release]
+AID - S2590-2075(23)00005-9 [pii]
+AID - 100108 [pii]
+AID - 10.1016/j.bioflm.2023.100108 [doi]
+PST - epublish
+SO  - Biofilm. 2023 Mar 2;5:100108. doi: 10.1016/j.bioflm.2023.100108. eCollection 2023 
+      Dec.

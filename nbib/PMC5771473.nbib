@@ -1,0 +1,113 @@
+PMID- 29191939
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190128
+LR  - 20190201
+IS  - 1479-6805 (Electronic)
+IS  - 0022-0795 (Print)
+IS  - 0022-0795 (Linking)
+VI  - 236
+IP  - 2
+DP  - 2018 Feb
+TI  - Effects of hypothalamic leptin gene therapy on osteopetrosis in leptin-deficient 
+      mice.
+PG  - 57-68
+LID - 10.1530/JOE-17-0524 [doi]
+AB  - Impaired resorption of cartilage matrix deposited during endochondral 
+      ossification is a defining feature of juvenile osteopetrosis. Growing, 
+      leptin-deficient ob/ob mice exhibit a mild form of osteopetrosis. However, the 
+      extent to which the disease is (1) self-limiting and (2) reversible by leptin 
+      treatment is unknown. We addressed the first question by performing 
+      histomorphometric analysis of femurs in rapidly growing (2-month-old), slowly 
+      growing (4-month-old) and skeletally mature (6-month-old) wild-type (WT) and 
+      ob/ob male mice. Absent by 6 months of age in WT mice, cartilage matrix persisted 
+      to varying extents in distal femur epiphysis, metaphysis and diaphysis in ob/ob 
+      mice, suggesting that the osteopetrotic phenotype is not entirely self-limiting. 
+      To address the second question, we employed hypothalamic recombinant 
+      adeno-associated virus (rAAV) gene therapy to restore leptin signaling in ob/ob 
+      mice. Two-month-old mice were randomized to one of the three groups: (1) 
+      untreated control, (2) rAAV-Leptin or (3) control vector rAAV-green fluorescent 
+      protein and vectors injected intracerebroventricularly. Seven months later, 
+      rAAV-leptin-treated mice exhibited no cartilage in the metaphysis and greatly 
+      reduced cartilage in the epiphysis and diaphysis. At the cellular level, the 
+      reduction in cartilage was associated with increased bone turnover. These 
+      findings (1) support the concept that leptin is important for normal replacement 
+      of cartilage by bone, and (2) demonstrate that osteopetrosis in ob/ob mice is 
+      bone-compartment-specific and reversible by leptin at skeletal sites capable of 
+      undergoing robust bone turnover.
+CI  - (c) 2018 Society for Endocrinology.
+FAU - Philbrick, Kenneth A
+AU  - Philbrick KA
+AD  - Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, 
+      Oregon State University, Corvallis, Oregon, USA.
+FAU - Martin, Stephen A
+AU  - Martin SA
+AD  - Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, 
+      Oregon State University, Corvallis, Oregon, USA.
+FAU - Colagiovanni, Amy R
+AU  - Colagiovanni AR
+AD  - Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, 
+      Oregon State University, Corvallis, Oregon, USA.
+FAU - Branscum, Adam J
+AU  - Branscum AJ
+AD  - Biostatistics ProgramSchool of Biological and Population Health Sciences, Oregon 
+      State University, Corvallis, Oregon, USA.
+FAU - Turner, Russell T
+AU  - Turner RT
+AD  - Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, 
+      Oregon State University, Corvallis, Oregon, USA.
+AD  - Center for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USA.
+FAU - Iwaniec, Urszula T
+AU  - Iwaniec UT
+AD  - Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, 
+      Oregon State University, Corvallis, Oregon, USA urszula.iwaniec@oregonstate.edu.
+AD  - Center for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USA.
+LA  - eng
+GR  - R01 AR060913/AR/NIAMS NIH HHS/United States
+GR  - R03 AR054609/AR/NIAMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20171130
+PL  - England
+TA  - J Endocrinol
+JT  - The Journal of endocrinology
+JID - 0375363
+RN  - 0 (Leptin)
+SB  - IM
+MH  - Animals
+MH  - Bone Density/genetics
+MH  - Genetic Therapy/*methods
+MH  - Hypothalamus/*metabolism
+MH  - Leptin/*genetics/metabolism
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Mice, Obese
+MH  - Mice, Transgenic
+MH  - Obesity/complications/genetics/*therapy
+MH  - Osteoclasts/physiology
+MH  - Osteopetrosis/complications/genetics/*therapy
+PMC - PMC5771473
+MID - NIHMS925100
+OTO - NOTNLM
+OT  - bone formation and resorption
+OT  - cartilage
+OT  - histology
+OT  - ob/ob
+OT  - osteoclast
+COIS- Declaration of interest: The authors have nothing to disclose.
+EDAT- 2017/12/02 06:00
+MHDA- 2019/01/29 06:00
+PMCR- 2019/02/01
+CRDT- 2017/12/02 06:00
+PHST- 2017/11/04 00:00 [received]
+PHST- 2017/11/20 00:00 [accepted]
+PHST- 2017/12/02 06:00 [pubmed]
+PHST- 2019/01/29 06:00 [medline]
+PHST- 2017/12/02 06:00 [entrez]
+PHST- 2019/02/01 00:00 [pmc-release]
+AID - JOE-17-0524 [pii]
+AID - 10.1530/JOE-17-0524 [doi]
+PST - ppublish
+SO  - J Endocrinol. 2018 Feb;236(2):57-68. doi: 10.1530/JOE-17-0524. Epub 2017 Nov 30.

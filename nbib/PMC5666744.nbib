@@ -1,0 +1,101 @@
+PMID- 28953266
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180523
+LR  - 20210514
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 18
+IP  - 10
+DP  - 2017 Sep 27
+TI  - Spaceflight Activates Autophagy Programs and the Proteasome in Mouse Liver.
+LID - 10.3390/ijms18102062 [doi]
+LID - 2062
+AB  - Increased oxidative stress is an unavoidable consequence of exposure to the space 
+      environment. Our previous studies showed that mice exposed to space for 13.5 days 
+      had decreased glutathione levels, suggesting impairments in oxidative defense. 
+      Here we performed unbiased, unsupervised and integrated multi-'omic analyses of 
+      metabolomic and transcriptomic datasets from mice flown aboard the Space Shuttle 
+      Atlantis. Enrichment analyses of metabolite and gene sets showed significant 
+      changes in osmolyte concentrations and pathways related to glycerophospholipid 
+      and sphingolipid metabolism, likely consequences of relative dehydration of the 
+      spaceflight mice. However, we also found increased enrichment of aminoacyl-tRNA 
+      biosynthesis and purine metabolic pathways, concomitant with enrichment of genes 
+      associated with autophagy and the ubiquitin-proteasome. When taken together with 
+      a downregulation in nuclear factor (erythroid-derived 2)-like 2-mediated 
+      signaling, our analyses suggest that decreased hepatic oxidative defense may lead 
+      to aberrant tRNA post-translational processing, induction of degradation programs 
+      and senescence-associated mitochondrial dysfunction in response to the 
+      spaceflight environment.
+FAU - Blaber, Elizabeth A
+AU  - Blaber EA
+AD  - Universities Space Research Association, Mountain View, CA 94040, USA. 
+      e.blaber@nasa.gov.
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA. e.blaber@nasa.gov.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AD  - Department of Basic Sciences, Division of Radiation Research, Loma Linda 
+      University School of Medicine, Loma Linda, CA 92350, USA. mpecaut@llu.edu.
+FAU - Jonscher, Karen R
+AU  - Jonscher KR
+AUID- ORCID: 0000-0002-7929-4886
+AD  - Department of Anesthesiology, University of Colorado Anschutz Medical Campus, 
+      Aurora, CO 80045, USA. karen.jonscher@ucdenver.edu.
+LA  - eng
+PT  - Journal Article
+DEP - 20170927
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 3SCV180C9W (Betaine)
+RN  - 9014-25-9 (RNA, Transfer)
+RN  - EC 3.4.25.1 (Proteasome Endopeptidase Complex)
+RN  - GAN16C9B8O (Glutathione)
+SB  - IM
+MH  - Animals
+MH  - *Autophagy
+MH  - Betaine/metabolism
+MH  - Cellular Senescence
+MH  - Cluster Analysis
+MH  - Female
+MH  - Gene Expression Profiling
+MH  - Glutathione/metabolism
+MH  - Lipid Metabolism
+MH  - Liver/*metabolism/pathology
+MH  - Metabolic Networks and Pathways
+MH  - Metabolome
+MH  - Metabolomics/methods
+MH  - Mice
+MH  - Oxidation-Reduction
+MH  - Oxidative Stress
+MH  - Proteasome Endopeptidase Complex/*metabolism
+MH  - Protein Biosynthesis
+MH  - RNA, Transfer/biosynthesis
+MH  - *Space Flight
+MH  - Transcriptome
+PMC - PMC5666744
+OTO - NOTNLM
+OT  - autophagy
+OT  - metabolomics
+OT  - proteasome
+OT  - senescence
+OT  - spaceflight
+OT  - tRNA biosynthesis
+COIS- The authors declare no conflict of interest.
+EDAT- 2017/09/28 06:00
+MHDA- 2018/05/24 06:00
+PMCR- 2017/10/01
+CRDT- 2017/09/28 06:00
+PHST- 2017/08/31 00:00 [received]
+PHST- 2017/09/13 00:00 [revised]
+PHST- 2017/09/13 00:00 [accepted]
+PHST- 2017/09/28 06:00 [entrez]
+PHST- 2017/09/28 06:00 [pubmed]
+PHST- 2018/05/24 06:00 [medline]
+PHST- 2017/10/01 00:00 [pmc-release]
+AID - ijms18102062 [pii]
+AID - ijms-18-02062 [pii]
+AID - 10.3390/ijms18102062 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2017 Sep 27;18(10):2062. doi: 10.3390/ijms18102062.

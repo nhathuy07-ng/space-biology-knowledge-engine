@@ -1,0 +1,83 @@
+PMID- 38038463
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240119
+IS  - 2576-098X (Electronic)
+IS  - 2576-098X (Linking)
+VI  - 13
+IP  - 1
+DP  - 2024 Jan 17
+TI  - Draft genome sequence of Sphingomonas paucimobilis strain Sph5, isolated from tap 
+      water filtration membrane.
+PG  - e0034523
+LID - 10.1128/MRA.00345-23 [doi]
+LID - e00345-23
+AB  - Sphingomonadaceae are common membrane colonizers and biofilm formers. As part of 
+      our studies on long-term genetic changes in drinking water biofilm species, we 
+      report the draft genome sequence of Sphingomonas strain Sph5, isolated from a tap 
+      water filtration membrane. The isolate was determined as Sphingomonas 
+      paucimobilis through whole genome sequencing and de novo assembly.
+FAU - Koroli, Sara
+AU  - Koroli S
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University , Tempe, Arizona, USA.
+AD  - College of Medicine, University of Arizona , Phoenix, Arizona, USA.
+FAU - Buss, Kristina
+AU  - Buss K
+AD  - Bioinformatics Core Facility, Biosciences, Knowledge Enterprise, Arizona State 
+      University , Tempe, Arizona, USA.
+FAU - Blain, Joy M
+AU  - Blain JM
+AD  - Genomics Core Facility, Biosciences, Knowledge Enterprise, Arizona State 
+      University , Tempe, Arizona, USA.
+FAU - Nakka, Gautam Sai
+AU  - Nakka GS
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University , Tempe, Arizona, USA.
+FAU - Hong, Mina
+AU  - Hong M
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University , Tempe, Arizona, USA.
+FAU - McLean, Robert Jc
+AU  - McLean RJ
+AUID- ORCID: 0000-0002-0610-6143
+AD  - Department of Biology, Texas State University , San Marcos, Texas, USA.
+FAU - Plugge, Caroline M
+AU  - Plugge CM
+AD  - Wetsus, European Centre of Excellence for Sustainable Water Technology , 
+      Leeuwarden, the Netherlands.
+FAU - Yang, Jiseon
+AU  - Yang J
+AUID- ORCID: 0000-0002-5393-7062
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, 
+      Arizona State University , Tempe, Arizona, USA.
+LA  - eng
+GR  - 80NSSC19K1597/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC19K1597, HS5HWWK1AAU5/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20231201
+PL  - United States
+TA  - Microbiol Resour Announc
+JT  - Microbiology resource announcements
+JID - 101728794
+PMC - PMC10793275
+OTO - NOTNLM
+OT  - Sphingomonas
+OT  - WGS
+OT  - draft genome
+OT  - water
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/12/01 12:44
+MHDA- 2023/12/01 12:45
+PMCR- 2023/12/01
+CRDT- 2023/12/01 09:03
+PHST- 2023/12/01 12:45 [medline]
+PHST- 2023/12/01 12:44 [pubmed]
+PHST- 2023/12/01 09:03 [entrez]
+PHST- 2023/12/01 00:00 [pmc-release]
+AID - 00345-23 [pii]
+AID - MRA.00345-23 [pii]
+AID - 10.1128/MRA.00345-23 [doi]
+PST - ppublish
+SO  - Microbiol Resour Announc. 2024 Jan 17;13(1):e0034523. doi: 10.1128/MRA.00345-23. 
+      Epub 2023 Dec 1.

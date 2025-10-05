@@ -1,0 +1,144 @@
+PMID- 28649632
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240717
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 3
+DP  - 2017
+TI  - Three-dimensional organotypic co-culture model of intestinal epithelial cells and 
+      macrophages to study Salmonella enterica colonization patterns.
+PG  - 10
+LID - 10.1038/s41526-017-0011-2 [doi]
+LID - 10
+AB  - Three-dimensional models of human intestinal epithelium mimic the differentiated 
+      form and function of parental tissues often not exhibited by two-dimensional 
+      monolayers and respond to Salmonella in key ways that reflect in vivo infections. 
+      To further enhance the physiological relevance of three-dimensional models to 
+      more closely approximate in vivo intestinal microenvironments encountered by 
+      Salmonella, we developed and validated a novel three-dimensional co-culture 
+      infection model of colonic epithelial cells and macrophages using the NASA 
+      Rotating Wall Vessel bioreactor. First, U937 cells were activated upon 
+      collagen-coated scaffolds. HT-29 epithelial cells were then added and the 
+      three-dimensional model was cultured in the bioreactor until optimal 
+      differentiation was reached, as assessed by immunohistochemical profiling and 
+      bead uptake assays. The new co-culture model exhibited in vivo-like structural 
+      and phenotypic characteristics, including three-dimensional architecture, 
+      apical-basolateral polarity, well-formed tight/adherens junctions, mucin, 
+      multiple epithelial cell types, and functional macrophages. Phagocytic activity 
+      of macrophages was confirmed by uptake of inert, bacteria-sized beads. 
+      Contribution of macrophages to infection was assessed by colonization studies of 
+      Salmonella pathovars with different host adaptations and disease phenotypes 
+      (Typhimurium ST19 strain SL1344 and ST313 strain D23580; Typhi Ty2). ﻿﻿In 
+      addition, Salmonella were cultured aerobically or microaerobically, 
+      recapitulating environments encountered prior to and during intestinal infection, 
+      respectively﻿. All Salmonella strains exhibited decreased colonization in 
+      co-culture (HT-29-U937) relative to epithelial (HT-29) models, indicating 
+      antimicrobial function of macrophages. Interestingly, D23580 exhibited enhanced 
+      replication/survival in both models following invasion. Pathovar-specific 
+      differences in colonization and intracellular co-localization patterns were 
+      observed. These findings emphasize the power of incorporating a series of related 
+      three-dimensional models within a study to identify microenvironmental factors 
+      important for regulating infection.
+FAU - Barrila, Jennifer
+AU  - Barrila J
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Yang, Jiseon
+AU  - Yang J
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Crabbe, Aurelie
+AU  - Crabbe A
+AUID- ORCID: 0000-0003-3084-4418
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+AD  - Laboratory of Pharmaceutical Microbiology, Ghent University, Ghent, Belgium. 
+      GRID: grid.5342.0
+FAU - Sarker, Shameema F
+AU  - Sarker SF
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Liu, Yulong
+AU  - Liu Y
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Ott, C Mark
+AU  - Ott CM
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX USA. GRID: grid.419085.1
+FAU - Nelman-Gonzalez, Mayra A
+AU  - Nelman-Gonzalez MA
+AD  - Wyle Science, Technology and Engineering Group, Houston, TX USA.
+FAU - Clemett, Simon J
+AU  - Clemett SJ
+AD  - ERC, Inc/Jacobs JETS, Houston, TX USA.
+FAU - Nydam, Seth D
+AU  - Nydam SD
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Forsyth, Rebecca J
+AU  - Forsyth RJ
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Davis, Richard R
+AU  - Davis RR
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Crucian, Brian E
+AU  - Crucian BE
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX USA. GRID: grid.419085.1
+FAU - Quiriarte, Heather
+AU  - Quiriarte H
+AD  - JES Tech, Houston, TX USA.
+FAU - Roland, Kenneth L
+AU  - Roland KL
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Brenneman, Karen
+AU  - Brenneman K
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+FAU - Sams, Clarence
+AU  - Sams C
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX USA. GRID: grid.419085.1
+FAU - Loscher, Christine
+AU  - Loscher C
+AD  - Immunomodulation Research Group, School of Biotechnology, Dublin City University, 
+      Glasnevin, Ireland. GRID: grid.15596.3e
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ USA. GRID: grid.215654.1
+AD  - School of Life Sciences, Arizona State University, Tempe, AZ USA. GRID: 
+      grid.215654.1
+LA  - eng
+GR  - R01 AI081759/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+DEP - 20170228
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC5460263
+COIS- The authors declare they have no completing financial interests in relation to 
+      the work described.
+EDAT- 2017/06/27 06:00
+MHDA- 2017/06/27 06:01
+PMCR- 2017/02/28
+CRDT- 2017/06/27 06:00
+PHST- 2016/09/30 00:00 [received]
+PHST- 2016/11/23 00:00 [revised]
+PHST- 2016/12/12 00:00 [accepted]
+PHST- 2017/06/27 06:00 [entrez]
+PHST- 2017/06/27 06:00 [pubmed]
+PHST- 2017/06/27 06:01 [medline]
+PHST- 2017/02/28 00:00 [pmc-release]
+AID - 11 [pii]
+AID - 10.1038/s41526-017-0011-2 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2017 Feb 28;3:10. doi: 10.1038/s41526-017-0011-2. eCollection 
+      2017.

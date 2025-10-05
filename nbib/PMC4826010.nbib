@@ -1,0 +1,104 @@
+PMID- 26941089
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170103
+LR  - 20250107
+IS  - 1532-298X (Electronic)
+IS  - 1040-4651 (Print)
+IS  - 1040-4651 (Linking)
+VI  - 28
+IP  - 3
+DP  - 2016 Mar
+TI  - HLB1 Is a Tetratricopeptide Repeat Domain-Containing Protein That Operates at the 
+      Intersection of the Exocytic and Endocytic Pathways at the TGN/EE in Arabidopsis.
+PG  - 746-69
+LID - 10.1105/tpc.15.00794 [doi]
+AB  - The endomembrane system plays essential roles in plant development, but the 
+      proteome responsible for its function and organization remains largely 
+      uncharacterized in plants. Here, we identified and characterized the 
+      HYPERSENSITIVE TO LATRUNCULIN B1 (HLB1) protein isolated through a 
+      forward-genetic screen in Arabidopsis thaliana for mutants with heightened 
+      sensitivity to actin-disrupting drugs. HLB1 is a plant-specific tetratricopeptide 
+      repeat domain-containing protein of unknown function encoded by a single 
+      Arabidopsis gene. HLB1 associated with the trans-Golgi network (TGN)/early 
+      endosome (EE) and tracked along filamentous actin, indicating that it could link 
+      post-Golgi traffic with the actin cytoskeleton in plants. HLB1 was found to 
+      interact with the ADP-ribosylation-factor guanine nucleotide exchange factor, 
+      MIN7/BEN1 (HOPM INTERACTOR7/BREFELDIN A-VISUALIZED ENDOCYTIC TRAFFICKING 
+      DEFECTIVE1) by coimmunoprecipitation. The min7/ben1 mutant phenocopied the mild 
+      root developmental defects and latrunculin B hypersensitivity of hlb1, and 
+      analyses of ahlb1/ min7/ben1 double mutant showed that hlb1 and min7/ben1 operate 
+      in common genetic pathways. Based on these data, we propose that HLB1 together 
+      with MIN7/BEN1 form a complex with actin to modulate the function of the TGN/EE 
+      at the intersection of the exocytic and endocytic pathways in plants.
+CI  - (c) 2016 American Society of Plant Biologists. All rights reserved.
+FAU - Sparks, J Alan
+AU  - Sparks JA
+AD  - Plant Biology Division, The Samuel Roberts Noble Foundation, Ardmore, Oklahoma 
+      73401.
+FAU - Kwon, Taegun
+AU  - Kwon T
+AUID- ORCID: 0000-0002-0205-8535
+AD  - Plant Biology Division, The Samuel Roberts Noble Foundation, Ardmore, Oklahoma 
+      73401.
+FAU - Renna, Luciana
+AU  - Renna L
+AD  - Department of Energy, Plant Research Laboratory, Michigan State University, East 
+      Lansing, Michigan 48824.
+FAU - Liao, Fuqi
+AU  - Liao F
+AD  - Computing Services Department, The Samuel Roberts Noble Foundation, Ardmore, 
+      Oklahoma 73401.
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AD  - Department of Energy, Plant Research Laboratory, Michigan State University, East 
+      Lansing, Michigan 48824.
+FAU - Blancaflor, Elison B
+AU  - Blancaflor EB
+AUID- ORCID: 0000-0001-6115-9670
+AD  - Plant Biology Division, The Samuel Roberts Noble Foundation, Ardmore, Oklahoma 
+      73401 eblancaflor@noble.org.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20160303
+PL  - England
+TA  - Plant Cell
+JT  - The Plant cell
+JID - 9208688
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (At3g43300 protein, Arabidopsis)
+RN  - 0 (Guanine Nucleotide Exchange Factors)
+RN  - 0 (HLB1 protein, Arabidopsis)
+RN  - 0 (Microfilament Proteins)
+RN  - EC 3.6.5.2 (ADP-Ribosylation Factors)
+SB  - IM
+MH  - ADP-Ribosylation Factors/genetics/metabolism
+MH  - Arabidopsis/*genetics/growth & development/metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Endocytosis
+MH  - Endosomes/*metabolism
+MH  - Exocytosis
+MH  - Golgi Apparatus/metabolism
+MH  - Guanine Nucleotide Exchange Factors
+MH  - Microfilament Proteins/genetics/*metabolism
+MH  - Mutation
+MH  - Protein Transport
+MH  - trans-Golgi Network/*metabolism
+PMC - PMC4826010
+EDAT- 2016/03/05 06:00
+MHDA- 2017/01/04 06:00
+PMCR- 2016/03/03
+CRDT- 2016/03/05 06:00
+PHST- 2015/09/15 00:00 [received]
+PHST- 2016/02/25 00:00 [accepted]
+PHST- 2016/03/05 06:00 [entrez]
+PHST- 2016/03/05 06:00 [pubmed]
+PHST- 2017/01/04 06:00 [medline]
+PHST- 2016/03/03 00:00 [pmc-release]
+AID - tpc.15.00794 [pii]
+AID - TPC201500794RAR2 [pii]
+AID - 10.1105/tpc.15.00794 [doi]
+PST - ppublish
+SO  - Plant Cell. 2016 Mar;28(3):746-69. doi: 10.1105/tpc.15.00794. Epub 2016 Mar 3.

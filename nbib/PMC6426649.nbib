@@ -1,0 +1,89 @@
+PMID- 30944876
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231006
+IS  - 2379-5077 (Print)
+IS  - 2379-5077 (Electronic)
+IS  - 2379-5077 (Linking)
+VI  - 4
+IP  - 2
+DP  - 2019 Mar-Apr
+TI  - Genomic Characterization and Virulence Potential of Two Fusarium oxysporum 
+      Isolates Cultured from the International Space Station.
+LID - 10.1128/mSystems.00345-18 [doi]
+LID - e00345-18
+AB  - Two isolates of Fusarium oxysporum, ISS-F3 and ISS-F4, were cultured from the 
+      dining table on the International Space Station (ISS). Genomic analyses using 
+      EF-1alpha sequences, presence/absence of effector proteins, k-mer comparisons, and 
+      single nucleotide polymorphisms indicate that these two strains are genomically 
+      different from 65 known sequenced strains. Functional analysis revealed that 
+      ISS-F3/F4 had higher relative abundances of polyketide synthase domains than a 
+      non-plant-pathogenic soil isolate, used for biocontrol properties (Fo47), and a 
+      clinical isolate (FOSC-3a). Putative secondary metabolite analysis indicates that 
+      ISS-F3/F4 may produce yet-unreported polyketides and nonribosomal peptides. While 
+      genomic analysis showed that these ISS strains are unlikely to be plant 
+      pathogens, a virulence assay using an immunocompromised Caenorhabditis elegans 
+      model of fusariosis revealed that they were virulent and may represent 
+      opportunistic pathogens in animals, including humans. However, its effects on the 
+      health of immunocompromised humans warrant further study. IMPORTANCE This is the 
+      first study to isolate and characterize F. oxysporum isolates from a built 
+      environment, as well as one that has been exposed to space. The characterization 
+      and analysis of these two genomes may have important implications for the 
+      medical, agricultural, and food industries as well as for the health of the crew 
+      who coinhabit the ISS with these strains.
+FAU - Urbaniak, Camilla
+AU  - Urbaniak C
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, 
+      California, USA.
+FAU - van Dam, Peter
+AU  - van Dam P
+AD  - Molecular Plant Pathology, University of Amsterdam, Amsterdam, the Netherlands.
+FAU - Zaborin, Alexander
+AU  - Zaborin A
+AD  - University of Chicago, Chicago, Illinois, USA.
+FAU - Zaborina, Olga
+AU  - Zaborina O
+AD  - University of Chicago, Chicago, Illinois, USA.
+FAU - Gilbert, Jack A
+AU  - Gilbert JA
+AD  - University of Chicago, Chicago, Illinois, USA.
+FAU - Torok, Tamas
+AU  - Torok T
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - University of Southern California, Los Angeles, California, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, 
+      California, USA.
+LA  - eng
+GR  - R01 GM062344/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20190319
+PL  - United States
+TA  - mSystems
+JT  - mSystems
+JID - 101680636
+PMC - PMC6426649
+OTO - NOTNLM
+OT  - Fusarium
+OT  - International Space Station
+OT  - fungi
+OT  - genomics
+EDAT- 2019/04/05 06:00
+MHDA- 2019/04/05 06:01
+PMCR- 2019/03/19
+CRDT- 2019/04/05 06:00
+PHST- 2019/01/03 00:00 [received]
+PHST- 2019/02/21 00:00 [accepted]
+PHST- 2019/04/05 06:00 [entrez]
+PHST- 2019/04/05 06:00 [pubmed]
+PHST- 2019/04/05 06:01 [medline]
+PHST- 2019/03/19 00:00 [pmc-release]
+AID - mSystems00345-18 [pii]
+AID - 10.1128/mSystems.00345-18 [doi]
+PST - epublish
+SO  - mSystems. 2019 Mar 19;4(2):e00345-18. doi: 10.1128/mSystems.00345-18. eCollection 
+      2019 Mar-Apr.

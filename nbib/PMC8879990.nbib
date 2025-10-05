@@ -1,0 +1,117 @@
+PMID- 35207432
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220301
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 2
+DP  - 2022 Jan 19
+TI  - Response of Arabidopsis thaliana and Mizuna Mustard Seeds to Simulated Space 
+      Radiation Exposures.
+LID - 10.3390/life12020144 [doi]
+LID - 144
+AB  - One of the major concerns for long-term exploration missions beyond the Earth's 
+      magnetosphere is consequences from exposures to solar particle event (SPE) 
+      protons and galactic cosmic rays (GCR). For long-term crewed Lunar and Mars 
+      explorations, the production of fresh food in space will provide both nutritional 
+      supplements and psychological benefits to the astronauts. However, the effects of 
+      space radiation on plants and plant propagules have not been sufficiently 
+      investigated and characterized. In this study, we evaluated the effect of two 
+      different compositions of charged particles-simulated GCR, and simulated SPE 
+      protons on dry and hydrated seeds of the model plant Arabidopsis thaliana and the 
+      crop plant Mizuna mustard [Brassica rapa var. japonica]. Exposures to charged 
+      particles, simulated GCRs (up to 80 cGy) or SPEs (up to 200 cGy), were performed 
+      either acutely or at a low dose rate using the NASA Space Radiation Laboratory 
+      (NSRL) facility at Brookhaven National Lab (BNL). Control and irradiated seeds 
+      were planted in a solid phytogel and grown in a controlled environment. Five to 
+      seven days after planting, morphological parameters were measured to evaluate 
+      radiation-induced damage in the seedlings. After exposure to single types of 
+      charged particles, as well as to simulated GCR, the hydrated Arabidopsis seeds 
+      showed dose- and quality-dependent responses, with heavier ions causing more 
+      severe defects. Seeds exposed to simulated GCR (dry seeds) and SPE (hydrated 
+      seeds) had significant, although much less damage than seeds exposed to heavier 
+      and higher linear energy transfer (LET) particles. In general, the extent of 
+      damage depends on the seed type.
+FAU - Zhang, Ye
+AU  - Zhang Y
+AD  - NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 
+      32899, USA.
+FAU - Richards, Jeffrey T
+AU  - Richards JT
+AD  - Amentum Services, Inc., LASSO Contract, Kennedy Space Center, Merritt Island, FL 
+      32899, USA.
+FAU - Feiveson, Alan H
+AU  - Feiveson AH
+AD  - NASA Lyndon B. Johnson Space Center, Houston, TX 77058, USA.
+FAU - Richards, Stephanie E
+AU  - Richards SE
+AUID- ORCID: 0000-0002-1597-1059
+AD  - Bionetics Corp., LASSO Contract, Kennedy Space Center, Merritt Island, FL 32899, 
+      USA.
+FAU - Neelam, Srujana
+AU  - Neelam S
+AD  - Universities Space Research Association, Kennedy Space Center, Merritt Island, FL 
+      32899, USA.
+FAU - Dreschel, Thomas W
+AU  - Dreschel TW
+AD  - Amentum Services, Inc., LASSO Contract, Kennedy Space Center, Merritt Island, FL 
+      32899, USA.
+FAU - Plante, Ianik
+AU  - Plante I
+AD  - KBR, Houston, TX 77058, USA.
+FAU - Hada, Megumi
+AU  - Hada M
+AUID- ORCID: 0000-0002-8523-9111
+AD  - Radiation Institute for Science & Engineering, Prairie View A&M University, 
+      Prairie View, TX 77446, USA.
+FAU - Wu, Honglu
+AU  - Wu H
+AD  - NASA Lyndon B. Johnson Space Center, Houston, TX 77058, USA.
+FAU - Massa, Gioia D
+AU  - Massa GD
+AD  - NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 
+      32899, USA.
+FAU - Douglas, Grace L
+AU  - Douglas GL
+AD  - NASA Lyndon B. Johnson Space Center, Houston, TX 77058, USA.
+FAU - Levine, Howard G
+AU  - Levine HG
+AD  - NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 
+      32899, USA.
+LA  - eng
+GR  - NA/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20220119
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC8879990
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - galactic cosmic rays
+OT  - mizuna mustard
+OT  - seeds
+OT  - solar particle event
+OT  - space radiation
+COIS- The authors declare no conflict of interest. The funders had no role in the 
+      design of the study; in the collection, analyses, or interpretation of data; in 
+      the writing of the manuscript, or in the decision to publish the results.
+EDAT- 2022/02/26 06:00
+MHDA- 2022/02/26 06:01
+PMCR- 2022/01/19
+CRDT- 2022/02/25 01:12
+PHST- 2021/12/15 00:00 [received]
+PHST- 2022/01/11 00:00 [revised]
+PHST- 2022/01/12 00:00 [accepted]
+PHST- 2022/02/25 01:12 [entrez]
+PHST- 2022/02/26 06:00 [pubmed]
+PHST- 2022/02/26 06:01 [medline]
+PHST- 2022/01/19 00:00 [pmc-release]
+AID - life12020144 [pii]
+AID - life-12-00144 [pii]
+AID - 10.3390/life12020144 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Jan 19;12(2):144. doi: 10.3390/life12020144.

@@ -1,0 +1,110 @@
+PMID- 34075076
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211105
+LR  - 20220830
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 11
+IP  - 1
+DP  - 2021 Jun 1
+TI  - Immunological and hematological outcomes following protracted low dose/low dose 
+      rate ionizing radiation and simulated microgravity.
+PG  - 11452
+LID - 10.1038/s41598-021-90439-5 [doi]
+LID - 11452
+AB  - Using a ground-based model to simulate spaceflight [21-days of single-housed, 
+      hindlimb unloading (HLU) combined with continuous low-dose gamma irradiation 
+      (LDR, total dose of 0.04 Gy)], an in-depth survey of the immune and hematological 
+      systems of mice at 7-days post-exposure was performed. Collected blood was 
+      profiled with a hematology analyzer and spleens were analyzed by whole 
+      transcriptome shotgun sequencing (RNA-sequencing). The results revealed 
+      negligible differences in immune differentials. However, hematological system 
+      analyses of whole blood indicated large disparities in red blood cell 
+      differentials and morphology, suggestive of anemia. Murine Reactome networks 
+      indicated majority of spleen cells displayed differentially expressed genes (DEG) 
+      involved in signal transduction, metabolism, cell cycle, chromatin organization, 
+      and DNA repair. Although immune differentials were not changed, DEG analysis of 
+      the spleen revealed expression profiles associated with inflammation and 
+      dysregulated immune function persist to 1-week post-simulated spaceflight. 
+      Additionally, specific regulation pathways associated with human blood disease 
+      gene orthologs, such as blood pressure regulation, transforming growth factor-beta 
+      receptor signaling, and B cell differentiation were noted. Collectively, this 
+      study revealed differential immune and hematological outcomes 1-week 
+      post-simulated spaceflight conditions, suggesting recovery from spaceflight is an 
+      unremitting process.
+FAU - Paul, Amber M
+AU  - Paul AM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, 
+      USA. amber.m.paul@nasa.gov.
+AD  - Universities Space Research Association, Columbia, MD, 21046, USA. 
+      amber.m.paul@nasa.gov.
+AD  - Department of Human Factors and Behavioral Neurobiology, Embry-Riddle 
+      Aeronautical University, Daytona Beach, FL, 32114, USA. amber.m.paul@nasa.gov.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA, 98195, USA.
+FAU - da Silveira, Willian A
+AU  - da Silveira WA
+AD  - Faculty of Medicine, Health and Life Sciences, School of Biological Sciences, 
+      Institute for Global Food Security (IGFS), Queen's University, Belfast, BT9 5DL, 
+      Northern Ireland, UK.
+FAU - Szewczyk, Nathaniel
+AU  - Szewczyk N
+AD  - Ohio Musculoskeletal and Neurological Institute and Department of Biomedical 
+      Sciences, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH, 
+      45701, USA.
+FAU - Nishiyama, Nina C
+AU  - Nishiyama NC
+AD  - Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, 
+      Loma Linda University, Loma Linda, CA, 92354, USA.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AD  - Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, 
+      Loma Linda University, Loma Linda, CA, 92354, USA.
+FAU - Anand, Sulekha
+AU  - Anand S
+AD  - Department of Biological Sciences, San Jose University, San Jose, CA, 95192, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, 
+      USA.
+FAU - Mao, Xiao Wen
+AU  - Mao XW
+AD  - Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, 
+      Loma Linda University, Loma Linda, CA, 92354, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210601
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+MH  - Animals
+MH  - Dose-Response Relationship, Radiation
+MH  - Female
+MH  - Gamma Rays/*adverse effects
+MH  - Hematopoiesis/*immunology/*radiation effects
+MH  - *Hindlimb Suspension
+MH  - Mice
+MH  - Signal Transduction/*radiation effects
+PMC - PMC8169688
+COIS- The authors declare no competing interests.
+EDAT- 2021/06/03 06:00
+MHDA- 2021/11/06 06:00
+PMCR- 2021/06/01
+CRDT- 2021/06/02 06:15
+PHST- 2021/03/23 00:00 [received]
+PHST- 2021/05/10 00:00 [accepted]
+PHST- 2021/06/02 06:15 [entrez]
+PHST- 2021/06/03 06:00 [pubmed]
+PHST- 2021/11/06 06:00 [medline]
+PHST- 2021/06/01 00:00 [pmc-release]
+AID - 10.1038/s41598-021-90439-5 [pii]
+AID - 90439 [pii]
+AID - 10.1038/s41598-021-90439-5 [doi]
+PST - epublish
+SO  - Sci Rep. 2021 Jun 1;11(1):11452. doi: 10.1038/s41598-021-90439-5.

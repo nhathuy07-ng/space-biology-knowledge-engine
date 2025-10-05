@@ -1,0 +1,81 @@
+PMID- 38191486
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240111
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2024 Jan 8
+TI  - Altered quorum sensing and physiology of Staphylococcus aureus during spaceflight 
+      detected by multi-omics data analysis.
+PG  - 2
+LID - 10.1038/s41526-023-00343-7 [doi]
+LID - 2
+AB  - Staphylococcus aureus colonizes the nares of approximately 30% of humans, a risk 
+      factor for opportunistic infections. To gain insight into S. aureus virulence 
+      potential in the spaceflight environment, we analyzed RNA-Seq, cellular 
+      proteomics, and metabolomics data from the "Biological Research in Canisters-23" 
+      (BRIC-23) GeneLab spaceflight experiment, a mission designed to measure the 
+      response of S. aureus to growth in low earth orbit on the international space 
+      station. This experiment used Biological Research in Canisters-Petri Dish 
+      Fixation Units (BRIC-PDFUs) to grow asynchronous ground control and spaceflight 
+      cultures of S. aureus for 48 h. RNAIII, the effector of the Accessory Gene 
+      Regulator (Agr) quorum sensing system, was the most highly upregulated gene 
+      transcript in spaceflight relative to ground controls. The agr operon gene 
+      transcripts were also highly upregulated during spaceflight, followed by genes 
+      encoding phenol-soluble modulins and secreted proteases, which are positively 
+      regulated by Agr. Upregulated spaceflight genes/proteins also had functions 
+      related to urease activity, type VII-like Ess secretion, and copper transport. We 
+      also performed secretome analysis of BRIC-23 culture supernatants, which revealed 
+      that spaceflight samples had increased abundance of secreted virulence factors, 
+      including Agr-regulated proteases (SspA, SspB), staphylococcal nuclease (Nuc), 
+      and EsxA (secreted by the Ess system). These data also indicated that S. aureus 
+      metabolism is altered in spaceflight conditions relative to the ground controls. 
+      Collectively, these data suggest that S. aureus experiences increased quorum 
+      sensing and altered expression of virulence factors in response to the 
+      spaceflight environment that may impact its pathogenic potential.
+CI  - (c) 2024. The Author(s).
+FAU - Hauserman, Matthew R
+AU  - Hauserman MR
+AD  - Department of Microbiology and Cell Science, IFAS, University of Florida, 
+      Gainesville, FL, USA.
+FAU - Ferraro, Mariola J
+AU  - Ferraro MJ
+AD  - Department of Microbiology and Cell Science, IFAS, University of Florida, 
+      Gainesville, FL, USA.
+FAU - Carroll, Ronan K
+AU  - Carroll RK
+AD  - Department of Biological Sciences, Ohio University, Athens, OH, USA.
+FAU - Rice, Kelly C
+AU  - Rice KC
+AUID- ORCID: 0000-0003-1335-4409
+AD  - Department of Microbiology and Cell Science, IFAS, University of Florida, 
+      Gainesville, FL, USA. kcrice@ufl.edu.
+LA  - eng
+GR  - 80NSSC19K0139/NASA | Kennedy Space Center (KSC, Inc.)/
+GR  - 80NSSC21K0601/NASA | Kennedy Space Center (KSC, Inc.)/
+PT  - Journal Article
+DEP - 20240108
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC10774393
+COIS- The authors declare no competing interests.
+EDAT- 2024/01/09 00:42
+MHDA- 2024/01/09 00:43
+PMCR- 2024/01/08
+CRDT- 2024/01/08 23:43
+PHST- 2023/07/10 00:00 [received]
+PHST- 2023/12/15 00:00 [accepted]
+PHST- 2024/01/09 00:43 [medline]
+PHST- 2024/01/09 00:42 [pubmed]
+PHST- 2024/01/08 23:43 [entrez]
+PHST- 2024/01/08 00:00 [pmc-release]
+AID - 10.1038/s41526-023-00343-7 [pii]
+AID - 343 [pii]
+AID - 10.1038/s41526-023-00343-7 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2024 Jan 8;10(1):2. doi: 10.1038/s41526-023-00343-7.

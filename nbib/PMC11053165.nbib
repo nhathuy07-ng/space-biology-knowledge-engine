@@ -1,0 +1,77 @@
+PMID- 38671027
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240429
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2024 Apr 26
+TI  - NASA GeneLab derived microarray studies of Mus musculus and Homo sapiens 
+      organisms in altered gravitational conditions.
+PG  - 49
+LID - 10.1038/s41526-024-00392-6 [doi]
+LID - 49
+AB  - One of the greatest challenges of humanity for deep space exploration is to fully 
+      understand how altered gravitational conditions affect human physiology. It is 
+      evident that the spaceflight environment causes multiple alterations to 
+      musculoskeletal, cardiovascular, immune and central nervous systems, to name a 
+      few known effects. To better characterize these biological effects, we compare 
+      gene expression datasets from microarray studies found in NASA GeneLab, part of 
+      the NASA Open Science Data Repository. In this review, we summarize these 
+      archived results for various tissues, emphasizing key genes which are highly 
+      reproducible in different mice or human experiments. Such exhaustive mining shows 
+      the potential of NASA Open Science data to identify and validate mechanisms 
+      taking place when mammalian organisms are exposed to microgravity or other 
+      spaceflight conditions. Our comparative meta-analysis findings highlight certain 
+      degrees of overlap and reproducibility in genes identified as differentially 
+      expressed within musculoskeletal tissues in each species across a variety of 
+      altered gravity conditions. However, the level of overlap between species was 
+      found to be significantly limited, partly attributed to the limited availability 
+      of human samples.
+CI  - (c) 2024. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Adamopoulos, Konstantinos I
+AU  - Adamopoulos KI
+AD  - National Technical University of Athens, School of Electrical and Computer 
+      Engineering, Biomedical Engineering Laboratory, Zografou, Athens, Greece.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+FAU - Sanders, Lauren M
+AU  - Sanders LM
+AUID- ORCID: 0000-0001-9393-0861
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+AD  - NASA Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - NASA Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA. sylvain.v.costes@nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20240426
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC11053165
+COIS- The authors declare no competing interests.
+EDAT- 2024/04/27 09:49
+MHDA- 2024/04/27 09:50
+PMCR- 2024/04/26
+CRDT- 2024/04/26 23:20
+PHST- 2022/12/03 00:00 [received]
+PHST- 2024/04/03 00:00 [accepted]
+PHST- 2024/04/27 09:50 [medline]
+PHST- 2024/04/27 09:49 [pubmed]
+PHST- 2024/04/26 23:20 [entrez]
+PHST- 2024/04/26 00:00 [pmc-release]
+AID - 10.1038/s41526-024-00392-6 [pii]
+AID - 392 [pii]
+AID - 10.1038/s41526-024-00392-6 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2024 Apr 26;10(1):49. doi: 10.1038/s41526-024-00392-6.

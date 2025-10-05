@@ -1,0 +1,85 @@
+PMID- 23112188
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20130201
+LR  - 20240512
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 109
+IP  - 46
+DP  - 2012 Nov 13
+TI  - MscS-Like10 is a stretch-activated ion channel from Arabidopsis thaliana with a 
+      preference for anions.
+PG  - 19015-20
+LID - 10.1073/pnas.1213931109 [doi]
+AB  - Like many other organisms, plants are capable of sensing and responding to 
+      mechanical stimuli such as touch, osmotic pressure, and gravity. One mechanism 
+      for the perception of force is the activation of mechanosensitive (or 
+      stretch-activated) ion channels, and a number of mechanosensitive channel 
+      activities have been described in plant membranes. Based on their homology to the 
+      bacterial mechanosensitive channel MscS, the 10 MscS-Like (MSL) proteins of 
+      Arabidopsis thaliana have been hypothesized to form mechanosensitive channels in 
+      plant cell and organelle membranes. However, definitive proof that MSLs form 
+      mechanosensitive channels has been lacking. Here we used single-channel patch 
+      clamp electrophysiology to show that MSL10 is capable of providing a MS channel 
+      activity when heterologously expressed in Xenopus laevis oocytes. This channel 
+      had a conductance of  approximately 100 pS, consistent with the hypothesis that it underlies an 
+      activity previously observed in the plasma membrane of plant root cells. We found 
+      that MSL10 formed a channel with a moderate preference for anions, which was 
+      modulated by strongly positive and negative membrane potentials, and was 
+      reversibly inhibited by gadolinium, a known inhibitor of mechanosensitive 
+      channels. MSL10 demonstrated asymmetric activation/inactivation kinetics, with 
+      the channel closing at substantially lower tensions than channel opening. The 
+      electrophysiological characterization of MSL10 reported here provides insight 
+      into the evolution of structure and function of this important family of 
+      proteins.
+FAU - Maksaev, Grigory
+AU  - Maksaev G
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO 63130, 
+      USA.
+FAU - Haswell, Elizabeth S
+AU  - Haswell ES
+LA  - eng
+GR  - R01 GM084211/GM/NIGMS NIH HHS/United States
+GR  - R01GM084211-01/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, American Recovery and Reinvestment Act
+PT  - Research Support, N.I.H., Extramural
+DEP - 20121029
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Ion Channels)
+SB  - IM
+CIN - Channels (Austin). 2013 May-Jun;7(3):215-20. doi: 10.4161/chan.24505. PMID: 
+      23590902
+MH  - Animals
+MH  - Arabidopsis/genetics/*metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Gene Expression
+MH  - Ion Channels/genetics/*metabolism
+MH  - Ion Transport/physiology
+MH  - Mechanotransduction, Cellular/*physiology
+MH  - Membrane Potentials/*physiology
+MH  - Oocytes
+MH  - Structure-Activity Relationship
+MH  - Xenopus
+PMC - PMC3503204
+COIS- The authors declare no conflict of interest.
+EDAT- 2012/11/01 06:00
+MHDA- 2013/02/05 06:00
+PMCR- 2013/05/13
+CRDT- 2012/11/01 06:00
+PHST- 2012/11/01 06:00 [entrez]
+PHST- 2012/11/01 06:00 [pubmed]
+PHST- 2013/02/05 06:00 [medline]
+PHST- 2013/05/13 00:00 [pmc-release]
+AID - 1213931109 [pii]
+AID - 201213931 [pii]
+AID - 10.1073/pnas.1213931109 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2012 Nov 13;109(46):19015-20. doi: 
+      10.1073/pnas.1213931109. Epub 2012 Oct 29.

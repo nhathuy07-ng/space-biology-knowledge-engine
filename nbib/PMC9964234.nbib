@@ -1,0 +1,72 @@
+PMID- 36836933
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230227
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 13
+IP  - 2
+DP  - 2023 Feb 18
+TI  - Designing a Novel Monitoring Approach for the Effects of Space Travel on 
+      Astronauts' Health.
+LID - 10.3390/life13020576 [doi]
+LID - 576
+AB  - Space exploration and extraterrestrial civilization have fascinated humankind 
+      since the earliest days of human history. It was only in the last century that 
+      humankind finally began taking significant steps towards these goals by sending 
+      astronauts into space, landing on the moon, and building the International Space 
+      Station. However, space voyage is very challenging and dangerous, and astronauts 
+      are under constant space radiation and microgravity. It has been shown that 
+      astronauts are at a high risk of developing a broad range of diseases/disorders. 
+      Thus, it is critical to develop a rapid and effective assay to monitor 
+      astronauts' health in space. In this study, gene expression and correlation 
+      patterns were analyzed for 10 astronauts (8 male and 2 female) using the publicly 
+      available microarray dataset E-GEOD-74708. We identified 218 differentially 
+      expressed genes between In-flight and Pre-flight and noticed that space travel 
+      decreased genome regulation and gene correlations across the entire genome, as 
+      well as individual signaling pathways. Furthermore, we systematically developed a 
+      shortlist of 32 genes that could be used to monitor astronauts' health during 
+      space travel. Further studies, including microgravity experiments, are warranted 
+      to optimize and validate the proposed assay.
+FAU - Sakharkar, Anurag
+AU  - Sakharkar A
+AUID- ORCID: 0000-0002-4873-1932
+AD  - College of Arts and Science, University of Saskatchewan, 9 Campus Drive, 
+      Saskatoon, SK S7N 5A5, Canada.
+FAU - Yang, Jian
+AU  - Yang J
+AD  - College of Pharmacy and Nutrition, University of Saskatchewan, 107 Wiggins Road, 
+      Saskatoon, SK S7N 5E5, Canada.
+LA  - eng
+GR  - 424844/University of Saskatchewan/
+PT  - Journal Article
+DEP - 20230218
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9964234
+OTO - NOTNLM
+OT  - diagnostic assay
+OT  - health
+OT  - space biology
+OT  - space flight
+OT  - transcriptome
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/02/26 06:00
+MHDA- 2023/02/26 06:01
+PMCR- 2023/02/18
+CRDT- 2023/02/25 03:22
+PHST- 2023/01/09 00:00 [received]
+PHST- 2023/02/02 00:00 [revised]
+PHST- 2023/02/06 00:00 [accepted]
+PHST- 2023/02/25 03:22 [entrez]
+PHST- 2023/02/26 06:00 [pubmed]
+PHST- 2023/02/26 06:01 [medline]
+PHST- 2023/02/18 00:00 [pmc-release]
+AID - life13020576 [pii]
+AID - life-13-00576 [pii]
+AID - 10.3390/life13020576 [doi]
+PST - epublish
+SO  - Life (Basel). 2023 Feb 18;13(2):576. doi: 10.3390/life13020576.

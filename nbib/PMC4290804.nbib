@@ -1,0 +1,79 @@
+PMID- 25517942
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150921
+LR  - 20240109
+IS  - 1557-8070 (Electronic)
+IS  - 1531-1074 (Print)
+IS  - 1557-8070 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2015 Jan
+TI  - Spaceflight induces specific alterations in the proteomes of Arabidopsis.
+PG  - 32-56
+LID - 10.1089/ast.2014.1210 [doi]
+AB  - Life in spaceflight demonstrates remarkable acclimation processes within the 
+      specialized habitats of vehicles subjected to the myriad of unique environmental 
+      issues associated with orbital trajectories. To examine the response processes 
+      that occur in plants in space, leaves and roots from Arabidopsis (Arabidopsis 
+      thaliana) seedlings from three GFP reporter lines that were grown from seed for 
+      12 days on the International Space Station and preserved on orbit in RNAlater 
+      were returned to Earth and analyzed by using iTRAQ broad-scale proteomics 
+      procedures. Using stringent criteria, we identified over 1500 proteins, which 
+      included 1167 leaf proteins and 1150 root proteins we were able to accurately 
+      quantify. Quantification revealed 256 leaf proteins and 358 root proteins that 
+      showed statistically significant differential abundance in the spaceflight 
+      samples compared to ground controls, with few proteins differentially regulated 
+      in common between leaves and roots. This indicates that there are measurable 
+      proteomics responses to spaceflight and that the responses are organ-specific. 
+      These proteomics data were compared with transcriptome data from similar 
+      spaceflight samples, showing that there is a positive but limited relationship 
+      between transcriptome and proteome regulation of the overall spaceflight 
+      responses of plants. These results are discussed in terms of emergence 
+      understanding of plant responses to spaceflight particularly with regard to cell 
+      wall remodeling, as well as in the context of deriving multiple omics data sets 
+      from a single on-orbit preservation and operations approach.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - 1 Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida , Gainesville, Florida.
+FAU - Koh, Jin
+AU  - Koh J
+FAU - Denison, Fiona
+AU  - Denison F
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20141217
+PL  - United States
+TA  - Astrobiology
+JT  - Astrobiology
+JID - 101088083
+RN  - 0 (Proteome)
+SB  - IM
+MH  - Arabidopsis/*metabolism
+MH  - Gene Expression Profiling
+MH  - Plant Leaves/*physiology
+MH  - Plant Roots/*physiology
+MH  - *Proteome
+MH  - Proteomics
+MH  - Seedlings/*physiology
+MH  - *Space Flight
+MH  - Spacecraft
+MH  - Tandem Mass Spectrometry
+MH  - Weightlessness
+PMC - PMC4290804
+EDAT- 2014/12/18 06:00
+MHDA- 2015/09/22 06:00
+PMCR- 2015/01/01
+CRDT- 2014/12/18 06:00
+PHST- 2014/12/18 06:00 [entrez]
+PHST- 2014/12/18 06:00 [pubmed]
+PHST- 2015/09/22 06:00 [medline]
+PHST- 2015/01/01 00:00 [pmc-release]
+AID - 10.1089/ast.2014.1210 [pii]
+AID - 10.1089/ast.2014.1210 [doi]
+PST - ppublish
+SO  - Astrobiology. 2015 Jan;15(1):32-56. doi: 10.1089/ast.2014.1210. Epub 2014 Dec 17.

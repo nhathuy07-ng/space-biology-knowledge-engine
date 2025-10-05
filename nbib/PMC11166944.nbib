@@ -1,0 +1,257 @@
+PMID- 38862542
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240615
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Space radiation damage rescued by inhibition of key spaceflight associated 
+      miRNAs.
+PG  - 4825
+LID - 10.1038/s41467-024-48920-y [doi]
+LID - 4825
+AB  - Our previous research revealed a key microRNA signature that is associated with 
+      spaceflight that can be used as a biomarker and to develop countermeasure 
+      treatments to mitigate the damage caused by space radiation. Here, we expand on 
+      this work to determine the biological factors rescued by the countermeasure 
+      treatment. We performed RNA-sequencing and transcriptomic analysis on 3D 
+      microvessel cell cultures exposed to simulated deep space radiation (0.5 Gy of 
+      Galactic Cosmic Radiation) with and without the antagonists to three microRNAs: 
+      miR-16-5p, miR-125b-5p, and let-7a-5p (i.e., antagomirs). Significant reduction 
+      of inflammation and DNA double strand breaks (DSBs) activity and rescue of 
+      mitochondria functions are observed after antagomir treatment. Using data from 
+      astronaut participants in the NASA Twin Study, Inspiration4, and JAXA missions, 
+      we reveal the genes and pathways implicated in the action of these antagomirs are 
+      altered in humans. Our findings indicate a countermeasure strategy that can 
+      potentially be utilized by astronauts in spaceflight missions to mitigate space 
+      radiation damage.
+CI  - (c) 2024. The Author(s).
+FAU - McDonald, J Tyson
+AU  - McDonald JT
+AD  - Department of Radiation Medicine, Georgetown University School of Medicine, 
+      Washington, D.C, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology, Biophysics and Systems Biology and the WorldQuant 
+      Initiative, Weill Cornell Medicine, New York, NY, USA.
+FAU - Farmerie, Lily
+AU  - Farmerie L
+AUID- ORCID: 0000-0002-6976-7395
+AD  - Vascular Medicine Institute at the University of Pittsburgh Department of 
+      Medicine, Pittsburgh, PA, USA.
+AD  - Department of Bioengineering, University of Pittsburgh, Pittsburgh, PA, 15213, 
+      USA.
+FAU - Johnson, Meghan L
+AU  - Johnson ML
+AD  - Vascular Medicine Institute at the University of Pittsburgh Department of 
+      Medicine, Pittsburgh, PA, USA.
+FAU - Trovao, Nidia S
+AU  - Trovao NS
+AUID- ORCID: 0000-0002-2106-1166
+AD  - Division of International Epidemiology and Population Studies, Fogarty 
+      International Center, National Institutes of Health, Bethesda, Maryland, USA.
+FAU - Arif, Shehbeel
+AU  - Arif S
+AUID- ORCID: 0000-0002-0358-6866
+AD  - Center for Data-Driven Discovery in Biomedicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+AD  - Division of Neurosurgery, Children's Hospital of Philadelphia, Philadelphia, PA, 
+      USA.
+FAU - Siew, Keith
+AU  - Siew K
+AUID- ORCID: 0000-0002-6502-5095
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+FAU - Tsoy, Sergey
+AU  - Tsoy S
+AD  - Division of Gastroenterology and Hepatology, Department of Medicine, Weill 
+      Cornell Medicine, New York, NY, USA.
+FAU - Bram, Yaron
+AU  - Bram Y
+AD  - Division of Gastroenterology and Hepatology, Department of Medicine, Weill 
+      Cornell Medicine, New York, NY, USA.
+FAU - Park, Jiwoon
+AU  - Park J
+AUID- ORCID: 0000-0003-0045-1429
+AD  - Department of Physiology, Biophysics and Systems Biology and the WorldQuant 
+      Initiative, Weill Cornell Medicine, New York, NY, USA.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology, Biophysics and Systems Biology and the WorldQuant 
+      Initiative, Weill Cornell Medicine, New York, NY, USA.
+FAU - Ryon, Krista
+AU  - Ryon K
+AD  - Department of Physiology, Biophysics and Systems Biology and the WorldQuant 
+      Initiative, Weill Cornell Medicine, New York, NY, USA.
+FAU - Haltom, Jeffrey
+AU  - Haltom J
+AD  - The Center for Mitochondrial and Epigenomic Medicine, The Children's Hospital of 
+      Philadelphia, Philadelphia, PA, 19104, USA.
+FAU - Singh, Urminder
+AU  - Singh U
+AD  - Bioinformatics and Computational Biology Program, Department of Genetics, 
+      Development and Cell Biology, Iowa State University, Ames, IA, 90011, USA.
+FAU - Enguita, Francisco J
+AU  - Enguita FJ
+AUID- ORCID: 0000-0002-8072-8557
+AD  - Instituto de Medicina Molecular Joao Lobo Antunes, Faculdade de Medicina, 
+      Universidade de Lisboa, 1649-028, Lisboa, Portugal.
+FAU - Zaksas, Victoria
+AU  - Zaksas V
+AUID- ORCID: 0000-0001-7916-4902
+AD  - Center for Translational Data Science, University of Chicago, Chicago, IL, 60637, 
+      USA.
+AD  - Clever Research Lab, Springfield, IL, 62704, USA.
+FAU - Guarnieri, Joseph W
+AU  - Guarnieri JW
+AD  - The Center for Mitochondrial and Epigenomic Medicine, The Children's Hospital of 
+      Philadelphia, Philadelphia, PA, 19104, USA.
+FAU - Topper, Michael
+AU  - Topper M
+AD  - Departments of Oncology and Medicine and the Sidney Kimmel Comprehensive Cancer 
+      Center, The Johns Hopkins Medical Institutions, Baltimore, MD, USA.
+FAU - Wallace, Douglas C
+AU  - Wallace DC
+AD  - The Center for Mitochondrial and Epigenomic Medicine, The Children's Hospital of 
+      Philadelphia, Philadelphia, PA, 19104, USA.
+AD  - Department of Pediatrics, Division of Human Genetics, University of Pennsylvania 
+      School of Medicine, Philadelphia, PA, 19104, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology, Biophysics and Systems Biology and the WorldQuant 
+      Initiative, Weill Cornell Medicine, New York, NY, USA.
+FAU - Baylin, Stephen
+AU  - Baylin S
+AUID- ORCID: 0000-0003-3697-3798
+AD  - Departments of Oncology and Medicine and the Sidney Kimmel Comprehensive Cancer 
+      Center, The Johns Hopkins Medical Institutions, Baltimore, MD, USA.
+FAU - Meller, Robert
+AU  - Meller R
+AD  - Neuroscience Institute, Department of Neurobiology/ Department of Pharmacology 
+      and Toxicology, Morehouse School of Medicine, Atlanta, GA, 30310, USA.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AUID- ORCID: 0000-0002-0276-8000
+AD  - Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, 
+      Japan.
+AD  - Department of Genome Biology, Institute of Medicine, University of Tsukuba, 
+      Ibaraki, 305-8575, Japan.
+FAU - Porterfield, D Marshall
+AU  - Porterfield DM
+AUID- ORCID: 0000-0003-3339-4766
+AD  - Department of Agricultural and Biological Engineering, Purdue University, West 
+      Lafayette, IN, 47907, USA.
+FAU - Kaufman, Brett
+AU  - Kaufman B
+AUID- ORCID: 0000-0003-4767-4937
+AD  - Vascular Medicine Institute at the University of Pittsburgh Department of 
+      Medicine, Pittsburgh, PA, USA.
+AD  - Department of Bioengineering, University of Pittsburgh, Pittsburgh, PA, 15213, 
+      USA.
+FAU - Mori, Marcelo A
+AU  - Mori MA
+AUID- ORCID: 0000-0001-7112-5263
+AD  - Department of Biochemistry and Tissue Biology, Institute of Biology, Universidade 
+      Estadual de Campinas, Campinas, SP, Brazil.
+AD  - Obesity and Comorbidities Research Center (OCRC), Universidade Estadual de 
+      Campinas, Campinas, SP, Brazil.
+FAU - Walsh, Stephen B
+AU  - Walsh SB
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+FAU - Sigaudo-Roussel, Dominique
+AU  - Sigaudo-Roussel D
+AD  - LBTI- UMR CNRS 5305, Universite Claude Bernard Lyon 1, Lyon, France.
+FAU - Mebarek, Saida
+AU  - Mebarek S
+AD  - ICBMS, UMR5246, CNRS, INSA, CPE-Lyon, Universite Claude Bernard Lyon 1, 
+      Villeurbanne, France.
+FAU - Bottini, Massimo
+AU  - Bottini M
+AD  - Department of Experimental Medicine, University of Rome Tor Vergata, 00133, Rome, 
+      Italy.
+FAU - Marquette, Christophe A
+AU  - Marquette CA
+AD  - 3d.FAB, CNRS, INSA, CPE-Lyon, UMR5246, ICBMS, Universite Claude Bernard Lyon 1, 
+      Villeurbanne, France.
+FAU - Wurtele, Eve Syrkin
+AU  - Wurtele ES
+AD  - Bioinformatics and Computational Biology Program, Department of Genetics, 
+      Development and Cell Biology, Iowa State University, Ames, IA, 90011, USA.
+AD  - Genetics Program, Department of Genetics, Development and Cell Biology, Iowa 
+      State University, Ames, IA, 90011, USA.
+FAU - Schwartz, Robert E
+AU  - Schwartz RE
+AUID- ORCID: 0000-0002-5417-5995
+AD  - Division of Gastroenterology and Hepatology, Department of Medicine, Weill 
+      Cornell Medicine, New York, NY, USA.
+FAU - Galeano, Diego
+AU  - Galeano D
+AUID- ORCID: 0000-0002-1748-7148
+AD  - Facultad de Ingenieria, Universidad Nacional de Asuncion, San Lorenzo, Paraguay.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology, Biophysics and Systems Biology and the WorldQuant 
+      Initiative, Weill Cornell Medicine, New York, NY, USA.
+FAU - Grabham, Peter
+AU  - Grabham P
+AD  - Center for Radiological Research, College of Physicians and Surgeons, Columbia 
+      University, New York, NY, USA. pwg2@cumc.columbia.edu.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA. afshin.beheshti@bmsis.org.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, US. afshin.beheshti@bmsis.org.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - 110282/Z/15/Z/Wellcome Trust (Wellcome)/
+GR  - P01 CA214274/CA/NCI NIH HHS/United States
+GR  - WT_/Wellcome Trust/United Kingdom
+GR  - 80NSSC19K0883/National Aeronautics and Space Administration (NASA)/
+GR  - ST/X000036/1/United Kingdom Space Agency (UK Space Agency)/
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (MicroRNAs)
+SB  - IM
+MH  - *MicroRNAs/genetics/metabolism
+MH  - Humans
+MH  - *Space Flight
+MH  - *Cosmic Radiation/adverse effects
+MH  - *Astronauts
+MH  - DNA Breaks, Double-Stranded/radiation effects
+MH  - Radiation Injuries/genetics/prevention & control
+MH  - Male
+MH  - Mitochondria/radiation effects/metabolism/genetics
+MH  - Female
+MH  - Adult
+PMC - PMC11166944
+COIS- The authors declare no competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:19
+PHST- 2022/12/19 00:00 [received]
+PHST- 2024/05/17 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:19 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-48920-y [pii]
+AID - 48920 [pii]
+AID - 10.1038/s41467-024-48920-y [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4825. doi: 10.1038/s41467-024-48920-y.

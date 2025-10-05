@@ -1,0 +1,105 @@
+PMID- 33376967
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20201231
+IS  - 2589-0042 (Electronic)
+IS  - 2589-0042 (Linking)
+VI  - 23
+IP  - 12
+DP  - 2020 Dec 18
+TI  - RNAseq Analysis of Rodent Spaceflight Experiments Is Confounded by Sample 
+      Collection Techniques.
+PG  - 101733
+LID - 10.1016/j.isci.2020.101733 [doi]
+LID - 101733
+AB  - To understand the physiological changes that occur in response to spaceflight, 
+      mice are transported to the International Space Station (ISS) and housed for 
+      variable periods of time before euthanasia on-orbit or return to Earth. Sample 
+      collection under such difficult conditions introduces confounding factors that 
+      need to be identified and addressed. We found large changes in the transcriptome 
+      of mouse tissues dissected and preserved on-orbit compared with tissues from mice 
+      euthanized on-orbit, preserved, and dissected after return to Earth. Changes due 
+      to preservation method eclipsed those between flight and ground samples, making 
+      it difficult to identify spaceflight-specific changes. Follow-on experiments to 
+      interrogate the roles of euthanasia methods, tissue and carcass preservation 
+      protocols, and library preparation methods suggested that differences due to 
+      preservation protocols are exacerbated when coupled with polyA selection. This 
+      has important implications for the interpretation of existing datasets and the 
+      design of future experiments.
+FAU - Lai Polo, San-Huei
+AU  - Lai Polo SH
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - Logyx, LLC, Mountain View, CA 94043, USA.
+FAU - Boyko, Valery
+AU  - Boyko V
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - The Bionetics Corporation, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Dinh, Marie T
+AU  - Dinh MT
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - Logyx, LLC, Mountain View, CA 94043, USA.
+FAU - Chen, Yi-Chun
+AU  - Chen YC
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Fogle, Homer
+AU  - Fogle H
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - The Bionetics Corporation, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Reinsch, Sigrid S
+AU  - Reinsch SS
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Ray, Shayoni
+AU  - Ray S
+AD  - NGM Biopharmaceuticals, South San Francisco, CA 94080, USA.
+FAU - Chakravarty, Kaushik
+AU  - Chakravarty K
+AD  - VeriSIM Life, San Francisco, CA 94104, USA.
+FAU - Marcu, Oana
+AU  - Marcu O
+AD  - Carl Sagan Center, SETI Institute, Mountain View, CA 94043, USA.
+FAU - Chen, Rick B
+AU  - Chen RB
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20201125
+PL  - United States
+TA  - iScience
+JT  - iScience
+JID - 101724038
+PMC - PMC7756143
+OTO - NOTNLM
+OT  - Space Sciences
+OT  - Transcriptomics
+COIS- The authors declare no competing interests.
+EDAT- 2020/12/31 06:00
+MHDA- 2020/12/31 06:01
+PMCR- 2020/11/25
+CRDT- 2020/12/30 05:23
+PHST- 2020/07/03 00:00 [received]
+PHST- 2020/10/04 00:00 [revised]
+PHST- 2020/10/22 00:00 [accepted]
+PHST- 2020/12/30 05:23 [entrez]
+PHST- 2020/12/31 06:00 [pubmed]
+PHST- 2020/12/31 06:01 [medline]
+PHST- 2020/11/25 00:00 [pmc-release]
+AID - S2589-0042(20)30930-5 [pii]
+AID - 101733 [pii]
+AID - 10.1016/j.isci.2020.101733 [doi]
+PST - epublish
+SO  - iScience. 2020 Nov 25;23(12):101733. doi: 10.1016/j.isci.2020.101733. eCollection 
+      2020 Dec 18.

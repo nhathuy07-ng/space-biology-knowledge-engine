@@ -1,0 +1,102 @@
+PMID- 28725743
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240922
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 2
+DP  - 2016
+TI  - Exposure of Mycobacterium marinum to low-shear modeled microgravity: effect on 
+      growth, the transcriptome and survival under stress.
+PG  - 16038
+LID - 10.1038/npjmgrav.2016.38 [doi]
+AB  - Waterborne pathogenic mycobacteria can form biofilms, and certain species can 
+      cause hard-to-treat human lung infections. Astronaut health could therefore be 
+      compromised if the spacecraft environment or water becomes contaminated with 
+      pathogenic mycobacteria. This work uses Mycobacterium marinum to determine the 
+      physiological changes in a pathogenic mycobacteria grown under low-shear modeled 
+      microgravity (LSMMG). M. marinum were grown in high aspect ratio vessels (HARVs) 
+      using a rotary cell culture system subjected to LSMMG or the control orientation 
+      (normal gravity, NG) and the cultures used to determine bacterial growth, 
+      bacterium size, transcriptome changes, and resistance to stress. Two exposure 
+      times to LSMMG and NG were examined: bacteria were grown for ~40 h (short), or 4 
+      days followed by re-dilution and growth for ~35 h (long). M. marinum exposed to 
+      LSMMG transitioned from exponential phase earlier than the NG culture. They were 
+      more sensitive to hydrogen peroxide but showed no change in resistance to gamma 
+      radiation or pH 3.5. RNA-Seq detected significantly altered transcript levels for 
+      562 and 328 genes under LSMMG after short and long exposure times, respectively. 
+      Results suggest that LSMMG induced a reduction in translation, a downregulation 
+      of metabolism, an increase in lipid degradation, and increased chaperone and 
+      mycobactin expression. Sigma factor H (sigH) was the only sigma factor transcript 
+      induced by LSMMG after both short and long exposure times. In summary, 
+      transcriptome studies suggest that LSMMG may simulate a nutrient-deprived 
+      environment similar to that found within macrophage during infection. SigH is 
+      also implicated in the M. marinum LSMMG transcriptome response.
+FAU - Abshire, Camille F
+AU  - Abshire CF
+AD  - Department of Molecular and Cellular Physiology, Louisiana State University 
+      Health Sciences Center, Shreveport, LA, USA.
+FAU - Prasai, Kanchanjunga
+AU  - Prasai K
+AD  - Department of Molecular and Cellular Physiology, Louisiana State University 
+      Health Sciences Center, Shreveport, LA, USA.
+FAU - Soto, Israel
+AU  - Soto I
+AD  - Department of Molecular and Cellular Physiology, Louisiana State University 
+      Health Sciences Center, Shreveport, LA, USA.
+FAU - Shi, Runhua
+AU  - Shi R
+AD  - Department of Medicine and Feist-Weiller Cancer Center, Louisiana State 
+      University Health Sciences Center, Shreveport, LA, USA.
+FAU - Concha, Monica
+AU  - Concha M
+AD  - Department of Pathology and Tulane Cancer Center, Tulane University Health 
+      Sciences Center, New Orleans, LA, USA.
+FAU - Baddoo, Melody
+AU  - Baddoo M
+AD  - Department of Pathology and Tulane Cancer Center, Tulane University Health 
+      Sciences Center, New Orleans, LA, USA.
+FAU - Flemington, Erik K
+AU  - Flemington EK
+AD  - Department of Pathology and Tulane Cancer Center, Tulane University Health 
+      Sciences Center, New Orleans, LA, USA.
+FAU - Ennis, Don G
+AU  - Ennis DG
+AD  - Department of Biology, University of Louisiana, Lafayette, LA, USA.
+FAU - Scott, Rona S
+AU  - Scott RS
+AD  - Department of Microbiology and Immunology, Feist-Weiller Cancer Center, Louisiana 
+      State University Health Sciences Center, Shreveport, LA, USA.
+FAU - Harrison, Lynn
+AU  - Harrison L
+AD  - Department of Molecular and Cellular Physiology, Louisiana State University 
+      Health Sciences Center, Shreveport, LA, USA.
+LA  - eng
+GR  - P30 GM110703/GM/NIGMS NIH HHS/United States
+GR  - R01 AI101046/AI/NIAID NIH HHS/United States
+GR  - R01 AI106676/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+DEP - 20161201
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC5515531
+COIS- The authors declare no conflict of interest.
+EDAT- 2017/07/21 06:00
+MHDA- 2017/07/21 06:01
+PMCR- 2016/12/01
+CRDT- 2017/07/21 06:00
+PHST- 2016/02/17 00:00 [received]
+PHST- 2016/09/15 00:00 [revised]
+PHST- 2016/09/17 00:00 [accepted]
+PHST- 2017/07/21 06:00 [entrez]
+PHST- 2017/07/21 06:00 [pubmed]
+PHST- 2017/07/21 06:01 [medline]
+PHST- 2016/12/01 00:00 [pmc-release]
+AID - npjmgrav201638 [pii]
+AID - 10.1038/npjmgrav.2016.38 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2016 Dec 1;2:16038. doi: 10.1038/npjmgrav.2016.38. eCollection 
+      2016.

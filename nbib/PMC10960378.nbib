@@ -1,0 +1,129 @@
+PMID- 38521963
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240325
+LR  - 20241107
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2024 Mar 23
+TI  - Genomic, functional, and metabolic enhancements in multidrug-resistant 
+      Enterobacter bugandensis facilitating its persistence and succession in the 
+      International Space Station.
+PG  - 62
+LID - 10.1186/s40168-024-01777-1 [doi]
+LID - 62
+AB  - BACKGROUND: The International Space Station (ISS) stands as a testament to human 
+      achievement in space exploration. Despite its highly controlled environment, 
+      characterised by microgravity, increased CO 2 levels, and elevated solar 
+      radiation, microorganisms occupy a unique niche. These microbial inhabitants play 
+      a significant role in influencing the health and well-being of astronauts on 
+      board. One microorganism of particular interest in our study is 
+      Enterobacter bugandensis, primarily found in clinical specimens including the 
+      human gastrointestinal tract, and also reported to possess pathogenic traits, 
+      leading to a plethora of infections. RESULTS: Distinct from their Earth 
+      counterparts, ISS E. bugandensis strains have exhibited resistance mechanisms 
+      that categorise them within the ESKAPE pathogen group, a collection of pathogens 
+      recognised for their formidable resistance to antimicrobial treatments. During 
+      the 2-year Microbial Tracking 1 mission, 13 strains of multidrug-resistant 
+      E. bugandensis were isolated from various locations within the ISS. We have 
+      carried out a comprehensive study to understand the genomic intricacies of 
+      ISS-derived E. bugandensis in comparison to terrestrial strains, with a keen 
+      focus on those associated with clinical infections. We unravel the evolutionary 
+      trajectories of pivotal genes, especially those contributing to functional 
+      adaptations and potential antimicrobial resistance. A hypothesis central to our 
+      study was that the singular nature of the stresses of the space environment, 
+      distinct from any on Earth, could be driving these genomic adaptations. Extending 
+      our investigation, we meticulously mapped the prevalence and distribution of 
+      E. bugandensis across the ISS over time. This temporal analysis provided insights 
+      into the persistence, succession, and potential patterns of colonisation of 
+      E. bugandensis in space. Furthermore, by leveraging advanced analytical 
+      techniques, including metabolic modelling, we delved into the coexisting 
+      microbial communities alongside E. bugandensis in the ISS across multiple 
+      missions and spatial locations. This exploration revealed intricate microbial 
+      interactions, offering a window into the microbial ecosystem dynamics within the 
+      ISS. CONCLUSIONS: Our comprehensive analysis illuminated not only the ways these 
+      interactions sculpt microbial diversity but also the factors that might 
+      contribute to the potential dominance and succession of E. bugandensis within the 
+      ISS environment. The implications of these findings are twofold. Firstly, they 
+      shed light on microbial behaviour, adaptation, and evolution in extreme, isolated 
+      environments. Secondly, they underscore the need for robust preventive measures, 
+      ensuring the health and safety of astronauts by mitigating risks associated with 
+      potential pathogenic threats. Video Abstract.
+CI  - (c) 2024. The Author(s).
+FAU - Sengupta, Pratyay
+AU  - Sengupta P
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600036, Tamil Nadu, India.
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600036, Tamil Nadu, India.
+AD  - Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), 
+      Indian Institute of Technology Madras, Chennai, 600036, Tamil Nadu, India.
+FAU - Muthamilselvi Sivabalan, Shobhan Karthick
+AU  - Muthamilselvi Sivabalan SK
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600036, Tamil Nadu, India.
+FAU - Singh, Nitin Kumar
+AU  - Singh NK
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2, 
+      4800 Oak Grove Dr, Pasadena, 91109, CA, USA.
+FAU - Raman, Karthik
+AU  - Raman K
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600036, Tamil Nadu, India. 
+      kraman@iitm.ac.in.
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600036, Tamil Nadu, India. kraman@iitm.ac.in.
+AD  - Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), 
+      Indian Institute of Technology Madras, Chennai, 600036, Tamil Nadu, India. 
+      kraman@iitm.ac.in.
+AD  - Wadhwani School of Data Science and AI, Indian Institute of Technology Madras, 
+      Chennai, Tamil Nadu, 600036, India. kraman@iitm.ac.in.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2, 
+      4800 Oak Grove Dr, Pasadena, 91109, CA, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+GR  - 19-12829-26/2012 Space Biology NNH12ZTT001N/
+GR  - 19-12829-26/2012 Space Biology NNH12ZTT001N/
+GR  - MTR/2020/000490/Science and Engineering Board (SERB) MATRICS/
+PT  - Journal Article
+PT  - Video-Audio Media
+DEP - 20240323
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Anti-Infective Agents)
+RN  - Enterobacter bugandensis
+SB  - IM
+MH  - Humans
+MH  - *Anti-Infective Agents
+MH  - *Enterobacter
+MH  - Genomics
+MH  - *Microbiota/genetics
+MH  - *Space Flight
+MH  - Spacecraft
+PMC - PMC10960378
+OTO - NOTNLM
+OT  - Enterobacter bugandensis
+OT  - ISS metagenomics
+OT  - Metabolic modelling
+OT  - Pangenome analysis
+COIS- The authors declare no competing interests.
+EDAT- 2024/03/24 06:42
+MHDA- 2024/03/25 06:42
+PMCR- 2024/03/23
+CRDT- 2024/03/24 00:30
+PHST- 2023/09/12 00:00 [received]
+PHST- 2024/02/08 00:00 [accepted]
+PHST- 2024/03/25 06:42 [medline]
+PHST- 2024/03/24 06:42 [pubmed]
+PHST- 2024/03/24 00:30 [entrez]
+PHST- 2024/03/23 00:00 [pmc-release]
+AID - 10.1186/s40168-024-01777-1 [pii]
+AID - 1777 [pii]
+AID - 10.1186/s40168-024-01777-1 [doi]
+PST - epublish
+SO  - Microbiome. 2024 Mar 23;12(1):62. doi: 10.1186/s40168-024-01777-1.

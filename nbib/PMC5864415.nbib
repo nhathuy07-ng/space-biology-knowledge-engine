@@ -1,0 +1,143 @@
+PMID- 29577086
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20201001
+IS  - 2379-5077 (Print)
+IS  - 2379-5077 (Electronic)
+IS  - 2379-5077 (Linking)
+VI  - 3
+IP  - 3
+DP  - 2018 May-Jun
+TI  - KatharoSeq Enables High-Throughput Microbiome Analysis from Low-Biomass Samples.
+LID - 10.1128/mSystems.00218-17 [doi]
+LID - e00218-17
+AB  - Microbiome analyses of low-biomass samples are challenging because of 
+      contamination and inefficiencies, leading many investigators to employ 
+      low-throughput methods with minimal controls. We developed a new automated 
+      protocol, KatharoSeq (from the Greek katharos [clean]), that outperforms 
+      single-tube extractions while processing at least five times as fast. KatharoSeq 
+      incorporates positive and negative controls to reveal the whole bacterial 
+      community from inputs of as few as 50 cells and correctly identifies 90.6% 
+      (standard error, 0.013%) of the reads from 500 cells. To demonstrate the broad 
+      utility of KatharoSeq, we performed 16S rRNA amplicon and shotgun metagenome 
+      analyses of the Jet Propulsion Laboratory spacecraft assembly facility (SAF; n = 
+      192, 96), 52 rooms of a neonatal intensive care unit (NICU; n = 388, 337), and an 
+      endangered-abalone-rearing facility (n = 192, 123), obtaining spatially resolved, 
+      unique microbiomes reproducible across hundreds of samples. The SAF, our primary 
+      focus, contains 32 sOTUs (sub-OTUs, defined as exact sequence matches) and their 
+      inferred variants identified by the deblur algorithm, with four (Acinetobacter 
+      lwoffii, Paracoccus marcusii, Mycobacterium sp., and Novosphingobium) being 
+      present in >75% of the samples. According to microbial spatial topography, the 
+      most abundant cleanroom contaminant, A. lwoffii, is related to human foot traffic 
+      exposure. In the NICU, we have been able to discriminate environmental exposure 
+      related to patient infectious disease, and in the abalone facility, we show that 
+      microbial communities reflect the marine environment rather than human input. 
+      Consequently, we demonstrate the feasibility and utility of large-scale, 
+      low-biomass metagenomic analyses using the KatharoSeq protocol. IMPORTANCE 
+      Various indoor, outdoor, and host-associated environments contain small 
+      quantities of microbial biomass and represent a niche that is often understudied 
+      because of technical constraints. Many studies that attempt to evaluate these 
+      low-biomass microbiome samples are riddled with erroneous results that are 
+      typically false positive signals obtained during the sampling process. We have 
+      investigated various low-biomass kits and methods to determine the limit of 
+      detection of these pipelines. Here we present KatharoSeq, a high-throughput 
+      protocol combining laboratory and bioinformatic methods that can differentiate a 
+      true positive signal in samples with as few as 50 to 500 cells. We demonstrate 
+      the application of this method in three unique low-biomass environments, 
+      including a SAF, a hospital NICU, and an abalone-rearing facility.
+FAU - Minich, Jeremiah J
+AU  - Minich JJ
+AD  - Marine Biology Research Division, Scripps Institution of Oceanography, La Jolla, 
+      California, USA.
+FAU - Zhu, Qiyun
+AU  - Zhu Q
+AD  - Department of Pediatrics, University of California San Diego, La Jolla, 
+      California, USA.
+FAU - Janssen, Stefan
+AU  - Janssen S
+AD  - Department of Pediatrics, University of California San Diego, La Jolla, 
+      California, USA.
+FAU - Hendrickson, Ryan
+AU  - Hendrickson R
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, 
+      California, USA.
+FAU - Amir, Amnon
+AU  - Amir A
+AD  - Department of Pediatrics, University of California San Diego, La Jolla, 
+      California, USA.
+FAU - Vetter, Russ
+AU  - Vetter R
+AD  - NOAA Southwest Fisheries Science Center, La Jolla, California, USA.
+FAU - Hyde, John
+AU  - Hyde J
+AD  - NOAA Southwest Fisheries Science Center, La Jolla, California, USA.
+FAU - Doty, Megan M
+AU  - Doty MM
+AD  - Division of Neonatology, University of California San Diego, La Jolla, 
+      California, USA.
+FAU - Stillwell, Kristina
+AU  - Stillwell K
+AD  - Division of Neonatology, University of California San Diego, La Jolla, 
+      California, USA.
+FAU - Benardini, James
+AU  - Benardini J
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, 
+      California, USA.
+FAU - Kim, Jae H
+AU  - Kim JH
+AD  - Division of Neonatology, University of California San Diego, La Jolla, 
+      California, USA.
+FAU - Allen, Eric E
+AU  - Allen EE
+AD  - Marine Biology Research Division, Scripps Institution of Oceanography, La Jolla, 
+      California, USA.
+AD  - Department of Computer Science and Engineering, University of California San 
+      Diego, La Jolla, California, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, 
+      California, USA.
+FAU - Knight, Rob
+AU  - Knight R
+AD  - Department of Pediatrics, University of California San Diego, La Jolla, 
+      California, USA.
+AD  - Center for Microbiome Innovation-Jacobs School of Engineering, University of 
+      California San Diego, La Jolla, California, USA.
+AD  - Department of Computer Science and Engineering, University of California San 
+      Diego, La Jolla, California, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20180313
+PL  - United States
+TA  - mSystems
+JT  - mSystems
+JID - 101680636
+PMC - PMC5864415
+OTO - NOTNLM
+OT  - 16S rRNA amplicon
+OT  - Acinetobacter
+OT  - NICU
+OT  - Staphylococcus
+OT  - Vibrio
+OT  - abalone
+OT  - built environment
+OT  - low biomass
+OT  - metagenomics
+OT  - microbial ecology
+OT  - neonatal intensive care unit
+EDAT- 2018/03/27 06:00
+MHDA- 2018/03/27 06:01
+PMCR- 2018/03/13
+CRDT- 2018/03/27 06:00
+PHST- 2017/12/20 00:00 [received]
+PHST- 2018/02/06 00:00 [accepted]
+PHST- 2018/03/27 06:00 [entrez]
+PHST- 2018/03/27 06:00 [pubmed]
+PHST- 2018/03/27 06:01 [medline]
+PHST- 2018/03/13 00:00 [pmc-release]
+AID - mSystems00218-17 [pii]
+AID - 10.1128/mSystems.00218-17 [doi]
+PST - epublish
+SO  - mSystems. 2018 Mar 13;3(3):e00218-17. doi: 10.1128/mSystems.00218-17. eCollection 
+      2018 May-Jun.

@@ -1,0 +1,67 @@
+PMID- 30815061
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190927
+LR  - 20200309
+IS  - 1942-597X (Electronic)
+IS  - 1559-4076 (Linking)
+VI  - 2018
+DP  - 2018
+TI  - FAIRness and Usability for Open-access Omics Data Systems.
+PG  - 232-241
+AB  - Omics data sharing is crucial to the biological research community, and the last 
+      decade or two has seen a huge rise in collaborative analysis systems, databases, 
+      and knowledge bases for omics and other systems biology data. We assessed the 
+      "FAIRness" of NASA's GeneLab Data Systems (GLDS) along with four similar kinds of 
+      systems in the research omics data domain, using 14 FAIRness metrics. The range 
+      of overall FAIRness scores was 6-12 (out of 14), average 10.1, and standard 
+      deviation 2.4. The range of Pass ratings for the metrics was 29-79%, Partial Pass 
+      0-21%, and Fail 7-50%. The systems we evaluated performed the best in the areas 
+      of data findability and accessibility, and worst in the area of data 
+      interoperability. Reusability of metadata, in particular, was frequently not well 
+      supported. We relate our experiences implementing semantic integration of omics 
+      data from some of the assessed systems for federated querying and retrieval 
+      functions, given their shortcomings in data interoperability. Finally, we propose 
+      two new principles that Big Data system developers, in particular, should 
+      consider for maximizing data accessibility.
+FAU - Berrios, Daniel C
+AU  - Berrios DC
+AD  - Universities Space Research Association.
+AD  - NASA Ames Research Center, Moffett Field, CA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - KBRwyle.
+AD  - NASA Ames Research Center, Moffett Field, CA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - NASA.
+AD  - NASA Ames Research Center, Moffett Field, CA.
+LA  - eng
+PT  - Journal Article
+DEP - 20181205
+PL  - United States
+TA  - AMIA Annu Symp Proc
+JT  - AMIA ... Annual Symposium proceedings. AMIA Symposium
+JID - 101209213
+SB  - IM
+MH  - *Access to Information
+MH  - Big Data
+MH  - *Computational Biology
+MH  - *Data Systems
+MH  - Databases, Factual/standards
+MH  - Health Information Interoperability/standards
+MH  - Information Dissemination
+MH  - Information Storage and Retrieval
+MH  - Semantics
+PMC - PMC6371294
+EDAT- 2019/03/01 06:00
+MHDA- 2019/09/29 06:00
+PMCR- 2018/12/05
+CRDT- 2019/03/01 06:00
+PHST- 2019/03/01 06:00 [entrez]
+PHST- 2019/03/01 06:00 [pubmed]
+PHST- 2019/09/29 06:00 [medline]
+PHST- 2018/12/05 00:00 [pmc-release]
+AID - 2975810 [pii]
+PST - epublish
+SO  - AMIA Annu Symp Proc. 2018 Dec 5;2018:232-241. eCollection 2018.

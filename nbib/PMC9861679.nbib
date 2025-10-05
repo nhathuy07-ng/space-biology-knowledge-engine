@@ -1,0 +1,107 @@
+PMID- 36675054
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230124
+LR  - 20240911
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 24
+IP  - 2
+DP  - 2023 Jan 12
+TI  - Low-Speed Clinorotation of Brachypodium distachyon and Arabidopsis thaliana 
+      Seedlings Triggers Root Tip Curvatures That Are Reminiscent of Gravitropism.
+LID - 10.3390/ijms24021540 [doi]
+LID - 1540
+AB  - Clinostats are instruments that continuously rotate biological specimens along an 
+      axis, thereby averaging their orientation relative to gravity over time. Our 
+      previous experiments indicated that low-speed clinorotation may itself trigger 
+      directional root tip curvature. In this project, we have investigated the root 
+      curvature response to low-speed clinorotation using Arabidopsis thaliana and 
+      Brachypodium distachyon seedlings as models. We show that low-speed clinorotation 
+      triggers root tip curvature in which direction is dictated by gravitropism during 
+      the first half-turn of clinorotation. We also show that the angle of root tip 
+      curvature is modulated by the speed of clinorotation. Arabidopsis mutations 
+      affecting gravity susception (pgm) or gravity signal transduction (arg1, toc132) 
+      are shown to affect the root tip curvature response to low-speed clinorotation. 
+      Furthermore, low-speed vertical clinorotation triggers relocalization of the PIN3 
+      auxin efflux facilitator to the lateral membrane of Arabidopsis root cap 
+      statocytes, and creates a lateral gradient of auxin across the root tip. 
+      Together, these observations support a role for gravitropism in modulating root 
+      curvature responses to clinorotation. Interestingly, distinct Brachypodium 
+      distachyon accessions display different abilities to develop root tip curvature 
+      responses to low-speed vertical clinorotation, suggesting the possibility of 
+      using genome-wide association studies to further investigate this process.
+FAU - Su, Shih-Heng
+AU  - Su SH
+AUID- ORCID: 0000-0001-5006-5951
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, 
+      WI 53706, USA.
+FAU - Moen, Alexander
+AU  - Moen A
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, 
+      WI 53706, USA.
+FAU - Groskopf, Rien M
+AU  - Groskopf RM
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, 
+      WI 53706, USA.
+FAU - Baldwin, Katherine L
+AU  - Baldwin KL
+AD  - Kate Baldwin LLC, Analytical Design, Cross Plains, WI 53528, USA.
+FAU - Vesperman, Brian
+AU  - Vesperman B
+AD  - Kate Baldwin LLC, Analytical Design, Cross Plains, WI 53528, USA.
+FAU - Masson, Patrick H
+AU  - Masson PH
+AUID- ORCID: 0000-0001-5029-8296
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, 
+      WI 53706, USA.
+LA  - eng
+GR  - 80NSSC18K1481/NASA/NASA/United States
+GR  - 1951182-IOS/National Science Foundation/
+PT  - Journal Article
+DEP - 20230112
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Indoleacetic Acids)
+SB  - IM
+MH  - *Arabidopsis/genetics
+MH  - Gravitropism/physiology
+MH  - Seedlings/genetics
+MH  - *Brachypodium/genetics
+MH  - Meristem
+MH  - Rotation
+MH  - Genome-Wide Association Study
+MH  - Plant Roots/genetics
+MH  - *Arabidopsis Proteins/genetics
+MH  - Indoleacetic Acids
+PMC - PMC9861679
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - Brachypodium distachyon
+OT  - clinostat
+OT  - clinostat effect
+OT  - gravisensitivity
+OT  - gravitropism
+OT  - perception time
+OT  - presentation time
+OT  - realization time
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/01/22 06:00
+MHDA- 2023/01/25 06:00
+PMCR- 2023/01/12
+CRDT- 2023/01/21 01:28
+PHST- 2022/10/17 00:00 [received]
+PHST- 2022/11/28 00:00 [revised]
+PHST- 2023/01/09 00:00 [accepted]
+PHST- 2023/01/21 01:28 [entrez]
+PHST- 2023/01/22 06:00 [pubmed]
+PHST- 2023/01/25 06:00 [medline]
+PHST- 2023/01/12 00:00 [pmc-release]
+AID - ijms24021540 [pii]
+AID - ijms-24-01540 [pii]
+AID - 10.3390/ijms24021540 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2023 Jan 12;24(2):1540. doi: 10.3390/ijms24021540.

@@ -1,0 +1,112 @@
+PMID- 32690691
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200921
+LR  - 20240229
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 117
+IP  - 31
+DP  - 2020 Aug 4
+TI  - Tonoplast-localized Ca(2+) pumps regulate Ca(2+) signals during pattern-triggered 
+      immunity in Arabidopsis thaliana.
+PG  - 18849-18857
+LID - 10.1073/pnas.2004183117 [doi]
+AB  - One of the major events of early plant immune responses is a rapid influx of 
+      Ca(2+) into the cytosol following pathogen recognition. Indeed, changes in 
+      cytosolic Ca(2+) are recognized as ubiquitous elements of cellular signaling 
+      networks and are thought to encode stimulus-specific information in their 
+      duration, amplitude, and frequency. Despite the wealth of observations showing 
+      that the bacterial elicitor peptide flg22 triggers Ca(2+) transients, there 
+      remain limited data defining the molecular identities of Ca(2+) transporters 
+      involved in shaping the cellular Ca(2+) dynamics during the triggering of the 
+      defense response network. However, the autoinhibited Ca(2+)-ATPase (ACA) pumps 
+      that act to expel Ca(2+) from the cytosol have been linked to these events, with 
+      knockouts in the vacuolar members of this family showing hypersensitive 
+      lesion-mimic phenotypes. We have therefore explored how the two 
+      tonoplast-localized pumps, ACA4 and ACA11, impact flg22-dependent Ca(2+) 
+      signaling and related defense responses. The double-knockout aca4/11 exhibited 
+      increased basal Ca(2+) levels and Ca(2+) signals of higher amplitude than 
+      wild-type plants. Both the aberrant Ca(2+) dynamics and associated 
+      defense-related phenotypes could be suppressed by growing the aca4/11 seedlings 
+      at elevated temperatures. Relocalization of ACA8 from its normal cellular locale 
+      of the plasma membrane to the tonoplast also suppressed the aca4/11 phenotypes 
+      but not when a catalytically inactive mutant was used. These observations 
+      indicate that regulation of vacuolar Ca(2+) sequestration is an integral 
+      component of plant immune signaling, but also that the action of 
+      tonoplast-localized Ca(2+) pumps does not require specific regulatory elements 
+      not found in plasma membrane-localized pumps.
+CI  - Copyright (c) 2020 the Author(s). Published by PNAS.
+FAU - Hilleary, Richard
+AU  - Hilleary R
+AUID- ORCID: 0000-0001-7129-805X
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI 53706.
+AD  - Department of Plant and Environmental Sciences, University of Copenhagen, DK-1871 
+      Frederiksberg C, Denmark.
+FAU - Paez-Valencia, Julio
+AU  - Paez-Valencia J
+AUID- ORCID: 0000-0002-3013-6959
+AD  - Laboratory of Cell and Molecular Biology, Department of Botany and Genetics, 
+      University of Wisconsin-Madison, Madison, WI 53706.
+FAU - Vens, Cullen S
+AU  - Vens CS
+AUID- ORCID: 0000-0001-8245-2008
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI 53706.
+FAU - Toyota, Masatsugu
+AU  - Toyota M
+AUID- ORCID: 0000-0002-9544-0978
+AD  - Department of Biochemistry and Molecular Biology, Saitama University, Sakura-ku, 
+      338-8570 Saitama, Japan.
+FAU - Palmgren, Michael
+AU  - Palmgren M
+AUID- ORCID: 0000-0002-9982-6114
+AD  - Department of Plant and Environmental Sciences, University of Copenhagen, DK-1871 
+      Frederiksberg C, Denmark.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI 53706; 
+      SGilroy@wisc.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200720
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+RN  - 0 (Arabidopsis Proteins)
+RN  - EC 7.2.2.10 (Calcium-Transporting ATPases)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+MH  - Arabidopsis
+MH  - *Arabidopsis Proteins/genetics/metabolism
+MH  - Calcium/*metabolism
+MH  - Calcium Signaling/*physiology
+MH  - *Calcium-Transporting ATPases/genetics/metabolism
+MH  - Cell Membrane/metabolism
+MH  - Plant Immunity/*physiology
+MH  - Vacuoles/metabolism
+PMC - PMC7414185
+OTO - NOTNLM
+OT  - autoinhibited calcium ATPase
+OT  - calcium
+OT  - flg22
+OT  - vacuole
+COIS- The authors declare no competing interest.
+EDAT- 2020/07/22 06:00
+MHDA- 2020/09/22 06:00
+PMCR- 2020/07/20
+CRDT- 2020/07/22 06:00
+PHST- 2020/07/22 06:00 [pubmed]
+PHST- 2020/09/22 06:00 [medline]
+PHST- 2020/07/22 06:00 [entrez]
+PHST- 2020/07/20 00:00 [pmc-release]
+AID - 2004183117 [pii]
+AID - 202004183 [pii]
+AID - 10.1073/pnas.2004183117 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2020 Aug 4;117(31):18849-18857. doi: 
+      10.1073/pnas.2004183117. Epub 2020 Jul 20.

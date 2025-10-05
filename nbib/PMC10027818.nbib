@@ -1,0 +1,165 @@
+PMID- 36941263
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230323
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 9
+IP  - 1
+DP  - 2023 Mar 20
+TI  - Meta-analysis of the space flight and microgravity response of the Arabidopsis 
+      plant transcriptome.
+PG  - 21
+LID - 10.1038/s41526-023-00247-6 [doi]
+LID - 21
+AB  - Spaceflight presents a multifaceted environment for plants, combining the effects 
+      on growth of many stressors and factors including altered gravity, the influence 
+      of experiment hardware, and increased radiation exposure. To help understand the 
+      plant response to this complex suite of factors this study compared 
+      transcriptomic analysis of 15 Arabidopsis thaliana spaceflight experiments 
+      deposited in the National Aeronautics and Space Administration's GeneLab data 
+      repository. These data were reanalyzed for genes showing significant differential 
+      expression in spaceflight versus ground controls using a single common 
+      computational pipeline for either the microarray or the RNA-seq datasets. Such a 
+      standardized approach to analysis should greatly increase the robustness of 
+      comparisons made between datasets. This analysis was coupled with extensive 
+      cross-referencing to a curated matrix of metadata associated with these 
+      experiments. Our study reveals that factors such as analysis type (i.e., 
+      microarray versus RNA-seq) or environmental and hardware conditions have 
+      important confounding effects on comparisons seeking to define plant reactions to 
+      spaceflight. The metadata matrix allows selection of studies with high similarity 
+      scores, i.e., that share multiple elements of experimental design, such as plant 
+      age or flight hardware. Comparisons between these studies then helps reduce the 
+      complexity in drawing conclusions arising from comparisons made between 
+      experiments with very different designs.
+CI  - (c) 2023. The Author(s).
+FAU - Barker, Richard
+AU  - Barker R
+AUID- ORCID: 0000-0001-5681-9857
+AD  - Department of Botany, University of Wisconsin, Madison, WI, 53706, USA.
+FAU - Kruse, Colin P S
+AU  - Kruse CPS
+AD  - Los Alamos National Laboratory, Bioscience Division, Los Alamos, NM, 87545, USA.
+FAU - Johnson, Christina
+AU  - Johnson C
+AD  - NASA John F. Kennedy Space Center, Titusville, FL, 32899, USA.
+FAU - Saravia-Butler, Amanda
+AU  - Saravia-Butler A
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, 
+      USA.
+AD  - Logyx, LLC, Mountain View, CA, 94043, USA.
+FAU - Fogle, Homer
+AU  - Fogle H
+AUID- ORCID: 0000-0002-5579-5432
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, 
+      USA.
+AD  - Bionetics, Yorktown, VA, 23693, USA.
+FAU - Chang, Hyun-Seok
+AU  - Chang HS
+AUID- ORCID: 0000-0003-1151-5969
+AD  - Department of Botany, University of Wisconsin, Madison, WI, 53706, USA.
+FAU - Trane, Ralph Moller
+AU  - Trane RM
+AD  - Department of Statistics, University of Wisconsin, Madison, WI, 53706, USA.
+FAU - Kinscherf, Noah
+AU  - Kinscherf N
+AUID- ORCID: 0000-0001-8807-1089
+AD  - Department of Botany, University of Wisconsin, Madison, WI, 53706, USA.
+FAU - Villacampa, Alicia
+AU  - Villacampa A
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), 28040, Madrid, 
+      Spain.
+FAU - Manzano, Aranzazu
+AU  - Manzano A
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), 28040, Madrid, 
+      Spain.
+FAU - Herranz, Raul
+AU  - Herranz R
+AUID- ORCID: 0000-0002-0246-9449
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), 28040, Madrid, 
+      Spain.
+FAU - Davin, Laurence B
+AU  - Davin LB
+AUID- ORCID: 0000-0002-3248-6485
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      99164-741, USA.
+FAU - Lewis, Norman G
+AU  - Lewis NG
+AUID- ORCID: 0000-0001-5742-032X
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      99164-741, USA.
+FAU - Perera, Imara
+AU  - Perera I
+AUID- ORCID: 0000-0001-9421-1420
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, 27695, USA.
+FAU - Wolverton, Chris
+AU  - Wolverton C
+AUID- ORCID: 0000-0003-1177-707X
+AD  - Department of Botany and Microbiology, Ohio Wesleyan University, Delaware, OH, 
+      43015, USA.
+FAU - Gupta, Parul
+AU  - Gupta P
+AD  - Department of Botany and Plant Pathology, Oregon State University, Corvallis, OR, 
+      97331, USA.
+FAU - Jaiswal, Pankaj
+AU  - Jaiswal P
+AUID- ORCID: 0000-0002-1005-8383
+AD  - Department of Botany and Plant Pathology, Oregon State University, Corvallis, OR, 
+      97331, USA.
+FAU - Reinsch, Sigrid S
+AU  - Reinsch SS
+AUID- ORCID: 0000-0002-6484-7521
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, 
+      USA.
+FAU - Wyatt, Sarah
+AU  - Wyatt S
+AUID- ORCID: 0000-0001-7874-0509
+AD  - Department of Environmental and Plant Biology, Ohio University, Athens, OH, 
+      45701, USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Department of Botany, University of Wisconsin, Madison, WI, 53706, USA. 
+      sgilroy@wisc.edu.
+LA  - eng
+GR  - 80NSSC19K0126/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC18K0132/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC21K0577/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC18K0132/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC19K0126/National Aeronautics and Space Administration (NASA)/
+GR  - NNX15AG56G/National Aeronautics and Space Administration (NASA)/
+GR  - NNX15AG56G/National Aeronautics and Space Administration (NASA)/
+GR  - NNX15AG55G/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC19K1481/National Aeronautics and Space Administration (NASA)/
+GR  - RTI2018-099309-B-I00/Ministry of Economy and Competitiveness | Agencia Estatal de 
+      Investigacion (Spanish Agencia Estatal de Investigacion)/
+GR  - 1340112 4000131202/20/NL/PG/pt/European Space Agency (ESA)/
+GR  - 1127112/NSF | Directorate for Biological Sciences (BIO)/
+GR  - 1127112/NSF | Directorate for Biological Sciences (BIO)/
+GR  - 1340112/NSF | Directorate for Biological Sciences (BIO)/
+GR  - 1340112/NSF | BIO | Division of Biological Infrastructure (DBI)/
+PT  - Journal Article
+DEP - 20230320
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC10027818
+COIS- The authors declare no competing interests.
+EDAT- 2023/03/22 06:00
+MHDA- 2023/03/22 06:01
+PMCR- 2023/03/20
+CRDT- 2023/03/21 00:14
+PHST- 2021/07/22 00:00 [received]
+PHST- 2023/01/10 00:00 [accepted]
+PHST- 2023/03/21 00:14 [entrez]
+PHST- 2023/03/22 06:00 [pubmed]
+PHST- 2023/03/22 06:01 [medline]
+PHST- 2023/03/20 00:00 [pmc-release]
+AID - 10.1038/s41526-023-00247-6 [pii]
+AID - 247 [pii]
+AID - 10.1038/s41526-023-00247-6 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2023 Mar 20;9(1):21. doi: 10.1038/s41526-023-00247-6.

@@ -1,0 +1,107 @@
+PMID- 20647369
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20101202
+LR  - 20250529
+IS  - 1477-9137 (Electronic)
+IS  - 0021-9533 (Print)
+IS  - 0021-9533 (Linking)
+VI  - 123
+IP  - Pt 16
+DP  - 2010 Aug 15
+TI  - The Drosophila SUN protein Spag4 cooperates with the coiled-coil protein Yuri 
+      Gagarin to maintain association of the basal body and spermatid nucleus.
+PG  - 2763-72
+LID - 10.1242/jcs.066589 [doi]
+AB  - Maintaining the proximity of centrosomes to nuclei is important in several 
+      cellular contexts, and LINC complexes formed by SUN and KASH proteins are crucial 
+      in this process. Here, we characterize the presumed Drosophila ortholog of the 
+      mammalian SUN protein, sperm-associated antigen 4 (Spag4, previously named 
+      Giacomo), and demonstrate that Spag4 is required for centriole and nuclear 
+      attachment during spermatogenesis. Production of spag4 mRNA is limited to the 
+      testis, and Spag4 protein shows a dynamic pattern of association with the 
+      germline nuclei, including a concentration of protein at the site of attachment 
+      of the single spermatid centriole. In the absence of Spag4, nuclei and centrioles 
+      or basal bodies (BBs) dissociate from each other after meiosis. This role of 
+      Spag4 in centriolar attachment does not involve either of the two KASH proteins 
+      of the Drosophila genome (Klarsicht and MSP-300), but does require the 
+      coiled-coil protein Yuri Gagarin. Yuri shows an identical pattern of localization 
+      at the nuclear surface to Spag4 during spermatogenesis, and epistasis studies 
+      show that the activities of Yuri and dynein-dynactin are downstream of spag4 in 
+      this centriole attachment pathway. The later defects in spermatogenesis seen for 
+      yuri and spag4 mutants are similar, suggesting they could be secondary to initial 
+      disruption of events at the nuclear surface.
+FAU - Kracklauer, Martin P
+AU  - Kracklauer MP
+AD  - Institute for Cell and Molecular Biology and Section of Cell and Developmental 
+      Biology, The University of Texas at Austin, Austin, TX 78712, USA.
+FAU - Wiora, Heather M
+AU  - Wiora HM
+FAU - Deery, William J
+AU  - Deery WJ
+FAU - Chen, Xin
+AU  - Chen X
+FAU - Bolival, Benjamin Jr
+AU  - Bolival B Jr
+FAU - Romanowicz, Dwight
+AU  - Romanowicz D
+FAU - Simonette, Rebecca A
+AU  - Simonette RA
+FAU - Fuller, Margaret T
+AU  - Fuller MT
+FAU - Fischer, Janice A
+AU  - Fischer JA
+FAU - Beckingham, Kathleen M
+AU  - Beckingham KM
+LA  - eng
+GR  - R01 EY013958/EY/NEI NIH HHS/United States
+GR  - R01 GM061986/GM/NIGMS NIH HHS/United States
+GR  - R01-EY13958/EY/NEI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, P.H.S.
+DEP - 20100720
+PL  - England
+TA  - J Cell Sci
+JT  - Journal of cell science
+JID - 0052457
+RN  - 0 (Carrier Proteins)
+RN  - 0 (Drosophila Proteins)
+RN  - 0 (Dynactin Complex)
+RN  - 0 (Microtubule-Associated Proteins)
+RN  - 0 (Nuclear Proteins)
+RN  - 0 (Yuri protein, Drosophila)
+RN  - EC 3.6.4.2 (Dyneins)
+SB  - IM
+MH  - Animals
+MH  - Carrier Proteins/biosynthesis/genetics/metabolism/*physiology
+MH  - Centrioles/genetics/metabolism
+MH  - Drosophila Proteins/biosynthesis/genetics/metabolism/*physiology
+MH  - Drosophila melanogaster/genetics/metabolism/*physiology
+MH  - Dynactin Complex
+MH  - Dyneins/genetics/metabolism
+MH  - Fourier Analysis
+MH  - Gene Knockout Techniques
+MH  - Humans
+MH  - Male
+MH  - Microtubule-Associated Proteins/genetics/metabolism
+MH  - Mutation
+MH  - Nuclear Proteins/metabolism
+MH  - Spermatids/metabolism/physiology/ultrastructure
+MH  - Spermatogenesis/*physiology
+MH  - Spermatozoa/metabolism/physiology
+PMC - PMC2915878
+EDAT- 2010/07/22 06:00
+MHDA- 2010/12/14 06:00
+PMCR- 2011/08/15
+CRDT- 2010/07/22 06:00
+PHST- 2010/07/22 06:00 [entrez]
+PHST- 2010/07/22 06:00 [pubmed]
+PHST- 2010/12/14 06:00 [medline]
+PHST- 2011/08/15 00:00 [pmc-release]
+AID - jcs.066589 [pii]
+AID - 10.1242/jcs.066589 [doi]
+PST - ppublish
+SO  - J Cell Sci. 2010 Aug 15;123(Pt 16):2763-72. doi: 10.1242/jcs.066589. Epub 2010 
+      Jul 20.

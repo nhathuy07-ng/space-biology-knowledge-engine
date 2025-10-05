@@ -1,0 +1,100 @@
+PMID- 32709938
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20201023
+LR  - 20210724
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2020 Jul 24
+TI  - Sierra Nevada sweep: metagenomic measurements of bioaerosols vertically 
+      distributed across the troposphere.
+PG  - 12399
+LID - 10.1038/s41598-020-69188-4 [doi]
+LID - 12399
+AB  - To explore how airborne microbial patterns change with height above the Earth's 
+      surface, we flew NASA's C-20A aircraft on two consecutive days in June 2018 along 
+      identical flight paths over the US Sierra Nevada mountain range at four different 
+      altitudes ranging from 10,000 ft to 40,000 ft. Bioaerosols were analyzed by 
+      metagenomic DNA sequencing and traditional culturing methods to characterize the 
+      composition and diversity of atmospheric samples compared to experimental 
+      controls. The relative abundance of taxa changed significantly at each altitude 
+      sampled, and the diversity profile shifted across the two sampling days, 
+      revealing a regional atmospheric microbiome that is dynamically changing. The 
+      most proportionally abundant microbial genera were Mycobacterium and 
+      Achromobacter at 10,000 ft; Stenotrophomonas and Achromobacter at 20,000 ft; 
+      Delftia and Pseudoperonospora at 30,000 ft; and Alcaligenes and Penicillium at 
+      40,000 ft. Culture-based detections also identified viable Bacillus 
+      zhangzhouensis, Bacillus pumilus, and Bacillus spp. in the upper troposphere. To 
+      estimate bioaerosol dispersal, we developed a human exposure likelihood model 
+      (7-day forecast) using general aerosol characteristics and 
+      measured meteorological conditions. By coupling metagenomics to a predictive 
+      atmospheric model, we aim to set the stage for field campaigns that monitor 
+      global bioaerosol emissions and impacts.
+FAU - Jaing, Crystal
+AU  - Jaing C
+AD  - Physical & Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA. jaing2@llnl.gov.
+FAU - Thissen, James
+AU  - Thissen J
+AD  - Physical & Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Morrison, Michael
+AU  - Morrison M
+AD  - Physical & Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Dillon, Michael B
+AU  - Dillon MB
+AD  - Physical & Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Waters, Samantha M
+AU  - Waters SM
+AD  - Universities Space Research Association, Maryland, USA.
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA, USA.
+FAU - Graham, Garrett T
+AU  - Graham GT
+AD  - Georgetown University Medical Center, Washington, DC, USA.
+FAU - Be, Nicholas A
+AU  - Be NA
+AD  - Physical & Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Nicoll, Patrick
+AU  - Nicoll P
+AD  - University of Victoria, Victoria, BC, Canada.
+FAU - Verma, Sonali
+AU  - Verma S
+AD  - Blue Marble Space Institute of Science, Space Bioscences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+FAU - Caro, Tristan
+AU  - Caro T
+AD  - Department of Geological Sciences, University of Colorado, Boulder, CO, USA.
+FAU - Smith, David J
+AU  - Smith DJ
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200724
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+PMC - PMC7382458
+COIS- The authors have no competing interests.
+EDAT- 2020/07/28 06:00
+MHDA- 2020/07/28 06:01
+PMCR- 2020/07/24
+CRDT- 2020/07/26 06:00
+PHST- 2020/01/06 00:00 [received]
+PHST- 2020/07/08 00:00 [accepted]
+PHST- 2020/07/26 06:00 [entrez]
+PHST- 2020/07/28 06:00 [pubmed]
+PHST- 2020/07/28 06:01 [medline]
+PHST- 2020/07/24 00:00 [pmc-release]
+AID - 10.1038/s41598-020-69188-4 [pii]
+AID - 69188 [pii]
+AID - 10.1038/s41598-020-69188-4 [doi]
+PST - epublish
+SO  - Sci Rep. 2020 Jul 24;10(1):12399. doi: 10.1038/s41598-020-69188-4.

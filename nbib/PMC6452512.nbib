@@ -1,0 +1,154 @@
+PMID- 30955503
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190620
+LR  - 20231006
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2019 Apr 8
+TI  - Characterization of the total and viable bacterial and fungal communities 
+      associated with the International Space Station surfaces.
+PG  - 50
+LID - 10.1186/s40168-019-0666-x [doi]
+LID - 50
+AB  - BACKGROUND: The International Space Station (ISS) is a closed system inhabited by 
+      microorganisms originating from life support systems, cargo, and crew that are 
+      exposed to unique selective pressures such as microgravity. To date, mandatory 
+      microbial monitoring and observational studies of spacecraft and space stations 
+      have been conducted by traditional culture methods, although it is known that 
+      many microbes cannot be cultured with standard techniques. To fully appreciate 
+      the true number and diversity of microbes that survive in the ISS, molecular and 
+      culture-based methods were used to assess microbial communities on ISS surfaces. 
+      Samples were taken at eight pre-defined locations during three flight missions 
+      spanning 14 months and analyzed upon return to Earth. RESULTS: The cultivable 
+      bacterial and fungal population ranged from 10(4) to 10(9) CFU/m(2) depending on 
+      location and consisted of various bacterial (Actinobacteria, Firmicutes, and 
+      Proteobacteria) and fungal (Ascomycota and Basidiomycota) phyla. Amplicon 
+      sequencing detected more bacterial phyla when compared to the culture-based 
+      analyses, but both methods identified similar numbers of fungal phyla. Changes in 
+      bacterial and fungal load (by culture and qPCR) were observed over time but not 
+      across locations. Bacterial community composition changed over time, but not 
+      across locations, while fungal community remained the same between samplings and 
+      locations. There were no significant differences in community composition and 
+      richness after propidium monoazide sample treatment, suggesting that the analyzed 
+      DNA was extracted from intact/viable organisms. Moreover, approximately 46% of 
+      intact/viable bacteria and 40% of intact/viable fungi could be cultured. 
+      CONCLUSIONS: The results reveal a diverse population of bacteria and fungi on ISS 
+      environmental surfaces that changed over time but remained similar between 
+      locations. The dominant organisms are associated with the human microbiome and 
+      may include opportunistic pathogens. This study provides the first comprehensive 
+      catalog of both total and intact/viable bacteria and fungi found on surfaces in 
+      closed space systems and can be used to help develop safety measures that meet 
+      NASA requirements for deep space human habitation. The results of this study can 
+      have significant impact on our understanding of other confined built environments 
+      on the Earth such as clean rooms used in the pharmaceutical and medical 
+      industries.
+FAU - Checinska Sielaff, Aleksandra
+AU  - Checinska Sielaff A
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and 
+      Planetary Protection Group,, Pasadena, CA, USA.
+AD  - Washington State University Extension - Youth and Families Program Unit, 
+      Washington State University, Pullman, WA, USA.
+FAU - Urbaniak, Camilla
+AU  - Urbaniak C
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and 
+      Planetary Protection Group,, Pasadena, CA, USA.
+FAU - Mohan, Ganesh Babu Malli
+AU  - Mohan GBM
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and 
+      Planetary Protection Group,, Pasadena, CA, USA.
+FAU - Stepanov, Victor G
+AU  - Stepanov VG
+AD  - Department of Biology and Biochemistry, University of Houston, Houston, TX, USA.
+FAU - Tran, Quyen
+AU  - Tran Q
+AD  - Department of Biology and Biochemistry, University of Houston, Houston, TX, USA.
+FAU - Wood, Jason M
+AU  - Wood JM
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and 
+      Planetary Protection Group,, Pasadena, CA, USA.
+FAU - Minich, Jeremiah
+AU  - Minich J
+AD  - Marine Biology Research Division, Scripps Institute of Oceanography, University 
+      of California San Diego, La Jolla, CA, USA.
+FAU - McDonald, Daniel
+AU  - McDonald D
+AD  - Department of Pediatrics, University of California San Diego, La Jolla, CA, USA.
+FAU - Mayer, Teresa
+AU  - Mayer T
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and 
+      Planetary Protection Group,, Pasadena, CA, USA.
+FAU - Knight, Rob
+AU  - Knight R
+AD  - Department of Pediatrics, University of California San Diego, La Jolla, CA, USA.
+AD  - Center for Microbiome Innovation, University of California San Diego, La Jolla, 
+      CA, USA.
+AD  - Department of Computer Science and Engineering, University of California San 
+      Diego, La Jolla, CA, USA.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AD  - NASA Ames Research Center, Space Bioscience Division, Moffett Field, Mountain 
+      View, CA, USA.
+AD  - Research Center, Moffett Field, Mountain View, CA, USA.
+AD  - Department of Pharmaceutical Chemistry, University of California San Francisco, 
+      San Francisco, CA, USA.
+FAU - Fox, George E
+AU  - Fox GE
+AD  - Department of Biology and Biochemistry, University of Houston, Houston, TX, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and 
+      Planetary Protection Group,, Pasadena, CA, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190408
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+SB  - IM
+MH  - Bacteria/*classification/genetics/isolation & purification
+MH  - Confined Spaces
+MH  - Environmental Microbiology
+MH  - Fungi/*classification/genetics/isolation & purification
+MH  - Humans
+MH  - Microbiological Techniques/*methods
+MH  - Phylogeny
+MH  - Sequence Analysis, DNA/*methods
+MH  - Spacecraft
+MH  - Weightlessness
+PMC - PMC6452512
+OTO - NOTNLM
+OT  - 16S rRNA
+OT  - Built microbiome
+OT  - Environmental surface
+OT  - ITS
+OT  - International Space Station
+OT  - Microbial diversity
+OT  - Microbiome
+OT  - Propidium monoazide
+COIS- ETHICS APPROVAL AND CONSENT TO PARTICIPATE: No human subjects were analyzed and 
+      only environmental samples were collected. CONSENT FOR PUBLICATION: All authors 
+      participated in this study and given their consent for publishing the results. 
+      COMPETING INTERESTS: The authors declare that they have no competing interests. 
+      PUBLISHER'S NOTE: Springer Nature remains neutral with regard to jurisdictional 
+      claims in published maps and institutional affiliations.
+EDAT- 2019/04/09 06:00
+MHDA- 2019/06/21 06:00
+PMCR- 2019/04/08
+CRDT- 2019/04/09 06:00
+PHST- 2018/06/04 00:00 [received]
+PHST- 2019/03/14 00:00 [accepted]
+PHST- 2019/04/09 06:00 [entrez]
+PHST- 2019/04/09 06:00 [pubmed]
+PHST- 2019/06/21 06:00 [medline]
+PHST- 2019/04/08 00:00 [pmc-release]
+AID - 10.1186/s40168-019-0666-x [pii]
+AID - 666 [pii]
+AID - 10.1186/s40168-019-0666-x [doi]
+PST - epublish
+SO  - Microbiome. 2019 Apr 8;7(1):50. doi: 10.1186/s40168-019-0666-x.

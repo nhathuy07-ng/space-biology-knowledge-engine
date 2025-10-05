@@ -1,0 +1,160 @@
+PMID- 34502375
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211101
+LR  - 20211101
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 22
+IP  - 17
+DP  - 2021 Aug 31
+TI  - Mammalian and Invertebrate Models as Complementary Tools for Gaining Mechanistic 
+      Insight on Muscle Responses to Spaceflight.
+LID - 10.3390/ijms22179470 [doi]
+LID - 9470
+AB  - Bioinformatics approaches have proven useful in understanding biological 
+      responses to spaceflight. Spaceflight experiments remain resource intensive and 
+      rare. One outstanding issue is how to maximize scientific output from a limited 
+      number of omics datasets from traditional animal models including nematodes, 
+      fruitfly, and rodents. The utility of omics data from invertebrate models in 
+      anticipating mammalian responses to spaceflight has not been fully explored. 
+      Hence, we performed comparative analyses of transcriptomes of soleus and extensor 
+      digitorum longus (EDL) in mice that underwent 37 days of spaceflight. Results 
+      indicate shared stress responses and altered circadian rhythm. EDL showed more 
+      robust growth signals and Pde2a downregulation, possibly underlying its 
+      resistance to atrophy versus soleus. Spaceflight and hindlimb unloading mice 
+      shared differential regulation of proliferation, circadian, and neuronal 
+      signaling. Shared gene regulation in muscles of humans on bedrest and space flown 
+      rodents suggest targets for mitigating muscle atrophy in space and on Earth. 
+      Spaceflight responses of C. elegans were more similar to EDL. Discrete life 
+      stages of D. melanogaster have distinct utility in anticipating EDL and soleus 
+      responses. In summary, spaceflight leads to shared and discrete molecular 
+      responses between muscle types and invertebrate models may augment mechanistic 
+      knowledge gained from rodent spaceflight and ground-based studies.
+FAU - Cahill, Thomas
+AU  - Cahill T
+AD  - School of Biological Sciences & Institute for Global Food Security, Queens 
+      University Belfast, Belfast BT9 5DL, UK.
+FAU - Cope, Henry
+AU  - Cope H
+AUID- ORCID: 0000-0002-4984-0567
+AD  - Nottingham Biomedical Research Centre (BRC), School of Computer Science, 
+      University of Nottingham, Nottingham NG7 2QL, UK.
+FAU - Bass, Joseph J
+AU  - Bass JJ
+AUID- ORCID: 0000-0002-8236-681X
+AD  - MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research and National 
+      Institute for Health Research (NIHR), Nottingham Biomedical Research Centre 
+      (BRC), University of Nottingham, Nottingham NG7 2QL, UK.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA.
+FAU - Gilbert, Rachel
+AU  - Gilbert R
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, 
+      USA.
+AD  - Universities Space Research Association, Columbia, MD 21046, USA.
+FAU - da Silveira, Willian Abraham
+AU  - da Silveira WA
+AUID- ORCID: 0000-0001-6370-2884
+AD  - School of Biological Sciences & Institute for Global Food Security, Queens 
+      University Belfast, Belfast BT9 5DL, UK.
+AD  - Department of Biological Sciences, School of Life Sciences and Education, 
+      Staffordshire University, Stoke-on-Trent ST4 2DF, UK.
+FAU - Paul, Amber M
+AU  - Paul AM
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, 
+      USA.
+AD  - Department of Human Factors and Behavioral Neurobiology, Embry-Riddle 
+      Aeronautical University, Daytona Beach, FL 32114, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98104, USA.
+FAU - Mishra, Tejaswini
+AU  - Mishra T
+AD  - Department of Genetics, Stanford University School of Medicine, Palo Alto, CA 
+      94305, USA.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - Centro de Investigaciones Biologicas Margarita Salas-CSIC, Ramiro de Maeztu 9, 
+      28040 Madrid, Spain.
+FAU - Reinsch, Sigrid S
+AU  - Reinsch SS
+AUID- ORCID: 0000-0002-6484-7521
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, 
+      USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, 
+      USA.
+FAU - Hardiman, Gary
+AU  - Hardiman G
+AUID- ORCID: 0000-0003-4558-0400
+AD  - School of Biological Sciences & Institute for Global Food Security, Queens 
+      University Belfast, Belfast BT9 5DL, UK.
+AD  - Department of Medicine, Medical University of South Carolina, Charleston, SC 
+      29425, USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AUID- ORCID: 0000-0003-4425-9746
+AD  - MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research and National 
+      Institute for Health Research (NIHR), Nottingham Biomedical Research Centre 
+      (BRC), University of Nottingham, Nottingham NG7 2QL, UK.
+AD  - Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio 
+      University, Athens, OH 45701, USA.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, 
+      USA.
+AD  - Department of Biology, University of North Florida, Jacksonville, FL 32224, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20210831
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans
+MH  - Circadian Rhythm/physiology
+MH  - Databases, Genetic
+MH  - Drosophila melanogaster
+MH  - Extraterrestrial Environment
+MH  - Gene Expression/genetics
+MH  - Gene Expression Profiling/methods
+MH  - Hindlimb Suspension
+MH  - Mice
+MH  - Models, Animal
+MH  - Muscle, Skeletal/*pathology
+MH  - Muscular Atrophy/*pathology
+MH  - Space Flight
+MH  - Stress, Physiological/physiology
+MH  - Transcriptome/genetics
+MH  - Weightlessness/*adverse effects
+PMC - PMC8430797
+OTO - NOTNLM
+OT  - animal models
+OT  - bedrest
+OT  - cross-species comparison
+OT  - hindlimb unloading
+OT  - microgravity
+OT  - muscle
+OT  - spaceflight
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/09/11 06:00
+MHDA- 2021/11/03 06:00
+PMCR- 2021/08/31
+CRDT- 2021/09/10 01:07
+PHST- 2021/07/30 00:00 [received]
+PHST- 2021/08/22 00:00 [revised]
+PHST- 2021/08/23 00:00 [accepted]
+PHST- 2021/09/10 01:07 [entrez]
+PHST- 2021/09/11 06:00 [pubmed]
+PHST- 2021/11/03 06:00 [medline]
+PHST- 2021/08/31 00:00 [pmc-release]
+AID - ijms22179470 [pii]
+AID - ijms-22-09470 [pii]
+AID - 10.3390/ijms22179470 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2021 Aug 31;22(17):9470. doi: 10.3390/ijms22179470.

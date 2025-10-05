@@ -1,0 +1,94 @@
+PMID- 21151884
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110324
+LR  - 20211020
+IS  - 1545-7885 (Electronic)
+IS  - 1544-9173 (Print)
+IS  - 1544-9173 (Linking)
+VI  - 8
+IP  - 12
+DP  - 2010 Dec 7
+TI  - S. aureus MscL is a pentamer in vivo but of variable stoichiometries in vitro: 
+      implications for detergent-solubilized membrane proteins.
+PG  - e1000555
+LID - 10.1371/journal.pbio.1000555 [doi]
+LID - e1000555
+AB  - While the bacterial mechanosensitive channel of large conductance (MscL) is the 
+      best studied biological mechanosensor and serves as a paradigm for how a protein 
+      can sense and respond to membrane tension, the simple matter of its oligomeric 
+      state has led to debate, with models ranging from tetramers to hexamers. Indeed, 
+      two different oligomeric states of the bacterial mechanosensitive channel MscL 
+      have been resolved by X-ray crystallography: The M. tuberculosis channel (MtMscL) 
+      is a pentamer, while the S. aureus protein (SaMscL) forms a tetramer. Because 
+      several studies suggest that, like MtMscL, the E. coli MscL (EcoMscL) is a 
+      pentamer, we re-investigated the oligomeric state of SaMscL. To determine the 
+      structural organization of MscL in the cell membrane we developed a 
+      disulfide-trapping approach. Surprisingly, we found that virtually all SaMscL 
+      channels in vivo are pentameric, indicating this as the physiologically relevant 
+      and functional oligomeric state. Complementing our in vivo results, we purified 
+      SaMscL and assessed its oligomeric state using three independent approaches 
+      (sedimentation equilibrium centrifugation, crosslinking, and light scattering) 
+      and established that SaMscL is a pentamer when solubilized in Triton X-100 and 
+      C(8)E(5) detergents. However, performing similar experiments on SaMscL 
+      solubilized in LDAO, the detergent used in the crystallographic study, confirmed 
+      the tetrameric oligomerization resolved by X-ray crystallography. We further 
+      demonstrate that this stoichiometric shift is reversible by conventional 
+      detergent exchange experiments. Our results firmly establish the pentameric 
+      organization of SaMscL in vivo. Furthermore they demonstrate that detergents can 
+      alter the subunit stoichiometry of membrane protein complexes in vitro; thus, in 
+      vivo assays are necessary to firmly establish a membrane protein's true 
+      functionally relevant oligomeric state.
+FAU - Dorwart, Michael R
+AU  - Dorwart MR
+AD  - Department of Physiology, University of Texas Southwestern Medical Center at 
+      Dallas, Texas, United States of America.
+FAU - Wray, Robin
+AU  - Wray R
+FAU - Brautigam, Chad A
+AU  - Brautigam CA
+FAU - Jiang, Youxing
+AU  - Jiang Y
+FAU - Blount, Paul
+AU  - Blount P
+LA  - eng
+GR  - R01 GM061028/GM/NIGMS NIH HHS/United States
+GR  - R01 GM079179/GM/NIGMS NIH HHS/United States
+GR  - GM61028/GM/NIGMS NIH HHS/United States
+GR  - GM079179/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20101207
+PL  - United States
+TA  - PLoS Biol
+JT  - PLoS biology
+JID - 101183755
+RN  - 0 (Bacterial Proteins)
+RN  - 0 (Detergents)
+RN  - 0 (Membrane Proteins)
+SB  - IM
+MH  - Bacterial Proteins/*chemistry/metabolism
+MH  - Crystallography, X-Ray
+MH  - Detergents
+MH  - Membrane Proteins/*chemistry/metabolism
+MH  - Protein Multimerization
+MH  - Solubility
+MH  - Staphylococcus aureus/*chemistry/metabolism
+PMC - PMC2998437
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2010/12/15 06:00
+MHDA- 2011/03/25 06:00
+PMCR- 2010/12/07
+CRDT- 2010/12/15 06:00
+PHST- 2010/07/09 00:00 [received]
+PHST- 2010/10/27 00:00 [accepted]
+PHST- 2010/12/15 06:00 [entrez]
+PHST- 2010/12/15 06:00 [pubmed]
+PHST- 2011/03/25 06:00 [medline]
+PHST- 2010/12/07 00:00 [pmc-release]
+AID - 10-PLBI-RA-8359R2 [pii]
+AID - 10.1371/journal.pbio.1000555 [doi]
+PST - epublish
+SO  - PLoS Biol. 2010 Dec 7;8(12):e1000555. doi: 10.1371/journal.pbio.1000555.

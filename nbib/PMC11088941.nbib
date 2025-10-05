@@ -1,0 +1,126 @@
+PMID- 33232584
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210712
+LR  - 20240514
+IS  - 1934-8533 (Electronic)
+IS  - 1934-8525 (Print)
+IS  - 1934-8525 (Linking)
+VI  - 59
+IP  - 1
+DP  - 2020 Dec
+TI  - 3D Oral and Cervical Tissue Models for Studying Papillomavirus Host-Pathogen 
+      Interactions.
+PG  - e129
+LID - 10.1002/cpmc.129 [doi]
+AB  - Human papillomavirus (HPV) infection occurs in differentiating epithelial 
+      tissues. Cancers caused by high-risk types (e.g., HPV16 and HPV18) typically 
+      occur at oropharyngeal and anogenital anatomical sites. The HPV life cycle is 
+      differentiation-dependent, requiring tissue culture methodology that is able to 
+      recapitulate the three-dimensional (3D) stratified epithelium. Here we report two 
+      distinct and complementary methods for growing differentiating epithelial tissues 
+      that mimic many critical morphological and biochemical aspects of in vivo tissue. 
+      The first approach involves growing primary human epithelial cells on top of a 
+      dermal equivalent consisting of collagen fibers and living fibroblast cells. When 
+      these cells are grown at the liquid-air interface, differentiation occurs and 
+      allows for epithelial stratification. The second approach uses a rotating wall 
+      vessel bioreactor. The low-fluid-shear microgravity environment inside the 
+      bioreactor allows the cells to use collagen-coated microbeads as a growth 
+      scaffold and self-assemble into 3D cellular aggregates. These approaches are 
+      applied to epithelial cells derived from HPV-positive and HPV-negative oral and 
+      cervical tissues. The second part of the article introduces potential downstream 
+      applications for these 3D tissue models. We describe methods that will allow 
+      readers to start successfully culturing 3D tissues from oral and cervical cells. 
+      These tissues have been used for microscopic visualization, scanning electron 
+      microscopy, and large omics-based studies to gain insights into epithelial 
+      biology, the HPV life cycle, and host-pathogen interactions. (c) 2020 Wiley 
+      Periodicals LLC. Basic Protocol 1: Establishing human primary cell-derived 3D 
+      organotypic raft cultures Support Protocol 1: Isolation of epithelial cells from 
+      patient-derived tissues Support Protocol 2: Growth and maintenance of primary 
+      human epithelial cells in monolayer culture Support Protocol 3: PCR-based HPV 
+      screening of primary cell cultures Basic Protocol 2: Establishing human 3D 
+      cervical tissues using the rotating wall vessel bioreactor Support Protocol 4: 
+      Growth and maintenance of human A2EN cells in monolayer culture Support Protocol 
+      5: Preparation of the slow-turning lateral vessel bioreactor Support Protocol 6: 
+      Preparation of Cytodex-3 microcarrier beads Basic Protocol 3: Histological 
+      assessment of 3D organotypic raft tissues Basic Protocol 4: Spatial analysis of 
+      protein expression in 3D organotypic raft cultures Basic Protocol 5: 
+      Immunofluorescence imaging of RWV-derived 3D tissues Basic Protocol 6: 
+      Ultrastructural visualization and imaging of RWV-derived 3D tissues Basic 
+      Protocol 7: Characterization of gene expression by RT-qPCR.
+CI  - (c) 2020 Wiley Periodicals LLC.
+FAU - Jackson, Robert
+AU  - Jackson R
+AD  - School of Animal and Comparative Biomedical Sciences, University of Arizona, 
+      Tucson, Arizona.
+FAU - Maarsingh, Jason D
+AU  - Maarsingh JD
+AD  - Department of Obstetrics and Gynecology, College of Medicine-Phoenix, University 
+      of Arizona, Phoenix, Arizona.
+FAU - Herbst-Kralovetz, Melissa M
+AU  - Herbst-Kralovetz MM
+AD  - Department of Obstetrics and Gynecology, College of Medicine-Phoenix, University 
+      of Arizona, Phoenix, Arizona.
+AD  - Department of Basic Medical Sciences, College of Medicine-Phoenix, University of 
+      Arizona, Phoenix, Arizona.
+AD  - BIO5 Institute, University of Arizona, Phoenix, Arizona.
+AD  - Clinical Translational Sciences Graduate Program, University of Arizona, 
+      Phoenix/Tucson, Arizona.
+AD  - University of Arizona Cancer Center, University of Arizona, Phoenix, Arizona.
+FAU - Van Doorslaer, Koenraad
+AU  - Van Doorslaer K
+AD  - School of Animal and Comparative Biomedical Sciences, University of Arizona, 
+      Tucson, Arizona.
+AD  - BIO5 Institute, University of Arizona, Phoenix, Arizona.
+AD  - University of Arizona Cancer Center, University of Arizona, Phoenix, Arizona.
+AD  - Department of Immunobiology, University of Arizona, Tucson, Arizona.
+AD  - Cancer Biology Graduate Interdisciplinary Program, University of Arizona, Tucson, 
+      Arizona.
+AD  - Genetics Graduate Interdisciplinary Program, University of Arizona, Tucson, 
+      Arizona.
+LA  - eng
+GR  - R03 DE030211/DE/NIDCR NIH HHS/United States
+GR  - P30 CA023074/CA/NCI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PL  - United States
+TA  - Curr Protoc Microbiol
+JT  - Current protocols in microbiology
+JID - 101257113
+RN  - 9007-34-5 (Collagen)
+SB  - IM
+MH  - Bioreactors
+MH  - Cell Culture Techniques/instrumentation/*methods
+MH  - Collagen
+MH  - Epithelium/virology
+MH  - Fibroblasts
+MH  - Gene Expression
+MH  - *Host-Pathogen Interactions
+MH  - Humans
+MH  - Keratinocytes/pathology/virology
+MH  - Mouth/pathology
+MH  - Papillomaviridae/genetics
+MH  - Papillomavirus Infections/*pathology/*virology
+PMC - PMC11088941
+MID - NIHMS1991549
+OTO - NOTNLM
+OT  - 3D culture
+OT  - HPV
+OT  - bioreactor
+OT  - cervix
+OT  - host-microbe interactions
+OT  - oral
+OT  - organotypic rafts
+OT  - rotating wall vessel
+EDAT- 2020/11/25 06:00
+MHDA- 2021/07/13 06:00
+PMCR- 2024/05/12
+CRDT- 2020/11/24 17:16
+PHST- 2020/11/24 17:16 [entrez]
+PHST- 2020/11/25 06:00 [pubmed]
+PHST- 2021/07/13 06:00 [medline]
+PHST- 2024/05/12 00:00 [pmc-release]
+AID - 10.1002/cpmc.129 [doi]
+PST - ppublish
+SO  - Curr Protoc Microbiol. 2020 Dec;59(1):e129. doi: 10.1002/cpmc.129.

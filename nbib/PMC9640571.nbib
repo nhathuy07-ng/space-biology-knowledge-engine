@@ -1,0 +1,116 @@
+PMID- 36344513
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20221116
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 8
+IP  - 1
+DP  - 2022 Nov 7
+TI  - Microfluidics-integrated spaceflight hardware for measuring muscle strength of 
+      Caenorhabditis elegans on the International Space Station.
+PG  - 50
+LID - 10.1038/s41526-022-00241-4 [doi]
+LID - 50
+AB  - Caenorhabditis elegans is a low-cost genetic model that has been flown to the 
+      International Space Station to investigate the influence of microgravity on 
+      changes in the expression of genes involved in muscle maintenance. These studies 
+      showed that genes that encode muscle attachment complexes have decreased 
+      expression under microgravity. However, it remains to be answered whether the 
+      decreased expression leads to concomitant changes in animal muscle strength, 
+      specifically across multiple generations. We recently reported the NemaFlex 
+      microfluidic device for the measurement of muscle strength of C. elegans (Rahman 
+      et al., Lab Chip, 2018). In this study, we redesign our original NemaFlex device 
+      and integrate it with flow control hardware for spaceflight investigations 
+      considering mixed animal culture, constraints on astronaut time, crew safety, and 
+      on-orbit operations. The technical advances we have made include (i) a 
+      microfluidic device design that allows animals of a given size to be sorted from 
+      unsynchronized cultures and housed in individual chambers, (ii) a fluid handling 
+      protocol for injecting the suspension of animals into the microfluidic device 
+      that prevents channel clogging, introduction of bubbles, and crowding of animals 
+      in the chambers, and (iii) a custom-built worm-loading apparatus interfaced with 
+      the microfluidic device that allows easy manipulation of the worm suspension and 
+      prevents fluid leakage into the surrounding environment. Collectively, these 
+      technical advances enabled the development of new microfluidics-integrated 
+      hardware for spaceflight studies in C. elegans. Finally, we report Earth-based 
+      validation studies to test this new hardware, which has led to it being flown to 
+      the International Space Station.
+CI  - (c) 2022. The Author(s).
+FAU - Soni, Purushottam
+AU  - Soni P
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Anupom, Taslim
+AU  - Anupom T
+AD  - Department of Electrical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Lesanpezeshki, Leila
+AU  - Lesanpezeshki L
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Rahman, Mizanur
+AU  - Rahman M
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Hewitt, Jennifer E
+AU  - Hewitt JE
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Vellone, Matthew
+AU  - Vellone M
+AD  - BioServe Space Technologies, Boulder, CO, 80303, USA.
+FAU - Stodieck, Louis
+AU  - Stodieck L
+AD  - BioServe Space Technologies, Boulder, CO, 80303, USA.
+FAU - Blawzdziewicz, Jerzy
+AU  - Blawzdziewicz J
+AUID- ORCID: 0000-0002-2446-3654
+AD  - Department of Mechanical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AUID- ORCID: 0000-0003-4425-9746
+AD  - Ohio Musculoskeletal and Neurological Institute and Department of Biomedical 
+      Sciences, Ohio University, Athens, OH, 43147, USA.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, 
+      USA. siva.vanapalli@ttu.edu.
+LA  - eng
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - NNJ15GK01C/NASA | Ames Research Center/
+GR  - NNJ15GK01C/NASA | Ames Research Center/
+GR  - NNX15AL16G/NASA | Ames Research Center/
+GR  - BB/N015894/1/RCUK | Biotechnology and Biological Sciences Research Council 
+      (BBSRC)/
+PT  - Journal Article
+DEP - 20221107
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC9640571
+COIS- The authors declare no competing interests. S.A.V. and M.R. are co-founders of 
+      NemaLife Inc., which has licensed the microfluidic technology for 
+      commercialization.
+EDAT- 2022/11/08 06:00
+MHDA- 2022/11/08 06:01
+PMCR- 2022/11/07
+CRDT- 2022/11/07 23:18
+PHST- 2022/06/15 00:00 [received]
+PHST- 2022/10/12 00:00 [accepted]
+PHST- 2022/11/07 23:18 [entrez]
+PHST- 2022/11/08 06:00 [pubmed]
+PHST- 2022/11/08 06:01 [medline]
+PHST- 2022/11/07 00:00 [pmc-release]
+AID - 10.1038/s41526-022-00241-4 [pii]
+AID - 241 [pii]
+AID - 10.1038/s41526-022-00241-4 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2022 Nov 7;8(1):50. doi: 10.1038/s41526-022-00241-4.

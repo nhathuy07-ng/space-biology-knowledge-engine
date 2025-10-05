@@ -1,0 +1,167 @@
+PMID- 37523525
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230811
+LR  - 20250530
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 120
+IP  - 32
+DP  - 2023 Aug 8
+TI  - Mitochondrial sulfide promotes life span and health span through distinct 
+      mechanisms in developing versus adult treated Caenorhabditis elegans.
+PG  - e2216141120
+LID - 10.1073/pnas.2216141120 [doi]
+LID - e2216141120
+AB  - Living longer without simultaneously extending years spent in good health 
+      ("health span") is an increasing societal burden, demanding new therapeutic 
+      strategies. Hydrogen sulfide (H(2)S) can correct disease-related mitochondrial 
+      metabolic deficiencies, and supraphysiological H(2)S concentrations can pro 
+      health span. However, the efficacy and mechanisms of mitochondrion-targeted 
+      sulfide delivery molecules (mtH(2)S) administered across the adult life course 
+      are unknown. Using a Caenorhabditis elegans aging model, we compared untargeted 
+      H(2)S (NaGYY4137, 100 microM and 100 nM) and mtH(2)S (AP39, 100 nM) donor effects on 
+      life span, neuromuscular health span, and mitochondrial integrity. H(2)S donors 
+      were administered from birth or in young/middle-aged animals (day 0, 2, or 4 
+      postadulthood). RNAi pharmacogenetic interventions and transcriptomics/network 
+      analysis explored molecular events governing mtH(2)S donor-mediated health span. 
+      Developmentally administered mtH(2)S (100 nM) improved life/health span vs. 
+      equivalent untargeted H(2)S doses. mtH(2)S preserved aging mitochondrial 
+      structure, content (citrate synthase activity) and neuromuscular strength. 
+      Knockdown of H(2)S metabolism enzymes and FoxO/daf-16 prevented the positive 
+      health span effects of mtH(2)S, whereas DCAF11/wdr-23 - Nrf2/skn-1 oxidative 
+      stress protection pathways were dispensable. Health span, but not life span, 
+      increased with all adult-onset mtH(2)S treatments. Adult mtH(2)S treatment also 
+      rejuvenated aging transcriptomes by minimizing expression declines of 
+      mitochondria and cytoskeletal components, and peroxisome metabolism hub 
+      components, under mechanistic control by the elt-6/elt-3 transcription factor 
+      circuit. H(2)S health span extension likely acts at the mitochondrial level, the 
+      mechanisms of which dissociate from life span across adult vs. developmental 
+      treatment timings. The small mtH(2)S doses required for health span extension, 
+      combined with efficacy in adult animals, suggest mtH(2)S is a potential healthy 
+      aging therapeutic.
+FAU - Vintila, Adriana Raluca
+AU  - Vintila AR
+AUID- ORCID: 0000-0001-7956-7904
+AD  - Public Health and Sport Sciences, Faculty of Health and Life Sciences, University 
+      of Exeter, Exeter EX1 2LU, United Kingdom.
+FAU - Slade, Luke
+AU  - Slade L
+AUID- ORCID: 0000-0001-7660-7392
+AD  - Public Health and Sport Sciences, Faculty of Health and Life Sciences, University 
+      of Exeter, Exeter EX1 2LU, United Kingdom.
+AD  - University of Exeter Medical School, Faculty of Health and Life Sciences, 
+      University of Exeter, Exeter EX1 2LU, United Kingdom.
+FAU - Cooke, Michael
+AU  - Cooke M
+AUID- ORCID: 0000-0003-2081-3466
+AD  - Public Health and Sport Sciences, Faculty of Health and Life Sciences, University 
+      of Exeter, Exeter EX1 2LU, United Kingdom.
+AD  - Medical Research Council Versus Arthritis Centre for Musculoskeletal Ageing 
+      Research, Nottingham Biomedical Research Center, School of Medicine, Royal Derby 
+      Hospital, University of Nottingham, Derby DE22 3DT, United Kingdom.
+FAU - Willis, Craig R G
+AU  - Willis CRG
+AD  - School of Chemistry and Biosciences, Faculty of Life Sciences, University of 
+      Bradford, Bradford BD7 1DP, United Kingdom.
+FAU - Torregrossa, Roberta
+AU  - Torregrossa R
+AUID- ORCID: 0000-0002-1809-7029
+AD  - University of Exeter Medical School, Faculty of Health and Life Sciences, 
+      University of Exeter, Exeter EX1 2LU, United Kingdom.
+FAU - Rahman, Mizanur
+AU  - Rahman M
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Anupom, Taslim
+AU  - Anupom T
+AD  - Department of Electrical Engineering, Texas Tech University, Lubbock, TX 74909.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AUID- ORCID: 0000-0001-6036-1949
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409.
+FAU - Gaffney, Christopher J
+AU  - Gaffney CJ
+AUID- ORCID: 0000-0001-7990-2792
+AD  - Lancaster University Medical School, Lancaster University, Lancaster LA1 4YW, 
+      United Kingdom.
+FAU - Gharahdaghi, Nima
+AU  - Gharahdaghi N
+AD  - University of Exeter Medical School, Faculty of Health and Life Sciences, 
+      University of Exeter, Exeter EX1 2LU, United Kingdom.
+FAU - Szabo, Csaba
+AU  - Szabo C
+AUID- ORCID: 0000-0003-3110-4235
+AD  - Chair of Pharmacology, Section of Medicine, University of Fribourg, Fribourg 
+      CH-1700, Switzerland.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AUID- ORCID: 0000-0003-4425-9746
+AD  - Medical Research Council Versus Arthritis Centre for Musculoskeletal Ageing 
+      Research, Nottingham Biomedical Research Center, School of Medicine, Royal Derby 
+      Hospital, University of Nottingham, Derby DE22 3DT, United Kingdom.
+AD  - Ohio Musculoskeletal and Neurologic Institute, Heritage College of Osteopathic 
+      Medicine, Ohio University, Athens, OH 45701.
+FAU - Whiteman, Matthew
+AU  - Whiteman M
+AUID- ORCID: 0000-0002-6583-6779
+AD  - University of Exeter Medical School, Faculty of Health and Life Sciences, 
+      University of Exeter, Exeter EX1 2LU, United Kingdom.
+FAU - Etheridge, Timothy
+AU  - Etheridge T
+AUID- ORCID: 0000-0002-3588-8711
+AD  - Public Health and Sport Sciences, Faculty of Health and Life Sciences, University 
+      of Exeter, Exeter EX1 2LU, United Kingdom.
+LA  - eng
+GR  - MR/M022706/1/MRC_/Medical Research Council/United Kingdom
+GR  - MR/S002626/1/MRC_/Medical Research Council/United Kingdom
+GR  - BB/N015894/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20230731
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Sulfides)
+RN  - YY9FVM7NSN (Hydrogen Sulfide)
+RN  - 0 (elt-3 protein, C elegans)
+RN  - 0 (GATA Transcription Factors)
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans/metabolism
+MH  - *Caenorhabditis elegans Proteins/genetics/metabolism
+MH  - Longevity
+MH  - Sulfides/metabolism
+MH  - *Hydrogen Sulfide/metabolism
+MH  - Mitochondria/metabolism
+MH  - Oxidative Stress
+MH  - GATA Transcription Factors/metabolism
+PMC - PMC10410709
+OTO - NOTNLM
+OT  - H2S
+OT  - health span
+OT  - longevity
+OT  - mitochondria
+OT  - transcriptomics
+COIS- M.W. and R.T. have intellectual property (patents) on sulfide delivery molecules 
+      and their use. M.W. is a co-founder and CSO of MitoRX Therapeutics, Oxford. 
+      S.A.V. and M.R. are co-founders of NemaLife Inc., and the microfluidic devices 
+      used in this study have been licensed for commercialization. S.A.V., M.R., and 
+      T.A. are named inventors on the microfluidic devices.
+EDAT- 2023/07/31 19:15
+MHDA- 2023/08/11 06:43
+PMCR- 2023/07/31
+CRDT- 2023/07/31 15:13
+PHST- 2023/08/11 06:43 [medline]
+PHST- 2023/07/31 19:15 [pubmed]
+PHST- 2023/07/31 15:13 [entrez]
+PHST- 2023/07/31 00:00 [pmc-release]
+AID - 202216141 [pii]
+AID - 10.1073/pnas.2216141120 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2023 Aug 8;120(32):e2216141120. doi: 
+      10.1073/pnas.2216141120. Epub 2023 Jul 31.

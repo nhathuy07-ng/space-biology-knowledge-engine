@@ -1,0 +1,287 @@
+PMID- 38862464
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240615
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Secretome profiling reveals acute changes in oxidative stress, brain homeostasis, 
+      and coagulation following short-duration spaceflight.
+PG  - 4862
+LID - 10.1038/s41467-024-48841-w [doi]
+LID - 4862
+AB  - As spaceflight becomes more common with commercial crews, blood-based measures of 
+      crew health can guide both astronaut biomedicine and countermeasures. By 
+      profiling plasma proteins, metabolites, and extracellular vesicles/particles 
+      (EVPs) from the SpaceX Inspiration4 crew, we generated "spaceflight secretome 
+      profiles," which showed significant differences in coagulation, oxidative stress, 
+      and brain-enriched proteins. While >93% of differentially abundant proteins 
+      (DAPs) in vesicles and metabolites recovered within six months, the majority 
+      (73%) of plasma DAPs were still perturbed post-flight. Moreover, these proteomic 
+      alterations correlated better with peripheral blood mononuclear cells than whole 
+      blood, suggesting that immune cells contribute more DAPs than erythrocytes. 
+      Finally, to discern possible mechanisms leading to brain-enriched protein 
+      detection and blood-brain barrier (BBB) disruption, we examined protein changes 
+      in dissected brains of spaceflight mice, which showed increases in PECAM-1, a 
+      marker of BBB integrity. These data highlight how even short-duration spaceflight 
+      can disrupt human and murine physiology and identify spaceflight biomarkers that 
+      can guide countermeasure development.
+CI  - (c) 2024. The Author(s).
+FAU - Houerbi, Nadia
+AU  - Houerbi N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Batra, Richa
+AU  - Batra R
+AUID- ORCID: 0000-0003-3708-0086
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Schweickart, Annalise
+AU  - Schweickart A
+AUID- ORCID: 0000-0001-9691-3741
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA.
+FAU - Patras, Laura
+AU  - Patras L
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Department of Molecular Biology and Biotechnology, Center of Systems Biology, 
+      Biodiversity and Bioresources, Faculty of Biology and Geology, Babes-Bolyai 
+      University, Cluj-Napoca, Romania.
+FAU - Lucotti, Serena
+AU  - Lucotti S
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Department of Pharmacology, Weill Cornell Medicine, New York, NY, USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AUID- ORCID: 0009-0009-7950-2866
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Chin, Christopher
+AU  - Chin C
+AUID- ORCID: 0000-0002-2140-3197
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Narayanan, S Anand
+AU  - Narayanan SA
+AD  - Department of Nutrition & Integrative Physiology, Florida State University, 
+      Tallahassee, FL, USA.
+FAU - Guarnieri, Joseph W
+AU  - Guarnieri JW
+AD  - Center of Mitochondrial and Epigenomic Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, 19104, USA.
+FAU - Widjaja, Gabrielle
+AU  - Widjaja G
+AD  - Center of Mitochondrial and Epigenomic Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, 19104, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA.
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Tobias, Gabriel
+AU  - Tobias G
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Vatter, Fanny
+AU  - Vatter F
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Hirschberg, Jeremy Wain
+AU  - Hirschberg JW
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Kleinman, Ashley
+AU  - Kleinman A
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Chen, Qiuying
+AU  - Chen Q
+AD  - Department of Pharmacology, Weill Cornell Medicine, New York, NY, USA.
+FAU - Miller, Dawson
+AU  - Miller D
+AD  - Department of Pharmacology, Weill Cornell Medicine, New York, NY, USA.
+FAU - Gajadhar, Aaron S
+AU  - Gajadhar AS
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Williamson, Lucy
+AU  - Williamson L
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Tandel, Purvi
+AU  - Tandel P
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Yang, Qiu
+AU  - Yang Q
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Chu, Jessica
+AU  - Chu J
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Benz, Ryan
+AU  - Benz R
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Siddiqui, Asim
+AU  - Siddiqui A
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Hornburg, Daniel
+AU  - Hornburg D
+AD  - Seer, Inc., Redwood City, CA, 94065, USA.
+FAU - Gross, Steven
+AU  - Gross S
+AD  - Department of Pharmacology, Weill Cornell Medicine, New York, NY, USA.
+FAU - Shirah, Bader
+AU  - Shirah B
+AUID- ORCID: 0000-0001-6493-2155
+AD  - Department of Neuroscience, King Faisal Specialist Hospital & Research Centre, 
+      Jeddah, Saudi Arabia.
+FAU - Krumsiek, Jan
+AU  - Krumsiek J
+AUID- ORCID: 0000-0003-4734-3791
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - Space Exploration Technologies Corporation (SpaceX), Hawthorne, CA, USA.
+FAU - Mao, Xiao
+AU  - Mao X
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University Health, Loma Linda, CA, 92350, USA.
+FAU - Matei, Irina
+AU  - Matei I
+AUID- ORCID: 0000-0002-5712-8430
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA. irm2224@med.cornell.edu.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA. 
+      irm2224@med.cornell.edu.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, 10021, USA. chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - 0 (Biomarkers)
+RN  - 0 (Blood Proteins)
+RN  - 0 (Proteome)
+SB  - IM
+MH  - *Space Flight
+MH  - Animals
+MH  - Humans
+MH  - *Oxidative Stress
+MH  - *Brain/metabolism
+MH  - *Blood-Brain Barrier/metabolism
+MH  - Mice
+MH  - *Blood Coagulation/physiology
+MH  - *Homeostasis
+MH  - Male
+MH  - Secretome/metabolism
+MH  - Mice, Inbred C57BL
+MH  - Extracellular Vesicles/metabolism
+MH  - Proteomics/methods
+MH  - Biomarkers/metabolism/blood
+MH  - Female
+MH  - Adult
+MH  - Blood Proteins/metabolism
+MH  - Middle Aged
+MH  - Leukocytes, Mononuclear/metabolism
+MH  - Proteome/metabolism
+PMC - PMC11166969
+COIS- C.E.M. is a co-Founder of Cosmica Biosciences. I.M. receives research grant 
+      support/funding from Atossa Inc. A.S.G., L.W., P.T., Q.Y., J.C., R.B., A.S., and 
+      D.H. are employees of and have a financial interest in Seer Inc. and Prognomiq 
+      Inc. Jan Krumsiek holds equity in Chymia LLC and IP in PsyProtix and is cofounder 
+      of iollo. The remaining authors declare no competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:13
+PHST- 2023/11/09 00:00 [received]
+PHST- 2024/05/15 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:13 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-48841-w [pii]
+AID - 48841 [pii]
+AID - 10.1038/s41467-024-48841-w [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4862. doi: 10.1038/s41467-024-48841-w.

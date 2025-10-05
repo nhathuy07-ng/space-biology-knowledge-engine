@@ -1,0 +1,114 @@
+PMID- 34612585
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220309
+LR  - 20250530
+IS  - 2051-817X (Electronic)
+IS  - 2051-817X (Linking)
+VI  - 9
+IP  - 19
+DP  - 2021 Oct
+TI  - Hindlimb suspension in Wistar rats: Sex-based differences in muscle response.
+PG  - e15042
+LID - 10.14814/phy2.15042 [doi]
+LID - e15042
+AB  - Ground-based animal models have been used extensively to understand the effects 
+      of microgravity on various physiological systems. Among them, hindlimb suspension 
+      (HLS), developed in 1979 in rats, remains the gold-standard and allows 
+      researchers to study the consequences of total unloading of the hind limbs while 
+      inducing a cephalic fluid shift. While this model has already brought valuable 
+      insights to space biology, few studies have directly compared functional 
+      decrements in the muscles of males and females during HLS. We exposed 28 adult 
+      Wistar rats (14 males and 14 females) to 14 days of HLS or normal loading (NL) to 
+      better assess how sex impacts disuse-induced muscle deconditioning. Females 
+      better maintained muscle function during HLS than males, as shown by a more 
+      moderate reduction in grip strength at 7 days (males: -37.5 +/- 3.1%, females: 
+      -22.4 +/- 6.5%, compared to baseline), that remains stable during the second week 
+      of unloading (males: -53.3 +/- 5.7%, females: -22.4 +/- 5.5%, compared to day 0) 
+      while the males exhibit a steady decrease over time (effect of sex x loading 
+      p = 0.0002, effect of sex x time x loading p = 0.0099). This was further 
+      supported by analyzing the force production in response to a tetanic stimulus. 
+      Further functional analyses using force production were also shown to correspond 
+      to sex differences in relative loss of muscle mass and CSA. Moreover, our 
+      functional data were supported by histomorphometric analyzes, and we highlighted 
+      differences in relative muscle loss and CSA. Specifically, female rats seem to 
+      experience a lesser muscle deconditioning during disuse than males thus 
+      emphasizing the need for more studies that will assess male and female animals 
+      concomitantly to develop tailored, effective countermeasures for all astronauts.
+CI  - (c) 2021 The Authors. Physiological Reports published by Wiley Periodicals LLC on 
+      behalf of The Physiological Society and the American Physiological Society.
+FAU - Mortreux, Marie
+AU  - Mortreux M
+AUID- ORCID: 0000-0001-8567-8184
+AD  - Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical 
+      Center, Boston, Massachusetts, USA.
+FAU - Rosa-Caldwell, Megan E
+AU  - Rosa-Caldwell ME
+AD  - Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical 
+      Center, Boston, Massachusetts, USA.
+FAU - Stiehl, Ian D
+AU  - Stiehl ID
+AD  - Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical 
+      Center, Boston, Massachusetts, USA.
+AD  - Department of Physics and Astronomy, Dartmouth College, Hanover, New Hampshire, 
+      USA.
+FAU - Sung, Dong-Min
+AU  - Sung DM
+AD  - Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical 
+      Center, Boston, Massachusetts, USA.
+FAU - Thomas, Nicholas T
+AU  - Thomas NT
+AD  - Department of Athletic Training and Clinical Nutrition, University of Kentucky, 
+      Lexington, Kentucky, USA.
+FAU - Fry, Christopher S
+AU  - Fry CS
+AD  - Department of Athletic Training and Clinical Nutrition, University of Kentucky, 
+      Lexington, Kentucky, USA.
+FAU - Rutkove, Seward B
+AU  - Rutkove SB
+AD  - Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical 
+      Center, Boston, Massachusetts, USA.
+LA  - eng
+GR  - 80NSSC18K1598/NSSC/Shared Services Center NASA/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - United States
+TA  - Physiol Rep
+JT  - Physiological reports
+JID - 101607800
+SB  - IM
+MH  - Animals
+MH  - Female
+MH  - Hand Strength/*physiology
+MH  - *Hindlimb Suspension
+MH  - Male
+MH  - Muscle Strength/*physiology
+MH  - Muscle, Skeletal/*physiopathology
+MH  - Muscular Atrophy/*physiopathology
+MH  - Rats
+MH  - Rats, Wistar
+MH  - *Sex Characteristics
+PMC - PMC8493566
+OTO - NOTNLM
+OT  - ground-based
+OT  - microgravity
+OT  - muscle
+OT  - sex-based
+OT  - spaceflight
+COIS- No conflict of interest, financial, or otherwise, are declared by the authors.
+EDAT- 2021/10/07 06:00
+MHDA- 2022/03/11 06:00
+PMCR- 2021/10/06
+CRDT- 2021/10/06 08:58
+PHST- 2021/08/27 00:00 [revised]
+PHST- 2021/08/04 00:00 [received]
+PHST- 2021/08/27 00:00 [accepted]
+PHST- 2021/10/06 08:58 [entrez]
+PHST- 2021/10/07 06:00 [pubmed]
+PHST- 2022/03/11 06:00 [medline]
+PHST- 2021/10/06 00:00 [pmc-release]
+AID - PHY215042 [pii]
+AID - 10.14814/phy2.15042 [doi]
+PST - ppublish
+SO  - Physiol Rep. 2021 Oct;9(19):e15042. doi: 10.14814/phy2.15042.

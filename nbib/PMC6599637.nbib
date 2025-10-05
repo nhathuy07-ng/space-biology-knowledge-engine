@@ -1,0 +1,123 @@
+PMID- 30925135
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20191018
+LR  - 20200601
+IS  - 1938-5404 (Electronic)
+IS  - 0033-7587 (Print)
+IS  - 0033-7587 (Linking)
+VI  - 191
+IP  - 6
+DP  - 2019 Jun
+TI  - Knee and Hip Joint Cartilage Damage from Combined Spaceflight Hazards of Low-Dose 
+      Radiation Less than 1 Gy and Prolonged Hindlimb Unloading.
+PG  - 497-506
+LID - 10.1667/RR15216.1 [doi]
+AB  - Reduced weight bearing, and to a lesser extent radiation, during spaceflight have 
+      been shown as potential hazards to astronaut joint health. These hazards combined 
+      effect to the knee and hip joints are not well defined, particularly with 
+      low-dose exposure to radiation. In this study, we examined the individual and 
+      combined effects of varying low-dose radiation (</=1 Gy) and reduced weight bearing 
+      on the cartilage of the knee and hip joints. C57BL/6J mice (n = 80) were either 
+      tail suspended via hindlimb unloading (HLU) or remained full-weight bearing 
+      (ground). On day 6, each group was divided and irradiated with 0 Gy (sham), 0.1 
+      Gy, 0.5 Gy or 1.0 Gy (n = 10/group), yielding eight groups: ground-sham; 
+      ground-0.1 Gy; ground-0.5 Gy; ground-1.0 Gy; HLU-sham; HLU-0.1 Gy; HLU-0.5 Gy; 
+      and HLU-1.0 Gy. On day 30, the hindlimbs, hip cartilage and serum were collected 
+      from the mice. Significant differences were identified statistically between 
+      treatment groups and the ground-sham control group, but no significant 
+      differences were observed between HLU and/or radiation groups. Contrast-enhanced 
+      micro-computed tomography (microCECT) demonstrated decrease in volume and 
+      thickness at the weight-bearing femoral-tibial cartilage-cartilage contact point 
+      in all treatment groups compared to ground-sham. Lower collagen was observed in 
+      all groups compared to ground-sham. Circulating serum cartilage oligomeric matrix 
+      protein (sCOMP), a biomarker for ongoing cartilage degradation, was increased in 
+      all of the irradiated groups compared to ground-sham, regardless of unloading. 
+      Mass spectrometry of the cartilage lining the femoral head and subsequent 
+      Ingenuity Pathway Analysis (IPA) identified a decrease in cartilage compositional 
+      proteins indicative of osteoarthritis. Our findings demonstrate that both 
+      individually and combined, HLU and exposure to spaceflight relevant radiation 
+      doses lead to cartilage degradation of the knee and hip with expression of an 
+      arthritic phenotype. Moreover, early administration of low-dose irradiation (0.1, 
+      0.5 or 1.0 Gy) causes an active catabolic response in cartilage 24 days 
+      postirradiation. Further research is warranted with a focus on the prevention of 
+      cartilage degradation from long-term periods of reduced weight bearing and 
+      spaceflight-relevant low doses and qualities of radiation.
+FAU - Kwok, Andy T
+AU  - Kwok AT
+AD  - Departments of a Radiation Oncology.
+FAU - Moore, Joseph E
+AU  - Moore JE
+AD  - Departments of a Radiation Oncology.
+FAU - Rosas, Samuel
+AU  - Rosas S
+AD  - Departments of a Radiation Oncology.
+AD  - b Departments of Orthopaedic Surgery.
+FAU - Kerr, Bethany A
+AU  - Kerr BA
+AD  - c Departments of Cancer Biology.
+FAU - Andrews, Rachel N
+AU  - Andrews RN
+AD  - d Departments of Pathology, Section on Comparative Medicine.
+FAU - Nguyen, Callistus M
+AU  - Nguyen CM
+AD  - Departments of a Radiation Oncology.
+FAU - Lee, Jingyun
+AU  - Lee J
+AD  - e Departments of Proteomics and Metabolomics Shared Resource, Comprehensive 
+      Cancer Center.
+FAU - Furdui, Cristina M
+AU  - Furdui CM
+AD  - f Departments of Internal Medicine, Section on Molecular Medicine, Wake Forest 
+      School of Medicine, Winston-Salem, North Carolina.
+FAU - Collins, Boyce E
+AU  - Collins BE
+AD  - g Engineering Research Center for Revolutionizing Metallic Biomaterials, North 
+      Carolina A&T State University, Greensboro, North Carolina.
+FAU - Munley, Michael T
+AU  - Munley MT
+AD  - Departments of a Radiation Oncology.
+FAU - Willey, Jeffrey S
+AU  - Willey JS
+AD  - Departments of a Radiation Oncology.
+AD  - b Departments of Orthopaedic Surgery.
+LA  - eng
+GR  - P30 CA012197/CA/NCI NIH HHS/United States
+GR  - T35 OD010946/OD/NIH HHS/United States
+GR  - U19 AI067798/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190329
+PL  - United States
+TA  - Radiat Res
+JT  - Radiation research
+JID - 0401245
+SB  - IM
+MH  - Animals
+MH  - Cartilage, Articular/diagnostic imaging/*pathology/*radiation effects
+MH  - Dose-Response Relationship, Radiation
+MH  - Female
+MH  - Hindlimb Suspension/*adverse effects
+MH  - Hip Joint/*radiation effects
+MH  - Knee Joint/*radiation effects
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - *Space Flight
+MH  - Time Factors
+MH  - X-Ray Microtomography
+PMC - PMC6599637
+MID - NIHMS1034502
+EDAT- 2019/03/30 06:00
+MHDA- 2019/10/19 06:00
+PMCR- 2020/06/01
+CRDT- 2019/03/30 06:00
+PHST- 2019/03/30 06:00 [pubmed]
+PHST- 2019/10/19 06:00 [medline]
+PHST- 2019/03/30 06:00 [entrez]
+PHST- 2020/06/01 00:00 [pmc-release]
+AID - 10.1667/RR15216.1 [pii]
+AID - 10.1667/RR15216.1 [doi]
+PST - ppublish
+SO  - Radiat Res. 2019 Jun;191(6):497-506. doi: 10.1667/RR15216.1. Epub 2019 Mar 29.

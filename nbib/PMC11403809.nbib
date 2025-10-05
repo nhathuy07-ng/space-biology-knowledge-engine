@@ -1,0 +1,96 @@
+PMID- 39283686
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240916
+LR  - 20240919
+IS  - 2047-217X (Electronic)
+IS  - 2047-217X (Linking)
+VI  - 13
+DP  - 2024 Jan 2
+TI  - Celebrating 30 years of access to NASA Space Life Sciences data.
+LID - 10.1093/gigascience/giae066 [doi]
+LID - giae066
+AB  - NASA's space life sciences research programs established a decades-long legacy of 
+      enhancing our ability to safely explore the cosmos. From Skylab and the Space 
+      Shuttle Program to the NASA Balloon Program and the International Space Station 
+      National Lab, these programs generated priceless data that continue to paint a 
+      vibrant picture of life in space. These data are available to the scientific 
+      community in various data repositories, including the NASA Ames Life Sciences 
+      Data Archive (ALSDA) and NASA GeneLab. Here we recognize the 30-year anniversary 
+      of data access through ALSDA and the 10-year anniversary of GeneLab.
+CI  - Published by Oxford University Press on behalf of GigaScience 2024. This work is 
+      written by (a) US Government employee(s) and is in the public domain in the US.
+FAU - Sanders, Lauren M
+AU  - Sanders LM
+AUID- ORCID: 0000-0001-9393-0861
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Lopez, Danielle K
+AU  - Lopez DK
+AUID- ORCID: 0009-0008-3348-3041
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Wood, Alan E
+AU  - Wood AE
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Gebre, Samrawit G
+AU  - Gebre SG
+AUID- ORCID: 0000-0002-8963-4856
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AUID- ORCID: 0000-0001-7505-2743
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+LA  - eng
+GR  - BPS/
+GR  - NASA/NASA/United States
+PT  - Journal Article
+PL  - United States
+TA  - Gigascience
+JT  - GigaScience
+JID - 101596872
+SB  - IM
+MH  - *United States National Aeronautics and Space Administration
+MH  - United States
+MH  - *Biological Science Disciplines
+MH  - *Space Flight
+MH  - Databases, Factual
+MH  - Humans
+PMC - PMC11403809
+OTO - NOTNLM
+OT  - FAIR
+OT  - NASA
+OT  - data
+OT  - data archive
+OT  - omics
+OT  - open science
+OT  - space biology
+COIS- The authors declare that they have no competing interests.
+EDAT- 2024/09/17 10:46
+MHDA- 2024/09/17 10:47
+PMCR- 2024/09/16
+CRDT- 2024/09/16 12:03
+PHST- 2024/07/23 00:00 [received]
+PHST- 2024/08/13 00:00 [accepted]
+PHST- 2024/09/17 10:47 [medline]
+PHST- 2024/09/17 10:46 [pubmed]
+PHST- 2024/09/16 12:03 [entrez]
+PHST- 2024/09/16 00:00 [pmc-release]
+AID - 7758559 [pii]
+AID - giae066 [pii]
+AID - 10.1093/gigascience/giae066 [doi]
+PST - ppublish
+SO  - Gigascience. 2024 Jan 2;13:giae066. doi: 10.1093/gigascience/giae066.

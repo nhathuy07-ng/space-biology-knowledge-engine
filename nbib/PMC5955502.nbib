@@ -1,0 +1,89 @@
+PMID- 29768411
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180730
+LR  - 20211018
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 13
+IP  - 5
+DP  - 2018
+TI  - Cytoskeleton structure and total methylation of mouse cardiac and lung tissue 
+      during space flight.
+PG  - e0192643
+LID - 10.1371/journal.pone.0192643 [doi]
+LID - e0192643
+AB  - The purpose of this work was to evaluate the protein and mRNA expression levels 
+      of multiple cytoskeletal proteins in the cardiac and lung tissue of mice that 
+      were euthanized onboard the United States Orbital Segment of the International 
+      Space Station 37 days after the start of the SpaceX-4 mission (September 2014, 
+      USA). The results showed no changes in the cytoskeletal protein content in the 
+      cardiac and lung tissue of the mice, but there were significant changes in the 
+      mRNA expression levels of the associated genes, which may be due to an increase 
+      in total genome methylation. The mRNA expression levels of DNA methylases, the 
+      cytosine demethylases Tet1 and Tet3, histone acetylase and histone deacetylase 
+      did not change, and the mRNA expression level of cytosine demethylase Tet2 was 
+      significantly decreased.
+FAU - Ogneva, Irina V
+AU  - Ogneva IV
+AUID- ORCID: 0000-0003-0125-5876
+AD  - Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute 
+      of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia.
+AD  - I. M. Sechenov First Moscow State Medical University, Moscow, Russia.
+FAU - Loktev, Sergey S
+AU  - Loktev SS
+AD  - Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute 
+      of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia.
+FAU - Sychev, Vladimir N
+AU  - Sychev VN
+AD  - Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute 
+      of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia.
+LA  - eng
+SI  - Dryad/10.5061/dryad.h2j2466
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20180516
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (DNA-Binding Proteins)
+RN  - 0 (Proto-Oncogene Proteins)
+RN  - 0 (TET1 protein, mouse)
+RN  - EC 1.13.11.- (Dioxygenases)
+RN  - EC 1.13.11.- (Tet2 protein, mouse)
+RN  - EC 1.13.11.- (Tet3 protein, mouse)
+RN  - EC 2.3.1.48 (Histone Acetyltransferases)
+RN  - EC 3.5.1.98 (Histone Deacetylases)
+SB  - IM
+MH  - Animals
+MH  - Cosmic Radiation/*adverse effects
+MH  - DNA Methylation/*drug effects/genetics
+MH  - DNA-Binding Proteins/genetics/metabolism
+MH  - Dioxygenases
+MH  - Gene Expression Regulation/*radiation effects
+MH  - Heart/*physiology/radiation effects
+MH  - Histone Acetyltransferases/genetics/metabolism
+MH  - Histone Deacetylases/genetics/metabolism
+MH  - Lung/*metabolism/radiation effects
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Proto-Oncogene Proteins/genetics/metabolism
+MH  - *Space Flight
+PMC - PMC5955502
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2018/05/17 06:00
+MHDA- 2018/07/31 06:00
+PMCR- 2018/05/16
+CRDT- 2018/05/17 06:00
+PHST- 2017/03/04 00:00 [received]
+PHST- 2018/01/26 00:00 [accepted]
+PHST- 2018/05/17 06:00 [entrez]
+PHST- 2018/05/17 06:00 [pubmed]
+PHST- 2018/07/31 06:00 [medline]
+PHST- 2018/05/16 00:00 [pmc-release]
+AID - PONE-D-17-08638 [pii]
+AID - 10.1371/journal.pone.0192643 [doi]
+PST - epublish
+SO  - PLoS One. 2018 May 16;13(5):e0192643. doi: 10.1371/journal.pone.0192643. 
+      eCollection 2018.

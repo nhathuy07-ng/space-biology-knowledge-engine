@@ -1,0 +1,145 @@
+PMID- 37568226
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231123
+IS  - 2210-6340 (Print)
+IS  - 2210-6359 (Electronic)
+IS  - 2210-6340 (Linking)
+VI  - 14
+IP  - 1
+DP  - 2023 Aug 11
+TI  - Genomic characterization and radiation tolerance of Naganishia kalamii sp. nov. 
+      and Cystobasidium onofrii sp. nov. from Mars 2020 mission assembly facilities.
+PG  - 15
+LID - 10.1186/s43008-023-00119-4 [doi]
+LID - 15
+AB  - During the construction and assembly of the Mars 2020 mission components at two 
+      different NASA cleanrooms, several fungal strains were isolated. Based on their 
+      colony morphology, two strains that showed yeast-like appearance were further 
+      characterized for their phylogenetic position. The species-level classification 
+      of these two novel strains, using traditional colony and cell morphology methods 
+      combined with the phylogenetic reconstructions using multi-locus sequence 
+      analysis (MLSA) based on several gene loci (ITS, LSU, SSU, RPB1, RPB2, CYTB and 
+      TEF1), and whole genome sequencing (WGS) was carried out. This polyphasic 
+      taxonomic approach supported the conclusion that the two basidiomycetous yeasts 
+      belong to hitherto undescribed species. The strain FJI-L2-BK-P3(T), isolated from 
+      the Jet Propulsion Laboratory Spacecraft Assembly Facility, was placed in the 
+      Naganishia albida clade (Filobasidiales, Tremellomycetes), but is genetically and 
+      physiologically different from other members of the clade. Another yeast strain 
+      FKI-L6-BK-PAB1(T), isolated from the Kennedy Space Center Payload Hazardous and 
+      Servicing Facility, was placed in the genus Cystobasidium (Cystobasidiales, 
+      Cystobasidiomycetes) and is distantly related to C. benthicum. Here we propose 
+      two novel species with the type strains, Naganishia kalamii sp. nov. 
+      (FJI-L2-BK-P3(T) = NRRL 64466 = DSM 115730) and Cystobasidium onofrii sp. nov. 
+      (FKI-L6-BK-PAB1(T) = NRRL 64426 = DSM 114625). The phylogenetic analyses revealed 
+      that single gene phylogenies (ITS or LSU) were not conclusive, and MLSA and 
+      WGS-based phylogenies were more advantageous for species discrimination in the 
+      two genera. The genomic analysis predicted proteins associated with dehydration 
+      and desiccation stress-response and the presence of genes that are directly 
+      related to osmotolerance and psychrotolerance in both novel yeasts described. 
+      Cells of these two newly-described yeasts were exposed to UV-C radiation and 
+      compared with N. onofrii, an extremophilic UV-C resistant cold-adapted Alpine 
+      yeast. Both novel species were UV resistant, emphasizing the need for collecting 
+      and characterizing extremotolerant microbes, including yeasts, to improve 
+      microbial reduction techniques used in NASA planetary protection programs.
+CI  - (c) 2023. International Mycological Association.
+FAU - Leo, Patrick
+AU  - Leo P
+AD  - Department of Environmental Sciences, Informatics and Statistics, University Ca' 
+      Foscari of Venice, Via Torino 155, 30172, Mestre, Italy.
+AD  - Department of Ecological and Biological Sciences, University of Tuscia, Largo 
+      dell'universita snc, 01100, Viterbo, Italy.
+AD  - NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 245-103, 4800 Oak Grove Dr., Pasadena, 
+      CA, 91109, USA.
+FAU - de Melo Texeira, Marcus
+AU  - de Melo Texeira M
+AD  - Pathogen and Microbiome Institute, Northern Arizona University, Flagstaff, AZ, 
+      86011, USA.
+AD  - Nucleo de Medicina Tropical, Faculdade de Medicina, Universidade de Brasilia, 
+      Brasilia, 70910-900, Brazil.
+FAU - Chander, Atul M
+AU  - Chander AM
+AD  - NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 245-103, 4800 Oak Grove Dr., Pasadena, 
+      CA, 91109, USA.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 245-104, 4800 Oak Grove Dr., Pasadena, 
+      CA, 91109, USA.
+FAU - Simpson, Anna C
+AU  - Simpson AC
+AD  - NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 245-103, 4800 Oak Grove Dr., Pasadena, 
+      CA, 91109, USA.
+FAU - Yurkov, Andrey
+AU  - Yurkov A
+AD  - Leibniz Institute DSMZ-German Collection of Microorganisms and Cell Cultures, 
+      Brunswick, Germany.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AUID- ORCID: 0000-0002-1142-9684
+AD  - Blue Marble Space Institute of Science, Exobiology Branch, NASA Ames Research 
+      Center, PO BOX 1 MS 239/4, Moffett Field, CA, 94035, USA.
+AD  - Space Research Within Reach, San Francisco, CA, 941110, USA.
+FAU - Stajich, Jason E
+AU  - Stajich JE
+AD  - Department of Microbiology and Plant Pathology, University of CA-Riverside, 
+      Riverside, CA, 92521, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics and the WorldQuant Initiative for 
+      Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-8724-8177
+AD  - NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 245-104, 4800 Oak Grove Dr., Pasadena, 
+      CA, 91109, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+GR  - 18-PPR18-0011/NNH18ZDA001N-PPR/
+PT  - Journal Article
+DEP - 20230811
+PL  - Bulgaria
+TA  - IMA Fungus
+JT  - IMA fungus
+JID - 101557546
+PMC - PMC10422843
+OTO - NOTNLM
+OT  - 2 new species
+OT  - Cystobasidium onofrii
+OT  - Extremophiles
+OT  - Mars 2020 mission
+OT  - NASA cleanrooms
+OT  - Naganishia kalamii
+OT  - UV resistance
+COIS- The author(s) declare that there are no conflicts of interest. This manuscript 
+      was prepared as an account of work sponsored by NASA, an agency of the US 
+      Government. The US Government, NASA, California Institute of Technology, Jet 
+      Propulsion Laboratory, and their employees make no warranty, expressed or 
+      implied, or assume any liability or responsibility for the accuracy, 
+      completeness, or usefulness of information, apparatus, product, or process 
+      disclosed in this manuscript, or represents that its use would not infringe upon 
+      privately held rights. The use of, and references to any commercial product, 
+      process, or service does not necessarily constitute or imply endorsement, 
+      recommendation, or favoring by the US Government, NASA, California Institute of 
+      Technology, or Jet Propulsion Laboratory. Views and opinions presented herein by 
+      the authors of this manuscript do not necessarily reflect those of the US 
+      Government, NASA, California Institute of Technology, or Jet Propulsion 
+      Laboratory, and shall not be used for advertisements or product endorsements.
+EDAT- 2023/08/12 10:42
+MHDA- 2023/08/12 10:43
+PMCR- 2023/08/11
+CRDT- 2023/08/11 23:39
+PHST- 2023/03/20 00:00 [received]
+PHST- 2023/06/20 00:00 [accepted]
+PHST- 2023/08/12 10:43 [medline]
+PHST- 2023/08/12 10:42 [pubmed]
+PHST- 2023/08/11 23:39 [entrez]
+PHST- 2023/08/11 00:00 [pmc-release]
+AID - 10.1186/s43008-023-00119-4 [pii]
+AID - 119 [pii]
+AID - 10.1186/s43008-023-00119-4 [doi]
+PST - epublish
+SO  - IMA Fungus. 2023 Aug 11;14(1):15. doi: 10.1186/s43008-023-00119-4.
