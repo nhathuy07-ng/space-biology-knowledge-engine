@@ -1,0 +1,109 @@
+PMID- 38089794
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20241015
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 14
+DP  - 2023
+TI  - Integrative transcriptomics and proteomics profiling of Arabidopsis thaliana 
+      elucidates novel mechanisms underlying spaceflight adaptation.
+PG  - 1260429
+LID - 10.3389/fpls.2023.1260429 [doi]
+LID - 1260429
+AB  - Spaceflight presents a unique environment with complex stressors, including 
+      microgravity and radiation, that can influence plant physiology at molecular 
+      levels. Combining transcriptomics and proteomics approaches, this research gives 
+      insights into the coordination of transcriptome and proteome in Arabidopsis' 
+      molecular and physiological responses to Spaceflight environmental stress. 
+      Arabidopsis seedlings were germinated and grown in microgravity (microg) aboard the 
+      International Space Station (ISS) in NASA Biological Research in Canisters - 
+      Light Emitting Diode (BRIC LED) hardware, with the ground control established on 
+      Earth. At 10 days old, seedlings were frozen in RNA-later and returned to Earth. 
+      RNA-seq transcriptomics and TMT-labeled LC-MS/MS proteomic analysis of cellular 
+      fractionates from the plant tissues suggest the alteration of the photosynthetic 
+      machinery (PSII and PSI) in spaceflight, with the plant shifting photosystem 
+      core-regulatory proteins in an organ-specific manner to adapt to the microgravity 
+      environment. An overview of the ribosome, spliceosome, and proteasome activities 
+      in spaceflight revealed a significant abundance of transcripts and proteins 
+      involved in protease binding, nuclease activities, and mRNA binding in 
+      spaceflight, while those involved in tRNA binding, exoribonuclease activity, and 
+      RNA helicase activity were less abundant in spaceflight. CELLULOSE SYNTHASES 
+      (CESA1, CESA3, CESA5, CESA7) and CELLULOSE-LIKE PROTEINS (CSLE1, CSLG3), involved 
+      in cellulose deposition and TUBULIN COFACTOR B (TFCB) had reduced abundance in 
+      spaceflight. This contrasts with the increased expression of UDP-ARABINOPYRANOSE 
+      MUTASEs, involved in the biosynthesis of cell wall non-cellulosic 
+      polysaccharides, in spaceflight. Both transcripts and proteome suggested an 
+      altered polar auxin redistribution, lipid, and ionic intracellular transportation 
+      in spaceflight. Analyses also suggest an increased metabolic energy requirement 
+      for plants in Space than on Earth, hence, the activation of several shunt 
+      metabolic pathways. This study provides novel insights, based on integrated RNA 
+      and protein data, on how plants adapt to the spaceflight environment and it is a 
+      step further at achieving sustainable crop production in Space.
+CI  - Copyright (c) 2023 Olanrewaju, Haveman, Naldrett, Paul, Ferl and Wyatt.
+FAU - Olanrewaju, Gbolaga O
+AU  - Olanrewaju GO
+AD  - Interdisciplinary Molecular and Cellular Biology Program, Ohio University, 
+      Athens, OH, United States.
+AD  - Department of Environmental and Plant Biology, Ohio University Athens, OH, United 
+      States.
+FAU - Haveman, Natasha J
+AU  - Haveman NJ
+AD  - NASA Utilization & Life Sciences Office (UB-A), Kennedy Space Center, Merritt 
+      Island, FL, United States.
+FAU - Naldrett, Michael J
+AU  - Naldrett MJ
+AD  - Proteomics & Metabolomics Facility, Nebraska Center for Biotechnology, University 
+      of Nebraska-Lincoln, Lincoln, NE, United States.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, FL, 
+      United States.
+AD  - Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL, United States.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Department of Horticultural Sciences, University of Florida, Gainesville, FL, 
+      United States.
+AD  - Office of Research, University of Florida, Gainesville, FL, United States.
+FAU - Wyatt, Sarah E
+AU  - Wyatt SE
+AD  - Interdisciplinary Molecular and Cellular Biology Program, Ohio University, 
+      Athens, OH, United States.
+AD  - Department of Environmental and Plant Biology, Ohio University Athens, OH, United 
+      States.
+LA  - eng
+PT  - Journal Article
+DEP - 20231127
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC10712242
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - BRIC LED
+OT  - International Space Station
+OT  - RNAseq
+OT  - TMT
+OT  - gravitropism
+OT  - proteomics
+OT  - spaceflight
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2023/12/13 18:42
+MHDA- 2023/12/13 18:43
+PMCR- 2023/01/01
+CRDT- 2023/12/13 12:58
+PHST- 2023/07/17 00:00 [received]
+PHST- 2023/11/08 00:00 [accepted]
+PHST- 2023/12/13 18:43 [medline]
+PHST- 2023/12/13 18:42 [pubmed]
+PHST- 2023/12/13 12:58 [entrez]
+PHST- 2023/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2023.1260429 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2023 Nov 27;14:1260429. doi: 10.3389/fpls.2023.1260429. 
+      eCollection 2023.

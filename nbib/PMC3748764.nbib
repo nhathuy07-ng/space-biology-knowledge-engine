@@ -1,0 +1,93 @@
+PMID- 23805000
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20140514
+LR  - 20211021
+IS  - 1096-0929 (Electronic)
+IS  - 1096-6080 (Print)
+IS  - 1096-0929 (Linking)
+VI  - 135
+IP  - 1
+DP  - 2013 Sep
+TI  - Multiparameter behavioral analyses provide insights to mechanisms of cyanide 
+      resistance in Caenorhabditis elegans.
+PG  - 156-68
+LID - 10.1093/toxsci/kft138 [doi]
+AB  - Environmental toxicants influence development, behavior, and ultimately survival. 
+      The nematode Caenorhabditis elegans has proven to be an exceptionally powerful 
+      model for toxicological studies. Here, we develop novel technologies to describe 
+      the effects of cyanide toxicity with high spatiotemporal resolution. Importantly, 
+      we use these methods to examine the genetic underpinnings of cyanide resistance. 
+      Caenorhabditis elegans that lack the EGL-9 oxygen sensing enzyme have been shown 
+      to be resistant to hydrogen cyanide (HCN) gas produced by the pathogen 
+      Pseudomonas aeruginosa PAO1. We demonstrate that the cyanide resistance exhibited 
+      by egl-9 mutants is completely dependent on the HIF-1 hypoxia-inducible factor 
+      and is mediated by the cysl-2 cysteine synthase, which likely functions in 
+      metabolic pathways that inactivate cyanide. Further, the expression of cysl-2 
+      correlates with the degree of cyanide resistance exhibited in each genetic 
+      background. We find that each mutant exhibits similar relative resistance to HCN 
+      gas on plates or to aqueous potassium cyanide in microfluidic chambers. The 
+      design of the microfluidic devices, in combination with real-time imaging, 
+      addresses a series of challenges presented by mutant phenotypes and by the 
+      chemical nature of the toxicant. The microfluidic assay produces a set of 
+      behavioral parameters with increased resolution that describe cyanide toxicity 
+      and resistance in C. elegans, and this is particularly useful in analyzing subtle 
+      phenotypes. These multiparameter analyses of C. elegans behavior hold great 
+      potential as a means to monitor the effects of toxicants or chemical 
+      interventions in real time and to study the biological networks that underpin 
+      toxicant resistance.
+FAU - Saldanha, Jenifer N
+AU  - Saldanha JN
+AD  - Department of Genetics, Development and Cell Biology, Iowa State University, 
+      Ames, Iowa 50011, USA.
+FAU - Parashar, Archana
+AU  - Parashar A
+FAU - Pandey, Santosh
+AU  - Pandey S
+FAU - Powell-Coffman, Jo Anne
+AU  - Powell-Coffman JA
+LA  - eng
+GR  - R01GM078424/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20130626
+PL  - United States
+TA  - Toxicol Sci
+JT  - Toxicological sciences : an official journal of the Society of Toxicology
+JID - 9805461
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Egl-9 protein, C elegans)
+RN  - 0 (Hypoxia-Inducible Factor 1)
+RN  - 2WTB3V159F (Hydrogen Cyanide)
+RN  - EC 2.5.1.47 (Cysteine Synthase)
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans/*drug effects
+MH  - Caenorhabditis elegans Proteins/genetics/physiology
+MH  - Cysteine Synthase/physiology
+MH  - Drug Resistance
+MH  - Hydrogen Cyanide/*toxicity
+MH  - Hypoxia-Inducible Factor 1/physiology
+MH  - Microfluidic Analytical Techniques
+MH  - Mutation
+PMC - PMC3748764
+OTO - NOTNLM
+OT  - Caenorhabditis elegans
+OT  - cyanide toxicity
+OT  - hypoxia-inducible factor
+OT  - microfluidics
+OT  - transcription factor.
+EDAT- 2013/06/28 06:00
+MHDA- 2014/05/16 06:00
+PMCR- 2014/09/01
+CRDT- 2013/06/28 06:00
+PHST- 2013/06/28 06:00 [entrez]
+PHST- 2013/06/28 06:00 [pubmed]
+PHST- 2014/05/16 06:00 [medline]
+PHST- 2014/09/01 00:00 [pmc-release]
+AID - kft138 [pii]
+AID - 10.1093/toxsci/kft138 [doi]
+PST - ppublish
+SO  - Toxicol Sci. 2013 Sep;135(1):156-68. doi: 10.1093/toxsci/kft138. Epub 2013 Jun 
+      26.

@@ -1,0 +1,581 @@
+PMID- 38862484
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20250530
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Cosmic kidney disease: an integrated pan-omic, physiological and morphological 
+      study into spaceflight-induced renal dysfunction.
+PG  - 4923
+LID - 10.1038/s41467-024-49212-1 [doi]
+LID - 4923
+AB  - Missions into Deep Space are planned this decade. Yet the health consequences of 
+      exposure to microgravity and galactic cosmic radiation (GCR) over years-long 
+      missions on indispensable visceral organs such as the kidney are largely 
+      unexplored. We performed biomolecular (epigenomic, transcriptomic, proteomic, 
+      epiproteomic, metabolomic, metagenomic), clinical chemistry (electrolytes, 
+      endocrinology, biochemistry) and morphometry (histology, 3D imaging, miRNA-ISH, 
+      tissue weights) analyses using samples and datasets available from 11 
+      spaceflight-exposed mouse and 5 human, 1 simulated microgravity rat and 4 
+      simulated GCR-exposed mouse missions. We found that spaceflight induces: 1) renal 
+      transporter dephosphorylation which may indicate astronauts' increased risk of 
+      nephrolithiasis is in part a primary renal phenomenon rather than solely a 
+      secondary consequence of bone loss; 2) remodelling of the nephron that results in 
+      expansion of distal convoluted tubule size but loss of overall tubule density; 3) 
+      renal damage and dysfunction when exposed to a Mars roundtrip dose-equivalent of 
+      simulated GCR.
+CI  - (c) 2024. The Author(s).
+FAU - Siew, Keith
+AU  - Siew K
+AUID- ORCID: 0000-0002-6502-5095
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK. k.siew@ucl.ac.uk.
+FAU - Nestler, Kevin A
+AU  - Nestler KA
+AD  - The Institute for Biomedical Sciences (IBS), The George Washington University, 
+      Washington, DC, USA.
+FAU - Nelson, Charlotte
+AU  - Nelson C
+AUID- ORCID: 0000-0002-3687-1102
+AD  - Weill Institute for Neurosciences, Department of Neurology, University of 
+      California San Francisco, San Francisco, CA, USA.
+FAU - D'Ambrosio, Viola
+AU  - D'Ambrosio V
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+AD  - Department of Experimental and Translational Medicine, Universita Cattolica del 
+      Sacro Cuore di Roma, Rome, Italy.
+FAU - Zhong, Chutong
+AU  - Zhong C
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+FAU - Li, Zhongwang
+AU  - Li Z
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+AD  - Centre for Advanced Biomedical Imaging, University College London, London, UK.
+AD  - Centre for Computational Medicine, University College London, London, UK.
+FAU - Grillo, Alessandra
+AU  - Grillo A
+AUID- ORCID: 0000-0001-6482-8796
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+FAU - Wan, Elizabeth R
+AU  - Wan ER
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK.
+FAU - Patel, Vaksha
+AU  - Patel V
+AD  - Department of Renal Medicine, University College London, London, UK.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Institute for Computational Biomedicine, Weill Cornell Medical College, New York, 
+      NY, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Institute for Computational Biomedicine, Weill Cornell Medical College, New York, 
+      NY, USA.
+FAU - Yun, Sanghee
+AU  - Yun S
+AUID- ORCID: 0000-0001-7505-0836
+AD  - University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, USA.
+AD  - Department of Anesthesiology and Critical Care Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+FAU - Vaughan, Michael B
+AU  - Vaughan MB
+AUID- ORCID: 0000-0002-9979-1265
+AD  - School of Medicine, College of Medicine and Health, University College Cork, 
+      Cork, Ireland.
+AD  - Tissue Engineering and Biomaterials Group, Ghent University, Ghent, Belgium.
+AD  - Center for Medical Genetics, Department of Biomolecular Medicine, Ghent 
+      University, Ghent, Belgium.
+FAU - Cheshire, Chris
+AU  - Cheshire C
+AD  - Bioinformatics and Computational Biology Laboratory, The Francis Crick Institute, 
+      London, UK.
+FAU - Cubitt, Laura
+AU  - Cubitt L
+AUID- ORCID: 0000-0003-1948-6795
+AD  - Applied Biotechnology Laboratory, The Francis Crick Institute, London, UK.
+FAU - Broni-Tabi, Jessica
+AU  - Broni-Tabi J
+AD  - Sainsbury Wellcome Centre for Neural Circuits and Behaviour, University College 
+      London, London, UK.
+FAU - Al-Jaber, Maneera Yousef
+AU  - Al-Jaber MY
+AUID- ORCID: 0000-0002-5051-7345
+AD  - Anti-Doping Laboratory Qatar, Doha, Qatar.
+FAU - Boyko, Valery
+AU  - Boyko V
+AUID- ORCID: 0000-0002-3724-9294
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Institute for Computational Biomedicine, Weill Cornell Medical College, New York, 
+      NY, USA.
+FAU - Barker, Peter
+AU  - Barker P
+AD  - MRC MDU Mouse Biochemistry Laboratory, University of Cambridge, Cambridge, UK.
+FAU - Arif, Shehbeel
+AU  - Arif S
+AD  - Center for Data Driven Discovery in Biomedicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+AD  - Division of Neurosurgery, Children's Hospital of Philadelphia, Philadelphia, PA, 
+      USA.
+FAU - Afsari, Fatemeh
+AU  - Afsari F
+AD  - Department of Medicine-Nephrology & Intelligent Critical Care Center, University 
+      of Florida, Gainesville, FL, USA.
+FAU - Allen, Noah
+AU  - Allen N
+AUID- ORCID: 0000-0003-0998-8337
+AD  - Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, 
+      USA.
+FAU - Al-Maadheed, Mohammed
+AU  - Al-Maadheed M
+AD  - Anti-Doping Laboratory Qatar, Doha, Qatar.
+AD  - Centre of Metabolism and Inflammation, University College London, London, UK.
+FAU - Altinok, Selin
+AU  - Altinok S
+AD  - School of Medicine, The University of North Carolina at Chapel Hill, Chapel Hill, 
+      NC, USA.
+FAU - Bah, Nourdine
+AU  - Bah N
+AD  - Applied Biotechnology Laboratory, The Francis Crick Institute, London, UK.
+FAU - Border, Samuel
+AU  - Border S
+AD  - Department of Medicine-Nephrology & Intelligent Critical Care Center, University 
+      of Florida, Gainesville, FL, USA.
+FAU - Brown, Amanda L
+AU  - Brown AL
+AD  - Pharmacology, The University of North Carolina at Chapel Hill, Chapel Hill, NC, 
+      USA.
+FAU - Burling, Keith
+AU  - Burling K
+AD  - MRC MDU Mouse Biochemistry Laboratory, University of Cambridge, Cambridge, UK.
+FAU - Cheng-Campbell, Margareth
+AU  - Cheng-Campbell M
+AD  - Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, 
+      USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+FAU - Colon, Lorianna M
+AU  - Colon LM
+AD  - Department of Anesthesiology and Critical Care Medicine, Children's Hospital of 
+      Philadelphia Research Institute, Philadelphia, PA, USA.
+FAU - Degoricija, Lovorka
+AU  - Degoricija L
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Figg, Nichola
+AU  - Figg N
+AD  - Department of Medicine, University of Cambridge, Cambridge, UK.
+FAU - Finch, Rebecca
+AU  - Finch R
+AD  - School of Health, Science and Wellbeing, Staffordshire University, 
+      Stoke-on-Trent, UK.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medical College, New York, 
+      NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medical College, New York, NY, USA.
+FAU - Faridi, Pouya
+AU  - Faridi P
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - French, Alison
+AU  - French A
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Gebre, Samrawit
+AU  - Gebre S
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Gordon, Peter
+AU  - Gordon P
+AD  - Sainsbury Wellcome Centre for Neural Circuits and Behaviour, University College 
+      London, London, UK.
+FAU - Houerbi, Nadia
+AU  - Houerbi N
+AD  - Physiology, Biophysics & Systems Biology, Weill Cornell Medical College, New 
+      York, NY, USA.
+FAU - Valipour Kahrood, Hossein
+AU  - Valipour Kahrood H
+AUID- ORCID: 0000-0003-4166-0382
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+AD  - Monash Bioinformatics Platform, Monash Biomedicine Discovery Institute, Monash 
+      University, Clayton, VIC, Australia.
+FAU - Kiffer, Frederico C
+AU  - Kiffer FC
+AUID- ORCID: 0000-0001-5269-3951
+AD  - Department of Anesthesiology and Critical Care Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+FAU - Klosinska, Aleksandra S
+AU  - Klosinska AS
+AD  - Division of Experimental Medicine & Immunotherapeutics (EMIT), Department of 
+      Medicine, University of Cambridge, Cambridge, UK.
+FAU - Kubik, Angela
+AU  - Kubik A
+AD  - Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, 
+      USA.
+FAU - Lee, Han-Chung
+AU  - Lee HC
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - Li, Yinghui
+AU  - Li Y
+AUID- ORCID: 0000-0002-9294-4652
+AD  - State Key Laboratory of Space Medicine Fundamentals and Application, China 
+      Astronaut Research and Training Center, Beijing, China.
+FAU - Lucarelli, Nicholas
+AU  - Lucarelli N
+AD  - Department of Medicine-Nephrology & Intelligent Critical Care Center, University 
+      of Florida, Gainesville, FL, USA.
+FAU - Marullo, Anthony L
+AU  - Marullo AL
+AUID- ORCID: 0000-0002-1460-7167
+AD  - School of Medicine, College of Medicine and Health, University College Cork, 
+      Cork, Ireland.
+FAU - Matei, Irina
+AU  - Matei I
+AUID- ORCID: 0000-0002-5712-8430
+AD  - Cornell Center for Immunology, Cornell University, Ithaca, NY, USA.
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Meyer Cancer Center, Weill Cornell Medical College, New York, NY, USA.
+FAU - McCann, Colleen M
+AU  - McCann CM
+AD  - Pharmacology, The University of North Carolina at Chapel Hill, Chapel Hill, NC, 
+      USA.
+FAU - Mimar, Sayat
+AU  - Mimar S
+AD  - Department of Medicine-Nephrology & Intelligent Critical Care Center, University 
+      of Florida, Gainesville, FL, USA.
+FAU - Naglah, Ahmed
+AU  - Naglah A
+AD  - Department of Medicine-Nephrology & Intelligent Critical Care Center, University 
+      of Florida, Gainesville, FL, USA.
+FAU - Nicod, Jerome
+AU  - Nicod J
+AUID- ORCID: 0000-0003-2459-3480
+AD  - Advanced Sequencing Facility, The Francis Crick Institute, London, UK.
+FAU - O'Shaughnessy, Kevin M
+AU  - O'Shaughnessy KM
+AUID- ORCID: 0000-0002-1476-7566
+AD  - Division of Experimental Medicine & Immunotherapeutics (EMIT), Department of 
+      Medicine, University of Cambridge, Cambridge, UK.
+FAU - Oliveira, Lorraine Christine De
+AU  - Oliveira LC
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+AD  - Federal University of Sao Paulo (UNIFESP), Sao Paulo, Brazil.
+FAU - Oswalt, Leah
+AU  - Oswalt L
+AUID- ORCID: 0000-0001-7097-0801
+AD  - Pharmacology, The University of North Carolina at Chapel Hill, Chapel Hill, NC, 
+      USA.
+FAU - Patras, Laura Ioana
+AU  - Patras LI
+AD  - Pediatrics, Weill Cornell Medical College, New York, NY, USA.
+FAU - Lai Polo, San-Huei
+AU  - Lai Polo SH
+AUID- ORCID: 0000-0003-1460-6647
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Rodriguez-Lopez, Maria
+AU  - Rodriguez-Lopez M
+AUID- ORCID: 0000-0002-2066-0589
+AD  - Advanced Sequencing Facility, The Francis Crick Institute, London, UK.
+FAU - Roufosse, Candice
+AU  - Roufosse C
+AUID- ORCID: 0000-0002-6490-4290
+AD  - Department of Immunology and Inflammation, Imperial College London, London, UK.
+FAU - Sadeghi-Alavijeh, Omid
+AU  - Sadeghi-Alavijeh O
+AD  - Department of Renal Medicine, University College London, London, UK.
+FAU - Sanchez-Hodge, Rebekah
+AU  - Sanchez-Hodge R
+AD  - Pharmacology, The University of North Carolina at Chapel Hill, Chapel Hill, NC, 
+      USA.
+FAU - Paul, Anindya S
+AU  - Paul AS
+AD  - Department of Medicine-Nephrology & Intelligent Critical Care Center, University 
+      of Florida, Gainesville, FL, USA.
+FAU - Schittenhelm, Ralf Bernd
+AU  - Schittenhelm RB
+AUID- ORCID: 0000-0001-8738-1878
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - Schweickart, Annalise
+AU  - Schweickart A
+AUID- ORCID: 0000-0001-9691-3741
+AD  - Institute for Computational Biomedicine, Weill Cornell Medical College, New York, 
+      NY, USA.
+AD  - Englander Institute for Precision Medicine, Weill Cornell Medical College, New 
+      York, NY, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Choy Lim Kam Sian, Terry Chin
+AU  - Choy Lim Kam Sian TC
+AUID- ORCID: 0000-0001-7038-1214
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - da Silveira, Willian A
+AU  - da Silveira WA
+AD  - School of Health, Science and Wellbeing, Staffordshire University, 
+      Stoke-on-Trent, UK.
+AD  - International Space University, 67400, Illkirch-Graffenstaden, France.
+FAU - Slawinski, Hubert
+AU  - Slawinski H
+AUID- ORCID: 0000-0002-8996-8477
+AD  - Advanced Sequencing Facility, The Francis Crick Institute, London, UK.
+FAU - Snell, Daniel
+AU  - Snell D
+AUID- ORCID: 0000-0002-0105-8437
+AD  - Advanced Sequencing Facility, The Francis Crick Institute, London, UK.
+FAU - Sosa, Julio
+AU  - Sosa J
+AUID- ORCID: 0000-0001-5516-5724
+AD  - University Health Network, Toronto, ON, Canada.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Tabetah, Marshall
+AU  - Tabetah M
+AUID- ORCID: 0000-0002-1651-7659
+AD  - Department of Agricultural and Biological Engineering, Purdue University, West 
+      Lafayette, IN, USA.
+FAU - Tanuwidjaya, Erwin
+AU  - Tanuwidjaya E
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - Walker-Samuel, Simon
+AU  - Walker-Samuel S
+AUID- ORCID: 0000-0003-3530-9166
+AD  - Centre for Advanced Biomedical Imaging, University College London, London, UK.
+AD  - Centre for Computational Medicine, University College London, London, UK.
+FAU - Yang, Xiaoping
+AU  - Yang X
+AD  - Proteomics, King's College London, London, UK.
+FAU - Yasmin
+AU  - Yasmin
+AD  - Division of Experimental Medicine & Immunotherapeutics (EMIT), Department of 
+      Medicine, University of Cambridge, Cambridge, UK.
+FAU - Zhang, Haijian
+AU  - Zhang H
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - Godovac-Zimmermann, Jasminka
+AU  - Godovac-Zimmermann J
+AUID- ORCID: 0000-0002-6820-4128
+AD  - Department of Renal Medicine, University College London, London, UK.
+FAU - Sarder, Pinaki
+AU  - Sarder P
+AD  - Department of Medicine-Quantitative Health Section, University of Florida, 
+      Gainesville, FL, USA.
+AD  - Departments of Biomedical Engineering and Electrical and Computer Engineering, 
+      University of Florida, Gainesville, FL, USA.
+FAU - Sanders, Lauren M
+AU  - Sanders LM
+AUID- ORCID: 0000-0001-9393-0861
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Campbell, Robert A A
+AU  - Campbell RAA
+AD  - Sainsbury Wellcome Centre for Neural Circuits and Behaviour, University College 
+      London, London, UK.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AUID- ORCID: 0000-0002-1142-9684
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+AD  - Space Research Within Reach, San Francisco, CA, USA.
+AD  - Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+FAU - Mohamed-Alis, Vidya
+AU  - Mohamed-Alis V
+AD  - Anti-Doping Laboratory Qatar, Doha, Qatar.
+AD  - Centre of Metabolism and Inflammation, University College London, London, UK.
+FAU - Rodriques, Samuel
+AU  - Rodriques S
+AD  - Applied Biotechnology Laboratory, The Francis Crick Institute, London, UK.
+FAU - Lynham, Steven
+AU  - Lynham S
+AD  - Proteomics, King's College London, London, UK.
+FAU - Steele, Joel Ricky
+AU  - Steele JR
+AUID- ORCID: 0000-0002-3070-9761
+AD  - Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery 
+      Institute, Monash University, Clayton, VIC, Australia.
+FAU - Baranzini, Sergio
+AU  - Baranzini S
+AUID- ORCID: 0000-0003-0067-194X
+AD  - Weill Institute for Neurosciences, Department of Neurology, University of 
+      California San Francisco, San Francisco, CA, USA.
+FAU - Fazelinia, Hossein
+AU  - Fazelinia H
+AD  - Department of Biomedical and Health Informatics, Children's Hospital of 
+      Philadelphia Research Institute, Philadelphia, PA, USA.
+FAU - Dai, Zhongquan
+AU  - Dai Z
+AD  - State Key Laboratory of Space Medicine Fundamentals and Application, China 
+      Astronaut Research and Training Center, Beijing, China.
+FAU - Uruno, Akira
+AU  - Uruno A
+AUID- ORCID: 0000-0002-9224-0161
+AD  - Department of Integrative Genomics, Tohoku Medical Megabank Organization, Tohoku 
+      University, Sendai, Miyagi, Japan.
+FAU - Shiba, Dai
+AU  - Shiba D
+AUID- ORCID: 0000-0003-3808-5428
+AD  - Mouse Epigenetics Project, ISS/Kibo experiment, Japan Aerospace Exploration 
+      Agency (JAXA), Tsukuba, Ibaraki, Japan.
+AD  - JEM Utilization Center, Human Spaceflight Technology Directorate, Japan Aerospace 
+      Exploration Agency (JAXA), Tsukuba, Ibaraki, Japan.
+FAU - Yamamoto, Masayuki
+AU  - Yamamoto M
+AD  - Department of Integrative Genomics, Tohoku Medical Megabank Organization, Tohoku 
+      University, Sendai, Miyagi, Japan.
+AD  - Department of Medical Biochemistry, Graduate School of Medicine, Tohoku 
+      University, Sendai, Miyagi, Japan.
+FAU - A C Almeida, Eduardo
+AU  - A C Almeida E
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Blaber, Elizabeth
+AU  - Blaber E
+AD  - Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, 
+      USA.
+AD  - Center for Biotechnology & Interdisciplinary Studies, Rensselaer Polytechnic 
+      Institute, Troy, NY, USA.
+AD  - Stanley Center for Psychiatric Research, Massachusetts Institute of Technology 
+      and Harvard University, Cambridge, MA, USA.
+FAU - Schisler, Jonathan C
+AU  - Schisler JC
+AUID- ORCID: 0000-0001-7382-2783
+AD  - Pharmacology, The University of North Carolina at Chapel Hill, Chapel Hill, NC, 
+      USA.
+FAU - Eisch, Amelia J
+AU  - Eisch AJ
+AUID- ORCID: 0000-0001-6476-5385
+AD  - Department of Anesthesiology and Critical Care Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+AD  - Department of Neuroscience, University of Pennsylvania Perelman School of 
+      Medicine, Philadelphia, PA, USA.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AUID- ORCID: 0000-0002-0276-8000
+AD  - Institute of Medicine, University of Tsukuba, Tsukuba, Ibaraki, Japan.
+FAU - Zwart, Sara R
+AU  - Zwart SR
+AUID- ORCID: 0000-0001-8694-0180
+AD  - Department of Preventative Medicine and Community Health, University of Texas 
+      Medical Branch, Galveston, TX, USA.
+FAU - Smith, Scott M
+AU  - Smith SM
+AUID- ORCID: 0000-0001-9313-7900
+AD  - NASA Johnson Space Center, Houston, TX, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AUID- ORCID: 0000-0002-4153-0249
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medical College, New York, 
+      NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medical College, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medical 
+      College, New York, NY, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medical College, 
+      New York, NY, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - Broad Institute, Cambridge, MA, USA.
+AD  - Space Biosciences Division, Universities Space Research Association (USRA), 
+      Washington, DC, USA.
+FAU - Walsh, Stephen B
+AU  - Walsh SB
+AUID- ORCID: 0000-0002-8693-1353
+AD  - London Tubular Centre, Department of Renal Medicine, University College London, 
+      London, UK. stephen.walsh@ucl.ac.uk.
+LA  - eng
+GR  - ST/X000036/1/UK Space Agency (United Kingdom Space Agency)/
+GR  - R01 MH129970/MH/NIMH NIH HHS/United States
+GR  - R01 AG066710/AG/NIA NIH HHS/United States
+GR  - R01 NS088555/NS/NINDS NIH HHS/United States
+GR  - R01 DK114485/DK/NIDDK NIH HHS/United States
+GR  - T32 NS007413/NS/NINDS NIH HHS/United States
+GR  - CC2168/WT_/Wellcome Trust/United Kingdom
+GR  - R01 AG061188/AG/NIA NIH HHS/United States
+GR  - PG/20/10270/BHF_/British Heart Foundation/United Kingdom
+GR  - R01 DK135871/DK/NIDDK NIH HHS/United States
+GR  - R01 AR080668/AR/NIAMS NIH HHS/United States
+GR  - R15 MH117628/MH/NIMH NIH HHS/United States
+GR  - OT2 TR003450/TR/NCATS NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - T32 MH076690/MH/NIMH NIH HHS/United States
+GR  - R01 DK129541/DK/NIDDK NIH HHS/United States
+GR  - R01 NS126279/NS/NINDS NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - Animals
+MH  - *Space Flight
+MH  - Humans
+MH  - Mice
+MH  - *Cosmic Radiation/adverse effects
+MH  - Rats
+MH  - Male
+MH  - Kidney/pathology/radiation effects/metabolism
+MH  - Kidney Diseases/pathology/etiology
+MH  - Weightlessness/adverse effects
+MH  - Astronauts
+MH  - Mice, Inbred C57BL
+MH  - Proteomics
+MH  - Female
+MH  - Mars
+MH  - Weightlessness Simulation/adverse effects
+PMC - PMC11167060
+COIS- C.A.N. and S.E.B. are cofounders and hold shares in MATE Bioservices, a company 
+      that commercialises uses of SPOKE knowledge graph. V.D.A. received consultancy 
+      fees from Allena Pharmaceuticals. C.M. is compensated by Thorne HealthTech. C.R. 
+      received Consultancy from Novartis. External Committee member in the Banff 
+      Foundation for Allograft Pathology, the Renal Pathology Society, the Royal 
+      College of Pathologists. P.S. is an equity holder in DigPath Inc, and currently 
+      he serves on the advisory board of the same incorporation. S.R. is an active 
+      shareholder in Curio Bio, which commercialises Slide-seq. C.E.M. is a co-Founder 
+      of Onegevity All other authors declare no competing interests.
+EDAT- 2024/06/12 00:41
+MHDA- 2024/06/12 00:42
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:14
+PHST- 2024/01/20 00:00 [received]
+PHST- 2024/05/28 00:00 [accepted]
+PHST- 2024/06/12 00:42 [medline]
+PHST- 2024/06/12 00:41 [pubmed]
+PHST- 2024/06/11 23:14 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-49212-1 [pii]
+AID - 49212 [pii]
+AID - 10.1038/s41467-024-49212-1 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4923. doi: 10.1038/s41467-024-49212-1.

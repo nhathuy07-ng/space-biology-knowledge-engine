@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analyze</title>
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script>
+        let id = sessionStorage.getItem("toAnalyze")
+        let title = sessionStorage.getItem("title")
+        let authors = sessionStorage.getItem("authors")
+
+        function goBack() {
+            window.location = "search.html"
+        }
+
+        function gotoarticle(id) {
+            sessionStorage.setItem("q", `\"${id}\"`)
+            sessionStorage.setItem("retAll", false)
+            sessionStorage.setItem("titleOnly", true)
+            sessionStorage.setItem("topics", "")
+            window.location = "search.html"
+        }
+
+        function toggleAbstract() {
+            let a = document.getElementById("abstract-container")
+            let t = document.getElementById("toggle-abstract")
+            if (a.style.display != "none") {
+                a.style.display = "none"
+                t.innerText = "Show abstract"
+
+            } else {
+                a.style.display = "block"
+                t.innerText = "Hide abstract"
+            }
+        }
+
+        function viewauthor() {
+            alert(`Authors:\n${authors}`)
+        }
+
+        function contrast(other_id) {
+                                    document.getElementById("contrast-loader").style.display = "block"
+                    document.getElementById("contrast-fill").innerText = ""
+            axios.get(`/analysis/contrast_paper_findings/${id}/${other_id}/`).then(
+                (resp) => {
+                    let j = resp.data
+                    if (j.similarity && j.similarity < 0.4) {
+                        alert("These articles don't seem to be targeting the same idea.")
+                    } else {
+
+                        let agreements = j.r.agreements.join("\n\n")
+                        let disagreements = ""
+                        let unique = j.r.unique_to_paper_2.join("\n\n")
+                        for (let dis of j.r.disagreements) {
+                            disagreements += `This paper: ${dis.paper_1}\nOther paper: ${dis.paper_2}\n\n`
+                    }
+
+                    let msg = `✅ Agreements:\n${agreements}\n---\n❌Disagreements:\n${disagreements}---\n💡Insights unique to paper 2:\n${unique}`
+                        document.getElementById("contrast-loader").style.display = "none"
+                    document.getElementById("contrast-fill").innerText = msg
+
+                    }
+
+                }
+            )
+
+        }
+
+        function getRelatedArticles() {
+            axios.get(`/analysis/similar_papers/${id}`).then(
+                (resp) => {
+                    d = resp.data.related_articles
+                    console.log(d)
+                    el_wrapper = document.createElement("ul")
+                    for (let d_article of d) {
+                        if (d_article[0] == id) {
+                            continue
+                        }
+                        el = document.createElement("li")
+                        el.innerHTML = `(${d_article[0]}) ${d_article[1]} <br/><button class="btn btn-secondary" onclick="contrast('${d_article[0]}')">Compare to Article</button> <button class="btn btn-secondary" onclick="gotoarticle('${d_article[0]}')">Go to Article</button><hr><br/>`
+                        el_wrapper.appendChild(el)
+                    }
+                    document.getElementById("related-cont").innerHTML = ""
+                    document.getElementById("related-cont").appendChild(el_wrapper)
+
+                }
+            )
+        }
+
+        function analyze() {
+            axios.get(`/analysis/key_findings/${id}`, {
+                headers: {
+                    'accept': 'application/json'
+                }
+            }).then(
+                (resp) => {
+                    console.log(resp.data)
+                    figures = resp.data.f
+                    research_goal = resp.data.d.research_goal
+                    key_findings = resp.data.d.key_findings
+                    research_gaps = resp.data.d.research_gaps
+
+                    research_goal_html_string = "<ul>"
+                    for (let r of research_goal) {
+                        research_goal_html_string += `<li>${r}</li>`
+                    }
+                    research_goal_html_string += "</ul>"
+
+                    key_findings_html_string = "<ul>"
+                    for (let r of key_findings) {
+                        key_findings_html_string += `<li>${r}</li>`
+                    }
+                    key_findings_html_string += "</ul>"
+
+                    research_gaps_html_string = "<ul>"
+                    for (let r of research_gaps) {
+                        research_gaps_html_string += `<li>${r}</li>`
+                    }
+                    research_goal_html_string += "</ul>"
+
+                //     Apply to DOM
+                    document.getElementById("key-findings-cont").innerHTML = key_findings_html_string
+                    document.getElementById("goal-container").innerHTML = research_goal_html_string
+                    document.getElementById("gap-cont").innerHTML = research_gaps_html_string
+                    // document.getElementById()
+
+                //     Injecting figures
+                    let figure_slot = document.getElementById("figure-cont")
+                    figure_slot.innerHTML = ""
+                    for (let fig of figures) {
+                        e = document.createElement("img")
+                        a = document.createElement("a")
+                        a.target = "_blank"
+                        a.href = fig[1]
+                        console.log(fig[1])
+                        e.src = fig[1]
+                        e.height = 200
+                        e.alt = fig[0]
+                        e.title = fig[0]
+                        e.style.margin = "10px"
+                        e.style.borderWidth = "1.5px"
+                        e.style.borderColor = "#d2d2d2"
+                        e.style.borderStyle = "solid"
+                        e.style.borderRadius = "15px"
+                        a.appendChild(e)
+
+                        figure_slot.appendChild(a)
+                    }
+
+                }
+            )
+        }
+
+        function getData() {
+            let abstract = ""
+
+            axios.get(`/analysis/abstract/${id}`, {
+              headers: {
+                'accept': 'application/json'
+              }
+            }).then(
+                (resp) => {
+                    abstract = resp.data.d
+                    document.getElementById("abstract-container").innerText = abstract
+                }
+            )
+        }
+
+        document.addEventListener("DOMContentLoaded", async function () {
+            document.getElementById("title").innerText = title
+            document.getElementById("author").innerText = authors
+            getData()
+            analyze()
+            getRelatedArticles()
+        })
+
+    </script>
+</head>
+<body>
+    <div style="padding: 10px; background: gold; width: 100%">
+        <button class="btn btn-primary" onclick="goBack()"><< Back</button>
+        Part of this summary is generated using AI, thus, might be inacurrate.
+    </div>
+    <div style="padding: 10px">
+    <h3 id="title" style="padding-top: 30px; padding-bottom: 15px">Article name</h3>
+        <button  onclick="viewauthor()" class="btn btn-link" style="padding-left: 0px">View author</button>
+        <p id="author" style="color: grey; font-style: italic; display: none">by Author1</p>
+    </div>
+
+    <div style="">
+
+    </div>
+
+    <div style="margin-left: 10px; display: flex; align-items: center; gap: 5px">
+        <p style="margin-bottom: 0">Go to: </p>
+        <button class="btn btn-outline-primary">
+            <a href="#abstracts" style="color: inherit; text-decoration: none">Abstract</a>
+        </button>
+        <button class="btn btn-outline-primary">
+            <a href="#goals" style="color: inherit; text-decoration: none">Research Goals</a>
+        </button>
+        <button class="btn btn-outline-primary">
+            <a href="#key-findings" style="color: inherit; text-decoration: none">Key Findings</a>
+        </button>
+        <button class="btn btn-outline-primary">
+            <a href="#gaps" style="color: inherit; text-decoration: none">Research Gaps</a>
+        </button>
+        <button class="btn btn-outline-primary">
+            <a href="#relatedarticles" style="color: inherit; text-decoration: none">Related Articles</a>
+        </button>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 5px; padding-top: 20px">
+
+
+    <div id="abstracts" style="border: 1px solid grey; padding: 15px; border-radius: 10px; margin: 10px">
+        <span style="display: flex; justify-content: space-between; align-items: center">
+            <h4>💡 Abstract</h4>
+            <button id="toggle-abstract" onclick="toggleAbstract()" class="btn btn-outline-primary">Show abstract</button>
+        </span>
+
+        <a href="#">(top)</a>
+        <p style="display: none" id="abstract-container"></p>
+
+    </div>
+        <div id="goals" style="border: 1px solid grey; padding: 15px; border-radius: 10px; margin: 10px">
+        <h4>🎯 Research goals</h4> <a href="#">(top)</a>
+        <p id="goal-container">
+
+            <!--        Loader -->
+        <svg width="200" height="200" display="block" shape-rendering="auto" style="background:rgb(255, 255, 255)" preserveAspectRatio="xMidYMid" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="35" fill="none" stroke="#5b6be1" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="10">
+        <animateTransform attributeName="transform" dur="1s" keyTimes="0;1" repeatCount="indefinite" type="rotate" values="0 50 50;360 50 50"/>
+        </circle>
+        </svg>
+        </p>
+    </div>
+    <div id="key-findings" style="border: 1px solid grey; padding: 15px; border-radius: 10px; margin: 10px">
+        <h4>🔎 Key findings</h4> <a href="#">(top)</a>
+        <div>
+            <hr>
+            <p style="color: grey">FIGURES (HOVER FOR DESCRIPTION, CLICK TO ENLARGE)</p>
+            <div id="figure-cont" style="display: flex; flex-wrap: wrap">
+
+                <!--        Loader -->
+        <svg width="200" height="200" display="block" shape-rendering="auto" style="background:rgb(255, 255, 255)" preserveAspectRatio="xMidYMid" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="35" fill="none" stroke="#5b6be1" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="10">
+        <animateTransform attributeName="transform" dur="1s" keyTimes="0;1" repeatCount="indefinite" type="rotate" values="0 50 50;360 50 50"/>
+        </circle>
+        </svg>
+
+            </div>
+            <hr>
+        </div>
+
+        <div id="key-findings-cont"></div>
+
+    </div>
+    <div id="gaps" style="border: 1px solid grey; padding: 15px; border-radius: 10px; margin: 10px">
+        <h4>⚠️ Research gaps</h4> <a href="#">(top)</a>
+        <div id="gap-cont">
+
+            <!--        Loader -->
+        <svg width="200" height="200" display="block" shape-rendering="auto" style="background:rgb(255, 255, 255)" preserveAspectRatio="xMidYMid" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="35" fill="none" stroke="#5b6be1" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="10">
+        <animateTransform attributeName="transform" dur="1s" keyTimes="0;1" repeatCount="indefinite" type="rotate" values="0 50 50;360 50 50"/>
+        </circle>
+        </svg>
+
+        </div>
+    </div>
+
+    <div id="relatedarticles" style="border: 1px solid grey ; padding: 15px; border-radius: 10px; margin: 10px">
+        <h4>🧾 Related articles</h4> <a href="#">(top)</a>
+        <div id="related-cont">
+            <p>(None here)</p>
+        </div>
+        <div id="contrast-view" style="padding: 10px; border: 1px solid lightgray; margin-top: 15px">
+            <!--        Loader -->
+        <svg id="contrast-loader" style="display: none" width="200" height="200" display="block" shape-rendering="auto" style="background:rgb(255, 255, 255)" preserveAspectRatio="xMidYMid" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="35" fill="none" stroke="#5b6be1" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="10">
+        <animateTransform attributeName="transform" dur="1s" keyTimes="0;1" repeatCount="indefinite" type="rotate" values="0 50 50;360 50 50"/>
+        </circle>
+        </svg>
+            <p id="contrast-fill"></p>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

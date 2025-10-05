@@ -1,0 +1,94 @@
+PMID- 24332390
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20140915
+LR  - 20211021
+IS  - 1878-5905 (Electronic)
+IS  - 0142-9612 (Print)
+IS  - 0142-9612 (Linking)
+VI  - 35
+IP  - 7
+DP  - 2014 Feb
+TI  - Molecular mechanisms underlying the enhanced functions of three-dimensional 
+      hepatocyte aggregates.
+PG  - 2162-71
+LID - S0142-9612(13)01429-4 [pii]
+LID - 10.1016/j.biomaterials.2013.11.063 [doi]
+AB  - Three-dimensional (3D) culture of hepatocytes leads to improved and prolonged 
+      synthetic and metabolic functions, but the underlying molecular mechanisms are 
+      unknown. In order to investigate the role of 3D cell-cell interactions in 
+      maintaining hepatocyte differentiated functions ex vivo, primary mouse 
+      hepatocytes were cultured either as monolayers on tissue culture dishes (TCD) or 
+      as 3D aggregates in rotating wall vessel (RWV) bioreactors. Global gene 
+      expression analyses revealed that genes upregulated in 3D culture were distinct 
+      from those upregulated during liver development and liver regeneration. Instead, 
+      they represented a diverse array of hepatocyte-specific functional genes with 
+      significant over-representation of hepatocyte nuclear factor 4alpha (Hnf4a) binding 
+      sites in their promoters. Expression of Hnf4a and many of its downstream target 
+      genes were significantly increased in RWV cultures as compared to TCD. 
+      Conversely, there was concomitant suppression of mesenchymal and cytoskeletal 
+      genes in RWV cultures that were induced in TCDs. These findings illustrate the 
+      importance of 3D cell-cell interactions in maintaining fundamental molecular 
+      pathways of hepatocyte function and serve as a basis for rational design of 
+      biomaterials that aim to optimize hepatocyte functions ex vivo for biomedical 
+      applications.
+CI  - Copyright (c) 2013 Elsevier Ltd. All rights reserved.
+FAU - Chang, Tammy T
+AU  - Chang TT
+AD  - Department of Surgery, University of California, San Francisco, CA 94143, USA; 
+      Liver Center, University of California, San Francisco, CA 94143, USA. Electronic 
+      address: tammy.chang@ucsf.edu.
+FAU - Hughes-Fulford, Millie
+AU  - Hughes-Fulford M
+AD  - Department of Medicine, University of California, San Francisco, CA 94143, USA; 
+      Northern California Institute for Research and Education, San Francisco, CA 
+      94121, USA.
+LA  - eng
+GR  - UH3-AG037628/AG/NIA NIH HHS/United States
+GR  - P30 DK026743/DK/NIDDK NIH HHS/United States
+GR  - UH3 AG037628/AG/NIA NIH HHS/United States
+GR  - P30-DK026743/DK/NIDDK NIH HHS/United States
+GR  - K08-DK093708/DK/NIDDK NIH HHS/United States
+GR  - K08 DK093708/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20131212
+PL  - Netherlands
+TA  - Biomaterials
+JT  - Biomaterials
+JID - 8100316
+RN  - 0 (DNA Primers)
+SB  - IM
+MH  - Animals
+MH  - Base Sequence
+MH  - DNA Primers
+MH  - Gene Expression Profiling
+MH  - Hepatocytes/metabolism/*physiology
+MH  - Mice
+MH  - Real-Time Polymerase Chain Reaction
+MH  - Reverse Transcriptase Polymerase Chain Reaction
+PMC - PMC4012541
+MID - NIHMS544839
+OTO - NOTNLM
+OT  - Bioreactor
+OT  - Gene expression
+OT  - Hepatocyte
+OT  - Microarray
+OT  - Spheroid
+OT  - Three-dimensional cell culture
+EDAT- 2013/12/18 06:00
+MHDA- 2014/09/16 06:00
+PMCR- 2015/02/01
+CRDT- 2013/12/17 06:00
+PHST- 2013/09/19 00:00 [received]
+PHST- 2013/11/21 00:00 [accepted]
+PHST- 2013/12/17 06:00 [entrez]
+PHST- 2013/12/18 06:00 [pubmed]
+PHST- 2014/09/16 06:00 [medline]
+PHST- 2015/02/01 00:00 [pmc-release]
+AID - S0142-9612(13)01429-4 [pii]
+AID - 10.1016/j.biomaterials.2013.11.063 [doi]
+PST - ppublish
+SO  - Biomaterials. 2014 Feb;35(7):2162-71. doi: 10.1016/j.biomaterials.2013.11.063. 
+      Epub 2013 Dec 12.

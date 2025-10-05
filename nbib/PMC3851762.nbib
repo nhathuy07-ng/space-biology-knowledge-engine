@@ -1,0 +1,130 @@
+PMID- 24324620
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20140908
+LR  - 20211021
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 8
+IP  - 12
+DP  - 2013
+TI  - Spaceflight enhances cell aggregation and random budding in Candida albicans.
+PG  - e80677
+LID - 10.1371/journal.pone.0080677 [doi]
+LID - e80677
+AB  - This study presents the first global transcriptional profiling and phenotypic 
+      characterization of the major human opportunistic fungal pathogen, Candida 
+      albicans, grown in spaceflight conditions. Microarray analysis revealed that C. 
+      albicans subjected to short-term spaceflight culture differentially regulated 452 
+      genes compared to synchronous ground controls, which represented 8.3% of the 
+      analyzed ORFs. Spaceflight-cultured C. albicans-induced genes involved in cell 
+      aggregation (similar to flocculation), which was validated by microscopic and 
+      flow cytometry analysis. We also observed enhanced random budding of 
+      spaceflight-cultured cells as opposed to bipolar budding patterns for ground 
+      samples, in accordance with the gene expression data. Furthermore, genes involved 
+      in antifungal agent and stress resistance were differentially regulated in 
+      spaceflight, including induction of ABC transporters and members of the major 
+      facilitator family, downregulation of ergosterol-encoding genes, and upregulation 
+      of genes involved in oxidative stress resistance. Finally, downregulation of 
+      genes involved in actin cytoskeleton was observed. Interestingly, the 
+      transcriptional regulator Cap1 and over 30% of the Cap1 regulon was 
+      differentially expressed in spaceflight-cultured C. albicans. A potential role 
+      for Cap1 in the spaceflight response of C. albicans is suggested, as this 
+      regulator is involved in random budding, cell aggregation, and oxidative stress 
+      resistance; all related to observed spaceflight-associated changes of C. 
+      albicans. While culture of C. albicans in microgravity potentiates a global 
+      change in gene expression that could induce a virulence-related phenotype, no 
+      increased virulence in a murine intraperitoneal (i.p.) infection model was 
+      observed under the conditions of this study. Collectively, our data represent an 
+      important basis for the assessment of the risk that commensal flora could play 
+      during human spaceflight missions. Furthermore, since the low fluid-shear 
+      environment of microgravity is relevant to physical forces encountered by 
+      pathogens during the infection process, insights gained from this study could 
+      identify novel infectious disease mechanisms, with downstream benefits for the 
+      general public.
+FAU - Crabbe, Aurelie
+AU  - Crabbe A
+AD  - Center for Infectious Diseases and Vaccinology, The Biodesign Institute, Arizona 
+      State University, Tempe, Arizona, United States of America.
+FAU - Nielsen-Preiss, Sheila M
+AU  - Nielsen-Preiss SM
+FAU - Woolley, Christine M
+AU  - Woolley CM
+FAU - Barrila, Jennifer
+AU  - Barrila J
+FAU - Buchanan, Kent
+AU  - Buchanan K
+FAU - McCracken, James
+AU  - McCracken J
+FAU - Inglis, Diane O
+AU  - Inglis DO
+FAU - Searles, Stephen C
+AU  - Searles SC
+FAU - Nelman-Gonzalez, Mayra A
+AU  - Nelman-Gonzalez MA
+FAU - Ott, C Mark
+AU  - Ott CM
+FAU - Wilson, James W
+AU  - Wilson JW
+FAU - Pierson, Duane L
+AU  - Pierson DL
+FAU - Stefanyshyn-Piper, Heidemarie M
+AU  - Stefanyshyn-Piper HM
+FAU - Hyman, Linda E
+AU  - Hyman LE
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20131204
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (ATP-Binding Cassette Transporters)
+RN  - 0 (Basic-Leucine Zipper Transcription Factors)
+RN  - 0 (CAP1 protein, Candida albicans)
+RN  - 0 (Cell Cycle Proteins)
+RN  - 0 (Fungal Proteins)
+RN  - Z30RAY509F (Ergosterol)
+SB  - IM
+MH  - ATP-Binding Cassette Transporters/genetics/metabolism
+MH  - Actin Cytoskeleton/genetics/metabolism
+MH  - Adaptation, Physiological/genetics
+MH  - Animals
+MH  - Basic-Leucine Zipper Transcription Factors/*genetics/metabolism
+MH  - Candida albicans/*genetics/metabolism/pathogenicity
+MH  - Candidiasis/microbiology/pathology
+MH  - Cell Cycle Proteins/*genetics/metabolism
+MH  - Cell Proliferation
+MH  - Ergosterol/biosynthesis/genetics
+MH  - Fungal Proteins/*genetics/metabolism
+MH  - Gene Expression Profiling
+MH  - *Gene Expression Regulation, Fungal
+MH  - Humans
+MH  - Mice
+MH  - Oxidative Stress/genetics
+MH  - Regulon
+MH  - *Space Flight
+MH  - Stochastic Processes
+MH  - *Transcriptome
+MH  - Virulence
+MH  - Weightlessness
+PMC - PMC3851762
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2013/12/11 06:00
+MHDA- 2014/09/10 06:00
+PMCR- 2013/12/04
+CRDT- 2013/12/11 06:00
+PHST- 2013/05/28 00:00 [received]
+PHST- 2013/10/07 00:00 [accepted]
+PHST- 2013/12/11 06:00 [entrez]
+PHST- 2013/12/11 06:00 [pubmed]
+PHST- 2014/09/10 06:00 [medline]
+PHST- 2013/12/04 00:00 [pmc-release]
+AID - PONE-D-13-21954 [pii]
+AID - 10.1371/journal.pone.0080677 [doi]
+PST - epublish
+SO  - PLoS One. 2013 Dec 4;8(12):e80677. doi: 10.1371/journal.pone.0080677. eCollection 
+      2013.

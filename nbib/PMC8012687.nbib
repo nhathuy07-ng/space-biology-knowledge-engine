@@ -1,0 +1,107 @@
+PMID- 33815472
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 1664-8021 (Print)
+IS  - 1664-8021 (Electronic)
+IS  - 1664-8021 (Linking)
+VI  - 12
+DP  - 2021
+TI  - Effects of Simulated Microgravity on the Proteome and Secretome of the 
+      Polyextremotolerant Black Fungus Knufia chersonesos.
+PG  - 638708
+LID - 10.3389/fgene.2021.638708 [doi]
+LID - 638708
+AB  - Black fungi are a group of melanotic microfungi characterized by remarkable 
+      polyextremotolerance. Due to a broad ecological plasticity and adaptations at the 
+      cellular level, it is predicted that they may survive in a variety of extreme 
+      environments, including harsh niches on Earth and Mars, and in outer space. 
+      However, the molecular mechanisms aiding survival, especially in space, are yet 
+      to be fully elucidated. Based on these premises, the rock-inhabiting black fungus 
+      Knufia chersonesos (Wt) and its non-melanized mutant (Mut) were exposed to 
+      simulated microgravity-one of the prevalent features characterizing space 
+      conditions-by growing the cultures in high-aspect-ratio vessels (HARVs). 
+      Qualitative and quantitative proteomic analyses were performed on the mycelia and 
+      supernatant of culture medium (secretome) to assess alterations in cell 
+      physiology in response to low-shear simulated microgravity (LSSMG) and to 
+      ultimately evaluate the role of cell-wall melanization in stress survival. 
+      Differential expression was observed for proteins involved in carbohydrate and 
+      lipid metabolic processes, transport, and ribosome biogenesis and translation via 
+      ribosomal translational machinery. However, no evidence of significant activation 
+      of stress components or starvation response was detected, except for the 
+      scytalone dehydratase, enzyme involved in the synthesis of dihydroxynaphthalene 
+      (DNH) melanin, which was found to be upregulated in the secretome of the wild 
+      type and downregulated in the mutant. Differences in protein modulation were 
+      observed between K. chersonesos Wt and Mut, with several proteins being 
+      downregulated under LSSMG in the Mut when compared to the Wt. Lastly, no major 
+      morphological alterations were observed following exposure to LSSMG. Similarly, 
+      the strains' survivability was not negatively affected. This study is the first 
+      to characterize the response to simulated microgravity in black fungi, which 
+      might have implications on future astrobiological missions.
+CI  - Copyright (c) 2021 Tesei, Chiang, Kalkum, Stajich, Mohan, Sterflinger and 
+      Venkateswaran.
+FAU - Tesei, Donatella
+AU  - Tesei D
+AD  - Department of Biotechnology, University of Natural Resources and Life Sciences, 
+      Vienna, Austria.
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+FAU - Chiang, Abby J
+AU  - Chiang AJ
+AD  - Department of Molecular Imaging and Therapy, Beckman Research Institute of City 
+      of Hope, Duarte, CA, United States.
+FAU - Kalkum, Markus
+AU  - Kalkum M
+AD  - Department of Molecular Imaging and Therapy, Beckman Research Institute of City 
+      of Hope, Duarte, CA, United States.
+FAU - Stajich, Jason E
+AU  - Stajich JE
+AD  - Department of Microbiology and Plant Pathology, Institute of Integrative Genome 
+      Biology, University of California, Riverside, Riverside, CA, United States.
+FAU - Mohan, Ganesh Babu Malli
+AU  - Mohan GBM
+AD  - Department of Biotechnology, Centre for Research and Infectious Diseases, SASTRA 
+      Deemed University, Thanjavur, India.
+FAU - Sterflinger, Katja
+AU  - Sterflinger K
+AD  - Institute for Natural Sciences and Technology in the Arts, Academy of Fine Arts 
+      Vienna, Vienna, Austria.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, United States.
+LA  - eng
+GR  - P30 CA033572/CA/NCI NIH HHS/United States
+GR  - T 872/FWF_/Austrian Science Fund FWF/Austria
+PT  - Journal Article
+DEP - 20210318
+PL  - Switzerland
+TA  - Front Genet
+JT  - Frontiers in genetics
+JID - 101560621
+PMC - PMC8012687
+OTO - NOTNLM
+OT  - Knufia chersonesos (syn. K. petricola)
+OT  - astrobiology
+OT  - black fungi
+OT  - extremophiles
+OT  - microgravity
+OT  - proteomics
+OT  - secretomics
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2021/04/06 06:00
+MHDA- 2021/04/06 06:01
+PMCR- 2021/03/18
+CRDT- 2021/04/05 05:58
+PHST- 2020/12/07 00:00 [received]
+PHST- 2021/02/19 00:00 [accepted]
+PHST- 2021/04/05 05:58 [entrez]
+PHST- 2021/04/06 06:00 [pubmed]
+PHST- 2021/04/06 06:01 [medline]
+PHST- 2021/03/18 00:00 [pmc-release]
+AID - 10.3389/fgene.2021.638708 [doi]
+PST - epublish
+SO  - Front Genet. 2021 Mar 18;12:638708. doi: 10.3389/fgene.2021.638708. eCollection 
+      2021.

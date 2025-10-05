@@ -1,0 +1,286 @@
+PMID- 38634106
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20241208
+IS  - 2516-1571 (Electronic)
+IS  - 2096-5303 (Print)
+IS  - 2516-1571 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2024 Mar
+TI  - Genome and clonal hematopoiesis stability contrasts with immune, cfDNA, 
+      mitochondrial, and telomere length changes during short duration spaceflight.
+PG  - pbae007
+LID - 10.1093/pcmedi/pbae007 [doi]
+LID - pbae007
+AB  - BACKGROUND: The Inspiration4 (I4) mission, the first all-civilian orbital flight 
+      mission, investigated the physiological effects of short-duration spaceflight 
+      through a multi-omic approach. Despite advances, there remains much to learn 
+      about human adaptation to spaceflight's unique challenges, including 
+      microgravity, immune system perturbations, and radiation exposure. METHODS: To 
+      provide a detailed genetics analysis of the mission, we collected dried blood 
+      spots pre-, during, and post-flight for DNA extraction. Telomere length was 
+      measured by quantitative PCR, while whole genome and cfDNA sequencing provided 
+      insight into genomic stability and immune adaptations. A robust bioinformatic 
+      pipeline was used for data analysis, including variant calling to assess 
+      mutational burden. RESULT: Telomere elongation occurred during spaceflight and 
+      shortened after return to Earth. Cell-free DNA analysis revealed increased immune 
+      cell signatures post-flight. No significant clonal hematopoiesis of indeterminate 
+      potential (CHIP) or whole-genome instability was observed. The long-term gene 
+      expression changes across immune cells suggested cellular adaptations to the 
+      space environment persisting months post-flight. CONCLUSION: Our findings provide 
+      valuable insights into the physiological consequences of short-duration 
+      spaceflight, with telomere dynamics and immune cell gene expression adapting to 
+      spaceflight and persisting after return to Earth. CHIP sequencing data will serve 
+      as a reference point for studying the early development of CHIP in astronauts, an 
+      understudied phenomenon as previous studies have focused on career astronauts. 
+      This study will serve as a reference point for future commercial and 
+      non-commercial spaceflight, low Earth orbit (LEO) missions, and deep-space 
+      exploration.
+CI  - (c) The Author(s) 2024. Published by Oxford University Press on behalf of the West 
+      China School of Medicine & West China Hospital of Sichuan University.
+FAU - Garcia-Medina, J Sebastian
+AU  - Garcia-Medina JS
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+FAU - Sienkiewicz, Karolina
+AU  - Sienkiewicz K
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+FAU - Narayanan, S Anand
+AU  - Narayanan SA
+AD  - Department of Nutrition and Integrative Physiology, Florida State University, 
+      Tallahassee, FL 32306, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+AD  - BioAstra Inc, New York, NY, USA.
+FAU - Grigorev, Kirill
+AU  - Grigorev K
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Burke, Marissa
+AU  - Burke M
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Proszynski, Jacqueline
+AU  - Proszynski J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Tierney, Braden
+AU  - Tierney B
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+FAU - Schmidt, Caleb M
+AU  - Schmidt CM
+AD  - Sovaris Aerospace, Boulder, CO 80302, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO 80302, USA.
+AD  - Department of Systems Engineering, Colorado State University, Fort Collins, CO 
+      80523, USA.
+FAU - Mencia-Trinchant, Nuria
+AU  - Mencia-Trinchant N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Klotz, Remi
+AU  - Klotz R
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA 90033, USA.
+FAU - Ortiz, Veronica
+AU  - Ortiz V
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA 90033, USA.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+FAU - Chin, Christopher
+AU  - Chin C
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+AD  - BioAstra Inc, New York, NY, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, NY 
+      10021, USA.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY 10021, USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Matei, Irina
+AU  - Matei I
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Meyer Cancer Center, Weill Cornell Medicine, New York, NY 10021, USA.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY 10065, USA.
+FAU - Chan, Irenaeus
+AU  - Chan I
+AUID- ORCID: 0009-0004-3250-9626
+AD  - Washington University St. Louis Oncology Division, St. Louis, MO 63100, USA.
+FAU - Cruchaga, Carlos
+AU  - Cruchaga C
+AD  - Washington University St. Louis Oncology Division, St. Louis, MO 63100, USA.
+FAU - Kleinman, Ashley
+AU  - Kleinman A
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+FAU - Lucaci, Alexander
+AU  - Lucaci A
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Loy, Conor
+AU  - Loy C
+AD  - Meinig School of Biomedical Engineering, Cornell University, Ithaca, NY 14853, 
+      USA.
+FAU - Mzava, Omary
+AU  - Mzava O
+AD  - Meinig School of Biomedical Engineering, Cornell University, Ithaca, NY 14853, 
+      USA.
+FAU - De Vlaminck, Iwijn
+AU  - De Vlaminck I
+AD  - Meinig School of Biomedical Engineering, Cornell University, Ithaca, NY 14853, 
+      USA.
+FAU - Singaraju, Anvita
+AU  - Singaraju A
+AD  - Department of Immunology, Weill Cornell Medicine, Cornell University, New York, 
+      NY 10021, USA.
+FAU - Taylor, Lynn E
+AU  - Taylor LE
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO 80523, USA.
+FAU - Schmidt, Julian C
+AU  - Schmidt JC
+AD  - Sovaris Aerospace, Boulder, CO 80302, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO 80302, USA.
+FAU - Schmidt, Michael A
+AU  - Schmidt MA
+AD  - Sovaris Aerospace, Boulder, CO 80302, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO 80302, USA.
+FAU - Blease, Kelly
+AU  - Blease K
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Moreno, Juan
+AU  - Moreno J
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Boddicker, Andrew
+AU  - Boddicker A
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Zhao, Junhua
+AU  - Zhao J
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Lajoie, Bryan
+AU  - Lajoie B
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Altomare, Andrew
+AU  - Altomare A
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Kruglyak, Semyon
+AU  - Kruglyak S
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Levy, Shawn
+AU  - Levy S
+AD  - Element Biosciences, San Diego, CA 10055, USA.
+FAU - Yu, Min
+AU  - Yu M
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA 90033, USA.
+FAU - Hassane, Duane C
+AU  - Hassane DC
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+FAU - Bailey, Susan M
+AU  - Bailey SM
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO 80523, USA.
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO 
+      80523, USA.
+FAU - Bolton, Kelly
+AU  - Bolton K
+AD  - Washington University St. Louis Oncology Division, St. Louis, MO 63100, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - Space Exploration Technologies Corporation, Hawthorne, CA 90250, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY 10021, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+AD  - BioAstra Inc, New York, NY, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, NY 
+      10021, USA.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY 10021, USA.
+LA  - eng
+GR  - P01 CA214274/CA/NCI NIH HHS/United States
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+DEP - 20240408
+PL  - England
+TA  - Precis Clin Med
+JT  - Precision clinical medicine
+JID - 101739592
+PMC - PMC11022651
+OTO - NOTNLM
+OT  - clonal
+OT  - genomes
+OT  - hematopoiesis
+OT  - immune
+OT  - mitochondria
+OT  - ribosomes
+OT  - spaceflight
+OT  - stability
+COIS- Christopher E. Mason is a co-Founder of Cosmica Biosciences. Braden Tierney is 
+      compensated for consulting with Seed Health and Enzymetrics Biosciences on 
+      microbiome study design and holds an ownership stake in the former. Kelly Bolton 
+      receives research funding from Servier and Bristol Myers Squibb and serves on the 
+      medical advisory board of GoodCell. Kelly Blease, Juan Moreno, Andrew Boddicker, 
+      Junhua Zhao, Bryan Lajoie, Andrew Altomare, Semyon Kruglyak, and Shawn Levy are 
+      employees of and have a financial interest in Element Biosciences. Irina Matei is 
+      a Co-Principal Investigator for research projects funded by Atossa Therapeutics. 
+      Caleb M. Schmidt, Julian C. Schmidt, and Michael A. Schmidt hold shares in 
+      Sovaris Holdings, LLC. Min Yu is the founder and president of CanTraCer 
+      Biosciences Inc. Authors not listed here do not have competing interests. 
+      Besides, as an Editorial Board Member of Precision Clinical Medicine, the 
+      corresponding author Christopher E. Mason was blinded from reviewing and making 
+      decision on this manuscript.
+EDAT- 2024/04/18 06:44
+MHDA- 2024/04/18 06:45
+PMCR- 2024/04/08
+CRDT- 2024/04/18 04:17
+PHST- 2024/01/29 00:00 [received]
+PHST- 2024/03/24 00:00 [accepted]
+PHST- 2024/04/18 06:45 [medline]
+PHST- 2024/04/18 06:44 [pubmed]
+PHST- 2024/04/18 04:17 [entrez]
+PHST- 2024/04/08 00:00 [pmc-release]
+AID - pbae007 [pii]
+AID - 10.1093/pcmedi/pbae007 [doi]
+PST - epublish
+SO  - Precis Clin Med. 2024 Apr 8;7(1):pbae007. doi: 10.1093/pcmedi/pbae007. 
+      eCollection 2024 Mar.

@@ -1,0 +1,95 @@
+PMID- 32047838
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210610
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 6
+DP  - 2020
+TI  - Spaceflight and simulated microgravity conditions increase virulence of Serratia 
+      marcescens in the Drosophila melanogaster infection model.
+PG  - 4
+LID - 10.1038/s41526-019-0091-2 [doi]
+LID - 4
+AB  - While it has been shown that astronauts suffer immune disorders after 
+      spaceflight, the underlying causes are still poorly understood and there are many 
+      variables to consider when investigating the immune system in a complex 
+      environment. Additionally, there is growing evidence that suggests that not only 
+      is the immune system being altered, but the pathogens that infect the host are 
+      significantly influenced by spaceflight and ground-based spaceflight conditions. 
+      In this study, we demonstrate that Serratia marcescens (strain Db11) was 
+      significantly more lethal to Drosophila melanogaster after growth on the 
+      International Space Station than ground-based controls, but the increased 
+      virulence phenotype of S. marcescens did not persist after the bacterial cultures 
+      were passaged on the ground. Increased virulence was also observed in bacteria 
+      that were grown in simulated microgravity conditions on the ground using the 
+      rotating wall vessel. Increased virulence of the space-flown bacteria was similar 
+      in magnitude between wild-type flies and those that were mutants for the 
+      well-characterized immune pathways Imd and Toll, suggesting that changes to the 
+      host immune system after infection are likely not a major factor contributing 
+      towards increased susceptibility of ground-reared flies infected with space-flown 
+      bacteria. Characterization of the bacteria shows that at later timepoints 
+      spaceflight bacteria grew at a greater rate than ground controls in vitro, and in 
+      the host. These results suggest complex physiological changes occurring in 
+      pathogenic bacteria in space environments, and there may be novel mechanisms 
+      mediating these physiological effects that need to be characterized.
+CI  - (c) This is a U.S Government work and not under copyright protection in the U.S; 
+      foreign copyright protection may apply 2020.
+FAU - Gilbert, Rachel
+AU  - Gilbert R
+AUID- ORCID: 0000-0002-1380-8012
+AD  - NASA Postdoctoral Program, Universities Space Research Association, NASA Ames 
+      Research Center, Moffett Field, CA USA.
+FAU - Torres, Medaya
+AU  - Torres M
+AD  - 2FILMSS/Bionetics, NASA Ames Research Center, Moffett Field, CA USA. ISNI: 0000 
+      0001 1955 7990. GRID: grid.419075.e
+FAU - Clemens, Rachel
+AU  - Clemens R
+AD  - 2FILMSS/Bionetics, NASA Ames Research Center, Moffett Field, CA USA. ISNI: 0000 
+      0001 1955 7990. GRID: grid.419075.e
+FAU - Hateley, Shannon
+AU  - Hateley S
+AD  - 3Department of Molecular and Cell Biology, University of California, Berkeley, CA 
+      USA. ISNI: 0000 0001 2181 7878. GRID: grid.47840.3f
+FAU - Hosamani, Ravikumar
+AU  - Hosamani R
+AD  - NASA Postdoctoral Program, Universities Space Research Association, NASA Ames 
+      Research Center, Moffett Field, CA USA.
+FAU - Wade, William
+AU  - Wade W
+AD  - 2FILMSS/Bionetics, NASA Ames Research Center, Moffett Field, CA USA. ISNI: 0000 
+      0001 1955 7990. GRID: grid.419075.e
+FAU - Bhattacharya, Sharmila
+AU  - Bhattacharya S
+AD  - 4NASA Ames Research Center, Moffett Field, CA USA. ISNI: 0000 0001 1955 7990. 
+      GRID: grid.419075.e
+LA  - eng
+PT  - Journal Article
+DEP - 20200204
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC7000411
+OTO - NOTNLM
+OT  - Infection
+OT  - Innate immunity
+OT  - Microbiology
+COIS- Competing interestsThe authors declare no competing interests.
+EDAT- 2020/02/13 06:00
+MHDA- 2020/02/13 06:01
+PMCR- 2020/02/04
+CRDT- 2020/02/13 06:00
+PHST- 2019/03/07 00:00 [received]
+PHST- 2019/11/21 00:00 [accepted]
+PHST- 2020/02/13 06:00 [entrez]
+PHST- 2020/02/13 06:00 [pubmed]
+PHST- 2020/02/13 06:01 [medline]
+PHST- 2020/02/04 00:00 [pmc-release]
+AID - 91 [pii]
+AID - 10.1038/s41526-019-0091-2 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2020 Feb 4;6:4. doi: 10.1038/s41526-019-0091-2. eCollection 
+      2020.

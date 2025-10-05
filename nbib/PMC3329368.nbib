@@ -1,0 +1,80 @@
+PMID- 22057319
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20120514
+LR  - 20211020
+IS  - 1559-2324 (Electronic)
+IS  - 1559-2316 (Print)
+IS  - 1559-2316 (Linking)
+VI  - 6
+IP  - 11
+DP  - 2011 Nov
+TI  - Release of extracellular purines from plant roots and effect on ion fluxes.
+PG  - 1855-7
+LID - 10.4161/psb.6.11.17014 [doi]
+AB  - Extracellular purine nucleotides appear capable of regulating plant development, 
+      defence and stress responses by acting in part as agonists of plasma membrane 
+      calcium channels. Factors stimulating ATP release include wounding, osmotic 
+      stress and elicitors. Here we show that exogenous abscisic acid and L-glutamate 
+      can also cause ATP accumulation around Arabidopsis thaliana roots. Release of ADP 
+      from root epidermis would trigger ionotropic receptor-like activity in the plasma 
+      membrane, resulting in transient elevation of cytosolic free calcium. Root 
+      epidermal protoplasts (expressing aequorin as a cytosolic free calcium reporter) 
+      can support an extracellular ADP-induced cytosolic calcium elevation in the 
+      presence of an extracellular reductant. This confirms that ADP could elicit 
+      calcium-based responses distinct to those of ATP, which have been shown 
+      previously to involve production of extracellular reactive oxygen species.
+FAU - Dark, Adeeba
+AU  - Dark A
+AD  - Department of Plant Sciences, University of Cambridge, Cambridge, UK.
+FAU - Demidchik, Vadim
+AU  - Demidchik V
+FAU - Richards, Sian L
+AU  - Richards SL
+FAU - Shabala, Sergey
+AU  - Shabala S
+FAU - Davies, Julia M
+AU  - Davies JM
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20111101
+PL  - United States
+TA  - Plant Signal Behav
+JT  - Plant signaling & behavior
+JID - 101291431
+RN  - 0 (Calcium Channels)
+RN  - 3KX376GY7L (Glutamic Acid)
+RN  - 61D2G4IYVH (Adenosine Diphosphate)
+RN  - 72S9A8J5GW (Abscisic Acid)
+RN  - 8L70Q75FXE (Adenosine Triphosphate)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+CON - Demidchik V, Shang ZL, Shin R, Colaco R, Laohavisit A, Shabala S, et al. 
+      Receptor-like activity evoked by extracellular ADP in Arabidopsis root epidermal 
+      plasma membrane. Plant Physiol. 2011;156:1375-85. doi: 10.1104/pp.111.174722.
+MH  - Abscisic Acid/*pharmacology
+MH  - Adenosine Diphosphate/*metabolism
+MH  - Adenosine Triphosphate/*metabolism
+MH  - Arabidopsis/drug effects/metabolism
+MH  - Calcium/metabolism
+MH  - Calcium Channels/metabolism
+MH  - Calcium Signaling
+MH  - Glutamic Acid/*pharmacology
+MH  - Plant Roots/drug effects/*metabolism
+MH  - Stress, Physiological
+PMC - PMC3329368
+EDAT- 2011/11/08 06:00
+MHDA- 2012/05/15 06:00
+PMCR- 2012/05/01
+CRDT- 2011/11/08 06:00
+PHST- 2011/11/08 06:00 [entrez]
+PHST- 2011/11/08 06:00 [pubmed]
+PHST- 2012/05/15 06:00 [medline]
+PHST- 2012/05/01 00:00 [pmc-release]
+AID - 17014 [pii]
+AID - 2011PSB0269R [pii]
+AID - 10.4161/psb.6.11.17014 [doi]
+PST - ppublish
+SO  - Plant Signal Behav. 2011 Nov;6(11):1855-7. doi: 10.4161/psb.6.11.17014. Epub 2011 
+      Nov 1.

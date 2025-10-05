@@ -1,0 +1,105 @@
+PMID- 29475521
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180702
+LR  - 20250530
+IS  - 2214-5532 (Electronic)
+IS  - 2214-5524 (Print)
+IS  - 2214-5524 (Linking)
+VI  - 16
+DP  - 2018 Feb
+TI  - Effects of spaceflight on the immunoglobulin repertoire of unimmunized C57BL/6 
+      mice.
+PG  - 63-75
+LID - S2214-5524(17)30090-1 [pii]
+LID - 10.1016/j.lssr.2017.11.003 [doi]
+AB  - Spaceflight has been shown to suppress the adaptive immune response, altering the 
+      distribution and function of lymphocyte populations. B lymphocytes express highly 
+      specific and highly diversified receptors, known as immunoglobulins (Ig), that 
+      directly bind and neutralize pathogens. Ig diversity is achieved through the 
+      enzymatic splicing of gene segments within the genomic DNA of each B cell in a 
+      host. The collection of Ig specificities within a host, or Ig repertoire, has 
+      been increasingly characterized in both basic research and clinical settings 
+      using high-throughput sequencing technology (HTS). We utilized HTS to test the 
+      hypothesis that spaceflight affects the B-cell repertoire. To test this 
+      hypothesis, we characterized the impact of spaceflight on the unimmunized Ig 
+      repertoire of C57BL/6 mice that were flown aboard the International Space Station 
+      (ISS) during the Rodent Research One validation flight in comparison to ground 
+      controls. Individual gene segment usage was similar between ground control and 
+      flight animals, however, gene segment combinations and the junctions in which 
+      gene segments combine was varied among animals within and between treatment 
+      groups. We also found that spontaneous somatic mutations in the IgH and Igkappa gene 
+      loci were not increased. These data suggest that space flight did not affect the 
+      B cell repertoire of mice flown and housed on the ISS over a short period of 
+      time.
+CI  - Copyright (c) 2017 The Committee on Space Research (COSPAR). Published by Elsevier 
+      Ltd. All rights reserved.
+FAU - Ward, Claire
+AU  - Ward C
+AD  - Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, 
+      Manhattan, KS 66502, United States.
+FAU - Rettig, Trisha A
+AU  - Rettig TA
+AD  - Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, 
+      Manhattan, KS 66502, United States.
+FAU - Hlavacek, Savannah
+AU  - Hlavacek S
+AD  - Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, 
+      Manhattan, KS 66502, United States.
+FAU - Bye, Bailey A
+AU  - Bye BA
+AD  - Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, 
+      Manhattan, KS 66502, United States.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AD  - Department of Basic Sciences, Division of Radiation Research, Loma Linda 
+      University, 11021 Campus St. Rm 101, Loma Linda, CA 92350, United States.
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+AD  - Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, 
+      Manhattan, KS 66502, United States. Electronic address: skcbiol@ksu.edu.
+LA  - eng
+GR  - NNX15AB45G/NASA/NASA/United States
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+GR  - NNX13AN34G/NASA/NASA/United States
+GR  - NNX13AN34G/NASA/NASA/United States
+GR  - NNX15AB45G/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20171202
+PL  - Netherlands
+TA  - Life Sci Space Res (Amst)
+JT  - Life sciences in space research
+JID - 101632373
+SB  - IM
+MH  - Animals
+MH  - Antibody Specificity
+MH  - B-Lymphocytes/immunology/*metabolism/radiation effects
+MH  - Female
+MH  - *Genes, Immunoglobulin
+MH  - High-Throughput Nucleotide Sequencing/methods
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Sequence Analysis, DNA/*methods
+MH  - *Space Flight
+PMC - PMC5826609
+MID - NIHMS928411
+OTO - NOTNLM
+OT  - Bioinformatics
+OT  - Immunoglobulin gene use
+OT  - Next generation sequencing
+EDAT- 2018/02/25 06:00
+MHDA- 2018/07/03 06:00
+PMCR- 2019/02/01
+CRDT- 2018/02/25 06:00
+PHST- 2017/08/10 00:00 [received]
+PHST- 2017/11/20 00:00 [revised]
+PHST- 2017/11/27 00:00 [accepted]
+PHST- 2018/02/25 06:00 [entrez]
+PHST- 2018/02/25 06:00 [pubmed]
+PHST- 2018/07/03 06:00 [medline]
+PHST- 2019/02/01 00:00 [pmc-release]
+AID - S2214-5524(17)30090-1 [pii]
+AID - 10.1016/j.lssr.2017.11.003 [doi]
+PST - ppublish
+SO  - Life Sci Space Res (Amst). 2018 Feb;16:63-75. doi: 10.1016/j.lssr.2017.11.003. 
+      Epub 2017 Dec 2.

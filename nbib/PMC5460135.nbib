@@ -1,0 +1,74 @@
+PMID- 28649626
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200930
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 3
+DP  - 2017
+TI  - Investigation of simulated microgravity effects on Streptococcus mutans 
+      physiology and global gene expression.
+PG  - 4
+LID - 10.1038/s41526-016-0006-4 [doi]
+LID - 4
+AB  - Astronauts have been previously shown to exhibit decreased salivary lysozyme and 
+      increased dental calculus and gingival inflammation in response to space flight, 
+      host factors that could contribute to oral diseases such as caries and 
+      periodontitis. However, the specific physiological response of caries-causing 
+      bacteria such as Streptococcus mutans to space flight and/or ground-based 
+      simulated microgravity has not been extensively investigated. In this study, high 
+      aspect ratio vessel S. mutans simulated microgravity and normal gravity cultures 
+      were assessed for changes in metabolite and transcriptome profiles, H(2)O(2) 
+      resistance, and competence in sucrose-containing biofilm media. Stationary phase 
+      S. mutans simulated microgravity cultures displayed increased killing by H(2)O(2) 
+      compared to normal gravity control cultures, but competence was not affected. 
+      RNA-seq analysis revealed that expression of 153 genes was up-regulated >/=2-fold 
+      and 94 genes down-regulated >/=2-fold during simulated microgravity high aspect 
+      ratio vessel growth. These included a number of genes located on extrachromosomal 
+      elements, as well as genes involved in carbohydrate metabolism, translation, and 
+      stress responses. Collectively, these results suggest that growth under 
+      microgravity analog conditions promotes changes in S. mutans gene expression and 
+      physiology that may translate to an altered cariogenic potential of this organism 
+      during space flight missions.
+FAU - Orsini, Silvia S
+AU  - Orsini SS
+AD  - Department of Microbiology and Cell Science, Institute of Food and Agricultural 
+      Sciences, University of Florida, Gainesville, FL 32611-0700 USA. GRID: 
+      grid.15276.37. ISNI: 0000000419368091
+FAU - Lewis, April M
+AU  - Lewis AM
+AD  - Department of Microbiology and Cell Science, Institute of Food and Agricultural 
+      Sciences, University of Florida, Gainesville, FL 32611-0700 USA. GRID: 
+      grid.15276.37. ISNI: 0000000419368091
+AD  - Brammer Bio, Alachua, Florida, 32615 USA.
+FAU - Rice, Kelly C
+AU  - Rice KC
+AD  - Department of Microbiology and Cell Science, Institute of Food and Agricultural 
+      Sciences, University of Florida, Gainesville, FL 32611-0700 USA. GRID: 
+      grid.15276.37. ISNI: 0000000419368091
+LA  - eng
+GR  - R01 AI118999/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+DEP - 20170112
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC5460135
+EDAT- 2017/06/27 06:00
+MHDA- 2017/06/27 06:01
+PMCR- 2017/01/12
+CRDT- 2017/06/27 06:00
+PHST- 2015/07/16 00:00 [received]
+PHST- 2016/10/07 00:00 [revised]
+PHST- 2016/10/11 00:00 [accepted]
+PHST- 2017/06/27 06:00 [entrez]
+PHST- 2017/06/27 06:00 [pubmed]
+PHST- 2017/06/27 06:01 [medline]
+PHST- 2017/01/12 00:00 [pmc-release]
+AID - 6 [pii]
+AID - 10.1038/s41526-016-0006-4 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2017 Jan 12;3:4. doi: 10.1038/s41526-016-0006-4. eCollection 
+      2017.

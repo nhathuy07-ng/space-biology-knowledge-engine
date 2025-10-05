@@ -1,0 +1,97 @@
+PMID- 35982413
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220822
+LR  - 20250728
+IS  - 1471-2180 (Electronic)
+IS  - 1471-2180 (Linking)
+VI  - 22
+IP  - 1
+DP  - 2022 Aug 18
+TI  - Modeled microgravity alters apoptotic gene expression and caspase activity in the 
+      squid-vibrio symbiosis.
+PG  - 202
+LID - 10.1186/s12866-022-02614-x [doi]
+LID - 202
+AB  - BACKGROUND: Spaceflight is a novel and profoundly stressful environment for life. 
+      One aspect of spaceflight, microgravity, has been shown to perturb animal 
+      physiology thereby posing numerous health risks, including dysregulation of 
+      normal developmental pathways. Microgravity can also negatively impact the 
+      interactions between animals and their microbiomes. However, the effects of 
+      microgravity on developmental processes influenced by beneficial microbes, such 
+      as apoptosis, remains poorly understood. Here, the binary mutualism between the 
+      bobtail squid, Euprymna scolopes, and the gram-negative bacterium, Vibrio 
+      fischeri, was studied under modeled microgravity conditions to elucidate how this 
+      unique stressor alters apoptotic cell death induced by beneficial microbes. 
+      RESULTS: Analysis of the host genome and transcriptome revealed a complex network 
+      of apoptosis genes affiliated with extrinsic/receptor-mediated and 
+      intrinsic/stress-induced apoptosis. Expression of apoptosis genes under modeled 
+      microgravity conditions occurred earlier and at high levels compared to gravity 
+      controls, in particular the expression of genes encoding initiator and 
+      executioner caspases. Functional assays of these apoptotic proteases revealed 
+      heightened activity under modeled microgravity; however, these increases could be 
+      mitigated using caspase inhibitors. CONCLUSIONS: The outcomes of this study 
+      indicated that modeled microgravity alters the expression of both extrinsic and 
+      intrinsic apoptosis gene expression and that this process is mediated in part by 
+      caspases. Modeled microgravity-associated increases of caspase activity can be 
+      pharmacologically inhibited suggesting that perturbations to the normal apoptosis 
+      signaling cascade can be mitigated, which may have broader implications for 
+      maintaining animal-microbial homeostasis in spaceflight.
+CI  - (c) 2022. The Author(s).
+FAU - Vroom, Madeline M
+AU  - Vroom MM
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, 32953, USA.
+FAU - Troncoso-Garcia, Angel
+AU  - Troncoso-Garcia A
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, 32953, USA.
+FAU - Duscher, Alexandrea A
+AU  - Duscher AA
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, 32953, USA.
+FAU - Foster, Jamie S
+AU  - Foster JS
+AUID- ORCID: 0000-0001-8603-4006
+AD  - Department of Microbiology and Cell Science, Space Life Science Lab, University 
+      of Florida, Merritt Island, FL, 32953, USA. jfoster@ufl.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20220818
+PL  - England
+TA  - BMC Microbiol
+JT  - BMC microbiology
+JID - 100966981
+RN  - EC 3.4.22.- (Caspases)
+SB  - IM
+MH  - Aliivibrio fischeri/genetics
+MH  - Animals
+MH  - Caspases/genetics
+MH  - Decapodiformes
+MH  - Symbiosis
+MH  - Transcriptome
+MH  - *Vibrio
+MH  - *Weightlessness
+PMC - PMC9389742
+OTO - NOTNLM
+OT  - Apoptosis
+OT  - Caspases
+OT  - Microgravity
+OT  - Symbiosis
+COIS- The authors declare they have no competing interests.
+EDAT- 2022/08/19 06:00
+MHDA- 2022/08/23 06:00
+PMCR- 2022/08/18
+CRDT- 2022/08/18 23:37
+PHST- 2022/03/31 00:00 [received]
+PHST- 2022/08/11 00:00 [accepted]
+PHST- 2022/08/18 23:37 [entrez]
+PHST- 2022/08/19 06:00 [pubmed]
+PHST- 2022/08/23 06:00 [medline]
+PHST- 2022/08/18 00:00 [pmc-release]
+AID - 10.1186/s12866-022-02614-x [pii]
+AID - 2614 [pii]
+AID - 10.1186/s12866-022-02614-x [doi]
+PST - epublish
+SO  - BMC Microbiol. 2022 Aug 18;22(1):202. doi: 10.1186/s12866-022-02614-x.

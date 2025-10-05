@@ -1,0 +1,77 @@
+PMID- 28725712
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20201001
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 1
+DP  - 2015
+TI  - Effects of angular frequency during clinorotation on mesenchymal stem cell 
+      morphology and migration.
+PG  - 15007
+LID - 10.1038/npjmgrav.2015.7 [doi]
+AB  - AIMS: To determine the short-term effects of simulated microgravity on 
+      mesenchymal stem cell behaviors-as a function of clinorotation speed-using 
+      time-lapse microscopy. BACKGROUND: Ground-based microgravity simulation can 
+      reproduce the apparent effects of weightlessness in spaceflight using clinostats 
+      that continuously reorient the gravity vector on a specimen, creating a 
+      time-averaged nullification of gravity. In this work, we investigated the effects 
+      of clinorotation speed on the morphology, cytoarchitecture, and migration 
+      behavior of human mesenchymal stem cells (hMSCs). METHODS: We compared cell 
+      responses at clinorotation speeds of 0, 30, 60, and 75 rpm over 8 h in a recently 
+      developed lab-on-chip-based clinostat system. Time-lapse light microscopy was 
+      used to visualize changes in cell morphology during and after cessation of 
+      clinorotation. Cytoarchitecture was assessed by actin and vinculin staining, and 
+      chemotaxis was examined using time-lapse light microscopy of cells in NGF 
+      (100 ng/ml) gradients. RESULTS: Among clinorotated groups, cell area 
+      distributions indicated a greater inhibition of cell spreading with higher 
+      angular frequency (P<0.005), though average cell area at 30 rpm after 8 h became 
+      statistically similar to control (P=0.794). Cells at 75 rpm clinorotation 
+      remained viable and were able to re-spread after clinorotation. In chemotaxis 
+      chambers, clinorotation did not alter migration patterns in elongated cells, but 
+      most clinorotated cells exhibited cell retraction, which strongly compromised 
+      motility. CONCLUSIONS: These results indicate that hMSCs respond to clinorotation 
+      by adopting more rounded, less-spread morphologies. The angular 
+      frequency-dependence suggests that a cell's ability to sense the changing gravity 
+      vector is governed by the rate of perturbation. For migration studies, cells 
+      cultured in clinorotated chemotaxis chambers were generally less motile and 
+      exhibited retraction instead of migration.
+FAU - Luna, Carlos
+AU  - Luna C
+AD  - Fischell Department of Bioengineering, University of Maryland, College Park, MD, 
+      USA.
+FAU - Yew, Alvin G
+AU  - Yew AG
+AD  - NASA Goddard Space Flight Center, Greenbelt, MD, USA.
+FAU - Hsieh, Adam H
+AU  - Hsieh AH
+AUID- ORCID: 0000-0003-3162-1152
+AD  - Fischell Department of Bioengineering, University of Maryland, College Park, MD, 
+      USA.
+AD  - Department of Orthopaedics, University of Maryland, Baltimore, MD, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20150730
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC5515506
+COIS- The authors declare no conflict of interest.
+EDAT- 2015/07/30 00:00
+MHDA- 2015/07/30 00:01
+PMCR- 2015/07/30
+CRDT- 2017/07/21 06:00
+PHST- 2015/03/12 00:00 [received]
+PHST- 2015/05/15 00:00 [revised]
+PHST- 2015/06/12 00:00 [accepted]
+PHST- 2017/07/21 06:00 [entrez]
+PHST- 2015/07/30 00:00 [pubmed]
+PHST- 2015/07/30 00:01 [medline]
+PHST- 2015/07/30 00:00 [pmc-release]
+AID - npjmgrav20157 [pii]
+AID - 10.1038/npjmgrav.2015.7 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2015 Jul 30;1:15007. doi: 10.1038/npjmgrav.2015.7. eCollection 
+      2015.

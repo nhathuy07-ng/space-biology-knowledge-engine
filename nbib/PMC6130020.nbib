@@ -1,0 +1,103 @@
+PMID- 30018170
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190328
+LR  - 20240330
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 178
+IP  - 1
+DP  - 2018 Sep
+TI  - ANN1 and ANN2 Function in Post-Phloem Sugar Transport in Root Tips to Affect 
+      Primary Root Growth.
+PG  - 390-401
+LID - 10.1104/pp.18.00713 [doi]
+AB  - Annexins are a multigene family of calcium-dependent membrane-binding proteins 
+      that play important roles in plant cell signaling. Annexins are multifunctional 
+      proteins, and their function in plants is not comprehensively understood. 
+      Arabidopsis (Arabidopsis thaliana) annexins ANN1 and ANN2 are 64% identical in 
+      their primary structure, and both are highly expressed in seedlings. Here, we 
+      showed that ann-mutant seedlings grown in the absence of sugar show decreased 
+      primary root growth and altered columella cells in root caps; however, these 
+      mutant defects are rescued by Suc, Glc, or Fru. In seedlings grown without sugar, 
+      significant up-regulation of photosynthetic gene expression and chlorophyll 
+      accumulation was found in ann-mutant cotyledons compared to that in wild type, 
+      which indicates potential sugar starvation in the roots of ann-mutant seedlings. 
+      Unexpectedly, the overall sugar content of ann-mutant primary roots was 
+      significantly higher than that of wild-type roots when grown without sugar. To 
+      examine the diffusion of sugar along the entire root to the root tip, we examined 
+      the unloading pattern of carboxyfluorescein dye and found that post-phloem sugar 
+      transport was impaired in ann-mutant root tips compared to that in wild type. 
+      Increased levels of ROS and callose were detected in the root tips of ann-mutant 
+      seedlings grown without Suc, the latter of which would restrict plasmodesmal 
+      sugar transport to root tips. Our results indicate that ANN1 and ANN2 play an 
+      important role in post-phloem sugar transport to the root tip, which in turn 
+      indirectly influences photosynthetic rates in cotyledons. This study expands our 
+      understanding of the function of annexins in plants.
+CI  - (c) 2018 American Society of Plant Biologists. All rights reserved.
+FAU - Wang, Jing
+AU  - Wang J
+AUID- ORCID: 0000-0002-3886-5638
+AD  - Department of Molecular Biosciences, The University of Texas at Austin, Austin, 
+      Texas 78712.
+FAU - Song, Jawon
+AU  - Song J
+AUID- ORCID: 0000-0002-9916-3816
+AD  - Texas Advanced Computing Center, The University of Texas at Austin, Austin, Texas 
+      78712.
+FAU - Clark, Greg
+AU  - Clark G
+AUID- ORCID: 0000-0002-0070-9285
+AD  - Department of Molecular Biosciences, The University of Texas at Austin, Austin, 
+      Texas 78712.
+FAU - Roux, Stanley J
+AU  - Roux SJ
+AUID- ORCID: 0000-0001-7984-7105
+AD  - Department of Molecular Biosciences, The University of Texas at Austin, Austin, 
+      Texas 78712 sroux@austin.utexas.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20180717
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - 0 (Annexin A1)
+RN  - 0 (Annexin A2)
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Sugars)
+SB  - IM
+MH  - Annexin A1/genetics/*metabolism
+MH  - Annexin A2/genetics/*metabolism
+MH  - Arabidopsis/genetics/growth & development/metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Biological Transport/genetics
+MH  - Cotyledon/genetics/growth & development/metabolism
+MH  - Gene Expression Regulation, Developmental
+MH  - Gene Expression Regulation, Plant
+MH  - Meristem/genetics/growth & development/metabolism
+MH  - Mutation
+MH  - Phloem/genetics/*metabolism
+MH  - Photosynthesis/genetics
+MH  - Plant Roots/genetics/growth & development/*metabolism
+MH  - Seedlings/genetics/growth & development/metabolism
+MH  - Sugars/*metabolism
+PMC - PMC6130020
+EDAT- 2018/07/19 06:00
+MHDA- 2019/03/29 06:00
+PMCR- 2018/07/17
+CRDT- 2018/07/19 06:00
+PHST- 2018/06/11 00:00 [received]
+PHST- 2018/07/04 00:00 [accepted]
+PHST- 2018/07/19 06:00 [pubmed]
+PHST- 2019/03/29 06:00 [medline]
+PHST- 2018/07/19 06:00 [entrez]
+PHST- 2018/07/17 00:00 [pmc-release]
+AID - pp.18.00713 [pii]
+AID - 201800713DR1 [pii]
+AID - 10.1104/pp.18.00713 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2018 Sep;178(1):390-401. doi: 10.1104/pp.18.00713. Epub 2018 Jul 
+      17.

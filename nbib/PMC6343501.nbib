@@ -1,0 +1,126 @@
+PMID- 30342287
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200129
+LR  - 20200309
+IS  - 1878-7568 (Electronic)
+IS  - 1742-7061 (Print)
+IS  - 1742-7061 (Linking)
+VI  - 83
+DP  - 2019 Jan 1
+TI  - The multiscale structural and mechanical effects of mouse supraspinatus muscle 
+      unloading on the mature enthesis.
+PG  - 302-313
+LID - S1742-7061(18)30623-8 [pii]
+LID - 10.1016/j.actbio.2018.10.024 [doi]
+AB  - The musculoskeletal system is sensitive to its loading environment; this is of 
+      particular concern under conditions such as disuse, paralysis, and 
+      extended-duration space flight. Although structural and mechanical changes to 
+      tendon and bone following paralysis and disuse are well understood, there is a 
+      pressing need to understand how this unloading affects the bone-tendon interface 
+      (enthesis); the location most prone to tears and injury. We therefore elucidated 
+      these effects of unloading in the entheses of adult mice shoulders that were 
+      paralyzed for 21 days by treatment with botulinum toxin A. Unloading 
+      significantly increased the extent of mechanical failure and was associated with 
+      structural changes across hierarchical scales. At the millimeter scale, unloading 
+      caused bone loss. At the micrometer scale, unloading decreased bioapatite crystal 
+      size and crystallographic alignment in the enthesis. At the nanometer scale, 
+      unloading induced compositional changes that stiffened the bioapatite/collagen 
+      composite tissue. Mathematical modeling and mechanical testing indicated that 
+      these factors combined to increase local elevations of stress while decreasing 
+      the ability of the tissue to absorb energy prior to failure, thereby increasing 
+      injury risk. These first observations of the multiscale effects of unloading on 
+      the adult enthesis provide new insight into the hierarchical features of 
+      structure and composition that endow the enthesis with increased resistance to 
+      failure. STATEMENT OF SIGNIFICANCE: The musculoskeletal system is sensitive to 
+      its loading environment; this is of particular concern under conditions such as 
+      disuse, paralysis, and extended-duration space flight. Although changes to tendon 
+      and bone following paralysis are understood, there is a pressing need to clarify 
+      how unloading affects the bone-tendon interface (enthesis), which is the location 
+      most prone to tears and injury. We elucidated the effects of enthesis unloading 
+      in adult mice shoulders showing, for the first time, that unloading significantly 
+      increased the risk and extent of mechanical failure and was associated with 
+      structural changes across hierarchical scales. These observations provide new 
+      insight into the hierarchical features of structure and composition that endow 
+      the enthesis with resilience. This knowledge can be used to develop more targeted 
+      treatments to improve mobility and function.
+CI  - Copyright (c) 2018 Acta Materialia Inc. Published by Elsevier Ltd. All rights 
+      reserved.
+FAU - Deymier, Alix C
+AU  - Deymier AC
+AD  - Department of Biomedical Engineering, University of Connecticut, Farmington, CT, 
+      USA. Electronic address: deymier@uchc.edu.
+FAU - Schwartz, Andrea G
+AU  - Schwartz AG
+AD  - Department of Orthopaedic Surgery, Washington University, St. Louis, MO, USA. 
+      Electronic address: annie.gitomer@wustl.edu.
+FAU - Cai, Zhounghou
+AU  - Cai Z
+AD  - Advanced Photon Source, Argonne National Lab, Argonne, IL, USA. Electronic 
+      address: cai@aps.anl.gov.
+FAU - Daulton, Tyrone L
+AU  - Daulton TL
+AD  - Department of Physics, Washington University, St. Louis, MO, USA; Institute of 
+      Materials Science and Engineering, Washington University, St. Louis, MO, USA. 
+      Electronic address: tdaulton@wustl.edu.
+FAU - Pasteris, Jill D
+AU  - Pasteris JD
+AD  - Department of Earth and Planetary Science, Washington University, St. Louis, MO, 
+      USA. Electronic address: pasteris@wustl.edu.
+FAU - Genin, Guy M
+AU  - Genin GM
+AD  - Department of Mechanical Engineering and Materials Science, Washington 
+      University, St. Louis, MO, USA. Electronic address: genin@wustl.edu.
+FAU - Thomopoulos, Stavros
+AU  - Thomopoulos S
+AD  - Department of Orthopedic Surgery, Columbia University, New York, NY, USA; 
+      Department of Biomedical Engineering, Columbia University, New York, NY, USA. 
+      Electronic address: sat2@columbia.edu.
+LA  - eng
+GR  - R01 AR055580/AR/NIAMS NIH HHS/United States
+GR  - R01 AR057836/AR/NIAMS NIH HHS/United States
+GR  - T32 AR060719/AR/NIAMS NIH HHS/United States
+GR  - U01 EB016422/EB/NIBIB NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20181017
+PL  - England
+TA  - Acta Biomater
+JT  - Acta biomaterialia
+JID - 101233144
+SB  - IM
+MH  - Animals
+MH  - Male
+MH  - Mice
+MH  - *Models, Biological
+MH  - Rotator Cuff/*physiology
+MH  - Tendons/*physiology
+MH  - Weight-Bearing
+PMC - PMC6343501
+MID - NIHMS1510799
+OTO - NOTNLM
+OT  - Biomechanics
+OT  - Enthesis
+OT  - Paralysis
+OT  - Rotator cuff
+OT  - Shoulder
+OT  - Structure
+OT  - Unloading
+EDAT- 2018/10/21 06:00
+MHDA- 2020/01/30 06:00
+PMCR- 2020/01/01
+CRDT- 2018/10/21 06:00
+PHST- 2018/05/01 00:00 [received]
+PHST- 2018/10/04 00:00 [revised]
+PHST- 2018/10/15 00:00 [accepted]
+PHST- 2018/10/21 06:00 [pubmed]
+PHST- 2020/01/30 06:00 [medline]
+PHST- 2018/10/21 06:00 [entrez]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - S1742-7061(18)30623-8 [pii]
+AID - 10.1016/j.actbio.2018.10.024 [doi]
+PST - ppublish
+SO  - Acta Biomater. 2019 Jan 1;83:302-313. doi: 10.1016/j.actbio.2018.10.024. Epub 
+      2018 Oct 17.

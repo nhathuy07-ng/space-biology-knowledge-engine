@@ -1,0 +1,116 @@
+PMID- 27907194
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170703
+LR  - 20181113
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 11
+IP  - 12
+DP  - 2016
+TI  - Preservation of Multiple Mammalian Tissues to Maximize Science Return from Ground 
+      Based and Spaceflight Experiments.
+PG  - e0167391
+LID - 10.1371/journal.pone.0167391 [doi]
+LID - e0167391
+AB  - BACKGROUND: Even with recent scientific advancements, challenges posed by limited 
+      resources and capabilities at the time of sample dissection continue to limit the 
+      collection of high quality tissues from experiments that can be conducted only 
+      infrequently and at high cost, such as in space. The resources and time it takes 
+      to harvest tissues post-euthanasia, and the methods and duration of long duration 
+      storage, potentially have negative impacts on sample quantity and quality, 
+      thereby limiting the scientific outcome that can be achieved. OBJECTIVES: The 
+      goals of this study were to optimize methods for both sample recovery and science 
+      return from rodent experiments, with possible relevance to both ground based and 
+      spaceflight studies. The first objective was to determine the impacts of tissue 
+      harvest time post-euthanasia, preservation methods, and storage duration, 
+      focusing on RNA quality and enzyme activities in liver and spleen as indices of 
+      sample quality. The second objective was to develop methods that will maximize 
+      science return by dissecting multiple tissues after long duration storage in situ 
+      at -80 degrees C. METHODS: Tissues of C57Bl/6J mice were dissected and preserved at 
+      various time points post-euthanasia and stored at -80 degrees C for up to 11 months. In 
+      some experiments, tissues were recovered from frozen carcasses which had been 
+      stored at -80 degrees C up to 7 months. RNA quantity and quality was assessed by 
+      measuring RNA Integrity Number (RIN) values using an Agilent Bioanalyzer. 
+      Additionally, the quality of tissues was assessed by measuring activities of 
+      hepatic enzymes (catalase, glutathione reductase and GAPDH). RESULTS: Fresh 
+      tissues were collected up to one hour post-euthanasia, and stored up to 11 months 
+      at -80 degrees C, with minimal adverse effects on the RNA quality of either livers or 
+      RNAlater-preserved spleens. Liver enzyme activities were similar to those of 
+      positive controls, with no significant effect observed at any time point. Tissues 
+      dissected from frozen carcasses that had been stored for up to 7 months at -80 degrees C 
+      had variable results, depending on the specific tissue analyzed. RNA quality of 
+      liver, heart, and kidneys were minimally affected after 6-7 months of storage at 
+      -80 degrees C, whereas RNA degradation was evident in tissues such as small intestine, 
+      bone, and bone marrow when they were collected from the carcasses frozen for 2.5 
+      months. CONCLUSION: These results demonstrate that 1) the protocols developed for 
+      spaceflight experiments with on-orbit dissections support the retrieval of high 
+      quality samples for RNA expression and some protein analyses, despite delayed 
+      preservation post-euthanasia or prolonged storage, and 2) many additional tissues 
+      for gene expression analysis can be obtained by dissection even following 
+      prolonged storage of the tissue in situ at -80 degrees C. These findings have relevance 
+      both to high value, ground-based experiments when sample collection capability is 
+      severely constrained, and to spaceflight experiments that entail on-orbit sample 
+      recovery by astronauts.
+FAU - Choi, Sungshin
+AU  - Choi S
+AD  - KBRwyle, Moffett Field, California, United States of America.
+AD  - Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, 
+      United States of America.
+FAU - Ray, Hami E
+AU  - Ray HE
+AD  - ASRC Federal Space and Defense, Inc., Moffett Field, California, United States of 
+      America.
+AD  - Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, 
+      United States of America.
+FAU - Lai, San-Huei
+AU  - Lai SH
+AD  - KBRwyle, Moffett Field, California, United States of America.
+AD  - Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, 
+      United States of America.
+FAU - Alwood, Joshua S
+AU  - Alwood JS
+AD  - Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, 
+      United States of America.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, 
+      United States of America.
+LA  - eng
+PT  - Journal Article
+DEP - 20161201
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+SB  - IM
+MH  - Animals
+MH  - Cryopreservation/*methods
+MH  - Freezing
+MH  - Humans
+MH  - Mammals
+MH  - Mice
+MH  - RNA Stability/genetics
+MH  - *Space Flight
+MH  - *Specimen Handling
+MH  - Time Factors
+MH  - Tissue and Organ Harvesting/*methods
+PMC - PMC5132293
+COIS- Authors SC, SL and HER received salaries from their respective companies (KBRwyle 
+      for SC and SL, ASRC Federal Space and Defense, Inc for HER). This does not alter 
+      our adherence to PLOS ONE policies on sharing data and materials.
+EDAT- 2016/12/03 06:00
+MHDA- 2017/07/04 06:00
+PMCR- 2016/12/01
+CRDT- 2016/12/02 06:00
+PHST- 2016/04/01 00:00 [received]
+PHST- 2016/11/10 00:00 [accepted]
+PHST- 2016/12/02 06:00 [entrez]
+PHST- 2016/12/03 06:00 [pubmed]
+PHST- 2017/07/04 06:00 [medline]
+PHST- 2016/12/01 00:00 [pmc-release]
+AID - PONE-D-16-13334 [pii]
+AID - 10.1371/journal.pone.0167391 [doi]
+PST - epublish
+SO  - PLoS One. 2016 Dec 1;11(12):e0167391. doi: 10.1371/journal.pone.0167391. 
+      eCollection 2016.

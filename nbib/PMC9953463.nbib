@@ -1,0 +1,121 @@
+PMID- 36830740
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230228
+LR  - 20230310
+IS  - 2218-273X (Electronic)
+IS  - 2218-273X (Linking)
+VI  - 13
+IP  - 2
+DP  - 2023 Feb 15
+TI  - Transcriptomic Effects on the Mouse Heart Following 30 Days on the International 
+      Space Station.
+LID - 10.3390/biom13020371 [doi]
+LID - 371
+AB  - Efforts to understand the impact of spaceflight on the human body stem from 
+      growing interest in long-term space travel. Multiple organ systems are affected 
+      by microgravity and radiation, including the cardiovascular system. Previous 
+      transcriptomic studies have sought to reveal the changes in gene expression after 
+      spaceflight. However, little is known about the impact of long-term spaceflight 
+      on the mouse heart in vivo. This study focuses on the transcriptomic changes in 
+      the hearts of female C57BL/6J mice flown on the International Space Station (ISS) 
+      for 30 days. RNA was isolated from the hearts of three flight and three 
+      comparable ground control mice and RNA sequencing was performed. Our analyses 
+      showed that 1147 transcripts were significantly regulated after spaceflight. The 
+      MAPK, PI3K-Akt, and GPCR signaling pathways were predicted to be activated. 
+      Transcripts related to cytoskeleton breakdown and organization were upregulated, 
+      but no significant change in the expression of extracellular matrix (ECM) 
+      components or oxidative stress pathway-associated transcripts occurred. Our 
+      results indicate an absence of cellular senescence, and a significant 
+      upregulation of transcripts associated with the cell cycle. Transcripts related 
+      to cellular maintenance and survival were most affected by spaceflight, 
+      suggesting that cardiovascular transcriptome initiates an adaptive response to 
+      long-term spaceflight.
+FAU - Veliz, Alicia L
+AU  - Veliz AL
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Mamoun, Lana
+AU  - Mamoun L
+AUID- ORCID: 0000-0001-6533-9724
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Hughes, Lorelei
+AU  - Hughes L
+AUID- ORCID: 0000-0002-4056-3292
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Vega, Richard
+AU  - Vega R
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Holmes, Bailey
+AU  - Holmes B
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Monteon, Andrea
+AU  - Monteon A
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Bray, Jillian
+AU  - Bray J
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AUID- ORCID: 0000-0002-2915-9686
+AD  - Department of Basic Sciences, Loma Linda University School of Medicine, Loma 
+      Linda, CA 92350, USA.
+FAU - Kearns-Jonker, Mary
+AU  - Kearns-Jonker M
+AUID- ORCID: 0000-0002-8989-3698
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA.
+LA  - eng
+GR  - NNX13AN34G/NASA/NASA/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20230215
+PL  - Switzerland
+TA  - Biomolecules
+JT  - Biomolecules
+JID - 101596414
+RN  - EC 2.7.1.- (Phosphatidylinositol 3-Kinases)
+SB  - IM
+MH  - Female
+MH  - Humans
+MH  - Animals
+MH  - Mice
+MH  - *Transcriptome
+MH  - Phosphatidylinositol 3-Kinases
+MH  - Mice, Inbred C57BL
+MH  - Gene Expression Profiling
+MH  - *Space Flight
+PMC - PMC9953463
+OTO - NOTNLM
+OT  - International Space Station
+OT  - RNA sequencing
+OT  - adaptive response
+OT  - cardiovascular system
+OT  - oxidative stress
+OT  - signaling
+OT  - spaceflight
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/02/26 06:00
+MHDA- 2023/03/03 06:00
+PMCR- 2023/02/15
+CRDT- 2023/02/25 01:23
+PHST- 2023/01/31 00:00 [received]
+PHST- 2023/02/11 00:00 [revised]
+PHST- 2023/02/14 00:00 [accepted]
+PHST- 2023/02/25 01:23 [entrez]
+PHST- 2023/02/26 06:00 [pubmed]
+PHST- 2023/03/03 06:00 [medline]
+PHST- 2023/02/15 00:00 [pmc-release]
+AID - biom13020371 [pii]
+AID - biomolecules-13-00371 [pii]
+AID - 10.3390/biom13020371 [doi]
+PST - epublish
+SO  - Biomolecules. 2023 Feb 15;13(2):371. doi: 10.3390/biom13020371.

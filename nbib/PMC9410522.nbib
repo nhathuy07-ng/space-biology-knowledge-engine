@@ -1,0 +1,108 @@
+PMID- 36013347
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220830
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 8
+DP  - 2022 Jul 31
+TI  - Enabling Clonal Analyses of Yeast in Outer Space by Encapsulation and Desiccation 
+      in Hollow Microparticles.
+LID - 10.3390/life12081168 [doi]
+LID - 1168
+AB  - Studying microbes at the single-cell level in space can accelerate human space 
+      exploration both via the development of novel biotechnologies and via the 
+      understanding of cellular responses to space stressors and countermeasures. 
+      High-throughput technologies for screening natural and engineered cell 
+      populations can reveal cellular heterogeneity and identify high-performance 
+      cells. Here, we present a method to desiccate and preserve microbes in 
+      nanoliter-scale compartments, termed PicoShells, which are microparticles with a 
+      hollow inner cavity. In PicoShells, single cells are confined in an inner aqueous 
+      core by a porous hydrogel shell, allowing the diffusion of nutrients, wastes, and 
+      assay reagents for uninhibited cell growth and flexible assay protocols. 
+      Desiccated PicoShells offer analysis capabilities for single-cell derived 
+      colonies with a simple, low resource workflow, requiring only the addition of 
+      water to rehydrate hundreds of thousands of PicoShells and the single microbes 
+      encapsulated inside. Our desiccation method results in the recovery of desiccated 
+      microparticle morphology and porosity after a multi-week storage period and 
+      rehydration, with particle diameter and porosity metrics changing by less than 
+      18% and 7%, respectively, compared to fresh microparticles. We also recorded the 
+      high viability of Saccharomyces cerevisiae yeast desiccated and rehydrated inside 
+      PicoShells, with only a 14% decrease in viability compared to non-desiccated 
+      yeast over 8.5 weeks, although we observed an 85% decrease in initial growth 
+      potential over the same duration. We show a proof-of-concept for a growth 
+      rate-based analysis of single-cell derived colonies in rehydrated PicoShells, 
+      where we identified 11% of the population that grows at an accelerated rate. 
+      Desiccated PicoShells thus provide a robust method for cell preservation before 
+      and during launch, promising a simple single-cell analysis method for studying 
+      heterogeneity in microbial populations in space.
+FAU - Ng, Simon
+AU  - Ng S
+AUID- ORCID: 0000-0002-0396-218X
+AD  - Department of Bioengineering, University of California-Los Angeles, Los Angeles, 
+      CA 90095, USA.
+AD  - Space Life Sciences Training Program, NASA Ames Research Center, Mountain View, 
+      CA 94035, USA.
+FAU - Williamson, Cayden
+AU  - Williamson C
+AUID- ORCID: 0000-0003-2885-5177
+AD  - Department of Bioengineering, University of California-Los Angeles, Los Angeles, 
+      CA 90095, USA.
+FAU - van Zee, Mark
+AU  - van Zee M
+AD  - Department of Bioengineering, University of California-Los Angeles, Los Angeles, 
+      CA 90095, USA.
+FAU - Di Carlo, Dino
+AU  - Di Carlo D
+AD  - Department of Bioengineering, University of California-Los Angeles, Los Angeles, 
+      CA 90095, USA.
+AD  - Department of Mechanical and Aerospace Engineering, University of California-Los 
+      Angeles, Los Angeles, CA 90095, USA.
+AD  - California NanoSystems Institute (CNSI), University of California-Los Angeles, 
+      Los Angeles, CA 90095, USA.
+FAU - Santa Maria, Sergio R
+AU  - Santa Maria SR
+AUID- ORCID: 0000-0003-1300-4329
+AD  - Space Biosciences, NASA Ames Research Center, Mountain View, CA 94035, USA.
+AD  - KBR, Fully Integrated Lifecycle Mission Support Services, Mountain View, CA 
+      94035, USA.
+LA  - eng
+GR  - BioSentinel Project/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20220731
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9410522
+OTO - NOTNLM
+OT  - Saccharomyces cerevisiae
+OT  - cell encapsulation
+OT  - hydrogel
+OT  - microbes
+OT  - microfluidics
+OT  - preservation
+OT  - single-cell analysis
+OT  - space biology
+COIS- D.D.C., M.v.Z., and C.W. are named inventors on a patent application by the 
+      University of California, Los Angeles. The remaining authors declare that the 
+      research was conducted in the absence of any commercial or financial 
+      relationships that could be construed as a potential conflict of interest.
+EDAT- 2022/08/27 06:00
+MHDA- 2022/08/27 06:01
+PMCR- 2022/07/31
+CRDT- 2022/08/26 01:29
+PHST- 2022/06/21 00:00 [received]
+PHST- 2022/07/23 00:00 [revised]
+PHST- 2022/07/26 00:00 [accepted]
+PHST- 2022/08/26 01:29 [entrez]
+PHST- 2022/08/27 06:00 [pubmed]
+PHST- 2022/08/27 06:01 [medline]
+PHST- 2022/07/31 00:00 [pmc-release]
+AID - life12081168 [pii]
+AID - life-12-01168 [pii]
+AID - 10.3390/life12081168 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Jul 31;12(8):1168. doi: 10.3390/life12081168.

@@ -1,0 +1,105 @@
+PMID- 34589093
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20211001
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 12
+DP  - 2021
+TI  - Epigenomic Regulators Elongator Complex Subunit 2 and Methyltransferase 1 
+      Differentially Condition the Spaceflight Response in Arabidopsis.
+PG  - 691790
+LID - 10.3389/fpls.2021.691790 [doi]
+LID - 691790
+AB  - Background: Plants subjected to the novel environment of spaceflight show 
+      transcriptomic changes that resemble aspects of several terrestrial abiotic 
+      stress responses. Under investigation here is whether epigenetic modulations, 
+      similar to those that occur in terrestrial stress responses, have a functional 
+      role in spaceflight physiological adaptation. The Advanced Plant Experiment-04 - 
+      Epigenetic Expression experiment examined the role of cytosine methylation in 
+      spaceflight adaptation. The experiment was conducted onboard the International 
+      Space Station, and evaluated the spaceflight-altered, genome-wide methylation 
+      profiles of two methylation-regulating gene mutants [methyltransferase 1 (met1-7) 
+      and elongator complex subunit 2 (elp2-5)] along with a wild-type Col-0 control. 
+      Results: The elp2-5 plants suffered in their physiological adaptation to 
+      spaceflight in that their roots failed to extend away from the seed and the 
+      overall development of the plants was greatly impaired in space. The met1-7 
+      plants suffered less, with their morphology affected by spaceflight in a manner 
+      similar to that of the Col-0 controls. The differentially expressed genes (DEGs) 
+      in spaceflight were dramatically different in the elp2-5 and met1-7 plants 
+      compared to Col-0, indicating that the disruptions in these mutants resulted in a 
+      reprogramming of their spaceflight responses, especially in elp2-5. Many of the 
+      genes comprising the spaceflight transcriptome of each genotype were 
+      differentially methylated in spaceflight. In Col-0 the majority of the DEGs were 
+      representative of the now familiar spaceflight response, which includes genes 
+      associated with cell wall remodeling, pathogen responses and ROS signaling. 
+      However, the spaceflight transcriptomes of met1-7 and elp2-5 each presented 
+      patterns of DEGs that are almost completely different than Col-0, and to each 
+      other. Further, the DEGs of the mutant genotypes suggest a more severe 
+      spaceflight stress response in the mutants, particularly in elp2-5. Conclusion: 
+      Arabidopsis physiological adaptation to spaceflight results in differential DNA 
+      methylation in an organ-specific manner. Disruption of Met1 methyltransferase 
+      function does not dramatically affect spaceflight growth or morphology, yet 
+      met1-7 reprograms the spaceflight transcriptomic response in a unique manner. 
+      Disruption of elp2-5 results in poor development in spaceflight grown plants, 
+      together with a diminished, dramatically reprogrammed transcriptomic response.
+CI  - Copyright (c) 2021 Paul, Haveman, Califar and Ferl.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - Plant Molecular and Cellular Biology Program, University of Florida, Gainesville, 
+      FL, United States.
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+AD  - Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL, United States.
+FAU - Haveman, Natasha
+AU  - Haveman N
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Califar, Brandon
+AU  - Califar B
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+AD  - Genetics Institute, University of Florida, Gainesville, FL, United States.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Plant Molecular and Cellular Biology Program, University of Florida, Gainesville, 
+      FL, United States.
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+AD  - Office of Research, University of Florida, Gainesville, FL, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20210913
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC8475764
+OTO - NOTNLM
+OT  - DNA methylation
+OT  - elongator complex subunit 2
+OT  - epigenetic
+OT  - methylation mutants
+OT  - methyltransferase 1
+OT  - microgravity
+OT  - space biology
+OT  - spaceflight adaptation
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2021/10/01 06:00
+MHDA- 2021/10/01 06:01
+PMCR- 2021/01/01
+CRDT- 2021/09/30 07:11
+PHST- 2021/04/07 00:00 [received]
+PHST- 2021/08/12 00:00 [accepted]
+PHST- 2021/09/30 07:11 [entrez]
+PHST- 2021/10/01 06:00 [pubmed]
+PHST- 2021/10/01 06:01 [medline]
+PHST- 2021/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2021.691790 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2021 Sep 13;12:691790. doi: 10.3389/fpls.2021.691790. 
+      eCollection 2021.

@@ -1,0 +1,79 @@
+PMID- 30473943
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20231004
+IS  - 2168-0450 (Print)
+IS  - 2168-0450 (Electronic)
+IS  - 2168-0450 (Linking)
+VI  - 6
+IP  - 11
+DP  - 2018 Nov
+TI  - Comparing RNA-Seq and microarray gene expression data in two zones of the 
+      Arabidopsis root apex relevant to spaceflight.
+PG  - e01197
+LID - 10.1002/aps3.1197 [doi]
+LID - e01197
+AB  - PREMISE OF THE STUDY: The root apex is an important region involved in 
+      environmental sensing, but comprises a very small part of the root. Obtaining 
+      root apex transcriptomes is therefore challenging when the samples are limited. 
+      The feasibility of using tiny root sections for transcriptome analysis was 
+      examined, comparing RNA sequencing (RNA-Seq) to microarrays in characterizing 
+      genes that are relevant to spaceflight. METHODS: Arabidopsis thaliana Columbia 
+      ecotype (Col-0) roots were sectioned into Zone 1 (0.5 mm; root cap and 
+      meristematic zone) and Zone 2 (1.5 mm; transition, elongation, and 
+      growth-terminating zone). Differential gene expression in each was compared. 
+      RESULTS: Both microarrays and RNA-Seq proved applicable to the small samples. A 
+      total of 4180 genes were differentially expressed (with fold changes of 2 or 
+      greater) between Zone 1 and Zone 2. In addition, 771 unique genes and 19 novel 
+      transcriptionally active regions were identified by RNA-Seq that were not 
+      detected in microarrays. However, microarrays detected spaceflight-relevant genes 
+      that were missed in RNA-Seq. DISCUSSION: Single root tip subsections can be used 
+      for transcriptome analysis using either RNA-Seq or microarrays. Both RNA-Seq and 
+      microarrays provided novel information. These data suggest that techniques for 
+      dealing with small, rare samples from spaceflight can be further enhanced, and 
+      that RNA-Seq may miss some spaceflight-relevant changes in gene expression.
+FAU - Krishnamurthy, Aparna
+AU  - Krishnamurthy A
+AD  - Department of Horticultural Sciences Program in Plant Molecular and Cellular 
+      Biology University of Florida Gainesville Florida 32611 USA.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AUID- ORCID: 0000-0003-4178-764X
+AD  - Department of Horticultural Sciences Program in Plant Molecular and Cellular 
+      Biology University of Florida Gainesville Florida 32611 USA.
+AD  - Interdisciplinary Center for Biotechnology University of Florida Gainesville 
+      Florida 32611 USA.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AUID- ORCID: 0000-0003-2211-2604
+AD  - Department of Horticultural Sciences Program in Plant Molecular and Cellular 
+      Biology University of Florida Gainesville Florida 32611 USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20181114
+PL  - United States
+TA  - Appl Plant Sci
+JT  - Applications in plant sciences
+JID - 101590473
+PMC - PMC6240453
+OTO - NOTNLM
+OT  - RNA-Seq
+OT  - differential expression
+OT  - microarray
+OT  - root apex
+OT  - transcriptome
+EDAT- 2018/11/27 06:00
+MHDA- 2018/11/27 06:01
+PMCR- 2018/11/14
+CRDT- 2018/11/27 06:00
+PHST- 2018/06/12 00:00 [received]
+PHST- 2018/10/07 00:00 [accepted]
+PHST- 2018/11/27 06:00 [entrez]
+PHST- 2018/11/27 06:00 [pubmed]
+PHST- 2018/11/27 06:01 [medline]
+PHST- 2018/11/14 00:00 [pmc-release]
+AID - APS31197 [pii]
+AID - 10.1002/aps3.1197 [doi]
+PST - epublish
+SO  - Appl Plant Sci. 2018 Nov 14;6(11):e01197. doi: 10.1002/aps3.1197. eCollection 
+      2018 Nov.

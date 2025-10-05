@@ -1,0 +1,119 @@
+PMID- 23628944
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20131127
+LR  - 20211021
+IS  - 1940-087X (Electronic)
+IS  - 1940-087X (Linking)
+IP  - 74
+DP  - 2013 Apr 18
+TI  - Multi-analyte biochip (MAB) based on all-solid-state ion-selective electrodes 
+      (ASSISE) for physiological research.
+LID - 10.3791/50020 [doi]
+LID - 50020
+AB  - Lab-on-a-chip (LOC) applications in environmental, biomedical, agricultural, 
+      biological, and spaceflight research require an ion-selective electrode (ISE) 
+      that can withstand prolonged storage in complex biological media (1-4). An 
+      all-solid-state ion-selective-electrode (ASSISE) is especially attractive for the 
+      aforementioned applications. The electrode should have the following favorable 
+      characteristics: easy construction, low maintenance, and (potential for) 
+      miniaturization, allowing for batch processing. A microfabricated ASSISE intended 
+      for quantifying H(+), Ca(2+), and CO3(2-) ions was constructed. It consists of a 
+      noble-metal electrode layer (i.e. Pt), a transduction layer, and an ion-selective 
+      membrane (ISM) layer. The transduction layer functions to transduce the 
+      concentration-dependent chemical potential of the ion-selective membrane into a 
+      measurable electrical signal. The lifetime of an ASSISE is found to depend on 
+      maintaining the potential at the conductive layer/membrane interface (5-7). To 
+      extend the ASSISE working lifetime and thereby maintain stable potentials at the 
+      interfacial layers, we utilized the conductive polymer (CP) 
+      poly(3,4-ethylenedioxythiophene) (PEDOT) (7-9) in place of silver/silver chloride 
+      (Ag/AgCl) as the transducer layer. We constructed the ASSISE in a lab-on-a-chip 
+      format, which we called the multi-analyte biochip (MAB) (Figure 1). Calibrations 
+      in test solutions demonstrated that the MAB can monitor pH (operational range pH 
+      4-9), CO3(2-) (measured range 0.01 mM - 1 mM), and Ca(2+) (log-linear range 0.01 
+      mM to 1 mM). The MAB for pH provides a near-Nernstian slope response after almost 
+      one month storage in algal medium. The carbonate biochips show a potentiometric 
+      profile similar to that of a conventional ion-selective electrode. Physiological 
+      measurements were employed to monitor biological activity of the model system, 
+      the microalga Chlorella vulgaris. The MAB conveys an advantage in size, 
+      versatility, and multiplexed analyte sensing capability, making it applicable to 
+      many confined monitoring situations, on Earth or in space. Biochip Design and 
+      Experimental Methods The biochip is 10 x 11 mm in dimension and has 9 ASSISEs 
+      designated as working electrodes (WEs) and 5 Ag/AgCl reference electrodes (REs). 
+      Each working electrode (WE) is 240 mum in diameter and is equally spaced at 1.4 mm 
+      from the REs, which are 480 mum in diameter. These electrodes are connected to 
+      electrical contact pads with a dimension of 0.5 mm x 0.5 mm. The schematic is 
+      shown in Figure 2. Cyclic voltammetry (CV) and galvanostatic deposition methods 
+      are used to electropolymerize the PEDOT films using a Bioanalytical Systems Inc. 
+      (BASI) C3 cell stand (Figure 3). The counter-ion for the PEDOT film is tailored 
+      to suit the analyte ion of interest. A PEDOT with poly(styrenesulfonate) counter 
+      ion (PEDOT/PSS) is utilized for H(+) and CO3(2-), while one with sulphate (added 
+      to the solution as CaSO4) is utilized for Ca(2+). The electrochemical properties 
+      of the PEDOT-coated WE is analyzed using CVs in redox-active solution (i.e. 2 mM 
+      potassium ferricyanide (K3Fe(CN)6)). Based on the CV profile, Randles-Sevcik 
+      analysis was used to determine the effective surface area (10). Spin-coating at 
+      1,500 rpm is used to cast ~2 mum thick ion-selective membranes (ISMs) on the MAB 
+      working electrodes (WEs). The MAB is contained in a microfluidic flow-cell 
+      chamber filled with a 150 mul volume of algal medium; the contact pads are 
+      electrically connected to the BASI system (Figure 4). The photosynthetic activity 
+      of Chlorella vulgaris is monitored in ambient light and dark conditions.
+FAU - Wan Salim, Wan W Amani
+AU  - Wan Salim WW
+AD  - Department of Agricultural and Biological Engineering, Birck-Bindley 
+      Physiological Sensing Facility, Purdue University. asalim@purdue.edu
+FAU - Zeitchek, Michael A
+AU  - Zeitchek MA
+FAU - Hermann, Andrew C
+AU  - Hermann AC
+FAU - Ricco, Antonio J
+AU  - Ricco AJ
+FAU - Tan, Ming
+AU  - Tan M
+FAU - Selch, Florian
+AU  - Selch F
+FAU - Fleming, Erich
+AU  - Fleming E
+FAU - Bebout, Brad M
+AU  - Bebout BM
+FAU - Bader, Mamoun M
+AU  - Bader MM
+FAU - Ul Haque, Aeraj
+AU  - Ul Haque A
+FAU - Porterfield, D Marshall
+AU  - Porterfield DM
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Video-Audio Media
+DEP - 20130418
+PL  - United States
+TA  - J Vis Exp
+JT  - Journal of visualized experiments : JoVE
+JID - 101313252
+RN  - 0 (Bridged Bicyclo Compounds, Heterocyclic)
+RN  - 0 (Polymers)
+RN  - 0 (Silver Compounds)
+RN  - 0 (poly(3,4-ethylene dioxythiophene))
+RN  - 3M4G523W1G (Silver)
+RN  - MWB0804EO7 (silver chloride)
+SB  - IM
+MH  - Bridged Bicyclo Compounds, Heterocyclic/*chemistry
+MH  - Chlorella vulgaris/physiology
+MH  - *Electrodes
+MH  - *Lab-On-A-Chip Devices
+MH  - Polymers/*chemistry
+MH  - Silver/chemistry
+MH  - Silver Compounds/chemistry
+PMC - PMC3665236
+EDAT- 2013/05/01 06:00
+MHDA- 2013/12/16 06:00
+PMCR- 2015/04/18
+CRDT- 2013/05/01 06:00
+PHST- 2013/05/01 06:00 [entrez]
+PHST- 2013/05/01 06:00 [pubmed]
+PHST- 2013/12/16 06:00 [medline]
+PHST- 2015/04/18 00:00 [pmc-release]
+AID - 50020 [pii]
+AID - 10.3791/50020 [doi]
+PST - epublish
+SO  - J Vis Exp. 2013 Apr 18;(74):50020. doi: 10.3791/50020.

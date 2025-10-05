@@ -1,0 +1,89 @@
+PMID- 28791090
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230806
+IS  - 2041-6520 (Print)
+IS  - 2041-6539 (Electronic)
+IS  - 2041-6520 (Linking)
+VI  - 6
+IP  - 10
+DP  - 2015 Oct 1
+TI  - Spatial regulation of a common precursor from two distinct genes generates 
+      metabolite diversity.
+PG  - 5913-5921
+LID - 10.1039/c5sc01058f [doi]
+AB  - In secondary metabolite biosynthesis, core synthetic genes such as polyketide 
+      synthase genes usually encode proteins that generate various backbone precursors. 
+      These precursors are modified by other tailoring enzymes to yield a large variety 
+      of different secondary metabolites. The number of core synthesis genes in a given 
+      species correlates, therefore, with the number of types of secondary metabolites 
+      the organism can produce. In our study, heterologous expression of all the A. 
+      terreus NRPS-like genes showed that two NRPS-like proteins, encoded by atmelA and 
+      apvA, release the same natural product, aspulvinone E. In hyphae this compound is 
+      converted to aspulvinones whereas in conidia it is converted to melanin. The 
+      genes are expressed in different tissues and this spatial control is probably 
+      regulated by their own specific promoters. Comparative genomics indicates that 
+      atmelA and apvA might share a same ancestral gene and the gene apvA is located in 
+      a highly conserved region in Aspergillus species that contains genes coding for 
+      life-essential proteins. Our data reveal the first case in secondary metabolite 
+      biosynthesis in which the tissue specific production of a single compound directs 
+      it into two separate pathways, producing distinct compounds with different 
+      functions. Our data also reveal that a single trans-prenyltransferase, AbpB, 
+      prenylates two substrates, aspulvinones and butyrolactones, revealing that genes 
+      outside of contiguous secondary metabolism gene clusters can modify more than one 
+      compound thereby expanding metabolite diversity. Our study raises the possibility 
+      of incorporation of spatial, cell-type specificity in expression of secondary 
+      metabolites of biological interest and provides new insight into designing and 
+      reconstituting their biosynthetic pathways.
+FAU - Guo, Chun-Jun
+AU  - Guo CJ
+AD  - Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , 
+      University of Southern California , Los Angeles , CA 90089 , USA . Email: 
+      clayw@usc.edu.
+FAU - Sun, Wei-Wen
+AU  - Sun WW
+AD  - Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , 
+      University of Southern California , Los Angeles , CA 90089 , USA . Email: 
+      clayw@usc.edu.
+FAU - Bruno, Kenneth S
+AU  - Bruno KS
+AD  - Chemical and Biological Process Development Group , Energy and Environment 
+      Directorate , Pacific Northwest National Laboratory , Richland , WA 99352 , USA.
+FAU - Oakley, Berl R
+AU  - Oakley BR
+AD  - Department of Molecular Biosciences , University of Kansas , Lawrence , KS 66045 
+      , USA.
+FAU - Keller, Nancy P
+AU  - Keller NP
+AD  - Department of Medical Microbiology and Immunology , University of 
+      Wisconsin-Madison , Madison , WI 53706 , USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , 
+      University of Southern California , Los Angeles , CA 90089 , USA . Email: 
+      clayw@usc.edu.
+AD  - Department of Chemistry , College of Letters, Arts, and Sciences , University of 
+      Southern California , Los Angeles , CA 90089 , USA.
+LA  - eng
+GR  - P01 GM084077/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20150713
+PL  - England
+TA  - Chem Sci
+JT  - Chemical science
+JID - 101545951
+PMC - PMC5523082
+EDAT- 2015/10/01 00:00
+MHDA- 2015/10/01 00:01
+PMCR- 2015/10/01
+CRDT- 2017/08/10 06:00
+PHST- 2015/03/24 00:00 [received]
+PHST- 2015/07/12 00:00 [accepted]
+PHST- 2017/08/10 06:00 [entrez]
+PHST- 2015/10/01 00:00 [pubmed]
+PHST- 2015/10/01 00:01 [medline]
+PHST- 2015/10/01 00:00 [pmc-release]
+AID - c5sc01058f [pii]
+AID - 10.1039/c5sc01058f [doi]
+PST - ppublish
+SO  - Chem Sci. 2015 Oct 1;6(10):5913-5921. doi: 10.1039/c5sc01058f. Epub 2015 Jul 13.

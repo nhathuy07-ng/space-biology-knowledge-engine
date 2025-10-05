@@ -1,0 +1,115 @@
+PMID- 37112839
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230501
+LR  - 20230531
+IS  - 1999-4915 (Electronic)
+IS  - 1999-4915 (Linking)
+VI  - 15
+IP  - 4
+DP  - 2023 Mar 28
+TI  - Inhibition of Cytomegalovirus by Pentacta pygmaea Fucosylated Chondroitin Sulfate 
+      Depends on Its Molecular Weight.
+LID - 10.3390/v15040859 [doi]
+LID - 859
+AB  - Many viruses attach to host cells by first interacting with cell surface 
+      proteoglycans containing heparan sulfate (HS) glycosaminoglycan chains and then 
+      by engaging with specific receptor, resulting in virus entry. In this project, 
+      HS-virus interactions were targeted by a new fucosylated chondroitin sulfate from 
+      the sea cucumber Pentacta pygmaea (PpFucCS) in order to block human 
+      cytomegalovirus (HCMV) entry into cells. Human foreskin fibroblasts were infected 
+      with HCMV in the presence of PpFucCS and its low molecular weight (LMW) fractions 
+      and the virus yield at five days post-infection was assessed. The virus 
+      attachment and entry into the cells were visualized by labeling the purified 
+      virus particles with a self-quenching fluorophore octadecyl rhodamine B (R18). 
+      The native PpFucCS exhibited potent inhibitory activity against HCMV specifically 
+      blocking virus entry into the cell and the inhibitory activities of the LMW 
+      PpFucCS derivatives were proportional to their chain lengths. PpFucCS and the 
+      derived oligosaccharides did not exhibit any significant cytotoxicity; moreover, 
+      they protected the infected cells from virus-induced lytic cell death. In 
+      conclusion, PpFucCS inhibits the entry of HCMV into cells and the high MW of this 
+      carbohydrate is a key structural element to achieve the maximal anti-viral 
+      effect. This new marine sulfated glycan can be developed into a potential 
+      prophylactic and therapeutic antiviral agent against HCMV infection.
+FAU - Sharma, Poonam
+AU  - Sharma P
+AD  - Center for Immunology and Microbial Research, Department of Cell and Molecular 
+      Biology, University of Mississippi Medical Center, 2500 North State Street, 
+      Jackson, MS 39216, USA.
+FAU - Dwivedi, Rohini
+AU  - Dwivedi R
+AD  - Department of Biomolecular Sciences, University of Mississippi, Oxford, MS 38655, 
+      USA.
+FAU - Ray, Priya
+AU  - Ray P
+AD  - Center for Immunology and Microbial Research, Department of Cell and Molecular 
+      Biology, University of Mississippi Medical Center, 2500 North State Street, 
+      Jackson, MS 39216, USA.
+FAU - Shukla, Jayanti
+AU  - Shukla J
+AD  - Center for Immunology and Microbial Research, Department of Cell and Molecular 
+      Biology, University of Mississippi Medical Center, 2500 North State Street, 
+      Jackson, MS 39216, USA.
+FAU - Pomin, Vitor H
+AU  - Pomin VH
+AUID- ORCID: 0000-0002-5015-8880
+AD  - Department of Biomolecular Sciences, University of Mississippi, Oxford, MS 38655, 
+      USA.
+FAU - Tandon, Ritesh
+AU  - Tandon R
+AUID- ORCID: 0000-0001-8996-8840
+AD  - Center for Immunology and Microbial Research, Department of Cell and Molecular 
+      Biology, University of Mississippi Medical Center, 2500 North State Street, 
+      Jackson, MS 39216, USA.
+AD  - Department of Biomolecular Sciences, University of Mississippi, Oxford, MS 38655, 
+      USA.
+AD  - Department of Medicine, University of Mississippi Medical Center, 2500 North 
+      State Street, Jackson, MS 39216, USA.
+LA  - eng
+GR  - P20 GM130460/GM/NIGMS NIH HHS/United States
+GR  - R03 NS110996/NS/NINDS NIH HHS/United States
+GR  - 1R03NS110996-01A1/NH/NIH HHS/United States
+GR  - 1P20GM130460-01A1/NH/NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20230328
+PL  - Switzerland
+TA  - Viruses
+JT  - Viruses
+JID - 101509722
+RN  - 0 (fucosylated chondroitin sulfate)
+RN  - 9050-30-0 (Heparitin Sulfate)
+RN  - 0 (Antiviral Agents)
+SB  - IM
+MH  - Humans
+MH  - *Cytomegalovirus/physiology
+MH  - Molecular Weight
+MH  - Virus Replication
+MH  - *Cytomegalovirus Infections
+MH  - Heparitin Sulfate/pharmacology
+MH  - Antiviral Agents/pharmacology/therapeutic use
+MH  - Virus Internalization
+PMC - PMC10142442
+OTO - NOTNLM
+OT  - herpesviruses
+OT  - marine sulfated glycans
+OT  - virus entry
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/04/28 06:41
+MHDA- 2023/05/01 06:42
+PMCR- 2023/03/28
+CRDT- 2023/04/28 01:54
+PHST- 2022/12/14 00:00 [received]
+PHST- 2023/03/13 00:00 [revised]
+PHST- 2023/03/24 00:00 [accepted]
+PHST- 2023/05/01 06:42 [medline]
+PHST- 2023/04/28 06:41 [pubmed]
+PHST- 2023/04/28 01:54 [entrez]
+PHST- 2023/03/28 00:00 [pmc-release]
+AID - v15040859 [pii]
+AID - viruses-15-00859 [pii]
+AID - 10.3390/v15040859 [doi]
+PST - epublish
+SO  - Viruses. 2023 Mar 28;15(4):859. doi: 10.3390/v15040859.

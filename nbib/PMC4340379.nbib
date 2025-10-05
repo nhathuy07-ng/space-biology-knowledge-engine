@@ -1,0 +1,121 @@
+PMID- 25411250
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150504
+LR  - 20240109
+IS  - 1083-351X (Electronic)
+IS  - 0021-9258 (Print)
+IS  - 0021-9258 (Linking)
+VI  - 290
+IP  - 3
+DP  - 2015 Jan 16
+TI  - Trimeric structure of (+)-pinoresinol-forming dirigent protein at 1.95 A 
+      resolution with three isolated active sites.
+PG  - 1308-18
+LID - 10.1074/jbc.M114.611780 [doi]
+AB  - Control over phenoxy radical-radical coupling reactions in vivo in vascular 
+      plants was enigmatic until our discovery of dirigent proteins (DPs, from the 
+      Latin dirigere, to guide or align). The first three-dimensional structure of a DP 
+      ((+)-pinoresinol-forming DP, 1.95 A resolution, rhombohedral space group H32)) is 
+      reported herein. It has a tightly packed trimeric structure with an 
+      eight-stranded beta-barrel topology for each DP monomer. Each putative substrate 
+      binding and orientation coupling site is located on the trimer surface but too 
+      far apart for intermolecular coupling between sites. It is proposed that each 
+      site enables stereoselective coupling (using either two coniferyl alcohol 
+      radicals or a radical and a monolignol). Interestingly, there are six 
+      differentially conserved residues in DPs affording either the (+)- or 
+      (-)-antipodes in the vicinity of the putative binding site and region known to 
+      control stereoselectivity. DPs are involved in lignan biosynthesis, whereas 
+      dirigent domains/sites have been implicated in lignin deposition.
+CI  - (c) 2015 by The American Society for Biochemistry and Molecular Biology, Inc.
+FAU - Kim, Kye-Won
+AU  - Kim KW
+AD  - From the Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164-6340.
+FAU - Smith, Clyde A
+AU  - Smith CA
+AD  - the Stanford Synchrotron Radiation Lightsource, Menlo Park, California 94025, 
+      and.
+FAU - Daily, Michael D
+AU  - Daily MD
+AD  - the Fundamental and Computational Sciences Directorate, Pacific Northwest 
+      National Laboratory, Richland, Washington 99354.
+FAU - Cort, John R
+AU  - Cort JR
+AD  - the Fundamental and Computational Sciences Directorate, Pacific Northwest 
+      National Laboratory, Richland, Washington 99354.
+FAU - Davin, Laurence B
+AU  - Davin LB
+AD  - From the Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164-6340.
+FAU - Lewis, Norman G
+AU  - Lewis NG
+AD  - From the Institute of Biological Chemistry, Washington State University, Pullman, 
+      Washington 99164-6340, lewisn@wsu.edu.
+LA  - eng
+SI  - PDB/2BRJ
+SI  - PDB/2DIO
+SI  - PDB/2OOJ
+SI  - PDB/2Q03
+SI  - PDB/3C5O
+SI  - PDB/3G7G
+SI  - PDB/4H69
+SI  - PDB/4H6B
+SI  - PDB/4PUX
+SI  - PDB/4REV
+GR  - P41 GM103393/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20141119
+PL  - United States
+TA  - J Biol Chem
+JT  - The Journal of biological chemistry
+JID - 2985121R
+RN  - 0 (Alcohols)
+RN  - 0 (Furans)
+RN  - 0 (Lignans)
+RN  - 0 (Plant Proteins)
+RN  - 9005-53-2 (Lignin)
+RN  - V4N1UDY811 (pinoresinol)
+SB  - IM
+MH  - Alcohols/chemistry
+MH  - Amino Acid Sequence
+MH  - Catalytic Domain
+MH  - Cloning, Molecular
+MH  - Crystallography, X-Ray
+MH  - Furans/*chemistry
+MH  - Lignans/*chemistry
+MH  - Lignin/chemistry
+MH  - Molecular Docking Simulation
+MH  - Molecular Sequence Data
+MH  - Pisum sativum/chemistry/genetics
+MH  - Plant Proteins/*chemistry
+MH  - Protein Binding
+MH  - Protein Multimerization
+MH  - Protein Structure, Secondary
+MH  - Stereoisomerism
+MH  - Substrate Specificity
+PMC - PMC4340379
+OTO - NOTNLM
+OT  - Crystallography
+OT  - Dirigent Proteins
+OT  - Homology Modeling
+OT  - Molecular Docking
+OT  - Phenoxy Radical Radical Coupling
+OT  - Protein Crystallization
+OT  - Secondary Metabolism
+EDAT- 2014/11/21 06:00
+MHDA- 2015/05/06 06:00
+PMCR- 2014/11/19
+CRDT- 2014/11/21 06:00
+PHST- 2014/11/21 06:00 [entrez]
+PHST- 2014/11/21 06:00 [pubmed]
+PHST- 2015/05/06 06:00 [medline]
+PHST- 2014/11/19 00:00 [pmc-release]
+AID - S0021-9258(20)57791-0 [pii]
+AID - M114.611780 [pii]
+AID - 10.1074/jbc.M114.611780 [doi]
+PST - ppublish
+SO  - J Biol Chem. 2015 Jan 16;290(3):1308-18. doi: 10.1074/jbc.M114.611780. Epub 2014 
+      Nov 19.

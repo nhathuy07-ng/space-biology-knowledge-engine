@@ -1,0 +1,133 @@
+PMID- 28994728
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180525
+LR  - 20181113
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 18
+IP  - 10
+DP  - 2017 Oct 10
+TI  - Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like 
+      Radiation Exposure in the Skeletal System.
+LID - 10.3390/ijms18102117 [doi]
+LID - 2117
+AB  - Space radiation may pose a risk to skeletal health during subsequent aging. 
+      Irradiation acutely stimulates bone remodeling in mice, although the long-term 
+      influence of space radiation on bone-forming potential (osteoblastogenesis) and 
+      possible adaptive mechanisms are not well understood. We hypothesized that 
+      ionizing radiation impairs osteoblastogenesis in an ion-type specific manner, 
+      with low doses capable of modulating expression of redox-related genes. 16-weeks 
+      old, male, C57BL6/J mice were exposed to low linear-energy-transfer (LET) protons 
+      (150 MeV/n) or high-LET (56)Fe ions (600 MeV/n) using either low (5 or 10 cGy) or 
+      high (50 or 200 cGy) doses at NASA's Space Radiation Lab. Five weeks or one year 
+      after irradiation, tissues were harvested and analyzed by microcomputed 
+      tomography for cancellous microarchitecture and cortical geometry. 
+      Marrow-derived, adherent cells were grown under osteoblastogenic culture 
+      conditions. Cell lysates were analyzed by RT-PCR during the proliferative or 
+      mineralizing phase of growth, and differentiation was analyzed by imaging 
+      mineralized nodules. As expected, a high dose (200 cGy), but not lower doses, of 
+      either (56)Fe or protons caused a loss of cancellous bone volume/total volume. 
+      Marrow cells produced mineralized nodules ex vivo regardless of radiation type or 
+      dose; (56)Fe (200 cGy) inhibited osteoblastogenesis by more than 90% (5 weeks and 
+      1 year post-IR). After 5 weeks, irradiation (protons or (56)Fe) caused few 
+      changes in gene expression levels during osteoblastogenesis, although a high dose 
+      (56)Fe (200 cGy) increased Catalase and Gadd45. The addition of exogenous 
+      superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the 
+      damaging effects of exposure to low-LET ((137)Cs gamma) when irradiated in vitro, but 
+      had limited protective effects on high-LET (56)Fe-exposed cells. In sum, either 
+      protons or (56)Fe at a relatively high dose (200 cGy) caused persistent bone 
+      loss, whereas only high-LET (56)Fe increased redox-related gene expression, 
+      albeit to a limited extent, and inhibited osteoblastogenesis. Doses below 50 cGy 
+      did not elicit widespread responses in any parameter measured. We conclude that 
+      high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated 
+      steady-state gene expression of select redox-related genes during 
+      osteoblastogenesis, which may contribute to persistent bone loss.
+FAU - Alwood, Joshua S
+AU  - Alwood JS
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. joshua.s.alwood@nasa.gov.
+FAU - Tran, Luan H
+AU  - Tran LH
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. luan.h.tran@nasa.gov.
+FAU - Schreurs, Ann-Sofie
+AU  - Schreurs AS
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. 
+      ann-sofie.schreurs@nasa.gov.
+FAU - Shirazi-Fard, Yasaman
+AU  - Shirazi-Fard Y
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. 
+      yasaman.shirazi-fard@nasa.gov.
+FAU - Kumar, Akhilesh
+AU  - Kumar A
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. akhilesh482@gmail.com.
+FAU - Hilton, Diane
+AU  - Hilton D
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. Hilton.Diane@att.net.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. 
+      candiceginn.t.tahimic@nasa.gov.
+AD  - Wyle Laboratories, Mail-Stop 236-7, Moffett Field, CA 94035, USA. 
+      candiceginn.t.tahimic@nasa.gov.
+FAU - Globus, Ruth K
+AU  - Globus RK
+AD  - Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research 
+      Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. ruth.k.globus@nasa.gov.
+LA  - eng
+PT  - Journal Article
+DEP - 20171010
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Iron Isotopes)
+RN  - 0 (Protons)
+SB  - IM
+MH  - Animals
+MH  - Bone Marrow Cells/*radiation effects
+MH  - Dose-Response Relationship, Radiation
+MH  - Gene Expression/genetics/radiation effects
+MH  - Iron Isotopes/*adverse effects
+MH  - Linear Energy Transfer
+MH  - Male
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Musculoskeletal Physiological Phenomena/*radiation effects
+MH  - Osteogenesis/genetics/*radiation effects
+MH  - Oxidation-Reduction/radiation effects
+MH  - *Oxidative Stress
+MH  - Protons/adverse effects
+MH  - Radiation Dosage
+MH  - Radiation Exposure/*adverse effects
+MH  - Radiation, Ionizing
+PMC - PMC5666799
+OTO - NOTNLM
+OT  - cancellous bone
+OT  - ionizing radiation
+OT  - osteoblast
+OT  - oxidative stress
+OT  - spaceflight
+COIS- The authors declare no conflict of interest.
+EDAT- 2017/10/11 06:00
+MHDA- 2018/05/26 06:00
+PMCR- 2017/10/01
+CRDT- 2017/10/11 06:00
+PHST- 2017/09/02 00:00 [received]
+PHST- 2017/09/29 00:00 [revised]
+PHST- 2017/09/30 00:00 [accepted]
+PHST- 2017/10/11 06:00 [entrez]
+PHST- 2017/10/11 06:00 [pubmed]
+PHST- 2018/05/26 06:00 [medline]
+PHST- 2017/10/01 00:00 [pmc-release]
+AID - ijms18102117 [pii]
+AID - ijms-18-02117 [pii]
+AID - 10.3390/ijms18102117 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2017 Oct 10;18(10):2117. doi: 10.3390/ijms18102117.

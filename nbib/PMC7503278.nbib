@@ -1,0 +1,87 @@
+PMID- 32887481
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210325
+LR  - 20210325
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 21
+IP  - 17
+DP  - 2020 Sep 2
+TI  - Cell Type-Specific Imaging of Calcium Signaling in Arabidopsis thaliana Seedling 
+      Roots Using GCaMP3.
+LID - 10.3390/ijms21176385 [doi]
+LID - 6385
+AB  - Cytoplasmic calcium ([Ca(2+)](cyt)) is a well-characterized second messenger in 
+      eukaryotic cells. An elevation in [Ca(2+)](cyt) levels is one of the earliest 
+      responses in plant cells after exposure to a range of environmental stimuli. 
+      Advances in understanding the role of [Ca(2+)](cyt) in plant development has been 
+      facilitated by the use of genetically-encoded reporters such as GCaMP. Most of 
+      these studies have relied on promoters such as Cauliflower Mosaic Virus (35S) and 
+      Ubiquitin10 (UBQ10) to drive expression of GCaMP in all cell/tissue types. Plant 
+      organs such as roots consist of various cell types that likely exhibit unique 
+      [Ca(2+)](cyt) responses to exogenous and endogenous signals. However, few studies 
+      have addressed this question. Here, we introduce a set of Arabidopsis thaliana 
+      lines expressing GCaMP3 in five root cell types including the columella, 
+      endodermis, cortex, epidermis, and trichoblasts. We found similarities and 
+      differences in the [Ca(2+)](cyt) signature among these root cell types when 
+      exposed to adenosine tri-phosphate (ATP), glutamate, aluminum, and salt, which 
+      are known to trigger [Ca(2+)](cyt) increases in root cells. These cell 
+      type-targeted GCaMP3 lines provide a new resource that should enable more in 
+      depth studies that address how a particular environmental stimulus is linked to 
+      specific root developmental pathways via [Ca(2+)](cyt).
+FAU - Krogman, William
+AU  - Krogman W
+AUID- ORCID: 0000-0003-0376-2003
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA.
+FAU - Sparks, J Alan
+AU  - Sparks JA
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA.
+FAU - Blancaflor, Elison B
+AU  - Blancaflor EB
+AUID- ORCID: 0000-0001-6115-9670
+AD  - Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA.
+LA  - eng
+GR  - 80NSSC18K1462 and 80NSSC19KO129/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20200902
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Luminescent Proteins)
+RN  - SY7Q814VUP (Calcium)
+SB  - IM
+MH  - Arabidopsis/growth & development/*metabolism
+MH  - Arabidopsis Proteins/*metabolism
+MH  - Calcium/*metabolism
+MH  - *Calcium Signaling
+MH  - Luminescent Proteins/*metabolism
+MH  - Molecular Imaging
+MH  - Plant Roots/classification/growth & development/*metabolism
+MH  - Seedlings/*metabolism
+PMC - PMC7503278
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - GCaMP3
+OT  - [Ca2+]cyt
+OT  - calcium response
+OT  - cell type specificity
+COIS- The authors declare no conflict of interest.
+EDAT- 2020/09/06 06:00
+MHDA- 2021/03/26 06:00
+PMCR- 2020/09/01
+CRDT- 2020/09/05 01:04
+PHST- 2020/07/22 00:00 [received]
+PHST- 2020/08/27 00:00 [revised]
+PHST- 2020/08/28 00:00 [accepted]
+PHST- 2020/09/05 01:04 [entrez]
+PHST- 2020/09/06 06:00 [pubmed]
+PHST- 2021/03/26 06:00 [medline]
+PHST- 2020/09/01 00:00 [pmc-release]
+AID - ijms21176385 [pii]
+AID - ijms-21-06385 [pii]
+AID - 10.3390/ijms21176385 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2020 Sep 2;21(17):6385. doi: 10.3390/ijms21176385.

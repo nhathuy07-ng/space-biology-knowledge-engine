@@ -1,0 +1,122 @@
+PMID- 32645312
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210125
+LR  - 20221012
+IS  - 1089-8638 (Electronic)
+IS  - 0022-2836 (Print)
+IS  - 0022-2836 (Linking)
+VI  - 432
+IP  - 17
+DP  - 2020 Aug 7
+TI  - A Region of UNC-89 (Obscurin) Lying between Two Protein Kinase Domains Is a 
+      Highly Elastic Spring Required for Proper Sarcomere Organization.
+PG  - 4799-4814
+LID - S0022-2836(20)30429-0 [pii]
+LID - 10.1016/j.jmb.2020.06.024 [doi]
+AB  - In Caenorhabditis elegans, unc-89 encodes a set of giant multi-domain proteins 
+      (up 8081 residues) localized to the M-lines of muscle sarcomeres and required for 
+      normal sarcomere organization and whole-animal locomotion. Multiple UNC-89 
+      isoforms contain two protein kinase domains. There is conservation in arrangement 
+      of domains between UNC-89 and its two mammalian homologs, obscurin and SPEG: 
+      kinase, a non-domain region of 647-742 residues, Ig domain, Fn3 domain and a 
+      second kinase domain. In all three proteins, this non-domain "interkinase region" 
+      has low sequence complexity, has high proline content, and lacks predicted 
+      secondary structure. We report that a major portion of this interkinase (571 
+      residues out of 647 residues) when examined by single molecule force spectroscopy 
+      in vitro displays the properties of a random coil and acts as an entropic spring. 
+      We used CRISPR/Cas9 to create nematodes carrying an in-frame deletion of the same 
+      571-residue portion of the interkinase. These animals display severe 
+      disorganization of all portions of the sarcomere in body wall muscle. 
+      Super-resolution microscopy reveals extra, short-A-bands lying close to the outer 
+      muscle cell membrane and between normally spaced A-bands. Nematodes with this 
+      in-frame deletion show defective locomotion and muscle force generation. We 
+      designed our CRISPR-generatedin-frame deletion to contain an HA tag at the N 
+      terminus of the large UNC-89 isoforms. This HA tag results in normal organization 
+      of body wall muscle, but approximately half the normal levels of the giant UNC-89 
+      isoforms, dis-organization of pharyngeal muscle, small body size, and reduced 
+      muscle force, likely due to poor nutritional uptake.
+CI  - Copyright (c) 2020. Published by Elsevier Ltd.
+FAU - Qadota, Hiroshi
+AU  - Qadota H
+AD  - Department of Pathology, Emory University, Atlanta, GA 30322, USA.
+FAU - Moody, Jasmine C
+AU  - Moody JC
+AD  - Department of Pathology, Emory University, Atlanta, GA 30322, USA.
+FAU - Lesanpezeshki, Leila
+AU  - Lesanpezeshki L
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Moncrief, Taylor
+AU  - Moncrief T
+AD  - Department of Neuroscience, Cell Biology and Anatomy, University of Texas Medical 
+      Branch, Galveston, TX 77555, USA.
+FAU - Kitzler, Deborah
+AU  - Kitzler D
+AD  - Department of Pathology, Emory University, Atlanta, GA 30322, USA.
+FAU - Bhat, Purnima Devaki
+AU  - Bhat PD
+AD  - Department of Pathology, Emory University, Atlanta, GA 30322, USA.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Oberhauser, Andres F
+AU  - Oberhauser AF
+AD  - Department of Neuroscience, Cell Biology and Anatomy, University of Texas Medical 
+      Branch, Galveston, TX 77555, USA.
+FAU - Benian, Guy M
+AU  - Benian GM
+AD  - Department of Pathology, Emory University, Atlanta, GA 30322, USA. Electronic 
+      address: pathgb@emory.edu.
+LA  - eng
+GR  - R01 AR064307/AR/NIAMS NIH HHS/United States
+GR  - R01 GM118534/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200706
+PL  - Netherlands
+TA  - J Mol Biol
+JT  - Journal of molecular biology
+JID - 2985088R
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Muscle Proteins)
+RN  - 0 (Unc-89 protein, C elegans)
+SB  - IM
+MH  - Animals
+MH  - Body Size
+MH  - Caenorhabditis elegans/*physiology
+MH  - Caenorhabditis elegans Proteins/*chemistry/genetics/*metabolism
+MH  - Cell Plasticity
+MH  - Locomotion
+MH  - Muscle Proteins/*chemistry/genetics/*metabolism
+MH  - Muscle, Skeletal/physiology
+MH  - Protein Domains
+MH  - Sarcomeres/*metabolism
+MH  - *Sequence Deletion
+MH  - Single Molecule Imaging
+PMC - PMC9549344
+MID - NIHMS1838736
+OTO - NOTNLM
+OT  - C. elegans
+OT  - UNC-89
+OT  - giant polypeptides
+OT  - obscurin
+OT  - sarcomere
+EDAT- 2020/07/10 06:00
+MHDA- 2021/01/26 06:00
+PMCR- 2022/10/10
+CRDT- 2020/07/10 06:00
+PHST- 2020/04/02 00:00 [received]
+PHST- 2020/06/07 00:00 [revised]
+PHST- 2020/06/25 00:00 [accepted]
+PHST- 2020/07/10 06:00 [pubmed]
+PHST- 2021/01/26 06:00 [medline]
+PHST- 2020/07/10 06:00 [entrez]
+PHST- 2022/10/10 00:00 [pmc-release]
+AID - S0022-2836(20)30429-0 [pii]
+AID - 10.1016/j.jmb.2020.06.024 [doi]
+PST - ppublish
+SO  - J Mol Biol. 2020 Aug 7;432(17):4799-4814. doi: 10.1016/j.jmb.2020.06.024. Epub 
+      2020 Jul 6.

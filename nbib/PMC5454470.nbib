@@ -1,0 +1,135 @@
+PMID- 28228581
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180314
+LR  - 20201209
+IS  - 1522-1598 (Electronic)
+IS  - 0022-3077 (Print)
+IS  - 0022-3077 (Linking)
+VI  - 117
+IP  - 6
+DP  - 2017 Jun 1
+TI  - Spaceflight-induced synaptic modifications within hair cells of the mammalian 
+      utricle.
+PG  - 2163-2178
+LID - 10.1152/jn.00240.2016 [doi]
+AB  - Exposure to the microgravity conditions of spaceflight alleviates the load 
+      normally imposed by the Earth's gravitational field on the inner ear utricular 
+      epithelia. Previous ultrastructural investigations have shown that spaceflight 
+      induces an increase in synapse density within hair cells of the rat utricle. 
+      However, the utricle exhibits broad physiological heterogeneity across different 
+      epithelial regions, and it is unknown whether capabilities for synaptic 
+      plasticity generalize to hair cells across its topography. To achieve systematic 
+      and broader sampling of the epithelium than was previously conducted, we used 
+      immunohistochemistry and volumetric image analyses to quantify synapse 
+      distributions across representative utricular regions in specimens from mice 
+      exposed to spaceflight (a 15-day mission of the space shuttle Discovery). These 
+      measures were compared with similarly sampled Earth-bound controls. Following 
+      paraformaldehyde fixation and microdissection, immunohistochemistry was performed 
+      on intact specimens to label presynaptic ribbons (anti-CtBP2) and postsynaptic 
+      receptor complexes (anti-Shank1A). Synapses were identified as closely apposed 
+      pre- and postsynaptic puncta. Epithelia from horizontal semicircular canal 
+      cristae served as "within-specimen" controls, whereas utricles and cristae from 
+      Earth-bound cohorts served as experimental controls. We found that synapse 
+      densities decreased in the medial extrastriolae of microgravity specimens 
+      compared with experimental controls, whereas they were unchanged in the striolae 
+      and horizontal cristae from the two conditions. These data demonstrate that 
+      structural plasticity was topographically localized to the utricular region that 
+      encodes very low frequency and static changes in linear acceleration, and 
+      illuminates the remarkable capabilities of utricular hair cells for synaptic 
+      plasticity in adapting to novel gravitational environments.NEW & NOTEWORTHY 
+      Spaceflight imposes a radically different sensory environment from that in which 
+      the inner ear utricle normally operates. We investigated synaptic modifications 
+      in utricles from mice flown aboard a space shuttle mission. Structural synaptic 
+      plasticity was detected in the medial extrastriola, a region associated with 
+      encoding static head position, as decreased synapse density. These results are 
+      remarkably congruent with a recent report of decreased utricular function in 
+      astronauts immediately after returning from the International Space Station.
+CI  - Copyright (c) 2017 the American Physiological Society.
+FAU - Sultemeier, David R
+AU  - Sultemeier DR
+AD  - Department of Head & Neck Surgery, David Geffen School of Medicine, University of 
+      California, Los Angeles, California.
+FAU - Choy, Kristel R
+AU  - Choy KR
+AD  - Department of Head & Neck Surgery, David Geffen School of Medicine, University of 
+      California, Los Angeles, California.
+FAU - Schweizer, Felix E
+AU  - Schweizer FE
+AD  - Department of Neurobiology, David Geffen School of Medicine, University of 
+      California, Los Angeles, California; and.
+AD  - Brain Research Institute, David Geffen School of Medicine, University of 
+      California, Los Angeles, California.
+FAU - Hoffman, Larry F
+AU  - Hoffman LF
+AD  - Department of Head & Neck Surgery, David Geffen School of Medicine, University of 
+      California, Los Angeles, California; lfh@g.ucla.edu.
+AD  - Brain Research Institute, David Geffen School of Medicine, University of 
+      California, Los Angeles, California.
+LA  - eng
+PT  - Journal Article
+DEP - 20170222
+PL  - United States
+TA  - J Neurophysiol
+JT  - Journal of neurophysiology
+JID - 0375404
+RN  - 0 (Co-Repressor Proteins)
+RN  - 0 (DNA-Binding Proteins)
+RN  - 0 (Fixatives)
+RN  - 0 (Nerve Tissue Proteins)
+RN  - 0 (Phosphoproteins)
+RN  - 0 (Polymers)
+RN  - 0 (SHANK1 protein, mouse)
+RN  - 1HG84L3525 (Formaldehyde)
+RN  - EC 1.1.- (Alcohol Oxidoreductases)
+RN  - EC 1.1.- (Ctbp2 protein, mouse)
+RN  - Y19UC83H8E (paraform)
+SB  - IM
+MH  - Alcohol Oxidoreductases
+MH  - Animals
+MH  - Cell Size
+MH  - Co-Repressor Proteins
+MH  - Cohort Studies
+MH  - DNA-Binding Proteins/metabolism
+MH  - Female
+MH  - Fixatives
+MH  - Formaldehyde
+MH  - Hair Cells, Vestibular/*cytology/*physiology
+MH  - Immunohistochemistry
+MH  - Mice, Inbred C57BL
+MH  - Microdissection
+MH  - Microscopy, Confocal
+MH  - Nerve Tissue Proteins/metabolism
+MH  - Neuronal Plasticity/*physiology
+MH  - Phosphoproteins/metabolism
+MH  - Polymers
+MH  - *Space Flight
+MH  - Synapses/*physiology
+MH  - Tissue Preservation
+MH  - Weightlessness
+PMC - PMC5454470
+OTO - NOTNLM
+OT  - CtBP2
+OT  - Shank1a
+OT  - linear mixed effects
+OT  - plasticity
+OT  - resampling
+OT  - ribeye
+OT  - synaptic ribbon
+EDAT- 2017/02/24 06:00
+MHDA- 2018/03/15 06:00
+PMCR- 2018/06/01
+CRDT- 2017/02/24 06:00
+PHST- 2016/03/21 00:00 [received]
+PHST- 2017/02/21 00:00 [revised]
+PHST- 2017/02/21 00:00 [accepted]
+PHST- 2017/02/24 06:00 [pubmed]
+PHST- 2018/03/15 06:00 [medline]
+PHST- 2017/02/24 06:00 [entrez]
+PHST- 2018/06/01 00:00 [pmc-release]
+AID - jn.00240.2016 [pii]
+AID - JN-00240-2016 [pii]
+AID - 10.1152/jn.00240.2016 [doi]
+PST - ppublish
+SO  - J Neurophysiol. 2017 Jun 1;117(6):2163-2178. doi: 10.1152/jn.00240.2016. Epub 
+      2017 Feb 22.

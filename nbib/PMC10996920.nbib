@@ -1,0 +1,100 @@
+PMID- 34433623
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220128
+LR  - 20240406
+IS  - 2573-7732 (Electronic)
+IS  - 2573-7732 (Linking)
+VI  - 5
+IP  - 8
+DP  - 2021 Aug 25
+TI  - An Analysis of the Effects of Spaceflight and Vaccination on Antibody Repertoire 
+      Diversity.
+PG  - 675-686
+LID - 10.4049/immunohorizons.2100056 [doi]
+AB  - Ab repertoire diversity plays a critical role in the host's ability to fight 
+      pathogens. CDR3 is partially responsible for Ab-Ag binding and is a significant 
+      source of diversity in the repertoire. CDR3 diversity is generated during VDJ 
+      rearrangement because of gene segment selection, gene segment trimming and 
+      splicing, and the addition of nucleotides. We analyzed the Ab repertoire 
+      diversity across multiple experiments examining the effects of spaceflight on the 
+      Ab repertoire after vaccination. Five datasets from four experiments were 
+      analyzed using rank-abundance curves and Shannon indices as measures of 
+      diversity. We discovered a trend toward lower diversity as a result of 
+      spaceflight but did not find the same decrease in our physiological model of 
+      microgravity in either the spleen or bone marrow. However, the bone marrow 
+      repertoire showed a reduction in diversity after vaccination. We also detected 
+      differences in Shannon indices between experiments and tissues. We did not detect 
+      a pattern of CDR3 usage across the experiments. Overall, we were able to find 
+      differences in the Ab repertoire diversity across experimental groups and 
+      tissues.
+CI  - Copyright (c) 2021 The Authors.
+FAU - Rettig, Trisha A
+AU  - Rettig TA
+AD  - Division of Biomedical Engineering Sciences, Department of Basic Sciences, Loma 
+      Linda University, Loma Linda, CA.
+AD  - Division of Biology, Kansas State University, Manhattan, KS.
+FAU - Tan, John C
+AU  - Tan JC
+AUID- ORCID: 0000-0002-5346-2255
+AD  - Division of Biomedical Engineering Sciences, Department of Basic Sciences, Loma 
+      Linda University, Loma Linda, CA.
+FAU - Nishiyama, Nina C
+AU  - Nishiyama NC
+AD  - Department of Genetics, University of North Carolina at Chapel Hill, Chapel Hill, 
+      NC; and.
+AD  - Center for Gastrointestinal Biology and Disease, University of North Carolina at 
+      Chapel Hill, Chapel Hill, NC.
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+AUID- ORCID: 0000-0003-2833-3096
+AD  - Division of Biology, Kansas State University, Manhattan, KS.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AUID- ORCID: 0000-0002-2915-9686
+AD  - Division of Biomedical Engineering Sciences, Department of Basic Sciences, Loma 
+      Linda University, Loma Linda, CA; mpecaut@llu.edu.
+LA  - eng
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210825
+PL  - England
+TA  - Immunohorizons
+JT  - ImmunoHorizons
+JID - 101708159
+RN  - 0 (Complementarity Determining Regions)
+RN  - 0 (Immunoglobulin Heavy Chains)
+SB  - IM
+MH  - Amino Acid Sequence
+MH  - Animals
+MH  - Antibody Diversity/genetics/immunology
+MH  - Bone Marrow/*immunology/metabolism
+MH  - Complementarity Determining Regions/genetics/*immunology
+MH  - Female
+MH  - Immunoglobulin Heavy Chains/genetics/*immunology
+MH  - Mice, Inbred C57BL
+MH  - RNA-Seq/methods
+MH  - Space Flight/*methods
+MH  - Spleen/*immunology/metabolism
+MH  - Vaccination/*methods
+MH  - Mice
+PMC - PMC10996920
+MID - NIHMS1980322
+COIS- DISCLOSURES The authors have no financial conflicts of interest.
+EDAT- 2021/08/27 06:00
+MHDA- 2022/01/29 06:00
+PMCR- 2024/04/05
+CRDT- 2021/08/26 05:36
+PHST- 2021/06/14 00:00 [received]
+PHST- 2021/07/26 00:00 [accepted]
+PHST- 2021/08/26 05:36 [entrez]
+PHST- 2021/08/27 06:00 [pubmed]
+PHST- 2022/01/29 06:00 [medline]
+PHST- 2024/04/05 00:00 [pmc-release]
+AID - immunohorizons.2100056 [pii]
+AID - 10.4049/immunohorizons.2100056 [doi]
+PST - epublish
+SO  - Immunohorizons. 2021 Aug 25;5(8):675-686. doi: 10.4049/immunohorizons.2100056.

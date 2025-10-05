@@ -1,0 +1,106 @@
+PMID- 30611835
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190808
+LR  - 20220716
+IS  - 1096-0937 (Electronic)
+IS  - 1087-1845 (Print)
+IS  - 1087-1845 (Linking)
+VI  - 124
+DP  - 2019 Mar
+TI  - Proteomic characterization of Aspergillus fumigatus isolated from air and 
+      surfaces of the International Space Station.
+PG  - 39-46
+LID - S1087-1845(19)30004-0 [pii]
+LID - 10.1016/j.fgb.2019.01.001 [doi]
+AB  - The on-going Microbial Observatory Experiments on the International Space Station 
+      (ISS) revealed the presence of various microorganisms that may be affected by the 
+      distinct environment of the ISS. The low-nutrient environment combined with 
+      enhanced irradiation and microgravity may trigger changes in the molecular suite 
+      of microorganisms leading to increased virulence and resistance of microbes. 
+      Proteomic characterization of two Aspergillus fumigatus strains, ISSFT-021 and 
+      IF1SW-F4, isolated from HEPA filter debris and cupola surface of the ISS, 
+      respectively, is presented, along with a comparison to well-studied clinical 
+      isolates Af293 and CEA10. In-depth analysis highlights variations in the proteome 
+      of both ISS-isolated strains when compared to the clinical strains. Proteins that 
+      showed increased abundance in ISS isolates were overall involved in stress 
+      responses, and carbohydrate and secondary metabolism. Among the most abundant 
+      proteins were Pst2 and ArtA involved in oxidative stress response, PdcA and AcuE 
+      responsible for ethanol fermentation and glyoxylate cycle, respectively, TpcA, 
+      TpcF, and TpcK that are part of trypacidin biosynthetic pathway, and a toxin 
+      Asp-hemolysin. This report provides insight into possible molecular adaptation of 
+      filamentous fungi to the unique ISS environment.
+CI  - Copyright (c) 2019 Elsevier Inc. All rights reserved.
+FAU - Blachowicz, Adriana
+AU  - Blachowicz A
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA, USA; Biotechnology and 
+      Planetary Protection Group, Jet Propulsion Laboratory, California Institute of 
+      Technology, Pasadena, CA, USA.
+FAU - Chiang, Abby J
+AU  - Chiang AJ
+AD  - Department of Molecular Immunology, Beckman Research Institute of City of Hope, 
+      Duarte, CA, USA.
+FAU - Romsdahl, Jillian
+AU  - Romsdahl J
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA, USA.
+FAU - Kalkum, Markus
+AU  - Kalkum M
+AD  - Department of Molecular Immunology, Beckman Research Institute of City of Hope, 
+      Duarte, CA, USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA, USA; Department of Chemistry, 
+      Dornsife College of Letters, Arts, and Sciences, University of Southern 
+      California, Los Angeles, CA, USA. Electronic address: clayw@usc.edu.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, USA. Electronic address: 
+      kjvenkat@jpl.nasa.gov.
+LA  - eng
+GR  - P30 CA033572/CA/NCI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190103
+PL  - United States
+TA  - Fungal Genet Biol
+JT  - Fungal genetics and biology : FG & B
+JID - 9607601
+RN  - 0 (Fungal Proteins)
+RN  - 0 (Mycotoxins)
+RN  - 0 (Proteome)
+MH  - Aspergillus fumigatus/isolation & purification/*metabolism
+MH  - Carbohydrate Metabolism
+MH  - Fungal Proteins/*metabolism
+MH  - Mycotoxins/metabolism
+MH  - *Proteome
+MH  - Secondary Metabolism
+MH  - *Spacecraft
+MH  - Stress, Physiological
+MH  - Weightlessness
+PMC - PMC9116463
+MID - NIHMS1518386
+OTO - NOTNLM
+OT  - Aspergillus fumigatus
+OT  - Proteome
+OT  - The International Space Station
+EDAT- 2019/01/07 06:00
+MHDA- 2019/08/09 06:00
+PMCR- 2022/05/18
+CRDT- 2019/01/07 06:00
+PHST- 2018/02/13 00:00 [received]
+PHST- 2018/12/18 00:00 [revised]
+PHST- 2019/01/02 00:00 [accepted]
+PHST- 2019/01/07 06:00 [pubmed]
+PHST- 2019/08/09 06:00 [medline]
+PHST- 2019/01/07 06:00 [entrez]
+PHST- 2022/05/18 00:00 [pmc-release]
+AID - S1087-1845(19)30004-0 [pii]
+AID - 10.1016/j.fgb.2019.01.001 [doi]
+PST - ppublish
+SO  - Fungal Genet Biol. 2019 Mar;124:39-46. doi: 10.1016/j.fgb.2019.01.001. Epub 2019 
+      Jan 3.

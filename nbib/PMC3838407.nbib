@@ -1,0 +1,70 @@
+PMID- 24396537
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20140107
+LR  - 20211021
+IS  - 1932-1058 (Print)
+IS  - 1932-1058 (Electronic)
+IS  - 1932-1058 (Linking)
+VI  - 7
+IP  - 6
+DP  - 2013
+TI  - Microfluidics-enabled method to identify modes of Caenorhabditis elegans 
+      paralysis in four anthelmintics.
+PG  - 64103
+LID - 10.1063/1.4829777 [doi]
+LID - 064103
+AB  - The discovery of new drugs is often propelled by the increasing resistance of 
+      parasites to existing drugs and the availability of better technology platforms. 
+      The area of microfluidics has provided devices for faster screening of compounds, 
+      controlled sampling/sorting of whole animals, and automated behavioral pattern 
+      recognition. In most microfluidic devices, drug effects on small animals (e.g., 
+      Caenorhabditis elegans) are quantified by an end-point, dose response curve 
+      representing a single parameter (such as worm velocity or stroke frequency). 
+      Here, we present a multi-parameter extraction method to characterize modes of 
+      paralysis in C. elegans over an extended time period. A microfluidic device with 
+      real-time imaging is used to expose C. elegans to four anthelmintic drugs (i.e., 
+      pyrantel, levamisole, tribendimidine, and methyridine). We quantified worm 
+      behavior with parameters such as curls per second, types of paralyzation, mode 
+      frequency, and number/duration of active/immobilization periods. Each drug was 
+      chosen at EC75 where 75% of the worm population is responsive to the drug. At 
+      equipotent concentrations, we observed differences in the manner with which worms 
+      paralyzed in drug environments. Our study highlights the need for assaying drug 
+      effects on small animal models with multiple parameters quantified at regular 
+      time points over an extended period to adequately capture the resistance and 
+      adaptability in chemical environments.
+FAU - Lycke, Roy
+AU  - Lycke R
+AD  - Departments of Biological Sciences & Biomedical Engineering, Purdue University, 
+      West Lafayette, Indiana 47907, USA.
+FAU - Parashar, Archana
+AU  - Parashar A
+AD  - Department of Electrical & Computer Engineering, Iowa State University, Ames, 
+      Iowa 50011, USA.
+FAU - Pandey, Santosh
+AU  - Pandey S
+AD  - Department of Electrical & Computer Engineering, Iowa State University, Ames, 
+      Iowa 50011, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20131106
+PL  - United States
+TA  - Biomicrofluidics
+JT  - Biomicrofluidics
+JID - 101293825
+PMC - PMC3838407
+EDAT- 2014/01/08 06:00
+MHDA- 2014/01/08 06:01
+PMCR- 2014/11/06
+CRDT- 2014/01/08 06:00
+PHST- 2013/09/16 00:00 [received]
+PHST- 2013/10/29 00:00 [accepted]
+PHST- 2014/01/08 06:00 [entrez]
+PHST- 2014/01/08 06:00 [pubmed]
+PHST- 2014/01/08 06:01 [medline]
+PHST- 2014/11/06 00:00 [pmc-release]
+AID - 004306BMF [pii]
+AID - 10.1063/1.4829777 [doi]
+PST - epublish
+SO  - Biomicrofluidics. 2013 Nov 6;7(6):64103. doi: 10.1063/1.4829777. eCollection 
+      2013.

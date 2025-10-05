@@ -1,0 +1,87 @@
+PMID- 29892747
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20181211
+LR  - 20240610
+IS  - 1473-0189 (Electronic)
+IS  - 1473-0197 (Print)
+IS  - 1473-0189 (Linking)
+VI  - 18
+IP  - 15
+DP  - 2018 Jul 24
+TI  - NemaFlex: a microfluidics-based technology for standardized measurement of 
+      muscular strength of C. elegans.
+PG  - 2187-2201
+LID - 10.1039/c8lc00103k [doi]
+AB  - Muscle strength is a functional measure of quality of life in humans. Declines in 
+      muscle strength are manifested in diseases as well as during inactivity, aging, 
+      and space travel. With conserved muscle biology, the simple genetic model C. 
+      elegans is a high throughput platform in which to identify molecular mechanisms 
+      causing muscle strength loss and to develop interventions based on diet, 
+      exercise, and drugs. In the clinic, standardized strength measures are essential 
+      to quantitate changes in patients; however, analogous standards have not been 
+      recapitulated in the C. elegans model since force generation fluctuates based on 
+      animal behavior and locomotion. Here, we report a microfluidics-based system for 
+      strength measurement that we call 'NemaFlex', based on pillar deflection as the 
+      nematode crawls through a forest of pillars. We have optimized the micropillar 
+      forest design and identified robust measurement conditions that yield a measure 
+      of strength that is independent of behavior and gait. Validation studies using a 
+      muscle contracting agent and mutants confirm that NemaFlex can reliably score 
+      muscular strength in C. elegans. Additionally, we report a scaling factor to 
+      account for animal size that is consistent with a biomechanics model and enables 
+      comparative strength studies of mutants. Taken together, our findings anchor 
+      NemaFlex for applications in genetic and drug screens, for defining molecular and 
+      cellular circuits of neuromuscular function, and for dissection of degenerative 
+      processes in disuse, aging, and disease.
+FAU - Rahman, Mizanur
+AU  - Rahman M
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA. siva.vanapalli@ttu.edu.
+FAU - Hewitt, Jennifer E
+AU  - Hewitt JE
+FAU - Van-Bussel, Frank
+AU  - Van-Bussel F
+FAU - Edwards, Hunter
+AU  - Edwards H
+FAU - Blawzdziewicz, Jerzy
+AU  - Blawzdziewicz J
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+FAU - Driscoll, Monica
+AU  - Driscoll M
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - R01 AG051995/AG/NIA NIH HHS/United States
+GR  - R21 AG050503/AG/NIA NIH HHS/United States
+GR  - N015894/BB_/Biotechnology and Biological Sciences Research Council/United Kingdom
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - England
+TA  - Lab Chip
+JT  - Lab on a chip
+JID - 101128948
+SB  - IM
+MH  - Animals
+MH  - Body Size
+MH  - Caenorhabditis elegans/anatomy & histology/*physiology
+MH  - *Lab-On-A-Chip Devices
+MH  - *Muscle Strength
+MH  - Reference Standards
+PMC - PMC6057834
+MID - NIHMS974538
+COIS- Conflicts of interest There are no conflicts to declare.
+EDAT- 2018/06/13 06:00
+MHDA- 2018/12/12 06:00
+PMCR- 2019/07/24
+CRDT- 2018/06/13 06:00
+PHST- 2018/06/13 06:00 [pubmed]
+PHST- 2018/12/12 06:00 [medline]
+PHST- 2018/06/13 06:00 [entrez]
+PHST- 2019/07/24 00:00 [pmc-release]
+AID - 10.1039/c8lc00103k [doi]
+PST - ppublish
+SO  - Lab Chip. 2018 Jul 24;18(15):2187-2201. doi: 10.1039/c8lc00103k.

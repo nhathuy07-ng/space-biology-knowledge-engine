@@ -1,0 +1,93 @@
+PMID- 32733502
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240329
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 11
+DP  - 2020
+TI  - A Conditional Mutation in SCD1 Reveals Linkage Between PIN Protein Trafficking, 
+      Auxin Transport, Gravitropism, and Lateral Root Initiation.
+PG  - 910
+LID - 10.3389/fpls.2020.00910 [doi]
+LID - 910
+AB  - Auxin is transported in plants with distinct polarity, defined by transport 
+      proteins of the PIN-formed (PIN) family. Components of the complex trafficking 
+      machinery responsible for polar PIN protein localization have been identified by 
+      genetic approaches, but severe developmental phenotypes of trafficking mutants 
+      complicate dissection of this pathway. We utilized a temperature sensitive allele 
+      of Arabidopsis thaliana SCD1 (stomatal cytokinesis defective1) that encodes a 
+      RAB-guanine nucleotide exchange factor. Auxin transport, lateral root initiation, 
+      asymmetric auxin-induced gene expression after gravitropic reorientation, and 
+      differential gravitropic growth were reduced in the roots of the scd1-1 mutant 
+      relative to wild type at the restrictive temperature of 25 degrees C, but not at the 
+      permissive temperature of 18 degrees C. In scd1-1 at 25 degrees C, PIN1- and PIN2-GFP accumulated 
+      in endomembrane bodies. Transition of seedlings from 18 to 25 degrees C for as little as 
+      20 min resulted in the accumulation of PIN2-GFP in endomembranes, while 
+      gravitropism and root developmental defects were not detected until hours after 
+      transition to the non-permissive temperature. The endomembrane compartments that 
+      accumulated PIN2-GFP in scd1-1 exhibited FM4-64 signal colocalized with ARA7 and 
+      ARA6 fluorescent marker proteins, consistent with PIN2 accumulation in the late 
+      or multivesicular endosome. These experiments illustrate the power of using a 
+      temperature sensitive mutation in the gene encoding SCD1 to study the trafficking 
+      of PIN2 between the endosome and the plasma membrane. Using the conditional 
+      feature of this mutation, we show that altered trafficking of PIN2 precedes 
+      altered auxin transport and defects in gravitropism and lateral root development 
+      in this mutant upon transition to the restrictive temperature.
+CI  - Copyright (c) 2020 Gibson, Isley, Falbel, Mattox, Lewis, Metcalf and Muday.
+FAU - Gibson, Carole L
+AU  - Gibson CL
+AD  - Department of Biology, Center for Molecular Signaling, Wake Forest University, 
+      Winston-Salem, NC, United States.
+FAU - Isley, Jonathan W
+AU  - Isley JW
+AD  - Department of Bacteriology, University of Wisconsin, Madison, WI, United States.
+FAU - Falbel, Tanya G
+AU  - Falbel TG
+AD  - Department of Bacteriology, University of Wisconsin, Madison, WI, United States.
+FAU - Mattox, Cassie T
+AU  - Mattox CT
+AD  - Department of Biology, Center for Molecular Signaling, Wake Forest University, 
+      Winston-Salem, NC, United States.
+FAU - Lewis, Daniel R
+AU  - Lewis DR
+AD  - Department of Biology, Center for Molecular Signaling, Wake Forest University, 
+      Winston-Salem, NC, United States.
+FAU - Metcalf, Kasee E
+AU  - Metcalf KE
+AD  - Department of Biology, Center for Molecular Signaling, Wake Forest University, 
+      Winston-Salem, NC, United States.
+FAU - Muday, Gloria K
+AU  - Muday GK
+AD  - Department of Biology, Center for Molecular Signaling, Wake Forest University, 
+      Winston-Salem, NC, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20200707
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC7358545
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - PIN2
+OT  - SCD1
+OT  - auxin transport
+OT  - gravitropism
+OT  - lateral root
+EDAT- 2020/08/01 06:00
+MHDA- 2020/08/01 06:01
+PMCR- 2020/01/01
+CRDT- 2020/08/01 06:00
+PHST- 2019/11/30 00:00 [received]
+PHST- 2020/06/03 00:00 [accepted]
+PHST- 2020/08/01 06:00 [entrez]
+PHST- 2020/08/01 06:00 [pubmed]
+PHST- 2020/08/01 06:01 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2020.00910 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2020 Jul 7;11:910. doi: 10.3389/fpls.2020.00910. eCollection 
+      2020.

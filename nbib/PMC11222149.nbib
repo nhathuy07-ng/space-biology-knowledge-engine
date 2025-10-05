@@ -1,0 +1,267 @@
+PMID- 38862604
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240703
+LR  - 20250721
+IS  - 2058-5276 (Electronic)
+IS  - 2058-5276 (Linking)
+VI  - 9
+IP  - 7
+DP  - 2024 Jul
+TI  - Longitudinal multi-omics analysis of host microbiome architecture and immune 
+      responses during short-term spaceflight.
+PG  - 1661-1675
+LID - 10.1038/s41564-024-01635-8 [doi]
+AB  - Maintenance of astronaut health during spaceflight will require monitoring and 
+      potentially modulating their microbiomes. However, documenting microbial shifts 
+      during spaceflight has been difficult due to mission constraints that lead to 
+      limited sampling and profiling. Here we executed a six-month longitudinal study 
+      to quantify the high-resolution human microbiome response to three days in orbit 
+      for four individuals. Using paired metagenomics and metatranscriptomics alongside 
+      single-nuclei immune cell profiling, we characterized time-dependent, 
+      multikingdom microbiome changes across 750 samples and 10 body sites before, 
+      during and after spaceflight at eight timepoints. We found that most alterations 
+      were transient across body sites; for example, viruses increased in skin sites 
+      mostly during flight. However, longer-term shifts were observed in the oral 
+      microbiome, including increased plaque-associated bacteria (for example, 
+      Fusobacteriota), which correlated with immune cell gene expression. Further, 
+      microbial genes associated with phage activity, toxin-antitoxin systems and 
+      stress response were enriched across multiple body sites. In total, this study 
+      reveals in-depth characterization of microbiome and immune response shifts 
+      experienced by astronauts during short-term spaceflight and the associated 
+      changes to the living environment, which can help guide future missions, 
+      spacecraft design and space habitat planning.
+CI  - (c) 2024. The Author(s).
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - BioAstra, Inc., New York, NY, USA.
+AD  - Center for STEM, University of Austin, Austin, TX, USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Sierra, Maria A
+AU  - Sierra MA
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, USA.
+FAU - Bhattacharya, Chandrima
+AU  - Bhattacharya C
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AUID- ORCID: 0009-0009-7950-2866
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - Albert Einstein College of Medicine, Bronx, NY, USA.
+FAU - Park, Jiwoon
+AU  - Park J
+AUID- ORCID: 0000-0003-0045-1429
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Garcia Medina, J Sebastian
+AU  - Garcia Medina JS
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, USA.
+FAU - Houerbi, Nadia
+AU  - Houerbi N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Wain Hirschberg, Jeremy
+AU  - Wain Hirschberg J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Qiu, Jake
+AU  - Qiu J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Kleinman, Ashley S
+AU  - Kleinman AS
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Al-Ghalith, Gabriel A
+AU  - Al-Ghalith GA
+AD  - Seed Health, Inc., Venice, CA, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Tri-Institutional Biology and Medicine program, Weill Cornell Medicine, New York, 
+      NY, USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Dhir, Raja
+AU  - Dhir R
+AD  - Seed Health, Inc., Venice, CA, USA.
+AD  - Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, 
+      Davos, Switzerland.
+FAU - Borg, Joseph
+AU  - Borg J
+AUID- ORCID: 0000-0002-2220-5651
+AD  - Department of Applied Biomedical Science, Faculty of Health Sciences, University 
+      of Malta, Msida, Malta.
+FAU - Gatt, Christine
+AU  - Gatt C
+AUID- ORCID: 0000-0003-0100-7952
+AD  - Department of Applied Biomedical Science, Faculty of Health Sciences, University 
+      of Malta, Msida, Malta.
+FAU - Brereton, Nicholas
+AU  - Brereton N
+AUID- ORCID: 0000-0002-2434-3249
+AD  - School of Biology and Environmental Science, University College Dublin, Dublin, 
+      Ireland.
+FAU - Readhead, Benjamin P
+AU  - Readhead BP
+AD  - ASU-Banner Neurodegenerative Disease Research Center, Arizona State University, 
+      Tempe, AZ, USA.
+FAU - Beyaz, Semir
+AU  - Beyaz S
+AD  - Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+FAU - Venkateswaran, Kasthuri J
+AU  - Venkateswaran KJ
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA.
+FAU - Wiseman, Kelly
+AU  - Wiseman K
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Moreno, Juan
+AU  - Moreno J
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Boddicker, Andrew M
+AU  - Boddicker AM
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Zhao, Junhua
+AU  - Zhao J
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Lajoie, Bryan R
+AU  - Lajoie BR
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - KBR; Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+FAU - Altomare, Andrew
+AU  - Altomare A
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Kruglyak, Semyon
+AU  - Kruglyak S
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Levy, Shawn
+AU  - Levy S
+AD  - Element Biosciences, San Diego, CA, USA.
+FAU - Church, George M
+AU  - Church GM
+AD  - Harvard Medical School and the Wyss Institute, Boston, MA, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - BioAstra, Inc., New York, NY, USA. chm2042@med.cornell.edu.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - NNX14AH50G/NASA | Johnson Space Center (JSC)/
+GR  - NNX16AO69A/NASA | Johnson Space Center (JSC)/
+GR  - R01MH117406/U.S. Department of Health & Human Services | NIH | National Institute 
+      of Allergy and Infectious Diseases (NIAID)/
+GR  - R01 ES032638/ES/NIEHS NIH HHS/United States
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - P30 CA045508/CA/NCI NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Microbiol
+JT  - Nature microbiology
+JID - 101674869
+SB  - IM
+UOF - Res Sq. 2023 Oct 10:rs.3.rs-2493867. doi: 10.21203/rs.3.rs-2493867/v1. PMID: 
+      37886447
+MH  - *Space Flight
+MH  - Humans
+MH  - Longitudinal Studies
+MH  - *Microbiota/immunology
+MH  - *Metagenomics
+MH  - *Astronauts
+MH  - *Bacteria/classification/genetics/immunology
+MH  - Male
+MH  - Gene Expression Profiling
+MH  - Adult
+MH  - Middle Aged
+MH  - Female
+MH  - Transcriptome
+MH  - Multiomics
+PMC - PMC11222149
+COIS- B.T.T. was compensated for consulting with Seed Health and Enzymetrics 
+      Biosciences on microbiome study design. R.D. and G.A.A.-G. are employees of Seed 
+      Health. C.E.M. is a co-founder of Cosmica Biosciences. E.E.A. is a consultant for 
+      Thorne HealthTech. G.M.C. has conflicts, detailed here: 
+      https://arep.med.harvard.edu/gmc/tech.html. J.F. and M.M. are employees of Tempus 
+      Labs. J.M., A.M.B., J.Z., B.R.L., A.A., S.K. and S.L. are employees of Element 
+      Biosciences, which sequenced a subset of samples used in this study. Unless 
+      otherwise mentioned, none of the companies listed had a role in conceiving, 
+      executing, or funding the work described here.
+EDAT- 2024/06/12 00:41
+MHDA- 2024/07/04 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:22
+PHST- 2023/08/31 00:00 [received]
+PHST- 2024/02/09 00:00 [accepted]
+PHST- 2024/07/04 00:43 [medline]
+PHST- 2024/06/12 00:41 [pubmed]
+PHST- 2024/06/11 23:22 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41564-024-01635-8 [pii]
+AID - 1635 [pii]
+AID - 10.1038/s41564-024-01635-8 [doi]
+PST - ppublish
+SO  - Nat Microbiol. 2024 Jul;9(7):1661-1675. doi: 10.1038/s41564-024-01635-8. Epub 
+      2024 Jun 11.

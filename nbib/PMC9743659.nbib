@@ -1,0 +1,125 @@
+PMID- 36503581
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20221216
+LR  - 20240908
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2022 Dec 12
+TI  - Multidrug-resistant Acinetobacter pittii is adapting to and exhibiting potential 
+      succession aboard the International Space Station.
+PG  - 210
+LID - 10.1186/s40168-022-01358-0 [doi]
+LID - 210
+AB  - BACKGROUND: Monitoring the adaptation of microorganisms to the extreme 
+      environment of the International Space Station (ISS) is crucial to understanding 
+      microbial evolution and infection prevention. Acinetobacter pittii is an 
+      opportunistic nosocomial pathogen, primarily impacting immunocompromised 
+      patients, that was recently isolated from two missions aboard the ISS. RESULTS: 
+      Here, we report how ISS-associated A. pittii (n = 20 genomes) has formed its own 
+      genetically and functionally discrete clade distinct from most Earth-bound 
+      isolates (n = 291 genomes). The antimicrobial susceptibility testing of ISS 
+      strains and two related clinical isolates demonstrated that ISS strains acquired 
+      more resistance, specifically with regard to expanded-spectrum cephalosporins, 
+      despite no prediction of increased resistance based on genomic analysis of 
+      resistance genes. By investigating 402 longitudinal environmental and 
+      host-associated ISS metagenomes, we observed that viable A. pittii is increasing 
+      in relative abundance and therefore potentially exhibiting succession, being 
+      identified in >2X more metagenomic samples in back-to-back missions. ISS strains 
+      additionally contain functions that enable them to survive in harsh environments, 
+      including the transcriptional regulator LexA. Via a genome-wide association 
+      study, we identified a high level of mutational burden in methionine sulfoxide 
+      reductase genes relative to the most closely related Earth strains. CONCLUSIONS: 
+      Overall, these results indicated a step forward in understanding how 
+      microorganisms might evolve and alter their antibiotic resistance phenotype in 
+      extreme, resource-limited, human-built environments. Video Abstract.
+CI  - (c) 2022. The Author(s).
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AD  - Department of Physiology and Biophysics, Weill Cornell Medical College, New York, 
+      NY, 10065, USA.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      91109, USA.
+FAU - Simpson, Anna C
+AU  - Simpson AC
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      91109, USA.
+FAU - Hujer, Andrea M
+AU  - Hujer AM
+AD  - Department of Medicine, Case Western Reserve University School of Medicine, 
+      Cleveland, OH, 44106, USA.
+AD  - Louis Stokes Cleveland Department of Veterans Affairs Medical Center, Cleveland, 
+      OH, 44106, USA.
+FAU - Bonomo, Robert A
+AU  - Bonomo RA
+AD  - Department of Medicine, Case Western Reserve University School of Medicine, 
+      Cleveland, OH, 44106, USA.
+AD  - Louis Stokes Cleveland Department of Veterans Affairs Medical Center, Cleveland, 
+      OH, 44106, USA.
+AD  - Departments of Biochemistry, Pharmacology, Molecular Biology and Microbiology, 
+      and Proteomics and Bioinformatics, Case Western Reserve University School of 
+      Medicine, Cleveland, OH, 44106, USA.
+AD  - CWRU-Cleveland VAMC Center for Antimicrobial Resistance and Epidemiology (Case VA 
+      CARES), Cleveland, OH, 44106, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medical College, New York, 
+      NY, 10065, USA. chm2042@med.cornell.edu.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      91109, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+GR  - R01AI151059/NH/NIH HHS/United States
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - NNH12ZTT001N/NASA/NASA/United States
+PT  - Journal Article
+PT  - Video-Audio Media
+DEP - 20221212
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - Acinetobacter pittii
+SB  - IM
+MH  - Humans
+MH  - *Spacecraft
+MH  - Genome-Wide Association Study
+MH  - *Acinetobacter/genetics
+MH  - Metagenome
+PMC - PMC9743659
+COIS- B.T.T works with Seed Health on microbiome study design and holds equity in the 
+      company. Seed Health was not involved in the funding or execution of this 
+      project. C.E.M is a co-founder of the Biotia and Onegevity Health. This 
+      manuscript was prepared as an account of work sponsored by NASA, an agency of the 
+      US Government. The US Government, NASA, California Institute of Technology, Jet 
+      Propulsion Laboratory, and their employees make no warranty, expressed or 
+      implied, or assume any liability or responsibility for the accuracy, 
+      completeness, or usefulness of information, apparatus, product, or process 
+      disclosed in this manuscript, or represent that its use would not infringe upon 
+      privately held rights. The use of, and references to any commercial product, 
+      process, or service does not necessarily constitute or imply endorsement, 
+      recommendation, or favoring by the US Government, NASA, California Institute of 
+      Technology, or Jet Propulsion Laboratory. Views and opinions presented herein by 
+      the authors of this manuscript do not necessarily reflect those of the US 
+      Government, NASA, California Institute of Technology, or Jet Propulsion 
+      Laboratory, and shall not be used for advertisements or product endorsements.
+EDAT- 2022/12/13 06:00
+MHDA- 2022/12/15 06:00
+PMCR- 2022/12/12
+CRDT- 2022/12/12 09:23
+PHST- 2022/05/07 00:00 [received]
+PHST- 2022/08/11 00:00 [accepted]
+PHST- 2022/12/12 09:23 [entrez]
+PHST- 2022/12/13 06:00 [pubmed]
+PHST- 2022/12/15 06:00 [medline]
+PHST- 2022/12/12 00:00 [pmc-release]
+AID - 10.1186/s40168-022-01358-0 [pii]
+AID - 1358 [pii]
+AID - 10.1186/s40168-022-01358-0 [doi]
+PST - epublish
+SO  - Microbiome. 2022 Dec 12;10(1):210. doi: 10.1186/s40168-022-01358-0.

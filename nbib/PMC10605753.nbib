@@ -1,0 +1,168 @@
+PMID- 37887314
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231030
+LR  - 20240210
+IS  - 2073-4409 (Electronic)
+IS  - 2073-4409 (Linking)
+VI  - 12
+IP  - 20
+DP  - 2023 Oct 17
+TI  - Spaceflight Induces Strength Decline in Caenorhabditis elegans.
+LID - 10.3390/cells12202470 [doi]
+LID - 2470
+AB  - Background: Understanding and countering the well-established negative health 
+      consequences of spaceflight remains a primary challenge preventing safe deep 
+      space exploration. Targeted/personalized therapeutics are at the forefront of 
+      space medicine strategies, and cross-species molecular signatures now define the 
+      'typical' spaceflight response. However, a lack of direct genotype-phenotype 
+      associations currently limits the robustness and, therefore, the therapeutic 
+      utility of putative mechanisms underpinning pathological changes in flight. 
+      Methods: We employed the worm Caenorhabditis elegans as a validated model of 
+      space biology, combined with 'NemaFlex-S' microfluidic devices for assessing 
+      animal strength production as one of the most reproducible physiological 
+      responses to spaceflight. Wild-type and dys-1 (BZ33) strains (a Duchenne muscular 
+      dystrophy (DMD) model for comparing predisposed muscle weak animals) were 
+      cultured on the International Space Station in chemically defined media before 
+      loading second-generation gravid adults into NemaFlex-S devices to assess 
+      individual animal strength. These same cultures were then frozen on orbit before 
+      returning to Earth for next-generation sequencing transcriptomic analysis. 
+      Results: Neuromuscular strength was lower in flight versus ground controls (16.6% 
+      decline, p < 0.05), with dys-1 significantly more (23% less strength, p < 0.01) 
+      affected than wild types. The transcriptional gene ontology signatures 
+      characterizing both strains of weaker animals in flight strongly corroborate 
+      previous results across species, enriched for upregulated stress response 
+      pathways and downregulated mitochondrial and cytoskeletal processes. Functional 
+      gene cluster analysis extended this to implicate decreased neuronal function, 
+      including abnormal calcium handling and acetylcholine signaling, in space-induced 
+      strength declines under the predicted control of UNC-89 and DAF-19 transcription 
+      factors. Finally, gene modules specifically altered in dys-1 animals in flight 
+      again cluster to neuronal/neuromuscular pathways, suggesting strength loss in DMD 
+      comprises a strong neuronal component that predisposes these animals to 
+      exacerbated strength loss in space. Conclusions: Highly reproducible gene 
+      signatures are strongly associated with space-induced neuromuscular strength loss 
+      across species and neuronal changes in calcium/acetylcholine signaling require 
+      further study. These results promote targeted medical efforts towards and provide 
+      an in vivo model for safely sending animals and people into deep space in the 
+      near future.
+FAU - Soni, Purushottam
+AU  - Soni P
+AUID- ORCID: 0000-0001-6531-7197
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Edwards, Hunter
+AU  - Edwards H
+AD  - Department of Biological Sciences, Texas Tech University, Lubbock, TX 79409, USA.
+FAU - Anupom, Taslim
+AU  - Anupom T
+AD  - Department of Electrical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Rahman, Mizanur
+AU  - Rahman M
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Lesanpezeshki, Leila
+AU  - Lesanpezeshki L
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Blawzdziewicz, Jerzy
+AU  - Blawzdziewicz J
+AUID- ORCID: 0000-0002-2446-3654
+AD  - Department of Mechanical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+AD  - Department of Physics and Astronomy, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+FAU - Cope, Henry
+AU  - Cope H
+AUID- ORCID: 0000-0002-4984-0567
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+FAU - Gharahdaghi, Nima
+AU  - Gharahdaghi N
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+FAU - Scott, Daniel
+AU  - Scott D
+AD  - School of Life Sciences, University of Nottingham, Nottingham NG7 2UH, UK.
+FAU - Toh, Li Shean
+AU  - Toh LS
+AD  - School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK.
+FAU - Williams, Philip M
+AU  - Williams PM
+AD  - School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK.
+FAU - Etheridge, Timothy
+AU  - Etheridge T
+AD  - Department of Sport and Health Sciences, College of Life and Environmental 
+      Sciences, University of Exeter, Exeter EX1 2LU, UK.
+FAU - Szewczyk, Nathaniel
+AU  - Szewczyk N
+AUID- ORCID: 0000-0003-4425-9746
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+AD  - Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic 
+      Medicine, Ohio University, Athens, OH 45701, USA.
+FAU - Willis, Craig R G
+AU  - Willis CRG
+AD  - School of Chemistry and Biosciences, Faculty of Life Sciences, University of 
+      Bradford, Bradford BD7 1DP, UK.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AUID- ORCID: 0000-0001-6036-1949
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, 
+      USA.
+LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - NNX15AL16GG, NNJ15GK01C, NSSC22K0250, NSSC22K0278/NASA/NASA/United States
+GR  - BB/N015894/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20231017
+PL  - Switzerland
+TA  - Cells
+JT  - Cells
+JID - 101600052
+RN  - N9YNS0M02X (Acetylcholine)
+RN  - SY7Q814VUP (Calcium)
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (dys-1 protein, C elegans)
+RN  - 0 (Dystrophin)
+SB  - IM
+MH  - Humans
+MH  - Animals
+MH  - Caenorhabditis elegans/metabolism
+MH  - Acetylcholine/metabolism
+MH  - Calcium/metabolism
+MH  - *Space Flight
+MH  - *Caenorhabditis elegans Proteins/genetics/metabolism
+MH  - Dystrophin/genetics
+PMC - PMC10605753
+OTO - NOTNLM
+OT  - C. elegans
+OT  - International Space Station
+OT  - astropharmacy
+OT  - dystrophin
+OT  - gene expression
+OT  - microgravity
+OT  - muscle atrophy
+OT  - muscle strength
+OT  - omics
+OT  - spaceflight
+COIS- S.A.V. and M.R. are co-founders of NemaLife Inc., which has licensed the 
+      microfluidic technology for commercialization. T.A. is currently employed by 
+      NemaLife.
+EDAT- 2023/10/27 12:42
+MHDA- 2023/10/30 06:46
+PMCR- 2023/10/17
+CRDT- 2023/10/27 06:56
+PHST- 2023/09/15 00:00 [received]
+PHST- 2023/10/14 00:00 [revised]
+PHST- 2023/10/15 00:00 [accepted]
+PHST- 2023/10/30 06:46 [medline]
+PHST- 2023/10/27 12:42 [pubmed]
+PHST- 2023/10/27 06:56 [entrez]
+PHST- 2023/10/17 00:00 [pmc-release]
+AID - cells12202470 [pii]
+AID - cells-12-02470 [pii]
+AID - 10.3390/cells12202470 [doi]
+PST - epublish
+SO  - Cells. 2023 Oct 17;12(20):2470. doi: 10.3390/cells12202470.

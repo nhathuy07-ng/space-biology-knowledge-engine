@@ -1,0 +1,87 @@
+PMID- 36672205
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230124
+LR  - 20230814
+IS  - 2073-4409 (Electronic)
+IS  - 2073-4409 (Linking)
+VI  - 12
+IP  - 2
+DP  - 2023 Jan 10
+TI  - Transcriptomic Signature of the Simulated Microgravity Response in Caenorhabditis 
+      elegans and Comparison to Spaceflight Experiments.
+LID - 10.3390/cells12020270 [doi]
+LID - 270
+AB  - Given the growing interest in human exploration of space, it is crucial to 
+      identify the effects of space conditions on biological processes. Here, we 
+      analyze the transcriptomic response of Caenorhabditis elegans to simulated 
+      microgravity and observe the maintained transcriptomic response after returning 
+      to ground conditions for four, eight, and twelve days. We show that 75% of the 
+      simulated microgravity-induced changes on gene expression persist after returning 
+      to ground conditions for four days while most of these changes are reverted after 
+      twelve days. Our results from integrative RNA-seq and mass spectrometry analyses 
+      suggest that simulated microgravity affects longevity-regulating insulin/IGF-1 
+      and sphingolipid signaling pathways. Finally, we identified 118 genes that are 
+      commonly differentially expressed in simulated microgravity- and space-exposed 
+      worms. Overall, this work provides insight into the effect of microgravity on 
+      biological systems during and after exposure.
+FAU - Celen, Irem
+AU  - Celen I
+AD  - Center for Bioinformatics and Computational Biology, University of Delaware, 
+      Newark, DE 19711, USA.
+AD  - Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA.
+FAU - Jayasinghe, Aroshan
+AU  - Jayasinghe A
+AD  - Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA.
+FAU - Doh, Jung H
+AU  - Doh JH
+AD  - Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA.
+FAU - Sabanayagam, Chandran R
+AU  - Sabanayagam CR
+AD  - Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA.
+LA  - eng
+GR  - P20 GM103446/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20230110
+PL  - Switzerland
+TA  - Cells
+JT  - Cells
+JID - 101600052
+SB  - IM
+MH  - Animals
+MH  - Humans
+MH  - Caenorhabditis elegans/metabolism
+MH  - *Weightlessness
+MH  - Transcriptome/genetics
+MH  - *Space Flight
+MH  - Gene Expression Profiling
+PMC - PMC9856674
+OTO - NOTNLM
+OT  - ceramide
+OT  - intergenerational
+OT  - longevity
+OT  - microgravity
+OT  - space
+OT  - sphinogolipid signaling
+OT  - transcriptome
+COIS- The authors declare no conflict of interest. The funders had no role in the 
+      design of the study; in the collection, analyses, or interpretation of data; in 
+      the writing of the manuscript; or in the decision to publish the results.
+EDAT- 2023/01/22 06:00
+MHDA- 2023/01/25 06:00
+PMCR- 2023/01/10
+CRDT- 2023/01/21 01:11
+PHST- 2022/11/29 00:00 [received]
+PHST- 2022/12/25 00:00 [revised]
+PHST- 2022/12/28 00:00 [accepted]
+PHST- 2023/01/21 01:11 [entrez]
+PHST- 2023/01/22 06:00 [pubmed]
+PHST- 2023/01/25 06:00 [medline]
+PHST- 2023/01/10 00:00 [pmc-release]
+AID - cells12020270 [pii]
+AID - cells-12-00270 [pii]
+AID - 10.3390/cells12020270 [doi]
+PST - epublish
+SO  - Cells. 2023 Jan 10;12(2):270. doi: 10.3390/cells12020270.

@@ -1,0 +1,105 @@
+PMID- 33445483
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20211015
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 11
+IP  - 1
+DP  - 2021 Jan 12
+TI  - Knowledge Network Embedding of Transcriptomic Data from Spaceflown Mice Uncovers 
+      Signs and Symptoms Associated with Terrestrial Diseases.
+LID - 10.3390/life11010042 [doi]
+LID - 42
+AB  - There has long been an interest in understanding how the hazards from spaceflight 
+      may trigger or exacerbate human diseases. With the goal of advancing our 
+      knowledge on physiological changes during space travel, NASA GeneLab provides an 
+      open-source repository of multi-omics data from real and simulated spaceflight 
+      studies. Alone, this data enables identification of biological changes during 
+      spaceflight, but cannot infer how that may impact an astronaut at the phenotypic 
+      level. To bridge this gap, Scalable Precision Medicine Oriented Knowledge Engine 
+      (SPOKE), a heterogeneous knowledge graph connecting biological and clinical data 
+      from over 30 databases, was used in combination with GeneLab transcriptomic data 
+      from six studies. This integration identified critical symptoms and physiological 
+      changes incurred during spaceflight.
+FAU - Nelson, Charlotte A
+AU  - Nelson CA
+AUID- ORCID: 0000-0002-3687-1102
+AD  - Integrated Program in Quantitative Biology, University of California San 
+      Francisco, San Francisco, CA 94143, USA.
+FAU - Acuna, Ana Uriarte
+AU  - Acuna AU
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Paul, Amber M
+AU  - Paul AM
+AUID- ORCID: 0000-0002-1657-3618
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - NASA Postdoctoral Program, Universities Space Research Association (USRA), 
+      Mountain View, CA 94043, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Butte, Atul J
+AU  - Butte AJ
+AUID- ORCID: 0000-0002-7433-2740
+AD  - Bakar Computational Health Sciences Institute, University of California San 
+      Francisco, San Francisco, CA 94143, USA.
+AD  - Department of Pediatrics, University of California San Francisco, San Francisco, 
+      CA 94143, USA.
+FAU - Cekanaviciute, Egle
+AU  - Cekanaviciute E
+AUID- ORCID: 0000-0003-3306-1806
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Baranzini, Sergio E
+AU  - Baranzini SE
+AUID- ORCID: 0000-0003-0067-194X
+AD  - Integrated Program in Quantitative Biology, University of California San 
+      Francisco, San Francisco, CA 94143, USA.
+AD  - Bakar Computational Health Sciences Institute, University of California San 
+      Francisco, San Francisco, CA 94143, USA.
+AD  - Weill Institute for Neuroscience, Department of Neurology, University of 
+      California San Francisco, San Francisco, CA 94143, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+LA  - eng
+GR  - T32 GM067547/GM/NIGMS NIH HHS/United States
+GR  - NSF_2033569/National Science Foundation/
+PT  - Journal Article
+DEP - 20210112
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC7828077
+OTO - NOTNLM
+OT  - knowledge graph
+OT  - spaceflight
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/01/16 06:00
+MHDA- 2021/01/16 06:01
+PMCR- 2021/01/12
+CRDT- 2021/01/15 01:01
+PHST- 2020/12/10 00:00 [received]
+PHST- 2021/01/01 00:00 [revised]
+PHST- 2021/01/04 00:00 [accepted]
+PHST- 2021/01/15 01:01 [entrez]
+PHST- 2021/01/16 06:00 [pubmed]
+PHST- 2021/01/16 06:01 [medline]
+PHST- 2021/01/12 00:00 [pmc-release]
+AID - life11010042 [pii]
+AID - life-11-00042 [pii]
+AID - 10.3390/life11010042 [doi]
+PST - epublish
+SO  - Life (Basel). 2021 Jan 12;11(1):42. doi: 10.3390/life11010042.

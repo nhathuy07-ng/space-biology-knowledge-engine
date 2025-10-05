@@ -1,0 +1,89 @@
+PMID- 30963109
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200930
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 5
+DP  - 2019
+TI  - Spaceflight-induced alternative splicing during seedling development in 
+      Arabidopsis thaliana.
+PG  - 9
+LID - 10.1038/s41526-019-0070-7 [doi]
+LID - 9
+AB  - Plants grown in spaceflight experience novel environmental signals, including 
+      those associated with microgravity and ionizing radiation. Spaceflight triggers a 
+      response involving transcriptional re-programming and altered cell morphology, 
+      though many aspects of this response remain uncharacterized. We analyzed the 
+      spaceflight-induced transcriptome with a focus on genes that undergo alternative 
+      splicing to examine differential splicing associated with spaceflight-an 
+      unstudied characteristic of the molecular response to spaceflight exposure. RNA 
+      sequence data obtained during the APEX03 spaceflight experiment that was 
+      collected from two Arabidopsis thaliana ecotypes at two seedling stages grown 
+      onboard the International Space Station, or as ground controls at Kennedy Space 
+      Center, were re-examined to detect alternative splicing differences induced by 
+      spaceflight. Presence/absence variation analysis was used to identify putative 
+      expression-level differences in alternatively spliced isoforms between 
+      spaceflight and ground controls and was followed by analysis of significant 
+      differential alternative splicing. This study provides the first evidence of a 
+      role for alternative splicing in the molecular processes of physiological 
+      adaptation to the spaceflight environment.
+FAU - Beisel, Nicole S
+AU  - Beisel NS
+AD  - 1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, 
+      FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+FAU - Noble, Jerald
+AU  - Noble J
+AD  - 1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, 
+      FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+FAU - Barbazuk, W Brad
+AU  - Barbazuk WB
+AD  - 1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, 
+      FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+AD  - 2Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+AD  - 3Department of Biology, University of Florida, Gainesville, FL USA. ISNI: 0000 
+      0004 1936 8091. GRID: grid.15276.37
+AD  - 4Genetics Institute, University of Florida, Gainesville, FL USA. ISNI: 0000 0004 
+      1936 8091. GRID: grid.15276.37
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AUID- ORCID: 0000-0003-2211-2604
+AD  - 1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, 
+      FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+AD  - 5Department of Horticultural Sciences, University of Florida, Gainesville, FL 
+      USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AUID- ORCID: 0000-0003-4178-764X
+AD  - 1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, 
+      FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+AD  - 2Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+AD  - 5Department of Horticultural Sciences, University of Florida, Gainesville, FL 
+      USA. ISNI: 0000 0004 1936 8091. GRID: grid.15276.37
+LA  - eng
+PT  - Journal Article
+DEP - 20190403
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC6447593
+COIS- The authors declare no competing interests.
+EDAT- 2019/04/10 06:00
+MHDA- 2019/04/10 06:01
+PMCR- 2019/04/03
+CRDT- 2019/04/10 06:00
+PHST- 2018/09/18 00:00 [received]
+PHST- 2019/03/07 00:00 [accepted]
+PHST- 2019/04/10 06:00 [entrez]
+PHST- 2019/04/10 06:00 [pubmed]
+PHST- 2019/04/10 06:01 [medline]
+PHST- 2019/04/03 00:00 [pmc-release]
+AID - 70 [pii]
+AID - 10.1038/s41526-019-0070-7 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2019 Apr 3;5:9. doi: 10.1038/s41526-019-0070-7. eCollection 
+      2019.

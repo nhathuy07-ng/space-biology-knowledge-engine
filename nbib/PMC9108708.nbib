@@ -1,0 +1,120 @@
+PMID- 35577935
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220805
+LR  - 20250728
+IS  - 1476-5438 (Electronic)
+IS  - 1018-4813 (Print)
+IS  - 1018-4813 (Linking)
+VI  - 30
+IP  - 8
+DP  - 2022 Aug
+TI  - A comprehensive SARS-CoV-2 and COVID-19 review, Part 1: Intracellular overdrive 
+      for SARS-CoV-2 infection.
+PG  - 889-898
+LID - 10.1038/s41431-022-01108-8 [doi]
+AB  - COVID-19, the disease caused by SARS-CoV-2, has claimed approximately 5 million 
+      lives and 257 million cases reported globally. This virus and disease have 
+      significantly affected people worldwide, whether directly and/or indirectly, with 
+      a virulent pathogen that continues to evolve as we race to learn how to prevent, 
+      control, or cure COVID-19. The focus of this review is on the SARS-CoV-2 virus' 
+      mechanism of infection and its proclivity at adapting and restructuring the 
+      intracellular environment to support viral replication. We highlight current 
+      knowledge and how scientific communities with expertize in viral, cellular, and 
+      clinical biology have contributed to increase our understanding of SARS-CoV-2, 
+      and how these findings may help explain the widely varied clinical observations 
+      of COVID-19 patients.
+CI  - (c) 2022. The Author(s).
+FAU - Jamison, David A Jr
+AU  - Jamison DA Jr
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+FAU - Anand Narayanan, S
+AU  - Anand Narayanan S
+AUID- ORCID: 0000-0002-9783-5711
+AD  - COVID-19 International Research Team, Medford, MA, USA. anarayan09@gmail.com.
+AD  - Department of Nutrition & Integrative Physiology, Florida State University, 
+      Tallahassee, FL, USA. anarayan09@gmail.com.
+FAU - Trovao, Nidia S
+AU  - Trovao NS
+AUID- ORCID: 0000-0002-2106-1166
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Fogarty International Center, National Institutes of Health, Bethesda, MD, USA.
+FAU - Guarnieri, Joseph W
+AU  - Guarnieri JW
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA, USA.
+FAU - Topper, Michael J
+AU  - Topper MJ
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Department of Oncology, The Sidney Kimmel Comprehensive Cancer Center at Johns 
+      Hopkins, Baltimore, MD, USA.
+FAU - Moraes-Vieira, Pedro M
+AU  - Moraes-Vieira PM
+AUID- ORCID: 0000-0002-8263-786X
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Department of Genetics, Evolution, Microbiology and Immunology, Institute of 
+      Biology, University of Campinas, Campinas, SP, Brazil.
+AD  - Obesity and Comorbidities research Center (OCRC), University of Campinas, 
+      Campinas, SP, Brazil.
+AD  - Experimental Medicine Research Cluster, University of Campinas, Campinas, Brazil.
+FAU - Zaksas, Viktorija
+AU  - Zaksas V
+AUID- ORCID: 0000-0001-7916-4902
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Center for Translational Data Science, University of Chicago, Chicago, IL, USA.
+FAU - Singh, Keshav K
+AU  - Singh KK
+AUID- ORCID: 0000-0002-0047-8616
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Department of Genetics, Heersink School of Medicine, University of Alabama at 
+      Birmingham, Birmingham, AL, USA.
+FAU - Wurtele, Eve Syrkin
+AU  - Wurtele ES
+AD  - COVID-19 International Research Team, Medford, MA, USA.
+AD  - Center for Metabolic Biology, Bioinformatics and Computational Biology, and 
+      Genetics Development, and Cell Biology, Iowa State University, Ames, IA, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - COVID-19 International Research Team, Medford, MA, USA. afshin.beheshti@nasa.gov.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA. afshin.beheshti@nasa.gov.
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      USA. afshin.beheshti@nasa.gov.
+LA  - eng
+GR  - P50 CA254897/CA/NCI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Review
+DEP - 20220516
+PL  - England
+TA  - Eur J Hum Genet
+JT  - European journal of human genetics : EJHG
+JID - 9302235
+SB  - IM
+MH  - *COVID-19
+MH  - Humans
+MH  - *SARS-CoV-2
+MH  - Virus Replication
+PMC - PMC9108708
+COIS- The authors declare no competing interests.
+EDAT- 2022/05/17 06:00
+MHDA- 2022/08/06 06:00
+PMCR- 2022/05/16
+CRDT- 2022/05/16 23:25
+PHST- 2021/11/24 00:00 [received]
+PHST- 2022/04/12 00:00 [accepted]
+PHST- 2022/03/20 00:00 [revised]
+PHST- 2022/05/17 06:00 [pubmed]
+PHST- 2022/08/06 06:00 [medline]
+PHST- 2022/05/16 23:25 [entrez]
+PHST- 2022/05/16 00:00 [pmc-release]
+AID - 10.1038/s41431-022-01108-8 [pii]
+AID - 1108 [pii]
+AID - 10.1038/s41431-022-01108-8 [doi]
+PST - ppublish
+SO  - Eur J Hum Genet. 2022 Aug;30(8):889-898. doi: 10.1038/s41431-022-01108-8. Epub 
+      2022 May 16.

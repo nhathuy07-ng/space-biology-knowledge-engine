@@ -1,0 +1,99 @@
+PMID- 30064382
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20181211
+LR  - 20240329
+IS  - 1471-2164 (Electronic)
+IS  - 1471-2164 (Linking)
+VI  - 19
+IP  - 1
+DP  - 2018 Jul 31
+TI  - Effects of liquid cultivation on gene expression and phenotype of C. elegans.
+PG  - 562
+LID - 10.1186/s12864-018-4948-7 [doi]
+LID - 562
+AB  - BACKGROUND: Liquid cultures have been commonly used in space, toxicology, and 
+      pharmacology studies of Caenorhabditis elegans. However, the knowledge about 
+      transcriptomic alterations caused by liquid cultivation remains limited. 
+      Moreover, the impact of different genotypes in rapid adaptive responses to 
+      environmental changes (e.g., liquid cultivation) is often overlooked. Here, we 
+      report the transcriptomic and phenotypic responses of laboratory N2 and the 
+      wild-isolate AB1 strains after culturing P(0) worms on agar plates, F(1) in 
+      liquid cultures, and F(2) back on agar plates. RESULTS: Significant variations 
+      were found in the gene expressions between the N2 and AB1 strains in response to 
+      liquid cultivation. The results demonstrated that 8-34% of the environmental 
+      change-induced transcriptional responses are transmitted to the subsequent 
+      generation. By categorizing the gene expressions for genotype, environment, and 
+      genotype-environment interactions, we identified that the genotype has a 
+      substantial impact on the adaptive responses. Functional analysis of the 
+      transcriptome showed correlation with phenotypical changes. For example, the N2 
+      strain exhibited alterations in both phenotype and gene expressions for germline 
+      and cuticle in axenic liquid cultivation. We found transcript evidence to 
+      approximately 21% of the computationally predicted genes in C. elegans by 
+      exposing the worms to environmental changes. CONCLUSIONS: The presented study 
+      reveals substantial differences between N2 and AB1 strains for transcriptomic and 
+      phenotypical responses to rapid environmental changes. Our data can provide 
+      standard controls for future studies for the liquid cultivation of C. elegans and 
+      enable the discovery of condition-specific genes.
+FAU - Celen, Irem
+AU  - Celen I
+AD  - Center for Bioinformatics and Computational Biology, University of Delaware, 
+      Newark, DE, 19711, USA.
+AD  - Delaware Biotechnology Institute, University of Delaware, 15 Innovation Way, 
+      Newark, DE, 19711, USA.
+FAU - Doh, Jung H
+AU  - Doh JH
+AD  - Delaware Biotechnology Institute, University of Delaware, 15 Innovation Way, 
+      Newark, DE, 19711, USA.
+FAU - Sabanayagam, Chandran R
+AU  - Sabanayagam CR
+AD  - Delaware Biotechnology Institute, University of Delaware, 15 Innovation Way, 
+      Newark, DE, 19711, USA. chandran@udel.edu.
+LA  - eng
+GR  - P20 GM103446/GM/NIGMS NIH HHS/United States
+GR  - NNX12AR59G, NNX10AN63H, and NNX13AM08G/National Aeronautics and Space 
+      Administration/
+PT  - Journal Article
+DEP - 20180731
+PL  - England
+TA  - BMC Genomics
+JT  - BMC genomics
+JID - 100965258
+RN  - 0 (Caenorhabditis elegans Proteins)
+RN  - 0 (Culture Media)
+SB  - IM
+MH  - Animals
+MH  - Caenorhabditis elegans/genetics/*growth & development
+MH  - Caenorhabditis elegans Proteins/*genetics
+MH  - Culture Media/*chemistry
+MH  - Gene Expression Profiling/*methods
+MH  - Gene Expression Regulation, Developmental
+MH  - High-Throughput Nucleotide Sequencing
+MH  - Phenotype
+MH  - Sequence Analysis, RNA
+PMC - PMC6069985
+OTO - NOTNLM
+OT  - Adaptation
+OT  - Dormant genes
+OT  - Reaction norm
+OT  - ncRNA
+COIS- ETHICS APPROVAL AND CONSENT TO PARTICIPATE: Not applicable as C. elegans do not 
+      require ethical permits or consent to participate. CONSENT FOR PUBLICATION: Not 
+      applicable. COMPETING INTERESTS: The authors declare that they have no competing 
+      interests. PUBLISHER'S NOTE: Springer Nature remains neutral with regard to 
+      jurisdictional claims in published maps and institutional affiliations.
+EDAT- 2018/08/02 06:00
+MHDA- 2018/12/12 06:00
+PMCR- 2018/07/31
+CRDT- 2018/08/02 06:00
+PHST- 2018/03/09 00:00 [received]
+PHST- 2018/07/19 00:00 [accepted]
+PHST- 2018/08/02 06:00 [entrez]
+PHST- 2018/08/02 06:00 [pubmed]
+PHST- 2018/12/12 06:00 [medline]
+PHST- 2018/07/31 00:00 [pmc-release]
+AID - 10.1186/s12864-018-4948-7 [pii]
+AID - 4948 [pii]
+AID - 10.1186/s12864-018-4948-7 [doi]
+PST - epublish
+SO  - BMC Genomics. 2018 Jul 31;19(1):562. doi: 10.1186/s12864-018-4948-7.

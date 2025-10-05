@@ -1,0 +1,118 @@
+PMID- 32045996
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240328
+IS  - 2072-6694 (Print)
+IS  - 2072-6694 (Electronic)
+IS  - 2072-6694 (Linking)
+VI  - 12
+IP  - 2
+DP  - 2020 Feb 7
+TI  - NASA GeneLab Platform Utilized for Biological Response to Space Radiation in 
+      Animal Models.
+LID - 10.3390/cancers12020381 [doi]
+LID - 381
+AB  - Background: Ionizing radiation from galactic cosmic rays (GCR) is one of the 
+      major risk factors that will impact the health of astronauts on extended missions 
+      outside the protective effects of the Earth's magnetic field. The NASA GeneLab 
+      project has detailed information on radiation exposure using animal models with 
+      curated dosimetry information for spaceflight experiments. Methods: We analyzed 
+      multiple GeneLab omics datasets associated with both ground-based and spaceflight 
+      radiation studies that included in vivo and in vitro approaches. A range of ions 
+      from protons to iron particles with doses from 0.1 to 1.0 Gy for ground studies, 
+      as well as samples flown in low Earth orbit (LEO) with total doses of 1.0 mGy to 
+      30 mGy, were utilized. Results: From this analysis, we were able to identify 
+      distinct biological signatures associating specific ions with specific biological 
+      responses due to radiation exposure in space. For example, we discovered changes 
+      in mitochondrial function, ribosomal assembly, and immune pathways as a function 
+      of dose. Conclusions: We provided a summary of how the GeneLab's rich database of 
+      omics experiments with animal models can be used to generate novel hypotheses to 
+      better understand human health risks from GCR exposures.
+FAU - McDonald, J Tyson
+AU  - McDonald JT
+AD  - RadBioX Services LLC, Okemos, MI 48864, USA.
+FAU - Stainforth, Robert
+AU  - Stainforth R
+AD  - Consumer and Clinical Radiation Protection Bureau, Health Canada, Ottawa, ON 
+      K1A-1C1, Canada.
+FAU - Miller, Jack
+AU  - Miller J
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Cahill, Thomas
+AU  - Cahill T
+AD  - School of Biological Sciences & Institute for Global Food Security, Queens 
+      University Belfast, Belfast, BT9 5DL, UK.
+FAU - da Silveira, Willian A
+AU  - da Silveira WA
+AD  - School of Biological Sciences & Institute for Global Food Security, Queens 
+      University Belfast, Belfast, BT9 5DL, UK.
+FAU - Rathi, Komal S
+AU  - Rathi KS
+AD  - Department of Biomedical Informatics, The Children's Hospital of Philadelphia, 
+      Philadelphia, PA 19104, USA.
+FAU - Hardiman, Gary
+AU  - Hardiman G
+AD  - School of Biological Sciences & Institute for Global Food Security, Queens 
+      University Belfast, Belfast, BT9 5DL, UK.
+AD  - Department of Medicine, Medical University of South Carolina, Charleston, SC 
+      29425, USA.
+FAU - Taylor, Deanne
+AU  - Taylor D
+AD  - Department of Biomedical Informatics, The Children's Hospital of Philadelphia, 
+      Philadelphia, PA 19104, USA.
+AD  - The Center for Mitochondrial and Epigenomic Medicine, The Children's Hospital of 
+      Philadelphia, Philadelphia, PA 19104, USA.
+AD  - The Department of Pediatrics, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, 
+      USA.
+FAU - Chauhan, Vinita
+AU  - Chauhan V
+AD  - Consumer and Clinical Radiation Protection Bureau, Health Canada, Ottawa, ON 
+      K1A-1C1, Canada.
+FAU - Meller, Robert
+AU  - Meller R
+AD  - Department of Neurobiology and Pharmacology, Morehouse School of Medicine, 
+      Atlanta, GA 30310, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+LA  - eng
+GR  - U54CA118638/CA/NCI NIH HHS/United States
+GR  - Division of Space Life and Physical Sciences Research and Applications/NASA's 
+      Space Biology Program/
+PT  - Journal Article
+DEP - 20200207
+PL  - Switzerland
+TA  - Cancers (Basel)
+JT  - Cancers
+JID - 101526829
+PMC - PMC7072278
+OTO - NOTNLM
+OT  - GeneLab
+OT  - HZE
+OT  - NASA
+OT  - dosimetry
+OT  - galactic cosmic rays
+OT  - radiation
+OT  - space radiation
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2020/02/13 06:00
+MHDA- 2020/02/13 06:01
+PMCR- 2020/02/07
+CRDT- 2020/02/13 06:00
+PHST- 2020/01/19 00:00 [received]
+PHST- 2020/02/03 00:00 [revised]
+PHST- 2020/02/03 00:00 [accepted]
+PHST- 2020/02/13 06:00 [entrez]
+PHST- 2020/02/13 06:00 [pubmed]
+PHST- 2020/02/13 06:01 [medline]
+PHST- 2020/02/07 00:00 [pmc-release]
+AID - cancers12020381 [pii]
+AID - cancers-12-00381 [pii]
+AID - 10.3390/cancers12020381 [doi]
+PST - epublish
+SO  - Cancers (Basel). 2020 Feb 7;12(2):381. doi: 10.3390/cancers12020381.

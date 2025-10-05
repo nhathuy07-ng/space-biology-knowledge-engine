@@ -1,0 +1,75 @@
+PMID- 40181784
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250708
+LR  - 20250708
+IS  - 1473-0189 (Electronic)
+IS  - 1473-0197 (Print)
+IS  - 1473-0189 (Linking)
+VI  - 25
+IP  - 14
+DP  - 2025 Jul 8
+TI  - In situ monitoring of barrier function on-chip via automated, non-invasive 
+      luminescence sensing.
+PG  - 3430-3443
+LID - 10.1039/d4lc01090f [doi]
+AB  - Over the past 30 years, organs-on-a-chip (OOCs) have emerged as a robust 
+      alternative to address the technological challenges associated with current in 
+      vitro and in vivo options. Although OOCs offer improved bio-relevance and 
+      controlled complexity, broad adoption has remained limited. Most approaches to 
+      characterize on-chip structure and function require human intervention, limiting 
+      device translation and feasibility. Here, we introduce a new fiber optic-based 
+      sensing platform that enables automated, temporal luminescence sensing on-chip, 
+      validated for real-time readout of epithelial and endothelial barrier function 
+      under cytokine-induced inflammation. Our platform, capable of at least 1 muM 
+      resolution, tracked paracellular transport in situ for 9 days of culture under 
+      perfusion on-chip. These results offer an alternative sensing approach for 
+      continuous, non-invasive luminescence monitoring in OOCs.
+FAU - Schellberg, Bryan G
+AU  - Schellberg BG
+AUID- ORCID: 0000-0001-8405-429X
+AD  - Department of Chemical Engineering, Northeastern University, Boston, 
+      Massachusetts, USA. a.koppes@northeastern.edu.
+FAU - Koppes, Abigail N
+AU  - Koppes AN
+AUID- ORCID: 0000-0003-0433-9290
+AD  - Department of Chemical Engineering, Northeastern University, Boston, 
+      Massachusetts, USA. a.koppes@northeastern.edu.
+AD  - Department of Bioengineering, Northeastern University, Boston, Massachusetts, 
+      USA.
+AD  - Department of Biology, Northeastern University, Boston, Massachusetts, USA.
+FAU - Koppes, Ryan A
+AU  - Koppes RA
+AUID- ORCID: 0000-0002-3376-6358
+AD  - Department of Chemical Engineering, Northeastern University, Boston, 
+      Massachusetts, USA. a.koppes@northeastern.edu.
+AD  - Department of Bioengineering, Northeastern University, Boston, Massachusetts, 
+      USA.
+LA  - eng
+GR  - R35 GM142741/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20250708
+PL  - England
+TA  - Lab Chip
+JT  - Lab on a chip
+JID - 101128948
+SB  - IM
+MH  - Humans
+MH  - *Lab-On-A-Chip Devices
+MH  - *Luminescent Measurements/instrumentation
+MH  - Automation
+MH  - Animals
+PMC - PMC11969330
+COIS- There are no conflicts to declare.
+EDAT- 2025/04/04 06:25
+MHDA- 2025/07/08 17:23
+PMCR- 2025/04/04
+CRDT- 2025/04/04 05:03
+PHST- 2025/07/08 17:23 [medline]
+PHST- 2025/04/04 06:25 [pubmed]
+PHST- 2025/04/04 05:03 [entrez]
+PHST- 2025/04/04 00:00 [pmc-release]
+AID - d4lc01090f [pii]
+AID - 10.1039/d4lc01090f [doi]
+PST - epublish
+SO  - Lab Chip. 2025 Jul 8;25(14):3430-3443. doi: 10.1039/d4lc01090f.

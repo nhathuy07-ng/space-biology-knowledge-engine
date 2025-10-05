@@ -1,0 +1,133 @@
+PMID- 34113365
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220910
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 12
+DP  - 2021
+TI  - New Insights Into Lignification via Network and Multi-Omics Analyses of Arogenate 
+      Dehydratase Knock-Out Mutants in Arabidopsis thaliana.
+PG  - 664250
+LID - 10.3389/fpls.2021.664250 [doi]
+LID - 664250
+AB  - Multiple Arabidopsis arogenate dehydratase (ADT) knock-out (KO) mutants, with 
+      phenotypes having variable lignin levels (up to circa 70% reduction), were 
+      studied to investigate how differential reductions in ADTs perturb its overall 
+      plant systems biology. Integrated "omics" analyses (metabolome, transcriptome, 
+      and proteome) of wild type (WT), single and multiple ADT KO lines were conducted. 
+      Transcriptome and proteome data were collapsed into gene ortholog (GO) data, with 
+      this allowing for enzymatic reaction and metabolome cross-comparisons to uncover 
+      dominant or likely metabolic biosynthesis reactions affected. Network analysis of 
+      enzymes-highly correlated to stem lignin levels-deduced the involvement of novel 
+      putative lignin related proteins or processes. These included those associated 
+      with ribosomes, the spliceosome, mRNA transport, aminoacyl tRNA biosynthesis, and 
+      phosphorylation. While prior work helped explain lignin biosynthesis regulation 
+      at the transcriptional level, our data here provide support for a new hypothesis 
+      that there are additional post-transcriptional and translational level processes 
+      that need to be considered. These findings are anticipated to lead to development 
+      of more accurate depictions of lignin/phenylpropanoid biosynthesis models in 
+      situ, with new protein targets identified for further biochemical analysis and/or 
+      plant bioengineering. Additionally, using KEGG defined functional categorization 
+      of proteomics and transcriptomics analyses, we detected significant changes to 
+      glucosinolate, alpha-linolenic acid, nitrogen, carotenoid, aromatic amino acid, 
+      phenylpropanoid, and photosynthesis-related metabolic pathways in ADT KO mutants. 
+      Metabolomics results also revealed that putative carotenoid and galactolipid 
+      levels were generally increased in amount, whereas many glucosinolates and 
+      phenylpropanoids (including flavonoids and lignans) were decreased in the KO 
+      mutants.
+CI  - Copyright (c) 2021 Hixson, Marques, Wendler, McDermott, Weitz, Clauss, Monroe, 
+      Moore, Brown, Lipton, Bell, Pasa-Tolic, Davin and Lewis.
+FAU - Hixson, Kim K
+AU  - Hixson KK
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      United States.
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Marques, Joaquim V
+AU  - Marques JV
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      United States.
+FAU - Wendler, Jason P
+AU  - Wendler JP
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - McDermott, Jason E
+AU  - McDermott JE
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Weitz, Karl K
+AU  - Weitz KK
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Clauss, Therese R
+AU  - Clauss TR
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Monroe, Matthew E
+AU  - Monroe ME
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Moore, Ronald J
+AU  - Moore RJ
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Brown, Joseph
+AU  - Brown J
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Lipton, Mary S
+AU  - Lipton MS
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      United States.
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Bell, Callum J
+AU  - Bell CJ
+AD  - National Center for Genome Resources, Santa Fe, NM, United States.
+FAU - Pasa-Tolic, Ljiljana
+AU  - Pasa-Tolic L
+AD  - Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, 
+      Richland, WA, United States.
+FAU - Davin, Laurence B
+AU  - Davin LB
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      United States.
+FAU - Lewis, Norman G
+AU  - Lewis NG
+AD  - Institute of Biological Chemistry, Washington State University, Pullman, WA, 
+      United States.
+LA  - eng
+GR  - T32 GM008336/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20210525
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC8185232
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - arogenate dehydratases
+OT  - lignin
+OT  - multi-omics
+OT  - network analysis
+OT  - ribocode
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2021/06/12 06:00
+MHDA- 2021/06/12 06:01
+PMCR- 2021/01/01
+CRDT- 2021/06/11 06:43
+PHST- 2021/02/04 00:00 [received]
+PHST- 2021/03/15 00:00 [accepted]
+PHST- 2021/06/11 06:43 [entrez]
+PHST- 2021/06/12 06:00 [pubmed]
+PHST- 2021/06/12 06:01 [medline]
+PHST- 2021/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2021.664250 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2021 May 25;12:664250. doi: 10.3389/fpls.2021.664250. 
+      eCollection 2021.

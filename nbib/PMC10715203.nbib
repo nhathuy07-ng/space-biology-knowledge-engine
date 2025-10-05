@@ -1,0 +1,106 @@
+PMID- 37966203
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20231216
+LR  - 20231216
+IS  - 2165-0497 (Electronic)
+IS  - 2165-0497 (Linking)
+VI  - 11
+IP  - 6
+DP  - 2023 Dec 12
+TI  - Genomic analysis reveals the presence of emerging pathogenic Klebsiella lineages 
+      aboard the International Space Station.
+PG  - e0189723
+LID - 10.1128/spectrum.01897-23 [doi]
+LID - e01897-23
+AB  - The International Space Station (ISS) is a unique, hermetically sealed 
+      environment, subject to environmental pressures not encountered on Earth, 
+      including microgravity and radiation (cosmic ionising/UV). While bacteria's 
+      adaptability during spaceflight remains elusive, recent research suggests that it 
+      may be species and even clone-specific. Considering the documented 
+      spaceflight-induced suppression of the human immune system, a deper understanding 
+      of the genomics of potential human pathogens in space could shed light on species 
+      and lineages of medical astromicrobiological significance. In this study, we used 
+      hybrid assembly methods and comparative genomics to deliver a comprehensive 
+      genomic characterization of 10 Klebsiella isolates retrieved from the ISS. Our 
+      analysis unveiled that Klebsiella quasipneumoniae ST138 demonstrates both spatial 
+      and temporal persistence aboard the ISS, showing evidence of genomic divergence 
+      from its Earth-based ST138 lineage. Moreover, we characterized plasmids from 
+      Klebsiella species of ISS origin, which harbored genes for disinfectant 
+      resistance and enhanced thermotolerance, suggestin possible adaptive advantages. 
+      Furthermore, we identified a mobile genetic element containing a 
+      hypervirulence-associated locus belonging to a Klebsiella pneumoniae isolate of 
+      the "high-risk" ST101 clone. Our work provides insights into the adaptability and 
+      persistence of Klebsiella species during spaceflight, highlighting the importance 
+      of understanding the dynamics of potential pathogenic bacteria in such 
+      environments.
+FAU - Miliotis, Georgios
+AU  - Miliotis G
+AUID- ORCID: 0000-0002-0944-2206
+AD  - Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, 
+      University of Galway , Galway, Ireland.
+FAU - McDonagh, Francesca
+AU  - McDonagh F
+AUID- ORCID: 0000-0002-0830-4899
+AD  - Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, 
+      University of Galway , Galway, Ireland.
+FAU - Singh, Nitin Kumar
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, NASA Jet Propulsion Laboratory, 
+      California Institute of Technology , Pasadena, California, USA.
+FAU - O'Connor, Louise
+AU  - O'Connor L
+AD  - Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, 
+      University of Galway , Galway, Ireland.
+FAU - Tuohy, Alma
+AU  - Tuohy A
+AD  - Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, 
+      University of Galway , Galway, Ireland.
+FAU - Morris, Dearbhaile
+AU  - Morris D
+AD  - Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, 
+      University of Galway , Galway, Ireland.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, NASA Jet Propulsion Laboratory, 
+      California Institute of Technology , Pasadena, California, USA.
+LA  - eng
+GR  - 2021_ECRAward/University of Galway (NUI Galway)/
+GR  - Space Biology NNH12ZTT001N grant no. 19-12829-26/National Aeronautics and Space 
+      Administration (NASA)/
+PT  - Journal Article
+DEP - 20231115
+PL  - United States
+TA  - Microbiol Spectr
+JT  - Microbiology spectrum
+JID - 101634614
+SB  - IM
+MH  - Humans
+MH  - *Space Flight
+MH  - Bacteria/genetics
+MH  - Klebsiella/genetics
+MH  - Plasmids
+MH  - Genomics
+MH  - Klebsiella pneumoniae/genetics
+PMC - PMC10715203
+OTO - NOTNLM
+OT  - International Space Station
+OT  - Klebsiella
+OT  - hypervirulence
+OT  - microgravity
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/11/15 12:42
+MHDA- 2023/12/17 09:43
+PMCR- 2023/11/15
+CRDT- 2023/11/15 09:03
+PHST- 2023/12/17 09:43 [medline]
+PHST- 2023/11/15 12:42 [pubmed]
+PHST- 2023/11/15 09:03 [entrez]
+PHST- 2023/11/15 00:00 [pmc-release]
+AID - 01897-23 [pii]
+AID - spectrum.01897-23 [pii]
+AID - 10.1128/spectrum.01897-23 [doi]
+PST - ppublish
+SO  - Microbiol Spectr. 2023 Dec 12;11(6):e0189723. doi: 10.1128/spectrum.01897-23. 
+      Epub 2023 Nov 15.

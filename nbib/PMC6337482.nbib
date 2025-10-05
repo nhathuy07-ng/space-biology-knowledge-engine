@@ -1,0 +1,132 @@
+PMID- 30577490
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190411
+LR  - 20200225
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 20
+IP  - 1
+DP  - 2018 Dec 20
+TI  - Proteomic Analysis of Mouse Brain Subjected to Spaceflight.
+LID - 10.3390/ijms20010007 [doi]
+LID - 7
+AB  - There is evidence that spaceflight poses acute and late risks to the central 
+      nervous system. To explore possible mechanisms, the proteomic changes following 
+      spaceflight in mouse brain were characterized. Space Shuttle Atlantis (STS-135) 
+      was launched from the Kennedy Space Center (KSC) on a 13-day mission. Within 3(-)5 
+      h after landing, brain tissue was collected to evaluate protein expression 
+      profiles using quantitative proteomic analysis. Our results showed that there 
+      were 26 proteins that were significantly altered after spaceflight in the gray 
+      and/or white matter. While there was no overlap between the white and gray matter 
+      in terms of individual proteins, there was overlap in terms of function, synaptic 
+      plasticity, vesical activity, protein/organelle transport, and metabolism. Our 
+      data demonstrate that exposure to the spaceflight environment induces significant 
+      changes in protein expression related to neuronal structure and metabolic 
+      function. This might lead to a significant impact on brain structural and 
+      functional integrity that could affect the outcome of space missions.
+FAU - Mao, Xiao Wen
+AU  - Mao XW
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma 
+      Linda University School of Medicine, Loma Linda, CA 92354, USA. xmao@llu.edu.
+FAU - Sandberg, Lawrence B
+AU  - Sandberg LB
+AD  - Department of Biochemistry, Loma Linda University School of Medicine, Loma Linda, 
+      CA 92350, USA. lsandberg@llu.edu.
+FAU - Gridley, Daila S
+AU  - Gridley DS
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma 
+      Linda University School of Medicine, Loma Linda, CA 92354, USA. dgridley@llu.edu.
+FAU - Herrmann, E Clifford
+AU  - Herrmann EC
+AD  - Department of Biochemistry, Loma Linda University School of Medicine, Loma Linda, 
+      CA 92350, USA. cherrmann@llu.edu.
+FAU - Zhang, Guangyu
+AU  - Zhang G
+AD  - Department of Biochemistry, Loma Linda University School of Medicine, Loma Linda, 
+      CA 92350, USA. guangyuzhang@llu.edu.
+FAU - Raghavan, Ravi
+AU  - Raghavan R
+AD  - Department of Pathology and Human Anatomy, Loma Linda University School of 
+      Medicine, Loma Linda, CA 92350, USA. rraghavan@llu.edu.
+FAU - Zubarev, Roman A
+AU  - Zubarev RA
+AD  - Department of Medical Biochemistry and Biophysics, Biomedicum, Karolinska 
+      Institutet, SE 17177 Stockholm, Sweden. Roman.Zubarev@ki.se.
+AD  - Department of Pharmacological and Technological Chemistry, I.M. Sechenov First 
+      Moscow State Medical University, Moscow 119991, Russia. Roman.Zubarev@ki.se.
+FAU - Zhang, Bo
+AU  - Zhang B
+AUID- ORCID: 0000-0001-8890-8416
+AD  - Department of Medical Biochemistry and Biophysics, Biomedicum, Karolinska 
+      Institutet, SE 17177 Stockholm, Sweden. Bo.Zhang@ki.se.
+AD  - Department of Pharmacological and Technological Chemistry, I.M. Sechenov First 
+      Moscow State Medical University, Moscow 119991, Russia. Bo.Zhang@ki.se.
+FAU - Stodieck, Louis S
+AU  - Stodieck LS
+AUID- ORCID: 0000-0001-9867-5644
+AD  - BioServe Space Technologies, University of Colorado at Boulder, Boulder, CO 
+      80303, USA. stodieck@colorado.edu.
+FAU - Ferguson, Virginia L
+AU  - Ferguson VL
+AD  - BioServe Space Technologies, University of Colorado at Boulder, Boulder, CO 
+      80303, USA. Virginia.Ferguson@colorado.edu.
+FAU - Bateman, Ted A
+AU  - Bateman TA
+AD  - Department of Bioengineering, University of North Carolina at Chapel Hill, Chapel 
+      Hill, NC 27599, USA. tbateman@email.unc.edu.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AUID- ORCID: 0000-0002-2915-9686
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma 
+      Linda University School of Medicine, Loma Linda, CA 92354, USA. mpecaut@llu.edu.
+LA  - eng
+GR  - NNX10AJ31G/National Aeronautics and Space Administration/
+PT  - Journal Article
+DEP - 20181220
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Animals
+MH  - Brain/*metabolism
+MH  - Female
+MH  - Glycolysis
+MH  - Gray Matter/metabolism
+MH  - Intracellular Space/metabolism
+MH  - Metabolome
+MH  - Mice
+MH  - Mitochondria/metabolism
+MH  - Oxidative Stress
+MH  - *Proteomics/methods
+MH  - Signal Transduction
+MH  - *Space Flight
+MH  - *Weightlessness
+MH  - White Matter/metabolism
+PMC - PMC6337482
+OTO - NOTNLM
+OT  - brain
+OT  - microgravity
+OT  - proteomics
+OT  - spaceflight
+COIS- The authors declare no conflict of interest. The funders had no role in the 
+      design of the study; in the collection, analyses, or interpretation of data; in 
+      the writing of the manuscript, and in the decision to publish the results.
+EDAT- 2018/12/24 06:00
+MHDA- 2019/04/12 06:00
+PMCR- 2019/01/01
+CRDT- 2018/12/23 06:00
+PHST- 2018/11/09 00:00 [received]
+PHST- 2018/12/11 00:00 [revised]
+PHST- 2018/12/17 00:00 [accepted]
+PHST- 2018/12/23 06:00 [entrez]
+PHST- 2018/12/24 06:00 [pubmed]
+PHST- 2019/04/12 06:00 [medline]
+PHST- 2019/01/01 00:00 [pmc-release]
+AID - ijms20010007 [pii]
+AID - ijms-20-00007 [pii]
+AID - 10.3390/ijms20010007 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2018 Dec 20;20(1):7. doi: 10.3390/ijms20010007.

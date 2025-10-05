@@ -1,0 +1,120 @@
+PMID- 25016531
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150612
+LR  - 20211021
+IS  - 1758-535X (Electronic)
+IS  - 1079-5006 (Print)
+IS  - 1079-5006 (Linking)
+VI  - 70
+IP  - 5
+DP  - 2015 May
+TI  - MnSOD overexpression reduces fibrosis and pro-apoptotic signaling in the aging 
+      mouse heart.
+PG  - 533-44
+LID - 10.1093/gerona/glu090 [doi]
+AB  - Contractility of the heart is impaired with advancing age via mechanical 
+      remodeling, as myocytes are lost through apoptosis and collagenous fibers 
+      accumulate. Exercise training confers protection against fibrosis and apoptosis 
+      in the aging heart, but the mechanisms remain poorly understood. We recently 
+      reported that exercise training elevates Mn isoform of superoxide dismutase 
+      (MnSOD) in the aging heart, concomitant with reduction in oxidative stress and 
+      fibrosis. Here, we tested the hypothesis that overexpression of MnSOD would be 
+      causal in protection against fibrosis and apoptosis in the aging heart. Hearts 
+      were extracted from young (8 months) wild-type, young mice overexpressing the 
+      Sod2 (MnSOD) gene, old (28 months) wild-type, and old transgenic mice. Left 
+      ventricle MnSOD protein levels were elevated in young mice overexpressing the 
+      Sod2 (MnSOD) gene and old transgenic mice. MnSODTg mice exhibited lower oxidative 
+      stress (total hydroperoxides, 4-hydroxynonenal, and 8-isoprostane) in the old 
+      group. Age-related cardiac remodeling and fibrosis was mitigated in MnSOD Tg mice 
+      with reductions in extramyocyte space (-65%), collagen-I, and transforming growth 
+      factor-beta. Pro-apoptotic markers Bax (-38%) and caspase-3 cleavage (-41%) were 
+      reduced and apoptosis (terminal deoxynucleotidyl transferase-mediated dUTP 
+      nick-end labeling-positive nuclei, DNA laddering) was mitigated in MnSOD Tg 
+      hearts compared with old wild-type. We conclude that MnSOD elevation is indeed 
+      protective against oxidative stress, fibrosis, and apoptosis in the aging heart.
+CI  - (c) The Author 2014. Published by Oxford University Press on behalf of The 
+      Gerontological Society of America. All rights reserved. For permissions, please 
+      e-mail: journals.permissions@oup.com.
+FAU - Kwak, Hyo-Bum
+AU  - Kwak HB
+AD  - Department of Health and Kinesiology, Redox Biology and Cell Signaling 
+      Laboratory, Texas A&M University, College Station. Department of Kinesiology, 
+      Inha University, Incheon, South Korea.
+FAU - Lee, Yang
+AU  - Lee Y
+AD  - Department of Health and Kinesiology, Redox Biology and Cell Signaling 
+      Laboratory, Texas A&M University, College Station.
+FAU - Kim, Jong-Hee
+AU  - Kim JH
+AD  - Department of Health and Kinesiology, Redox Biology and Cell Signaling 
+      Laboratory, Texas A&M University, College Station. Department of Health and Human 
+      Performance, University of Houston, Texas.
+FAU - Van Remmen, Holly
+AU  - Van Remmen H
+AD  - Free Radical Biology and Aging Research Program, Oklahoma Medical Research 
+      Foundation.
+FAU - Richardson, Arlan G
+AU  - Richardson AG
+AD  - Reynolds Oklahoma Center on Aging, University of Oklahoma Health Science Center.
+FAU - Lawler, John M
+AU  - Lawler JM
+AD  - Department of Health and Kinesiology, Redox Biology and Cell Signaling 
+      Laboratory, Texas A&M University, College Station. jml2621@neo.tamu.edu.
+LA  - eng
+GR  - I01 BX002595/BX/BLRD VA/United States
+GR  - AR054084/AR/NIAMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20140711
+PL  - United States
+TA  - J Gerontol A Biol Sci Med Sci
+JT  - The journals of gerontology. Series A, Biological sciences and medical sciences
+JID - 9502837
+RN  - 0 (Bax protein, mouse)
+RN  - 0 (Collagen Type I)
+RN  - 0 (Transforming Growth Factor beta)
+RN  - 0 (bcl-2-Associated X Protein)
+RN  - EC 1.15.1.1 (Superoxide Dismutase)
+RN  - EC 3.4.22.- (Caspase 3)
+SB  - IM
+MH  - Aging/*metabolism
+MH  - Animals
+MH  - Apoptosis/*physiology
+MH  - Blotting, Western
+MH  - Caspase 3/metabolism
+MH  - Collagen Type I/metabolism
+MH  - Fibrosis/metabolism
+MH  - In Situ Nick-End Labeling
+MH  - Mice
+MH  - Mice, Transgenic
+MH  - Myocardium/*metabolism
+MH  - Oxidative Stress/physiology
+MH  - Signal Transduction/physiology
+MH  - Superoxide Dismutase/*metabolism
+MH  - Transforming Growth Factor beta/metabolism
+MH  - bcl-2-Associated X Protein/metabolism
+PMC - PMC4462657
+OTO - NOTNLM
+OT  - Aging
+OT  - Fibrosis.
+OT  - Heart
+OT  - Oxidative stress
+OT  - Superoxide dismutase
+EDAT- 2014/07/14 06:00
+MHDA- 2015/06/13 06:00
+PMCR- 2016/05/01
+CRDT- 2014/07/14 06:00
+PHST- 2013/12/22 00:00 [received]
+PHST- 2014/05/20 00:00 [accepted]
+PHST- 2014/07/14 06:00 [entrez]
+PHST- 2014/07/14 06:00 [pubmed]
+PHST- 2015/06/13 06:00 [medline]
+PHST- 2016/05/01 00:00 [pmc-release]
+AID - glu090 [pii]
+AID - 10.1093/gerona/glu090 [doi]
+PST - ppublish
+SO  - J Gerontol A Biol Sci Med Sci. 2015 May;70(5):533-44. doi: 10.1093/gerona/glu090. 
+      Epub 2014 Jul 11.

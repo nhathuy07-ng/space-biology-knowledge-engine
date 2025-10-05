@@ -1,0 +1,234 @@
+PMID- 25673778
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160209
+LR  - 20220318
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 167
+IP  - 4
+DP  - 2015 Apr
+TI  - Galactose-depleted xyloglucan is dysfunctional and leads to dwarfism in 
+      Arabidopsis.
+PG  - 1296-306
+LID - 10.1104/pp.114.255943 [doi]
+AB  - Xyloglucan is a polysaccharide that has important roles in the formation and 
+      function of the walls that surround growing land plant cells. Many of these 
+      plants synthesize xyloglucan that contains galactose in two different side chains 
+      (L and F), which exist in distinct molecular environments. However, little is 
+      known about the contribution of these side chains to xyloglucan function. Here, 
+      we show that Arabidopsis (Arabidopsis thaliana) mutants devoid of the F side 
+      chain galactosyltransferase MURUS3 (MUR3) form xyloglucan that lacks F side 
+      chains and contains much less galactosylated xylose than its wild-type 
+      counterpart. The galactose-depleted xyloglucan is dysfunctional, as it leads to 
+      mutants that are dwarfed with curled rosette leaves, short petioles, and short 
+      inflorescence stems. Moreover, cell wall matrix polysaccharides, including 
+      xyloglucan and pectin, are not properly secreted and instead accumulate within 
+      intracellular aggregates. Near-normal growth is restored by generating mur3 
+      mutants that produce no detectable amounts of xyloglucan. Thus, cellular 
+      processes are affected more by the presence of the dysfunctional xyloglucan than 
+      by eliminating xyloglucan altogether. To identify structural features responsible 
+      for xyloglucan dysfunction, xyloglucan structure was modified in situ by 
+      generating mur3 mutants that lack specific xyloglucan xylosyltransferases (XXTs) 
+      or that overexpress the XYLOGLUCAN L-SIDE CHAIN GALACTOSYLTRANSFERASE2 (XLT2) 
+      gene. Normal growth was restored in the mur3-3 mutant overexpressing XLT2 and in 
+      mur3-3 xxt double mutants when the dysfunctional xyloglucan was modified by 
+      doubling the amounts of galactosylated side chains. Our study assigns a role for 
+      galactosylation in normal xyloglucan function and demonstrates that altering 
+      xyloglucan side chain structure disturbs diverse cellular and physiological 
+      processes.
+CI  - (c) 2015 American Society of Plant Biologists. All Rights Reserved.
+FAU - Kong, Yingzhen
+AU  - Kong Y
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Pena, Maria J
+AU  - Pena MJ
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Renna, Luciana
+AU  - Renna L
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Avci, Utku
+AU  - Avci U
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Pattathil, Sivakumar
+AU  - Pattathil S
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Tuomivaara, Sami T
+AU  - Tuomivaara ST
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Li, Xuemei
+AU  - Li X
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Reiter, Wolf-Dieter
+AU  - Reiter WD
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Hahn, Michael G
+AU  - Hahn MG
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - Darvill, Alan G
+AU  - Darvill AG
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - York, William S
+AU  - York WS
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.).
+FAU - O'Neill, Malcolm A
+AU  - O'Neill MA
+AD  - Complex Carbohydrate Research Center (Y.K., M.J.P., U.A., S.P., S.T.T., M.G.H., 
+      A.G.D., W.S.Y., M.A.O.), Department of Plant Biology (M.G.H.), and Department of 
+      Biochemistry and Molecular Biology (A.G.D., W.S.Y.), University of Georgia, 
+      Athens, Georgia 30602;Tobacco Research Institute, Chinese Academy of Agricultural 
+      Sciences, Qingdao, Shandong 266101, China (Y.K.);United States Department of 
+      Energy Plant Research Laboratory (L.R., F.B.) and United States Department of 
+      Energy Great Lakes Bioenergy Research Center (F.B.), Michigan State University, 
+      East Lansing, Michigan 48824; andDepartment of Molecular and Cell Biology, 
+      University of Connecticut, Storrs, Connecticut 06269 (X.L., W.-D.R.) 
+      mao@ccrc.uga.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20150211
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Glucans)
+RN  - 0 (Polysaccharides)
+RN  - 0 (Xylans)
+RN  - 37294-28-3 (xyloglucan)
+RN  - 89NA02M4RX (Pectins)
+RN  - EC 2.4.1.- (Galactosyltransferases)
+RN  - EC 2.4.1.- (MUR3 protein, Arabidopsis)
+RN  - EC 2.4.1.- (XLT2 protein, Arabidopsis)
+RN  - EC 2.4.1.87 (N-acetyllactosaminide alpha-1,3-galactosyltransferase)
+RN  - X2RN3Q8DNE (Galactose)
+SB  - IM
+MH  - Arabidopsis/genetics/growth & development/*metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Cell Wall/chemistry
+MH  - Galactose/*metabolism
+MH  - Galactosyltransferases/genetics/*metabolism
+MH  - Glucans/chemistry/*metabolism
+MH  - Inflorescence/genetics/growth & development/metabolism
+MH  - Mutation
+MH  - Pectins/metabolism
+MH  - Phenotype
+MH  - Plant Leaves/genetics/growth & development/metabolism
+MH  - Plant Stems/genetics/growth & development/metabolism
+MH  - Polysaccharides/metabolism
+MH  - Xylans/chemistry/*metabolism
+PMC - PMC4378170
+EDAT- 2015/02/13 06:00
+MHDA- 2016/02/10 06:00
+PMCR- 2016/04/01
+CRDT- 2015/02/13 06:00
+PHST- 2015/02/13 06:00 [entrez]
+PHST- 2015/02/13 06:00 [pubmed]
+PHST- 2016/02/10 06:00 [medline]
+PHST- 2016/04/01 00:00 [pmc-release]
+AID - pp.114.255943 [pii]
+AID - 255943 [pii]
+AID - 10.1104/pp.114.255943 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2015 Apr;167(4):1296-306. doi: 10.1104/pp.114.255943. Epub 2015 
+      Feb 11.

@@ -1,0 +1,152 @@
+PMID- 39833543
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250502
+LR  - 20250522
+IS  - 1420-9071 (Electronic)
+IS  - 1420-682X (Print)
+IS  - 1420-682X (Linking)
+VI  - 82
+IP  - 1
+DP  - 2025 Jan 21
+TI  - Single-cell RNA sequencing of the carotid artery and femoral artery of rats 
+      exposed to hindlimb unloading.
+PG  - 50
+LID - 10.1007/s00018-024-05572-x [doi]
+LID - 50
+AB  - BACKGROUND: Prolonged spaceflight is known to cause vascular deconditioning and 
+      remodeling. Tail suspension, a widely used spaceflight analog, is reported to 
+      result in vascular remodeling of rats. However, little is known about the 
+      cellular atlas of the heterogeneous cells of CA and FA from hindlimb-unloaded 
+      rats. METHODS: Firstly, we leveraged scRNA-seq to perform clustering analysis to 
+      identify diverse cell populations and sub-clusters within CA and FA from rats 
+      subjected to 3 months of hindlimb unloading. The dysregulated genes specific for 
+      artery types and cell types in HU group compared to Con were unraveled. Then R 
+      package "Cellchat" was used to reveal ligand-receptor cellular communication. At 
+      last, the TF network analysis was performed using the SCENIC R package to predict 
+      the pivotal TFs in rat artery remodeling induced by hindlimb unloading. RESULTS: 
+      Clustering analysis identified ECs, SMCs, fibroblasts, and a spectrum of immune 
+      cells, as well as neuronal and stem cells. Notably, an increased percentage of 
+      ECs in the CA and a diminished proportion of SMCs in both CA and FA were observed 
+      following tail suspension. Intersection of dysregulated genes specific for artery 
+      type and cell type after tail suspension revealed several gene sets involved in 
+      ECM remodeling, inflammation, vasoconstriction, etc. Fibroblasts, in particular, 
+      exhibited the most significant gene expression variability, highlighting their 
+      plasticity. Subclustering within ECs, SMCs and fibroblasts revealed specialized 
+      subsets engaged in processes such as EndoMT and cell cycle checkpoint regulation. 
+      Additionally, enhanced intercellular interactions among major cell types, 
+      especially between SMC and fibroblast, underscored the importance of cell 
+      communication in vascular remodeling. Several TFs were identified as potentially 
+      influential in the vascular remodeling process under simulated microgravity 
+      conditions. CONCLUSIONS: This study presents the first cellular atlas of the 
+      conductive arteries in hindlimb-unloaded rats, revealing a spectrum of 
+      dysregulated gene profiles. The identification of the subclusters of ECs, SMCs 
+      and fibroblasts, cellular communication analysis and transcription factors 
+      prediction are also included in this work. The findings provide a reference for 
+      future research on vascular deconditioning following long-duration spaceflight.
+CI  - (c) 2025. The Author(s).
+FAU - Li, Chengfei
+AU  - Li C
+AUID- ORCID: 0000-0002-1356-7466
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Pan, Yikai
+AU  - Pan Y
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Wang, Yuan
+AU  - Wang Y
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Li, Xi
+AU  - Li X
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Tie, Yateng
+AU  - Tie Y
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Li, Shuhan
+AU  - Li S
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Wang, Ruonan
+AU  - Wang R
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Zhao, Xingcheng
+AU  - Zhao X
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Fan, Jieyi
+AU  - Fan J
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.
+FAU - Yan, Xianchun
+AU  - Yan X
+AD  - State Key Laboratory of Cancer Biology, Department of Biochemistry and Molecular 
+      Biology, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, 
+      China. yanxianchun@163.com.
+FAU - Wang, Yongchun
+AU  - Wang Y
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China. 
+      wangych@fmmu.edu.cn.
+FAU - Sun, Xiqing
+AU  - Sun X
+AUID- ORCID: 0000-0001-6982-5316
+AD  - Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth 
+      Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China. 
+      sunxiqing1965@163.com.
+LA  - eng
+GR  - 12132012/National Natural Science Foundation of China/
+GR  - 32100952/National Natural Science Foundation of China/
+PT  - Journal Article
+DEP - 20250121
+PL  - Switzerland
+TA  - Cell Mol Life Sci
+JT  - Cellular and molecular life sciences : CMLS
+JID - 9705402
+SB  - IM
+MH  - Animals
+MH  - *Hindlimb Suspension
+MH  - Rats
+MH  - *Femoral Artery/metabolism
+MH  - *Carotid Arteries/metabolism/cytology
+MH  - *Single-Cell Analysis/methods
+MH  - Male
+MH  - Sequence Analysis, RNA/methods
+MH  - Vascular Remodeling/genetics
+MH  - Rats, Sprague-Dawley
+MH  - Gene Expression Profiling
+MH  - Hindlimb
+PMC - PMC11747068
+OTO - NOTNLM
+OT  - Carotid artery
+OT  - Cellular communication
+OT  - Femoral artery
+OT  - Single-cell RNA sequencing
+OT  - Transcription factor
+OT  - Weightlessness
+COIS- Declarations. Ethics approval and consent to participate: All animal procedures 
+      conducted in this study were in strict accordance with the "Guidelines for the 
+      Care and Use of Laboratory Animals" as stipulated by China, and were duly 
+      approved by the Institutional Animal Care and Use Committee at the Fourth 
+      Military Medical University, China. Consent for publication: Not applicable. 
+      Competing interests: The authors declare no conflict of interest.
+EDAT- 2025/01/21 09:02
+MHDA- 2025/01/21 09:03
+PMCR- 2025/01/21
+CRDT- 2025/01/20 23:29
+PHST- 2024/08/22 00:00 [received]
+PHST- 2024/12/30 00:00 [accepted]
+PHST- 2024/11/20 00:00 [revised]
+PHST- 2025/01/21 09:03 [medline]
+PHST- 2025/01/21 09:02 [pubmed]
+PHST- 2025/01/20 23:29 [entrez]
+PHST- 2025/01/21 00:00 [pmc-release]
+AID - 10.1007/s00018-024-05572-x [pii]
+AID - 5572 [pii]
+AID - 10.1007/s00018-024-05572-x [doi]
+PST - epublish
+SO  - Cell Mol Life Sci. 2025 Jan 21;82(1):50. doi: 10.1007/s00018-024-05572-x.

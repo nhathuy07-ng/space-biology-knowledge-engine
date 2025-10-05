@@ -1,0 +1,87 @@
+PMID- 33995915
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210518
+IS  - 2001-0370 (Print)
+IS  - 2001-0370 (Electronic)
+IS  - 2001-0370 (Linking)
+VI  - 19
+DP  - 2021
+TI  - Reanalysis of the Mars500 experiment reveals common gut microbiome alterations in 
+      astronauts induced by long-duration confinement.
+PG  - 2223-2235
+LID - 10.1016/j.csbj.2021.03.040 [doi]
+AB  - Maintaining astronaut health throughout long-duration spaceflight is essential to 
+      the feasibility of a manned mission to Mars. The ground-based Mars500 experiment 
+      investigated long-duration health by isolating six astronauts for 520 days, the 
+      longest controlled human confinement study conducted to date. After 520 days, 
+      astronauts had uniform strength and lean body mass losses, and increased fasting 
+      plasma glucose, calprotectin, and neutrophil levels characteristic of intestinal 
+      inflammation but previous analyses revealed no common significant changes in gut 
+      microbiota. This study reanalysed data from early (days 7-45) and late (days 
+      420-520) faecal samples and identified 408 exact sequence variants (ESVs), 
+      including 213 shared by all astronauts. Thirty-two ESVs were significantly 
+      differentially abundant over time, including depletion of keystone resistant 
+      starch degrading, anti-inflammatory and insulin sensitivity-associated species, 
+      such as Faecalibacterium prausnitzii, Ruminococcus bromii, Blautia luti, 
+      Anaerostipes hadrus, Roseburia faecis, and Lactobacillus rogosae, and enrichment 
+      of yet-to-be-cultured bacteria. Additionally, the extraordinary experimental 
+      confinement allowed observation of microbiota potentially shared between 
+      astronauts and their habitat. Forty-nine species were shared, representing 49% 
+      and 12% of the human and environmental microbiome diversity, respectively. These 
+      findings reveal the microbiota which significantly altered in relative abundance 
+      throughout confinement, including species known to influence inflammation and 
+      host glucose homeostasis consistent with astronaut symptoms. Identification of 
+      microbiome alterations after 520 days of isolation represents a missing piece 
+      connecting Mars500 astronaut physiological studies. Knowledge of the impact of 
+      long-term confinement upon the human microbiome helps to improve our 
+      understanding of how humans interact with their habitats and is a valuable step 
+      forward towards enabling long-duration spaceflight.
+CI  - (c) 2021 The Author(s).
+FAU - Brereton, N J B
+AU  - Brereton NJB
+AD  - Institut de Recherche en Biologie Vegetale, University of Montreal, Montreal, QC 
+      H1X 2B2, Canada.
+FAU - Pitre, F E
+AU  - Pitre FE
+AD  - Institut de Recherche en Biologie Vegetale, University of Montreal, Montreal, QC 
+      H1X 2B2, Canada.
+FAU - Gonzalez, E
+AU  - Gonzalez E
+AD  - Canadian Centre for Computational Genomics (C3G), Department of Human Genetics, 
+      McGill University, 740 Dr. Penfield Avenue, Montreal, QC H3A 0G1, Canada.
+AD  - Microbiome Research Platform, McGill Interdisciplinary Initiative in Infection 
+      and Immunity (MI4), Genome Centre, McGill University, Montreal, QC, Canada.
+LA  - eng
+PT  - Journal Article
+DEP - 20210423
+PL  - Netherlands
+TA  - Comput Struct Biotechnol J
+JT  - Computational and structural biotechnology journal
+JID - 101585369
+PMC - PMC8099722
+OTO - NOTNLM
+OT  - 16S rRNA gene
+OT  - Astronaut health
+OT  - Mars
+OT  - Microbiome
+OT  - Space science
+COIS- The authors declare that they have no known competing financial interests or 
+      personal relationships that could have appeared to influence the work reported in 
+      this paper.
+EDAT- 2021/05/18 06:00
+MHDA- 2021/05/18 06:01
+PMCR- 2021/04/23
+CRDT- 2021/05/17 06:08
+PHST- 2021/02/21 00:00 [received]
+PHST- 2021/03/24 00:00 [revised]
+PHST- 2021/03/25 00:00 [accepted]
+PHST- 2021/05/17 06:08 [entrez]
+PHST- 2021/05/18 06:00 [pubmed]
+PHST- 2021/05/18 06:01 [medline]
+PHST- 2021/04/23 00:00 [pmc-release]
+AID - S2001-0370(21)00130-6 [pii]
+AID - 10.1016/j.csbj.2021.03.040 [doi]
+PST - epublish
+SO  - Comput Struct Biotechnol J. 2021 Apr 23;19:2223-2235. doi: 
+      10.1016/j.csbj.2021.03.040. eCollection 2021.

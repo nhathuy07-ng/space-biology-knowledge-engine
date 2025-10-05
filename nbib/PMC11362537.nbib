@@ -1,0 +1,160 @@
+PMID- 39209868
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240829
+LR  - 20240901
+IS  - 2055-5008 (Electronic)
+IS  - 2055-5008 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2024 Aug 29
+TI  - Spaceflight alters host-gut microbiota interactions.
+PG  - 71
+LID - 10.1038/s41522-024-00545-1 [doi]
+LID - 71
+AB  - The ISS rodent habitat has provided crucial insights into the impact of 
+      spaceflight on mammals, inducing symptoms characteristic of liver disease, 
+      insulin resistance, osteopenia, and myopathy. Although these physiological 
+      responses can involve the microbiome on Earth, host-microbiota interactions 
+      during spaceflight are still being elucidated. We explore murine gut microbiota 
+      and host gene expression in the colon and liver after 29 and 56 days of 
+      spaceflight using multiomics. Metagenomics revealed significant changes in 44 
+      microbiome species, including relative reductions in bile acid and butyrate 
+      metabolising bacteria like Extibacter muris and Dysosmobacter welbionis. 
+      Functional prediction indicate over-representation of fatty acid and bile acid 
+      metabolism, extracellular matrix interactions, and antibiotic resistance genes. 
+      Host gene expression described corresponding changes to bile acid and energy 
+      metabolism, and immune suppression. These changes imply that interactions at the 
+      host-gut microbiome interface contribute to spaceflight pathology and that these 
+      interactions might critically influence human health and long-duration 
+      spaceflight feasibility.
+CI  - (c) 2024. The Author(s).
+FAU - Gonzalez, E
+AU  - Gonzalez E
+AD  - Microbiome Unit, Canadian Centre for Computational Genomics, Department of Human 
+      Genetics, McGill University, Montreal, Canada.
+AD  - Centre for Microbiome Research, McGill University, Montreal, Canada.
+FAU - Lee, M D
+AU  - Lee MD
+AUID- ORCID: 0000-0001-7750-9145
+AD  - Exobiology Branch, NASA Ames Research Centre, Moffett Field, CA, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+FAU - Tierney, B T
+AU  - Tierney BT
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - Department of Genetics, Harvard Medical School, Boston, MA, USA.
+FAU - Lipieta, N
+AU  - Lipieta N
+AD  - Broad Institute of Massachusetts Institute of Technology and Harvard, Cambridge, 
+      MA, 02142, USA.
+FAU - Flores, P
+AU  - Flores P
+AUID- ORCID: 0000-0003-4878-9429
+AD  - BioServe Space Technologies, University of Colorado Boulder, Boulder, CO, USA.
+FAU - Mishra, M
+AU  - Mishra M
+AD  - Grossman School of Medicine, New York University, New York, USA.
+FAU - Beckett, L
+AU  - Beckett L
+AUID- ORCID: 0000-0002-9602-6154
+AD  - University of Nottingham, Nottingham, NG7 2RD, UK.
+FAU - Finkelstein, A
+AU  - Finkelstein A
+AD  - NASA GeneLab for High Schools (GL4HS) program, NASA Ames Research Centre, Moffett 
+      Field, CA, USA.
+FAU - Mo, A
+AU  - Mo A
+AD  - NASA GeneLab for High Schools (GL4HS) program, NASA Ames Research Centre, Moffett 
+      Field, CA, USA.
+FAU - Walton, P
+AU  - Walton P
+AD  - NASA GeneLab for High Schools (GL4HS) program, NASA Ames Research Centre, Moffett 
+      Field, CA, USA.
+FAU - Karouia, F
+AU  - Karouia F
+AD  - Exobiology Branch, NASA Ames Research Centre, Moffett Field, CA, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+AD  - Centre for Space Medicine, Baylor College of Medicine, Houston, TX, USA.
+FAU - Barker, R
+AU  - Barker R
+AD  - Blue Marble Space Institute of Science, Seattle, WA, USA.
+AD  - Yuri GmbH, Wiesentalstr. 40, 88074, Meckenbeuren, Germany.
+AD  - University of Wisconsin-Madison, Madison, WI, USA.
+FAU - Jansen, R J
+AU  - Jansen RJ
+AD  - Department of Public Health, North Dakota State University, Fargo, ND, USA.
+AD  - Genomics, Phenomics, and Bioinformatics Program, North Dakota State University, 
+      Fargo, ND, USA.
+FAU - Green, S J
+AU  - Green SJ
+AUID- ORCID: 0000-0003-2781-359X
+AD  - Genomics and Microbiome Core Facility, Rush University Medical Centre, 1653 W. 
+      Congress Parkway, Chicago, IL, 60612, USA.
+FAU - Weging, S
+AU  - Weging S
+AD  - Institute of Computer Science, Martin-Luther University Halle-Wittenberg, Halle, 
+      Germany.
+FAU - Kelliher, J
+AU  - Kelliher J
+AD  - Bioscience Division, Los Alamos National Laboratory, Los Alamos, NM, USA.
+FAU - Singh, N K
+AU  - Singh NK
+AD  - Department of Industrial Relations, Division of Occupational Safety and Health, 
+      Oakland, USA.
+FAU - Bezdan, D
+AU  - Bezdan D
+AD  - University of Wisconsin-Madison, Madison, WI, USA.
+AD  - Institute of Medical Genetics and Applied Genomics, University of Tubingen, 
+      Tubingen, Germany.
+AD  - NGS Competence Centre Tubingen (NCCT), University of Tubingen, Tubingen, Germany.
+FAU - Galazska, J
+AU  - Galazska J
+AD  - Space Biosciences Research Branch, NASA Ames Research Centre, Moffett Field, CA, 
+      USA.
+FAU - Brereton, N J B
+AU  - Brereton NJB
+AUID- ORCID: 0000-0002-2434-3249
+AD  - School of Biology and Environmental Science, University College Dublin, Dublin, 
+      Ireland. nicholas.brereton@ucd.ie.
+LA  - eng
+PT  - Journal Article
+DEP - 20240829
+PL  - United States
+TA  - NPJ Biofilms Microbiomes
+JT  - NPJ biofilms and microbiomes
+JID - 101666944
+RN  - 0 (Bile Acids and Salts)
+SB  - IM
+MH  - *Gastrointestinal Microbiome
+MH  - Animals
+MH  - *Space Flight
+MH  - Mice
+MH  - *Bacteria/classification/genetics
+MH  - Liver/microbiology
+MH  - Host Microbial Interactions
+MH  - Metagenomics/methods
+MH  - Colon/microbiology
+MH  - Bile Acids and Salts/metabolism
+MH  - Energy Metabolism
+MH  - Male
+MH  - Humans
+MH  - Mice, Inbred C57BL
+PMC - PMC11362537
+COIS- The authors declare no competing interests.
+EDAT- 2024/09/01 16:21
+MHDA- 2024/09/01 16:22
+PMCR- 2024/08/29
+CRDT- 2024/08/29 23:17
+PHST- 2024/02/07 00:00 [received]
+PHST- 2024/07/31 00:00 [accepted]
+PHST- 2024/09/01 16:22 [medline]
+PHST- 2024/09/01 16:21 [pubmed]
+PHST- 2024/08/29 23:17 [entrez]
+PHST- 2024/08/29 00:00 [pmc-release]
+AID - 10.1038/s41522-024-00545-1 [pii]
+AID - 545 [pii]
+AID - 10.1038/s41522-024-00545-1 [doi]
+PST - epublish
+SO  - NPJ Biofilms Microbiomes. 2024 Aug 29;10(1):71. doi: 10.1038/s41522-024-00545-1.

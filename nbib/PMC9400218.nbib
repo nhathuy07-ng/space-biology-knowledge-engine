@@ -1,0 +1,139 @@
+PMID- 35999570
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220825
+LR  - 20250728
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2022 Aug 24
+TI  - Machine learning algorithm to characterize antimicrobial resistance associated 
+      with the International Space Station surface microbiome.
+PG  - 134
+LID - 10.1186/s40168-022-01332-w [doi]
+LID - 134
+AB  - BACKGROUND: Antimicrobial resistance (AMR) has a detrimental impact on human 
+      health on Earth and it is equally concerning in other environments such as space 
+      habitat due to microgravity, radiation and confinement, especially for 
+      long-distance space travel. The International Space Station (ISS) is ideal for 
+      investigating microbial diversity and virulence associated with spaceflight. The 
+      shotgun metagenomics data of the ISS generated during the Microbial Tracking-1 
+      (MT-1) project and resulting metagenome-assembled genomes (MAGs) across three 
+      flights in eight different locations during 12 months were used in this study. 
+      The objective of this study was to identify the AMR genes associated with whole 
+      genomes of 226 cultivable strains, 21 shotgun metagenome sequences, and 24 MAGs 
+      retrieved from the ISS environmental samples that were treated with propidium 
+      monoazide (PMA; viable microbes). RESULTS: We have analyzed the data using a deep 
+      learning model, allowing us to go beyond traditional cut-offs based only on high 
+      DNA sequence similarity and extending the catalog of AMR genes. Our results in 
+      PMA treated samples revealed AMR dominance in the last flight for Kalamiella 
+      piersonii, a bacteria related to urinary tract infection in humans. The analysis 
+      of 226 pure strains isolated from the MT-1 project revealed hundreds of 
+      antibiotic resistance genes from many isolates, including two top-ranking species 
+      that corresponded to strains of Enterobacter bugandensis and Bacillus cereus. 
+      Computational predictions were experimentally validated by antibiotic resistance 
+      profiles in these two species, showing a high degree of concordance. 
+      Specifically, disc assay data confirmed the high resistance of these two 
+      pathogens to various beta-lactam antibiotics. CONCLUSION: Overall, our 
+      computational predictions and validation analyses demonstrate the advantages of 
+      machine learning to uncover concealed AMR determinants in metagenomics datasets, 
+      expanding the understanding of the ISS environmental microbiomes and their 
+      pathogenic potential in humans. Video Abstract.
+CI  - (c) 2022. The Author(s).
+FAU - Madrigal, Pedro
+AU  - Madrigal P
+AUID- ORCID: 0000-0003-1959-8199
+AD  - Jeffrey Cheah Biomedical Centre, Wellcome-MRC Cambridge Stem Cell Institute, 
+      University of Cambridge, Cambridge Biomedical Campus, Puddicombe Way, Cambridge, 
+      CB2 0AW, UK. pmadrigal@ebi.ac.uk.
+AD  - Present Address: European Molecular Biology Laboratory, European Bioinformatics 
+      Institute, EMBL-EBI, Hinxton, CB10 1SD, UK. pmadrigal@ebi.ac.uk.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA.
+FAU - Wood, Jason M
+AU  - Wood JM
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA.
+FAU - Gaudioso, Elena
+AU  - Gaudioso E
+AD  - Department of Artificial Intelligence, Computer Science School, Universidad 
+      Nacional de Educacion a Distancia (UNED), 28040, Madrid, Spain.
+FAU - Hernandez-Del-Olmo, Felix
+AU  - Hernandez-Del-Olmo F
+AD  - Department of Artificial Intelligence, Computer Science School, Universidad 
+      Nacional de Educacion a Distancia (UNED), 28040, Madrid, Spain.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10065, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10065, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, 10065, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, 10065, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 
+      94035, USA.
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, 02142, USA.
+LA  - eng
+GR  - U01 DA053941/DA/NIDA NIH HHS/United States
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Video-Audio Media
+DEP - 20220824
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Anti-Bacterial Agents)
+SB  - IM
+MH  - Algorithms
+MH  - Anti-Bacterial Agents/pharmacology
+MH  - Drug Resistance, Bacterial/genetics
+MH  - Humans
+MH  - Machine Learning
+MH  - Metagenomics/methods
+MH  - *Microbiota/genetics
+MH  - *Spacecraft
+PMC - PMC9400218
+OTO - NOTNLM
+OT  - Antibiotic resistance
+OT  - Built-environment
+OT  - ISS
+OT  - Machine learning
+OT  - Metagenomics
+OT  - Microbial Tracking-1
+OT  - Microbiome
+OT  - NGS
+OT  - Space Omics
+COIS- The authors declare that they have no competing interests.
+EDAT- 2022/08/24 06:00
+MHDA- 2022/08/26 06:00
+PMCR- 2022/08/24
+CRDT- 2022/08/23 23:37
+PHST- 2021/12/23 00:00 [received]
+PHST- 2022/07/22 00:00 [accepted]
+PHST- 2022/08/23 23:37 [entrez]
+PHST- 2022/08/24 06:00 [pubmed]
+PHST- 2022/08/26 06:00 [medline]
+PHST- 2022/08/24 00:00 [pmc-release]
+AID - 10.1186/s40168-022-01332-w [pii]
+AID - 1332 [pii]
+AID - 10.1186/s40168-022-01332-w [doi]
+PST - epublish
+SO  - Microbiome. 2022 Aug 24;10(1):134. doi: 10.1186/s40168-022-01332-w.

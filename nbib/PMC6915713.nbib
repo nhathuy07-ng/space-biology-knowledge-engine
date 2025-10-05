@@ -1,0 +1,115 @@
+PMID- 31844325
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20201104
+LR  - 20210110
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 9
+IP  - 1
+DP  - 2019 Dec 16
+TI  - Multi-omics analysis of multiple missions to space reveal a theme of lipid 
+      dysregulation in mouse liver.
+PG  - 19195
+LID - 10.1038/s41598-019-55869-2 [doi]
+LID - 19195
+AB  - Spaceflight has several detrimental effects on the physiology of astronauts, many 
+      of which are recapitulated in rodent models. Mouse studies performed on the Space 
+      Shuttle showed disruption of lipid metabolism in liver. However, given that these 
+      animals were not sacrificed on-orbit and instead returned live to earth, it is 
+      unclear if these disruptions were solely induced by space stressors (e.g. 
+      microgravity, space radiation) or in part explained by the stress of return to 
+      Earth. In this work we analyzed three liver datasets from two different strains 
+      of mice (C57BL/6 (Jackson) & BALB/c (Taconic)) flown aboard the International 
+      Space Station (ISS). Notably, these animals were sacrificed on-orbit and exposed 
+      to varying spaceflight durations (i.e. 21, 37, and 42 days vs 13 days for the 
+      Shuttle mice). Oil Red O (ORO) staining showed abnormal lipid accumulation in all 
+      space-flown mice compared to ground controls regardless of strain or exposure 
+      duration. Similarly, transcriptomic analysis by RNA-sequencing revealed several 
+      pathways that were affected in both strains related to increased lipid 
+      metabolism, fatty acid metabolism, lipid and fatty acid processing, lipid 
+      catabolic processing, and lipid localization. In addition, key upstream 
+      regulators were predicted to be commonly regulated across all conditions 
+      including Glucagon (GCG) and Insulin (INS). Moreover, quantitative proteomic 
+      analysis showed that a number of lipid related proteins were changed in the 
+      livers during spaceflight. Taken together, these data indicate that activation of 
+      lipotoxic pathways are the result of space stressors alone and this activation 
+      occurs in various genetic backgrounds during spaceflight exposures of weeks to 
+      months. If similar responses occur in humans, a prolonged change of these 
+      pathways may result in the development of liver disease and should be 
+      investigated further.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - Wyle Labs, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA, USA. afshin.beheshti@nasa.gov.
+FAU - Chakravarty, Kaushik
+AU  - Chakravarty K
+AD  - twoXAR Inc, Mountain View, CA, USA.
+FAU - Fogle, Homer
+AU  - Fogle H
+AD  - Wyle Labs, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA, USA.
+FAU - Fazelinia, Hossein
+AU  - Fazelinia H
+AD  - Protein and Proteomics Core Facility, and the Department of Biomedical and Health 
+      Informatics, The Children's Hospital of Philadelphia, Philadelphia, PA, 19104, 
+      USA.
+FAU - Silveira, Willian A da
+AU  - Silveira WAD
+AD  - Institute for Global Food Security, Queens University Belfast, Belfast, UK.
+FAU - Boyko, Valery
+AU  - Boyko V
+AD  - Wyle Labs, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA, USA.
+FAU - Polo, San-Huei Lai
+AU  - Polo SL
+AD  - Wyle Labs, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA, USA.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AD  - Logyx LLC, Space Biosciences Division, NASA Ames Research Center, Moffett Field, 
+      CA, USA.
+FAU - Hardiman, Gary
+AU  - Hardiman G
+AUID- ORCID: 0000-0003-4558-0400
+AD  - Institute for Global Food Security, Queens University Belfast, Belfast, UK.
+FAU - Taylor, Deanne
+AU  - Taylor D
+AUID- ORCID: 0000-0002-3302-4610
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia, and the Department of Pediatrics, The University of Pennsylvania 
+      Perelman School of Medicine, Philadelphia, PA, 19104, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AD  - NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - NASA Ames Research Center, Moffett Field, CA, USA. sylvain.v.costes@nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20191216
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+EIN - Sci Rep. 2020 Jan 27;10(1):1517. doi: 10.1038/s41598-020-58490-w. PMID: 31988426
+PMC - PMC6915713
+COIS- The authors declare no competing interests.
+EDAT- 2019/12/18 06:00
+MHDA- 2019/12/18 06:01
+PMCR- 2019/12/16
+CRDT- 2019/12/18 06:00
+PHST- 2019/08/28 00:00 [received]
+PHST- 2019/11/30 00:00 [accepted]
+PHST- 2019/12/18 06:00 [entrez]
+PHST- 2019/12/18 06:00 [pubmed]
+PHST- 2019/12/18 06:01 [medline]
+PHST- 2019/12/16 00:00 [pmc-release]
+AID - 10.1038/s41598-019-55869-2 [pii]
+AID - 55869 [pii]
+AID - 10.1038/s41598-019-55869-2 [doi]
+PST - epublish
+SO  - Sci Rep. 2019 Dec 16;9(1):19195. doi: 10.1038/s41598-019-55869-2.

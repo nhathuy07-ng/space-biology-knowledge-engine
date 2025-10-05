@@ -1,0 +1,116 @@
+PMID- 25070093
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150520
+LR  - 20211021
+IS  - 1098-6596 (Electronic)
+IS  - 0066-4804 (Print)
+IS  - 0066-4804 (Linking)
+VI  - 58
+IP  - 10
+DP  - 2014 Oct
+TI  - Sigma S-dependent antioxidant defense protects stationary-phase Escherichia coli 
+      against the bactericidal antibiotic gentamicin.
+PG  - 5964-75
+LID - 10.1128/AAC.03683-14 [doi]
+AB  - Stationary-phase bacteria are important in disease. The sigma(s)-regulated general 
+      stress response helps them become resistant to disinfectants, but the role of 
+      sigma(s) in bacterial antibiotic resistance has not been elucidated. Loss of sigma(s) 
+      rendered stationary-phase Escherichia coli more sensitive to the bactericidal 
+      antibiotic gentamicin (Gm), and proteomic analysis suggested involvement of a 
+      weakened antioxidant defense. Use of the psfiA genetic reporter, 
+      3'-(p-hydroxyphenyl) fluorescein (HPF) dye, and Amplex Red showed that Gm 
+      generated more reactive oxygen species (ROS) in the mutant. HPF measurements can 
+      be distorted by cell elongation, but Gm did not affect stationary-phase cell 
+      dimensions. Coadministration of the antioxidant N-acetyl cysteine (NAC) decreased 
+      drug lethality particularly in the mutant, as did Gm treatment under anaerobic 
+      conditions that prevent ROS formation. Greater oxidative stress, due to 
+      insufficient quenching of endogenous ROS and/or respiration-linked electron 
+      leakage, therefore contributed to the greater sensitivity of the mutant; 
+      infection by a uropathogenic strain in mice showed this to be the case also in 
+      vivo. Disruption of antioxidant defense by eliminating the quencher proteins, 
+      SodA/SodB and KatE/SodA, or the pentose phosphate pathway proteins, Zwf/Gnd and 
+      TalA, which provide NADPH for ROS decomposition, also generated greater oxidative 
+      stress and killing by Gm. Thus, besides its established mode of action, Gm also 
+      kills stationary-phase bacteria by generating oxidative stress, and targeting the 
+      antioxidant defense of E. coli can enhance its efficacy. Relevant aspects of the 
+      current controversy on the role of ROS in killing by bactericidal drugs of 
+      exponential-phase bacteria, which represent a different physiological state, are 
+      discussed.
+CI  - Copyright (c) 2014, American Society for Microbiology. All Rights Reserved.
+FAU - Wang, Jing-Hung
+AU  - Wang JH
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, California, USA.
+FAU - Singh, Rachna
+AU  - Singh R
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, California, USA.
+FAU - Benoit, Michael
+AU  - Benoit M
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, California, USA.
+FAU - Keyhan, Mimi
+AU  - Keyhan M
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, California, USA.
+FAU - Sylvester, Matthew
+AU  - Sylvester M
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, California, USA.
+FAU - Hsieh, Michael
+AU  - Hsieh M
+AD  - Department of Urology, Stanford University School of Medicine, Stanford, 
+      California, USA.
+FAU - Thathireddy, Anuradha
+AU  - Thathireddy A
+AD  - Department of Urology, Stanford University School of Medicine, Stanford, 
+      California, USA.
+FAU - Hsieh, Yi-Ju
+AU  - Hsieh YJ
+AD  - Department of Urology, Stanford University School of Medicine, Stanford, 
+      California, USA.
+FAU - Matin, A C
+AU  - Matin AC
+AD  - Department of Microbiology and Immunology, Stanford University School of 
+      Medicine, Stanford, California, USA a.matin@stanford.edu.
+LA  - eng
+GR  - K08 DK087895/DK/NIDDK NIH HHS/United States
+GR  - DK087895/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20140728
+PL  - United States
+TA  - Antimicrob Agents Chemother
+JT  - Antimicrobial agents and chemotherapy
+JID - 0315061
+RN  - 0 (Anti-Bacterial Agents)
+RN  - 0 (Antioxidants)
+RN  - 0 (Gentamicins)
+RN  - 0 (Sigma Factor)
+SB  - IM
+MH  - Animals
+MH  - Anti-Bacterial Agents/*pharmacology
+MH  - Antioxidants/*metabolism
+MH  - Escherichia coli/*drug effects/*metabolism
+MH  - Female
+MH  - Gene Expression Regulation, Bacterial/drug effects
+MH  - Gentamicins/*pharmacology
+MH  - Mice
+MH  - Sigma Factor/*metabolism
+PMC - PMC4187989
+EDAT- 2014/07/30 06:00
+MHDA- 2015/05/21 06:00
+PMCR- 2015/04/01
+CRDT- 2014/07/30 06:00
+PHST- 2014/07/30 06:00 [entrez]
+PHST- 2014/07/30 06:00 [pubmed]
+PHST- 2015/05/21 06:00 [medline]
+PHST- 2015/04/01 00:00 [pmc-release]
+AID - AAC.03683-14 [pii]
+AID - 03683-14 [pii]
+AID - 10.1128/AAC.03683-14 [doi]
+PST - ppublish
+SO  - Antimicrob Agents Chemother. 2014 Oct;58(10):5964-75. doi: 10.1128/AAC.03683-14. 
+      Epub 2014 Jul 28.

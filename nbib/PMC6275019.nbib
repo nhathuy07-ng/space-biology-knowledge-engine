@@ -1,0 +1,123 @@
+PMID- 30469384
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190221
+LR  - 20190221
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 19
+IP  - 11
+DP  - 2018 Nov 21
+TI  - Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage 
+      Response and Cytokine Production in Immune Cells.
+LID - 10.3390/ijms19113689 [doi]
+LID - 3689
+AB  - The implementation of rotating-wall vessels (RWVs) for studying the effect of 
+      lack of gravity has attracted attention, especially in the fields of stem cells, 
+      tissue regeneration, and cancer research. Immune cells incubated in RWVs exhibit 
+      several features of immunosuppression including impaired leukocyte proliferation, 
+      cytokine responses, and antibody production. Interestingly, stress hormones 
+      influence cellular immune pathways affected by microgravity, such as cell 
+      proliferation, apoptosis, DNA repair, and T cell activation. These pathways are 
+      crucial defense mechanisms that protect the cell from toxins, pathogens, and 
+      radiation. Despite the importance of the adrenergic receptor in regulating the 
+      immune system, the effect of microgravity on the adrenergic system has been 
+      poorly studied. Thus, we elected to investigate the synergistic effects of 
+      isoproterenol (a sympathomimetic drug), radiation, and microgravity in 
+      nonstimulated immune cells. Peripheral blood mononuclear cells were treated with 
+      the sympathomimetic drug isoproterenol, exposed to 0.8 or 2 Gy gamma-radiation, and 
+      incubated in RWVs. Mixed model regression analyses showed significant synergistic 
+      effects on the expression of the beta2-adrenergic receptor gene (ADRB2). Radiation 
+      alone increased ADRB2 expression, and cells incubated in microgravity had more 
+      DNA strand breaks than cells incubated in normal gravity. We observed 
+      radiation-induced cytokine production only in microgravity. Prior treatment with 
+      isoproterenol clearly prevents most of the microgravity-mediated effects. RWVs 
+      may be a useful tool to provide insight into novel regulatory pathways, providing 
+      benefit not only to astronauts but also to patients suffering from immune 
+      disorders or undergoing radiotherapy.
+FAU - Moreno-Villanueva, Maria
+AU  - Moreno-Villanueva M
+AD  - National Aeronautics and Space Administration (NASA), Johnson Space Center 
+      Houston, Houston, TX 77058, USA. maria.moreno-villanueva@uni-konstanz.de.
+AD  - Molecular Toxicology Group, Department of Biology, Box 628, University of 
+      Konstanz, 78457 Konstanz, Germany. maria.moreno-villanueva@uni-konstanz.de.
+FAU - Feiveson, Alan H
+AU  - Feiveson AH
+AD  - National Aeronautics and Space Administration (NASA), Johnson Space Center 
+      Houston, Houston, TX 77058, USA. alan.h.feiveson@nasa.gov.
+FAU - Krieger, Stephanie
+AU  - Krieger S
+AD  - KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. stephanie.s.krieger@nasa.gov.
+FAU - Kay Brinda, AnneMarie
+AU  - Kay Brinda A
+AD  - Department of Biomedical Engineering, University of Minnesota, 312 Church Street 
+      SE, Minneapolis, MN 55455, USA. kovac149@umn.edu.
+FAU - von Scheven, Gudrun
+AU  - von Scheven G
+AD  - Molecular Toxicology Group, Department of Biology, Box 628, University of 
+      Konstanz, 78457 Konstanz, Germany. gudrun.vonscheven@uni-konstanz.de.
+FAU - Burkle, Alexander
+AU  - Burkle A
+AUID- ORCID: 0000-0003-1069-2656
+AD  - Molecular Toxicology Group, Department of Biology, Box 628, University of 
+      Konstanz, 78457 Konstanz, Germany. alexander.buerkle@uni-konstanz.de.
+FAU - Crucian, Brian
+AU  - Crucian B
+AD  - National Aeronautics and Space Administration (NASA), Johnson Space Center 
+      Houston, Houston, TX 77058, USA. brian.crucian-1@nasa.gov.
+FAU - Wu, Honglu
+AU  - Wu H
+AD  - National Aeronautics and Space Administration (NASA), Johnson Space Center 
+      Houston, Houston, TX 77058, USA. honglu.wu-1@nasa.gov.
+LA  - eng
+GR  - MO 2243-2-1/Deutsche Forschungsgemeinschaft/
+GR  - VRA 3-30-2015/NASA Space Biology Program/
+PT  - Journal Article
+DEP - 20181121
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (ADRB2 protein, human)
+RN  - 0 (Adrenergic beta-Agonists)
+RN  - 0 (Cytokines)
+RN  - 0 (Receptors, Adrenergic, beta-2)
+RN  - L628TT009W (Isoproterenol)
+SB  - IM
+MH  - Adrenergic beta-Agonists/*pharmacology
+MH  - Cells, Cultured
+MH  - Cytokines/genetics/metabolism
+MH  - *DNA Repair
+MH  - *Gamma Rays
+MH  - Humans
+MH  - Isoproterenol/*pharmacology
+MH  - Leukocytes/drug effects/*immunology/radiation effects
+MH  - Lymphocyte Activation
+MH  - Receptors, Adrenergic, beta-2/genetics/metabolism
+MH  - *Weightlessness
+PMC - PMC6275019
+OTO - NOTNLM
+OT  - DNA damage response
+OT  - adrenergic receptor
+OT  - cytokines
+OT  - radiation
+OT  - simulated microgravity
+COIS- The authors declare no conflicts of interest. The funders had no role in the 
+      design of the study; in the collection, analyses, or interpretation of data; in 
+      the writing of the manuscript, or in the decision to publish the results.
+EDAT- 2018/11/25 06:00
+MHDA- 2019/02/23 06:00
+PMCR- 2018/11/01
+CRDT- 2018/11/25 06:00
+PHST- 2018/10/24 00:00 [received]
+PHST- 2018/11/10 00:00 [revised]
+PHST- 2018/11/11 00:00 [accepted]
+PHST- 2018/11/25 06:00 [entrez]
+PHST- 2018/11/25 06:00 [pubmed]
+PHST- 2019/02/23 06:00 [medline]
+PHST- 2018/11/01 00:00 [pmc-release]
+AID - ijms19113689 [pii]
+AID - ijms-19-03689 [pii]
+AID - 10.3390/ijms19113689 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2018 Nov 21;19(11):3689. doi: 10.3390/ijms19113689.

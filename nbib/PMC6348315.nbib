@@ -1,0 +1,86 @@
+PMID- 30705745
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20201001
+IS  - 2041-2851 (Print)
+IS  - 2041-2851 (Electronic)
+VI  - 11
+IP  - 1
+DP  - 2019 Feb
+TI  - A member of the CONSTANS-Like protein family is a putative regulator of reactive 
+      oxygen species homeostasis and spaceflight physiological adaptation.
+PG  - ply075
+LID - 10.1093/aobpla/ply075 [doi]
+LID - ply075
+AB  - A feature of the physiological adaptation to spaceflight in Arabidopsis thaliana 
+      (Arabidopsis) is the induction of reactive oxygen species (ROS)-associated gene 
+      expression. The patterns of ROS-associated gene expression vary among Arabidopsis 
+      ecotypes, and the role of ROS signalling in spaceflight acclimation is unknown. 
+      What could differences in ROS gene regulation between ecotypes on orbit reveal 
+      about physiological adaptation to novel environments? Analyses of 
+      ecotype-dependent responses to spaceflight resulted in the elucidation of a 
+      previously uncharacterized gene (OMG1) as being ROS-associated. The OMG1 5' 
+      flanking region is an active promoter in cells where ROS activity is commonly 
+      observed, such as in pollen tubes, root hairs, and in other tissues upon 
+      wounding. qRT-PCR analyses revealed that upon wounding on Earth, OMG1 is an 
+      apparent transcriptional regulator of MYB77 and GRX480, which are associated with 
+      the ROS pathway. Fluorescence-based ROS assays show that OMG1 affects ROS 
+      production. Phylogenetic analysis of OMG1 and closely related homologs suggests 
+      that OMG1 is a distant, unrecognized member of the CONSTANS-Like protein family, 
+      a member that arose via gene duplication early in the angiosperm lineage and 
+      subsequently lost its first DNA-binding B-box1 domain. These data illustrate that 
+      members of the rapidly evolving COL protein family play a role in regulating ROS 
+      pathway functions, and their differential regulation on orbit suggests a role for 
+      ROS signalling in spaceflight physiological adaptation.
+FAU - Sng, Natasha J
+AU  - Sng NJ
+AD  - Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 
+      USA.
+FAU - Kolaczkowski, Bryan
+AU  - Kolaczkowski B
+AD  - Microbiology and Cell Science, University of Florida, Gainesville, FL, USA.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 
+      USA.
+AD  - Horticultural Science Department, University of Florida, Gainesville, FL, USA.
+AD  - Interdisciplinary Center for Biotechnology Research (ICBR), University of 
+      Florida, Gainesville, FL, USA.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 
+      USA.
+AD  - Horticultural Science Department, University of Florida, Gainesville, FL, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20181215
+PL  - England
+TA  - AoB Plants
+JT  - AoB PLANTS
+JID - 101539425
+PMC - PMC6348315
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - B-box domain
+OT  - CONSTANS-Like
+OT  - ecotype-specific
+OT  - microgravity
+OT  - reactive oxygen species
+OT  - spaceflight
+OT  - transcription factor
+OT  - uncharacterized genes
+EDAT- 2019/02/02 06:00
+MHDA- 2019/02/02 06:01
+PMCR- 2018/12/15
+CRDT- 2019/02/02 06:00
+PHST- 2018/10/12 00:00 [received]
+PHST- 2018/12/12 00:00 [accepted]
+PHST- 2019/02/02 06:00 [entrez]
+PHST- 2019/02/02 06:00 [pubmed]
+PHST- 2019/02/02 06:01 [medline]
+PHST- 2018/12/15 00:00 [pmc-release]
+AID - ply075 [pii]
+AID - 10.1093/aobpla/ply075 [doi]
+PST - epublish
+SO  - AoB Plants. 2018 Dec 15;11(1):ply075. doi: 10.1093/aobpla/ply075. eCollection 
+      2019 Feb.

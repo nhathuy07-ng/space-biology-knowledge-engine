@@ -1,0 +1,124 @@
+PMID- 33254543
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210104
+LR  - 20230202
+IS  - 1532-2777 (Electronic)
+IS  - 0306-9877 (Print)
+IS  - 0306-9877 (Linking)
+VI  - 144
+DP  - 2020 Nov
+TI  - Hypotheses about sub-optimal hydration in the weeks before coronavirus disease 
+      (COVID-19) as a risk factor for dying from COVID-19.
+PG  - 110237
+LID - S0306-9877(20)31946-0 [pii]
+LID - 10.1016/j.mehy.2020.110237 [doi]
+AB  - To address urgent need for strategies to limit mortality from coronavirus disease 
+      2019 (COVID-19), this review describes experimental, clinical and epidemiological 
+      evidence that suggests that chronic sub-optimal hydration in the weeks before 
+      infection might increase risk of COVID-19 mortality in multiple ways. Sub-optimal 
+      hydration is associated with key risk factors for COVID-19 mortality, including 
+      older age, male sex, race-ethnicity and chronic disease. Chronic hypertonicity, 
+      total body water deficit and/or hypovolemia cause multiple intracellular and/or 
+      physiologic adaptations that preferentially retain body water and favor positive 
+      total body water balance when challenged by infection. Via effects on 
+      serum/glucocorticoid-regulated kinase 1 (SGK1) signaling, aldosterone, tumor 
+      necrosis factor-alpha (TNF-alpha), vascular endothelial growth factor (VEGF), 
+      aquaporin 5 (AQP5) and/or Na(+)/K(+)-ATPase, chronic sub-optimal hydration in the 
+      weeks before exposure to COVID-19 may conceivably result in: greater abundance of 
+      angiotensin converting enzyme 2 (ACE2) receptors in the lung, which increases 
+      likelihood of COVID-19 infection, lung epithelial cells which are pre-set for 
+      exaggerated immune response, increased capacity for capillary leakage of fluid 
+      into the airway space, and/or reduced capacity for both passive and active 
+      transport of fluid out of the airways. The hypothesized hydration effects suggest 
+      hypotheses regarding strategies for COVID-19 risk reduction, such as public 
+      health recommendations to increase intake of drinking water, hydration screening 
+      alongside COVID-19 testing, and treatment tailored to the pre-infection hydration 
+      condition. Hydration may link risk factors and pathways in a unified mechanism 
+      for COVID-19 mortality. Attention to hydration holds potential to reduce COVID-19 
+      mortality and disparities via at least 5 pathways simultaneously.
+CI  - Copyright (c) 2020 The Authors. Published by Elsevier Ltd.. All rights reserved.
+FAU - Stookey, Jodi D
+AU  - Stookey JD
+AD  - Hydration Science Lab, College of Health Solutions, Arizona State University, 
+      Phoenix, AZ, USA. Electronic address: Jodi.Stookey@asu.edu.
+FAU - Allu, Prasanna K R
+AU  - Allu PKR
+AD  - Section on Integrative Physiology and Metabolism, Joslin Diabetes Center, Harvard 
+      Medical School, Boston, USA.
+FAU - Chabas, Dorothee
+AU  - Chabas D
+AD  - Neuroesthetics, San Francisco, CA, USA.
+FAU - Pearce, David
+AU  - Pearce D
+AD  - Department of Medicine, University of California, San Francisco, CA, USA.
+FAU - Lang, Florian
+AU  - Lang F
+AD  - Department of Physiology, Eberhard Karls University, Tubingen 72074, Germany.
+LA  - eng
+GR  - R01 DK056695/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+DEP - 20200902
+PL  - United States
+TA  - Med Hypotheses
+JT  - Medical hypotheses
+JID - 7505668
+RN  - 0 (AQP5 protein, human)
+RN  - 0 (Aquaporin 5)
+RN  - 0 (Cytokines)
+RN  - 0 (Immediate-Early Proteins)
+RN  - 0 (Tumor Necrosis Factor-alpha)
+RN  - EC 2.7.11.1 (Protein Serine-Threonine Kinases)
+RN  - EC 2.7.11.1 (serum-glucocorticoid regulated kinase)
+RN  - EC 3.4.17.23 (ACE2 protein, human)
+RN  - EC 3.4.17.23 (Angiotensin-Converting Enzyme 2)
+SB  - IM
+MH  - Angiotensin-Converting Enzyme 2/genetics/metabolism
+MH  - Aquaporin 5/metabolism
+MH  - Body Water
+MH  - COVID-19/*complications/genetics/*mortality/physiopathology
+MH  - Cytokines/metabolism
+MH  - Dehydration/*complications
+MH  - Drinking
+MH  - Genetic Predisposition to Disease
+MH  - Humans
+MH  - Immediate-Early Proteins/metabolism
+MH  - Immune System
+MH  - Lung/metabolism
+MH  - Mass Screening
+MH  - Models, Theoretical
+MH  - Osmolar Concentration
+MH  - Protein Serine-Threonine Kinases/metabolism
+MH  - Renin-Angiotensin System
+MH  - Risk Factors
+MH  - Saliva/*metabolism
+MH  - Tumor Necrosis Factor-alpha/metabolism
+PMC - PMC7467030
+OTO - NOTNLM
+OT  - ACE2 receptors
+OT  - AQP5
+OT  - COVID-19
+OT  - Chronic hydration
+OT  - Drinking water intervention
+OT  - Hypertonicity
+OT  - Mortality
+OT  - SGK1
+OT  - Saliva osmolality
+OT  - VEGF
+EDAT- 2020/12/02 06:00
+MHDA- 2021/01/05 06:00
+PMCR- 2020/09/02
+CRDT- 2020/12/01 01:02
+PHST- 2020/06/24 00:00 [received]
+PHST- 2020/08/20 00:00 [revised]
+PHST- 2020/08/30 00:00 [accepted]
+PHST- 2020/12/01 01:02 [entrez]
+PHST- 2020/12/02 06:00 [pubmed]
+PHST- 2021/01/05 06:00 [medline]
+PHST- 2020/09/02 00:00 [pmc-release]
+AID - S0306-9877(20)31946-0 [pii]
+AID - 110237 [pii]
+AID - 10.1016/j.mehy.2020.110237 [doi]
+PST - ppublish
+SO  - Med Hypotheses. 2020 Nov;144:110237. doi: 10.1016/j.mehy.2020.110237. Epub 2020 
+      Sep 2.

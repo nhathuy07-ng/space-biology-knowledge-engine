@@ -1,0 +1,84 @@
+PMID- 37587131
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20241012
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 9
+IP  - 1
+DP  - 2023 Aug 16
+TI  - Biofilm formation of Pseudomonas aeruginosa in spaceflight is minimized on 
+      lubricant impregnated surfaces.
+PG  - 66
+LID - 10.1038/s41526-023-00316-w [doi]
+LID - 66
+AB  - The undesirable, yet inevitable, presence of bacterial biofilms in spacecraft 
+      poses a risk to the proper functioning of systems and to astronauts' health. To 
+      mitigate the risks that arise from them, it is important to understand biofilms' 
+      behavior in microgravity. As part of the Space Biofilms project, biofilms of 
+      Pseudomonas aeruginosa were grown in spaceflight over material surfaces. 
+      Stainless Steel 316 (SS316) and passivated SS316 were tested for their relevance 
+      as spaceflight hardware components, while a lubricant impregnated surface (LIS) 
+      was tested as potential biofilm control strategy. The morphology and gene 
+      expression of biofilms were characterized. Biofilms in microgravity are less 
+      robust than on Earth. LIS strongly inhibits biofilm formation compared to SS. 
+      Furthermore, this effect is even greater in spaceflight than on Earth, making LIS 
+      a promising option for spacecraft use. Transcriptomic profiles for the different 
+      conditions are presented, and potential mechanisms of biofilm reduction on LIS 
+      are discussed.
+CI  - (c) 2023. Springer Nature Limited.
+FAU - Flores, Pamela
+AU  - Flores P
+AUID- ORCID: 0000-0003-4878-9429
+AD  - BioServe Space Technologies, Aerospace Engineering Sciences Department, 
+      University of Colorado Boulder, Boulder, CO, 80309, USA. 
+      pamela.flores@colorado.edu.
+AD  - Molecular, Cellular, and Developmental Biology Department, University of Colorado 
+      Boulder, Boulder, CO, 80309, USA. pamela.flores@colorado.edu.
+FAU - McBride, Samantha A
+AU  - McBride SA
+AUID- ORCID: 0000-0002-6402-1359
+AD  - Massachusetts Institute of Technology (MIT), Cambridge, MA, 02139, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AUID- ORCID: 0000-0002-4153-0249
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, 
+      USA.
+FAU - Varanasi, Kripa K
+AU  - Varanasi KK
+AD  - Massachusetts Institute of Technology (MIT), Cambridge, MA, 02139, USA. 
+      varanasi@mit.edu.
+FAU - Zea, Luis
+AU  - Zea L
+AUID- ORCID: 0000-0002-4301-9620
+AD  - BioServe Space Technologies, Aerospace Engineering Sciences Department, 
+      University of Colorado Boulder, Boulder, CO, 80309, USA. luis.zea@colorado.edu.
+LA  - eng
+GR  - 80NSSC17K0036/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC21K1950/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20230816
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC10432549
+COIS- The authors declare no competing interests. K.K.V. is a co-founder and has an 
+      equity interest in LiquiGlide Inc. K.K.V. acknowledges a board position with 
+      LiquiGlide Inc.
+EDAT- 2023/08/17 00:42
+MHDA- 2023/08/17 00:43
+PMCR- 2023/08/16
+CRDT- 2023/08/16 23:18
+PHST- 2022/11/23 00:00 [received]
+PHST- 2023/08/02 00:00 [accepted]
+PHST- 2023/08/17 00:43 [medline]
+PHST- 2023/08/17 00:42 [pubmed]
+PHST- 2023/08/16 23:18 [entrez]
+PHST- 2023/08/16 00:00 [pmc-release]
+AID - 10.1038/s41526-023-00316-w [pii]
+AID - 316 [pii]
+AID - 10.1038/s41526-023-00316-w [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2023 Aug 16;9(1):66. doi: 10.1038/s41526-023-00316-w.

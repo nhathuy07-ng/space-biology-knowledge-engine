@@ -1,0 +1,203 @@
+PMID- 38862494
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20240615
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Spatial multi-omics of human skin reveals KRAS and inflammatory responses to 
+      spaceflight.
+PG  - 4773
+LID - 10.1038/s41467-024-48625-2 [doi]
+LID - 4773
+AB  - Spaceflight can change metabolic, immunological, and biological homeostasis and 
+      cause skin rashes and irritation, yet the molecular basis remains unclear. To 
+      investigate the impact of short-duration spaceflight on the skin, we conducted 
+      skin biopsies on the Inspiration4 crew members before (L-44) and after (R + 1) 
+      flight. Leveraging multi-omics assays including GeoMx Digital Spatial Profiler, 
+      single-cell RNA/ATAC-seq, and metagenomics/metatranscriptomics, we assessed 
+      spatial gene expressions and associated microbial and immune changes across 95 
+      skin regions in four compartments: outer epidermis, inner epidermis, outer 
+      dermis, and vasculature. Post-flight samples showed significant up-regulation of 
+      genes related to inflammation and KRAS signaling across all skin regions. These 
+      spaceflight-associated changes mapped to specific cellular responses, including 
+      altered interferon responses, DNA damage, epithelial barrier disruptions, T-cell 
+      migration, and hindered regeneration were located primarily in outer tissue 
+      compartments. We also linked epithelial disruption to microbial shifts in skin 
+      swab and immune cell activity to PBMC single-cell data from the same crew and 
+      timepoints. Our findings present the inaugural collection and examination of 
+      astronaut skin, offering insights for future space missions and response 
+      countermeasures.
+CI  - (c) 2024. The Author(s).
+FAU - Park, Jiwoon
+AU  - Park J
+AUID- ORCID: 0000-0003-0045-1429
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Narayanan, S Anand
+AU  - Narayanan SA
+AD  - Department of Nutrition & Integrative Physiology, Florida State University, 
+      Tallahassee, FL, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AUID- ORCID: 0009-0009-7950-2866
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Ryon, Krista A
+AU  - Ryon KA
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Proszynski, Jacqueline
+AU  - Proszynski J
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Kleinman, Ashley
+AU  - Kleinman A
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Hirschberg, Jeremy Wain
+AU  - Hirschberg JW
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Granstein, Richard
+AU  - Granstein R
+AD  - Department of Dermatology, Weill Cornell Medicine, New York, NY, USA.
+FAU - Gurvitch, Justin
+AU  - Gurvitch J
+AUID- ORCID: 0000-0002-1277-4324
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Hudson, Briana M
+AU  - Hudson BM
+AD  - NanoString Technologies, Inc., Seattle, WA, USA.
+FAU - Rininger, Aric
+AU  - Rininger A
+AD  - NanoString Technologies, Inc., Seattle, WA, USA.
+FAU - Mullane, Sean
+AU  - Mullane S
+AD  - SpaceX, Hawthorne, CA, USA.
+FAU - Church, Sarah E
+AU  - Church SE
+AUID- ORCID: 0000-0002-7194-4282
+AD  - NanoString Technologies, Inc., Seattle, WA, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Church, George
+AU  - Church G
+AUID- ORCID: 0000-0001-6232-9969
+AD  - Department of Genetics, Harvard Medical School, Boston, MA, 02115, USA.
+AD  - Wyss Institute for Biologically Inspired Engineering, Harvard University, Boston, 
+      MA, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AUID- ORCID: 0000-0003-4643-531X
+AD  - Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, 
+      Cambridge, MA, USA.
+AD  - Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames 
+      Research Center, Moffett Field, CA, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - SpaceX, Hawthorne, CA, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - R01MH117406/U.S. Department of Health & Human Services | NIH | National Institute 
+      of Mental Health (NIMH)/
+GR  - NNX17AB26G/National Aeronautics and Space Administration (NASA)/
+GR  - P30 CA008748/CA/NCI NIH HHS/United States
+GR  - NNH18ZTT001N-FG2/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC22K0254/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - EC 3.6.5.2 (Proto-Oncogene Proteins p21(ras))
+RN  - 0 (KRAS protein, human)
+SB  - IM
+MH  - Humans
+MH  - *Space Flight
+MH  - *Skin/immunology/metabolism/pathology
+MH  - *Proto-Oncogene Proteins p21(ras)/genetics/metabolism
+MH  - *Inflammation/immunology/genetics/metabolism
+MH  - Male
+MH  - Single-Cell Analysis
+MH  - Adult
+MH  - Middle Aged
+MH  - Female
+MH  - Metagenomics/methods
+MH  - Gene Expression Profiling
+MH  - Multiomics
+PMC - PMC11166909
+COIS- C.E.M. is a scientific advisor of NanoString Inc. A.R., B.M.H., and S.E.C. are 
+      employees of NanoString Technologies, and J.M. and S.M. are employees of SpaceX. 
+      The remaining authors declare no competing or relevant interests.
+EDAT- 2024/06/12 00:41
+MHDA- 2024/06/12 00:42
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:15
+PHST- 2022/11/26 00:00 [received]
+PHST- 2024/04/26 00:00 [accepted]
+PHST- 2024/06/12 00:42 [medline]
+PHST- 2024/06/12 00:41 [pubmed]
+PHST- 2024/06/11 23:15 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-48625-2 [pii]
+AID - 48625 [pii]
+AID - 10.1038/s41467-024-48625-2 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4773. doi: 10.1038/s41467-024-48625-2.

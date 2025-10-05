@@ -1,0 +1,83 @@
+PMID- 21803898
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20111221
+LR  - 20211020
+IS  - 1098-5336 (Electronic)
+IS  - 0099-2240 (Print)
+IS  - 0099-2240 (Linking)
+VI  - 77
+IP  - 18
+DP  - 2011 Sep
+TI  - Induction of attachment-independent biofilm formation and repression of Hfq 
+      expression by low-fluid-shear culture of Staphylococcus aureus.
+PG  - 6368-78
+LID - 10.1128/AEM.00175-11 [doi]
+AB  - The opportunistic pathogen Staphylococcus aureus encounters a wide variety of 
+      fluid shear levels within the human host, and they may play a key role in 
+      dictating whether this organism adopts a commensal interaction with the host or 
+      transitions to cause disease. By using rotating-wall vessel bioreactors to create 
+      a physiologically relevant, low-fluid-shear environment, S. aureus was evaluated 
+      for cellular responses that could impact its colonization and virulence. S. 
+      aureus cells grown in a low-fluid-shear environment initiated a novel 
+      attachment-independent biofilm phenotype and were completely encased in 
+      extracellular polymeric substances. Compared to controls, low-shear-cultured 
+      cells displayed slower growth and repressed virulence characteristics, including 
+      decreased carotenoid production, increased susceptibility to oxidative stress, 
+      and reduced survival in whole blood. Transcriptional whole-genome microarray 
+      profiling suggested alterations in metabolic pathways. Further genetic expression 
+      analysis revealed downregulation of the RNA chaperone Hfq, which parallels 
+      low-fluid-shear responses of certain Gram-negative organisms. This is the first 
+      study to report an Hfq association with fluid shear in a Gram-positive organism, 
+      suggesting an evolutionarily conserved response to fluid shear among structurally 
+      diverse prokaryotes. Collectively, our results suggest S. aureus responds to a 
+      low-fluid-shear environment by initiating a biofilm/colonization phenotype with 
+      diminished virulence characteristics, which could lead to insight into key 
+      factors influencing the divergence between infection and colonization during the 
+      initial host-pathogen interaction.
+FAU - Castro, Sarah L
+AU  - Castro SL
+AD  - Department of Microbiology & Immunology, The University of Texas Medical Branch, 
+      Galveston, Texas 77555, USA.
+FAU - Nelman-Gonzalez, Mayra
+AU  - Nelman-Gonzalez M
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+FAU - Ott, C Mark
+AU  - Ott CM
+LA  - eng
+SI  - GEO/GSE28077
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20110729
+PL  - United States
+TA  - Appl Environ Microbiol
+JT  - Applied and environmental microbiology
+JID - 7605801
+RN  - 0 (Host Factor 1 Protein)
+RN  - 0 (Virulence Factors)
+SB  - IM
+MH  - Biofilms/*growth & development
+MH  - Bioreactors
+MH  - Gene Expression Profiling
+MH  - *Gene Expression Regulation, Bacterial
+MH  - Host Factor 1 Protein/*biosynthesis
+MH  - Microarray Analysis
+MH  - Staphylococcus aureus/genetics/growth & development/pathogenicity/*physiology
+MH  - Stress, Physiological
+MH  - Virulence Factors/biosynthesis
+PMC - PMC3187170
+EDAT- 2011/08/02 06:00
+MHDA- 2011/12/22 06:00
+PMCR- 2012/03/01
+CRDT- 2011/08/02 06:00
+PHST- 2011/08/02 06:00 [entrez]
+PHST- 2011/08/02 06:00 [pubmed]
+PHST- 2011/12/22 06:00 [medline]
+PHST- 2012/03/01 00:00 [pmc-release]
+AID - AEM.00175-11 [pii]
+AID - 0175-11 [pii]
+AID - 10.1128/AEM.00175-11 [doi]
+PST - ppublish
+SO  - Appl Environ Microbiol. 2011 Sep;77(18):6368-78. doi: 10.1128/AEM.00175-11. Epub 
+      2011 Jul 29.

@@ -1,0 +1,101 @@
+PMID- 30062101
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20201001
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 4
+DP  - 2018
+TI  - Cardiovascular progenitor cells cultured aboard the International Space Station 
+      exhibit altered developmental and functional properties.
+PG  - 13
+LID - 10.1038/s41526-018-0048-x [doi]
+LID - 13
+AB  - The heart and its cellular components are profoundly altered by missions to space 
+      and injury on Earth. Further research, however, is needed to characterize and 
+      address the molecular substrates of such changes. For this reason, neonatal and 
+      adult human cardiovascular progenitor cells (CPCs) were cultured aboard the 
+      International Space Station. Upon return to Earth, we measured changes in the 
+      expression of microRNAs and of genes related to mechanotransduction, 
+      cardiogenesis, cell cycling, DNA repair, and paracrine signaling. We additionally 
+      assessed endothelial-like tube formation, cell cycling, and migratory capacity of 
+      CPCs. Changes in microRNA expression were predicted to target extracellular 
+      matrix interactions and Hippo signaling in both neonatal and adult CPCs. Genes 
+      related to mechanotransduction (YAP1, RHOA) were downregulated, while the 
+      expression of cytoskeletal genes (VIM, NES, DES, LMNB2, LMNA), non-canonical Wnt 
+      ligands (WNT5A, WNT9A), and Wnt/calcium signaling molecules (PLCG1, PRKCA) was 
+      significantly elevated in neonatal CPCs. Increased mesendodermal gene expression 
+      along with decreased expression of mesodermal derivative markers (TNNT2, VWF, and 
+      RUNX2), reduced readiness to form endothelial-like tubes, and elevated expression 
+      of Bmp and Tbx genes, were observed in neonatal CPCs. Both neonatal and adult 
+      CPCs exhibited increased expression of DNA repair genes and paracrine factors, 
+      which was supported by enhanced migration. While spaceflight affects cytoskeletal 
+      organization and migration in neonatal and adult CPCs, only neonatal CPCs 
+      experienced increased expression of early developmental markers and an enhanced 
+      proliferative potential. Efforts to recapitulate the effects of spaceflight on 
+      Earth by regulating processes described herein may be a promising avenue for 
+      cardiac repair.
+FAU - Baio, Jonathan
+AU  - Baio J
+AD  - 1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA 
+      USA. ISNI: 0000 0000 9852 649X. GRID: grid.43582.38
+FAU - Martinez, Aida F
+AU  - Martinez AF
+AD  - 1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA 
+      USA. ISNI: 0000 0000 9852 649X. GRID: grid.43582.38
+FAU - Silva, Ivan
+AU  - Silva I
+AD  - 1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA 
+      USA. ISNI: 0000 0000 9852 649X. GRID: grid.43582.38
+FAU - Hoehn, Carla V
+AU  - Hoehn CV
+AD  - 2BioServe Space Technologies, University of Colorado Boulder, Boulder, CO USA. 
+      ISNI: 0000000096214564. GRID: grid.266190.a
+FAU - Countryman, Stephanie
+AU  - Countryman S
+AD  - 2BioServe Space Technologies, University of Colorado Boulder, Boulder, CO USA. 
+      ISNI: 0000000096214564. GRID: grid.266190.a
+FAU - Bailey, Leonard
+AU  - Bailey L
+AD  - 3Department of Cardiovascular and Thoracic Surgery, Loma Linda University, Loma 
+      Linda, CA USA. ISNI: 0000 0000 9852 649X. GRID: grid.43582.38
+FAU - Hasaniya, Nahidh
+AU  - Hasaniya N
+AD  - 3Department of Cardiovascular and Thoracic Surgery, Loma Linda University, Loma 
+      Linda, CA USA. ISNI: 0000 0000 9852 649X. GRID: grid.43582.38
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AUID- ORCID: 0000-0002-2915-9686
+AD  - 4Division of Biomedical Engineering Sciences, Department of Basic Sciences, Loma 
+      Linda University, Loma Linda, CA USA. ISNI: 0000 0000 9852 649X. GRID: 
+      grid.43582.38
+FAU - Kearns-Jonker, Mary
+AU  - Kearns-Jonker M
+AD  - 1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA 
+      USA. ISNI: 0000 0000 9852 649X. GRID: grid.43582.38
+LA  - eng
+PT  - Journal Article
+DEP - 20180726
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC6062551
+COIS- The authors declare no competing interests.
+EDAT- 2018/08/01 06:00
+MHDA- 2018/08/01 06:01
+PMCR- 2018/07/26
+CRDT- 2018/08/01 06:00
+PHST- 2017/10/03 00:00 [received]
+PHST- 2018/06/18 00:00 [revised]
+PHST- 2018/06/25 00:00 [accepted]
+PHST- 2018/08/01 06:00 [entrez]
+PHST- 2018/08/01 06:00 [pubmed]
+PHST- 2018/08/01 06:01 [medline]
+PHST- 2018/07/26 00:00 [pmc-release]
+AID - 48 [pii]
+AID - 10.1038/s41526-018-0048-x [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2018 Jul 26;4:13. doi: 10.1038/s41526-018-0048-x. eCollection 
+      2018.

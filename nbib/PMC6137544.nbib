@@ -1,0 +1,131 @@
+PMID- 26085131
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160115
+LR  - 20181113
+IS  - 1530-6860 (Electronic)
+IS  - 0892-6638 (Print)
+IS  - 0892-6638 (Linking)
+VI  - 29
+IP  - 10
+DP  - 2015 Oct
+TI  - Spaceflight impairs antigen-specific tolerance induction in vivo and increases 
+      inflammatory cytokines.
+PG  - 4122-32
+LID - 10.1096/fj.15-275073 [doi]
+AB  - The health risks of a dysregulated immune response during spaceflight are 
+      important to understand as plans emerge for humans to embark on long-term space 
+      travel to Mars. In this first-of-its-kind study, we used adoptive transfer of 
+      T-cell receptor transgenic OT-II CD4 T cells to track an in vivo antigen-specific 
+      immune response that was induced during the course of spaceflight. Experimental 
+      mice destined for spaceflight and mice that remained on the ground received 
+      transferred OT-II cells and cognate peptide stimulation with ovalbumin (OVA) 
+      323-339 plus the inflammatory adjuvant, monophosphoryl lipid A. Control mice in 
+      both flight and ground cohorts received monophosphoryl lipid A alone without 
+      additional OVA stimulation. Numbers of OT-II cells in flight mice treated with 
+      OVA were significantly increased by 2-fold compared with ground mice treated with 
+      OVA, suggesting that tolerance induction was impaired by spaceflight. Production 
+      of proinflammatory cytokines were significantly increased in flight compared with 
+      ground mice, including a 5-fold increase in IFN-gamma and a 10-fold increase in 
+      IL-17. This study is the first to show that immune tolerance may be impaired in 
+      spaceflight, leading to excessive inflammatory responses.
+CI  - (c) FASEB.
+FAU - Chang, Tammy T
+AU  - Chang TT
+AD  - *Department of Surgery and Department of Medicine, University of California, San 
+      Franscisco, San Francisco, California, USA; and Northern California Institute for 
+      Research and Education, San Francisco, California, USA tammy.chang@ucsf.edu.
+FAU - Spurlock, Sandra M
+AU  - Spurlock SM
+AD  - *Department of Surgery and Department of Medicine, University of California, San 
+      Franscisco, San Francisco, California, USA; and Northern California Institute for 
+      Research and Education, San Francisco, California, USA.
+FAU - Candelario, Tara Lynne T
+AU  - Candelario TL
+AD  - *Department of Surgery and Department of Medicine, University of California, San 
+      Franscisco, San Francisco, California, USA; and Northern California Institute for 
+      Research and Education, San Francisco, California, USA.
+FAU - Grenon, S Marlene
+AU  - Grenon SM
+AD  - *Department of Surgery and Department of Medicine, University of California, San 
+      Franscisco, San Francisco, California, USA; and Northern California Institute for 
+      Research and Education, San Francisco, California, USA.
+FAU - Hughes-Fulford, Millie
+AU  - Hughes-Fulford M
+AD  - *Department of Surgery and Department of Medicine, University of California, San 
+      Franscisco, San Francisco, California, USA; and Northern California Institute for 
+      Research and Education, San Francisco, California, USA.
+LA  - eng
+GR  - K08 DK093708/DK/NIDDK NIH HHS/United States
+GR  - K23 HL122446/HL/NHLBI NIH HHS/United States
+GR  - UH3 AG037628/AG/NIA NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20150617
+PL  - United States
+TA  - FASEB J
+JT  - FASEB journal : official publication of the Federation of American Societies for 
+      Experimental Biology
+JID - 8804484
+RN  - 0 (Adjuvants, Immunologic)
+RN  - 0 (Antigens)
+RN  - 0 (Cytokines)
+RN  - 0 (Inflammation Mediators)
+RN  - 0 (Interleukin-17)
+RN  - 0 (Lipid A)
+RN  - 0 (Receptors, Antigen, T-Cell)
+RN  - 82115-62-6 (Interferon-gamma)
+RN  - 9006-59-1 (Ovalbumin)
+RN  - MWC0ET1L2P (monophosphoryl lipid A)
+SB  - IM
+MH  - Adjuvants, Immunologic/pharmacology
+MH  - Adoptive Transfer
+MH  - Animals
+MH  - Antigens/*immunology/pharmacology
+MH  - CD4-Positive T-Lymphocytes/*immunology/metabolism
+MH  - Cell Division/drug effects/immunology
+MH  - Cells, Cultured
+MH  - Cytokines/*immunology/metabolism
+MH  - Female
+MH  - Flow Cytometry
+MH  - Immune Tolerance/drug effects/*immunology
+MH  - Inflammation Mediators/*immunology/metabolism
+MH  - Interferon-gamma/immunology/metabolism
+MH  - Interleukin-17/immunology/metabolism
+MH  - Lipid A/analogs & derivatives/immunology/pharmacology
+MH  - Mice, Congenic
+MH  - Mice, Inbred C57BL
+MH  - Ovalbumin/immunology/pharmacology
+MH  - Receptors, Antigen, T-Cell/immunology/metabolism
+MH  - *Space Flight
+MH  - Time Factors
+PMC - PMC6137544
+OTO - NOTNLM
+OT  - T-cell memory
+OT  - T-cell tolerance
+OT  - inflammation
+OT  - microgravity
+OT  - transgenic model
+COIS- This work was supported by U.S. National Aeronautics and Space Administration 
+      (NASA) Grant NNH07ZTT001N. The authors thank P. M. Dumars for science integration 
+      with NASA operations and S. Litherland (Sanford-Burnham Medical Research 
+      Institute, Orlando, FL, USA) for providing access their flow cytometer. The 
+      authors also thank S. Keating (Blood Systems Research Institute, San Francisco, 
+      CA, USA) for excellent technical assistance in processing the multiplex cytokine 
+      assays, Q. Tang and A. Abbas for thoughtful scientific feedback, and P. Derish 
+      for editorial work.
+EDAT- 2015/06/19 06:00
+MHDA- 2016/01/16 06:00
+PMCR- 2015/06/17
+CRDT- 2015/06/19 06:00
+PHST- 2015/05/08 00:00 [received]
+PHST- 2015/06/08 00:00 [accepted]
+PHST- 2015/06/19 06:00 [entrez]
+PHST- 2015/06/19 06:00 [pubmed]
+PHST- 2016/01/16 06:00 [medline]
+PHST- 2015/06/17 00:00 [pmc-release]
+AID - fj.15-275073 [pii]
+AID - FJ_275073 [pii]
+AID - 10.1096/fj.15-275073 [doi]
+PST - ppublish
+SO  - FASEB J. 2015 Oct;29(10):4122-32. doi: 10.1096/fj.15-275073. Epub 2015 Jun 17.

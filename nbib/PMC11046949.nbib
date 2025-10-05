@@ -1,0 +1,124 @@
+PMID- 38664855
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240426
+LR  - 20240513
+IS  - 1743-422X (Electronic)
+IS  - 1743-422X (Linking)
+VI  - 21
+IP  - 1
+DP  - 2024 Apr 25
+TI  - Antiviral screening of natural, anti-inflammatory compound library against 
+      African swine fever virus.
+PG  - 95
+LID - 10.1186/s12985-024-02374-2 [doi]
+LID - 95
+AB  - BACKGROUND: African swine fever virus (ASFV) is a major threat to pig production 
+      and the lack of effective vaccines underscores the need to develop robust 
+      antiviral countermeasures. Pathologically, a significant elevation in 
+      pro-inflammatory cytokine production is associated with ASFV infection in pigs 
+      and there is high interest in identifying dual-acting natural compounds that 
+      exhibit antiviral and anti-inflammatory activities. METHODS: Using the 
+      laboratory-adapted ASFV BA71V strain, we screened a library of 297 natural, 
+      anti-inflammatory compounds to identify promising candidates that protected Vero 
+      cells against virus-induced cytopathic effect (CPE). Virus yield reduction, 
+      virucidal, and cell cytotoxicity experiments were performed on positive hits and 
+      two lead compounds were further characterized in dose-dependent assays along with 
+      time-of-addition, time-of-removal, virus entry, and viral protein synthesis 
+      assays. The antiviral effects of the two lead compounds on mitigating virulent 
+      ASFV infection in porcine macrophages (PAMs) were also tested using similar 
+      methods, and the ability to inhibit pro-inflammatory cytokine production during 
+      virulent ASFV infection was assessed by enzyme-linked immunosorbent assay 
+      (ELISA). RESULTS: The screen identified five compounds that inhibited 
+      ASFV-induced CPE by greater than 50% and virus yield reduction experiments showed 
+      that two of these compounds, tetrandrine and berbamine, exhibited particularly 
+      high levels of anti-ASFV activity. Mechanistic analysis confirmed that both 
+      compounds potently inhibited early stages of ASFV infection and that the 
+      compounds also inhibited infection of PAMs by the virulent ASFV Arm/07 isolate. 
+      Importantly, during ASFV infection in PAM cells, both compounds markedly reduced 
+      the production of pro-inflammatory cytokines involved in disease pathogenesis 
+      while tetrandrine had a greater and more sustained anti-inflammatory effect than 
+      berbamine. CONCLUSIONS: Together, these findings support that dual-acting natural 
+      compounds with antiviral and anti-inflammatory properties hold promise as 
+      preventative and therapeutic agents to combat ASFV infection by simultaneously 
+      inhibiting viral replication and reducing virus-induced cytokine production.
+CI  - (c) 2024. The Author(s).
+FAU - Jackman, Joshua A
+AU  - Jackman JA
+AD  - School of Chemical Engineering and Translational Nanobioscience Research Center, 
+      Sungkyunkwan University, Suwon, 16419, Republic of Korea. jjackman@skku.edu.
+FAU - Hakobyan, Astghik
+AU  - Hakobyan A
+AD  - Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, 
+      Yerevan, Armenia.
+FAU - Grigoryan, Rafayela
+AU  - Grigoryan R
+AD  - Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, 
+      Yerevan, Armenia.
+FAU - Izmailyan, Roza
+AU  - Izmailyan R
+AD  - Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, 
+      Yerevan, Armenia.
+FAU - Elrod, Charles C
+AU  - Elrod CC
+AD  - Natural Biologics Inc, Newfield, NY, 14867, USA. cce1@cornell.edu.
+AD  - Department of Animal Science, Cornell University, Ithaca, NY, 14853, USA. 
+      cce1@cornell.edu.
+FAU - Zakaryan, Hovakim
+AU  - Zakaryan H
+AD  - Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, 
+      Yerevan, Armenia. h_zakaryan@mb.sci.am.
+LA  - eng
+GR  - 2020R1C1C1004385/National Research Foundation of Korea/
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20240425
+PL  - England
+TA  - Virol J
+JT  - Virology journal
+JID - 101231645
+RN  - 0 (Antiviral Agents)
+RN  - 0 (Anti-Inflammatory Agents)
+RN  - 0 (Biological Products)
+RN  - 0 (Cytokines)
+SB  - IM
+MH  - Animals
+MH  - *African Swine Fever Virus/drug effects/physiology
+MH  - *Antiviral Agents/pharmacology
+MH  - Swine
+MH  - *Anti-Inflammatory Agents/pharmacology
+MH  - Chlorocebus aethiops
+MH  - Vero Cells
+MH  - Macrophages/drug effects/virology/immunology
+MH  - African Swine Fever/virology
+MH  - Virus Replication/drug effects
+MH  - Biological Products/pharmacology
+MH  - Drug Evaluation, Preclinical
+MH  - Cytopathogenic Effect, Viral/drug effects
+MH  - Cytokines/metabolism
+MH  - Virus Internalization/drug effects
+PMC - PMC11046949
+OTO - NOTNLM
+OT  - African swine fever virus
+OT  - Anti-inflammatory
+OT  - Antiviral
+OT  - Cytokine production
+OT  - Screening
+COIS- CCE is employed by and JAJ serves as a board member of the company Natural 
+      Biologics Inc., which develops natural feed additives for animal health 
+      applications. The other authors declare that they have no competing interests.
+EDAT- 2024/04/26 00:52
+MHDA- 2024/04/26 07:25
+PMCR- 2024/04/25
+CRDT- 2024/04/25 23:58
+PHST- 2024/01/18 00:00 [received]
+PHST- 2024/04/21 00:00 [accepted]
+PHST- 2024/04/26 07:25 [medline]
+PHST- 2024/04/26 00:52 [pubmed]
+PHST- 2024/04/25 23:58 [entrez]
+PHST- 2024/04/25 00:00 [pmc-release]
+AID - 10.1186/s12985-024-02374-2 [pii]
+AID - 2374 [pii]
+AID - 10.1186/s12985-024-02374-2 [doi]
+PST - epublish
+SO  - Virol J. 2024 Apr 25;21(1):95. doi: 10.1186/s12985-024-02374-2.

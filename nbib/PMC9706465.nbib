@@ -1,0 +1,128 @@
+PMID- 35972350
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20221130
+LR  - 20240923
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 190
+IP  - 4
+DP  - 2022 Nov 28
+TI  - The vacuolar H+/Ca transporter CAX1 participates in submergence and anoxia stress 
+      responses.
+PG  - 2617-2636
+LID - 10.1093/plphys/kiac375 [doi]
+AB  - A plant's oxygen supply can vary from normal (normoxia) to total depletion 
+      (anoxia). Tolerance to anoxia is relevant to wetland species, rice (Oryza sativa) 
+      cultivation, and submergence tolerance of crops. Decoding and transmitting 
+      calcium (Ca) signals may be an important component to anoxia tolerance; however, 
+      the contribution of intracellular Ca transporters to this process is poorly 
+      understood. Four functional cation/proton exchangers (CAX1-4) in Arabidopsis 
+      (Arabidopsis thaliana) help regulate Ca homeostasis around the vacuole. Our 
+      results demonstrate that cax1 mutants are more tolerant to both anoxic conditions 
+      and submergence. Using phenotypic measurements, RNA-sequencing, and proteomic 
+      approaches, we identified cax1-mediated anoxia changes that phenocopy changes 
+      present in anoxia-tolerant crops: altered metabolic processes, diminished 
+      reactive oxygen species production post anoxia, and altered hormone signaling. 
+      Comparing wild-type and cax1 expressing genetically encoded Ca indicators 
+      demonstrated altered cytosolic Ca signals in cax1 during reoxygenation. 
+      Anoxia-induced Ca signals around the plant vacuole are involved in the control of 
+      numerous signaling events related to adaptation to low oxygen stress. This work 
+      suggests that cax1 anoxia response pathway could be engineered to circumvent the 
+      adverse effects of flooding that impair production agriculture.
+CI  - (c) American Society of Plant Biologists 2022. All rights reserved. For 
+      permissions, please email: journals.permissions@oup.com.
+FAU - Yang, Jian
+AU  - Yang J
+AUID- ORCID: 0000-0003-3281-8803
+AD  - Pediatrics-Nutrition, Children's Nutrition Research, Baylor College of Medicine, 
+      Houston, Texas 77030, USA.
+FAU - Mathew, Iny Elizebeth
+AU  - Mathew IE
+AUID- ORCID: 0000-0002-3996-3141
+AD  - Pediatrics-Nutrition, Children's Nutrition Research, Baylor College of Medicine, 
+      Houston, Texas 77030, USA.
+FAU - Rhein, Hormat
+AU  - Rhein H
+AUID- ORCID: 0000-0001-9878-6213
+AD  - Pediatrics-Nutrition, Children's Nutrition Research, Baylor College of Medicine, 
+      Houston, Texas 77030, USA.
+FAU - Barker, Richard
+AU  - Barker R
+AUID- ORCID: 0000-0001-5681-9857
+AD  - Department of Botany, Birge Hall, University of Wisconsin, Wisconsin, USA.
+FAU - Guo, Qi
+AU  - Guo Q
+AUID- ORCID: 0000-0002-3528-2533
+AD  - Southern Cross Plant Science, Southern Cross University, Lismore, New South 
+      Wales, Australia.
+FAU - Brunello, Luca
+AU  - Brunello L
+AUID- ORCID: 0000-0002-0284-3541
+AD  - Plant Lab, Institute of Life Sciences, Scuola Superiore Sant'Anna, San Giuliano 
+      Terme, Pisa, Italy.
+FAU - Loreti, Elena
+AU  - Loreti E
+AUID- ORCID: 0000-0002-5255-4983
+AD  - Institute of Agricultural Biology and Biotechnology, National Research Council, 
+      56124 Pisa, Italy.
+FAU - Barkla, Bronwyn J
+AU  - Barkla BJ
+AD  - Southern Cross Plant Science, Southern Cross University, Lismore, New South 
+      Wales, Australia.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Department of Botany, Birge Hall, University of Wisconsin, Wisconsin, USA.
+FAU - Perata, Pierdomenico
+AU  - Perata P
+AUID- ORCID: 0000-0001-9444-0610
+AD  - Plant Lab, Institute of Life Sciences, Scuola Superiore Sant'Anna, San Giuliano 
+      Terme, Pisa, Italy.
+FAU - Hirschi, Kendal D
+AU  - Hirschi KD
+AUID- ORCID: 0000-0001-6122-3222
+AD  - Pediatrics-Nutrition, Children's Nutrition Research, Baylor College of Medicine, 
+      Houston, Texas 77030, USA.
+LA  - eng
+GR  - R03 AI149201/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - SY7Q814VUP (Calcium)
+RN  - 0 (Antiporters)
+RN  - 0 (Protons)
+RN  - 0 (Cation Transport Proteins)
+RN  - S88TT14065 (Oxygen)
+SB  - IM
+MH  - Humans
+MH  - Vacuoles/metabolism
+MH  - Calcium/metabolism
+MH  - Antiporters/metabolism
+MH  - Protons
+MH  - Proteomics
+MH  - *Cation Transport Proteins/metabolism
+MH  - *Arabidopsis/metabolism
+MH  - Hypoxia/genetics/metabolism
+MH  - Oxygen/metabolism
+PMC - PMC9706465
+EDAT- 2022/08/17 06:00
+MHDA- 2022/12/01 06:00
+PMCR- 2023/08/16
+CRDT- 2022/08/16 10:05
+PHST- 2022/06/30 00:00 [received]
+PHST- 2022/07/17 00:00 [accepted]
+PHST- 2022/08/17 06:00 [pubmed]
+PHST- 2022/12/01 06:00 [medline]
+PHST- 2022/08/16 10:05 [entrez]
+PHST- 2023/08/16 00:00 [pmc-release]
+AID - 6668356 [pii]
+AID - kiac375 [pii]
+AID - 10.1093/plphys/kiac375 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2022 Nov 28;190(4):2617-2636. doi: 10.1093/plphys/kiac375.

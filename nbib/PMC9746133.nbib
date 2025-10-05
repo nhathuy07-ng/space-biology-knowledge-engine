@@ -1,0 +1,112 @@
+PMID- 36514162
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20221215
+LR  - 20250104
+IS  - 1474-760X (Electronic)
+IS  - 1474-7596 (Print)
+IS  - 1474-7596 (Linking)
+VI  - 23
+IP  - 1
+DP  - 2022 Dec 13
+TI  - Spatial omics technologies at multimodal and single cell/subcellular level.
+PG  - 256
+LID - 10.1186/s13059-022-02824-6 [doi]
+LID - 256
+AB  - Spatial omics technologies enable a deeper understanding of cellular 
+      organizations and interactions within a tissue of interest. These assays can 
+      identify specific compartments or regions in a tissue with differential 
+      transcript or protein abundance, delineate their interactions, and complement 
+      other methods in defining cellular phenotypes. A variety of spatial methodologies 
+      are being developed and commercialized; however, these techniques differ in 
+      spatial resolution, multiplexing capability, scale/throughput, and coverage. 
+      Here, we review the current and prospective landscape of single cell to 
+      subcellular resolution spatial omics technologies and analysis tools to provide a 
+      comprehensive picture for both research and clinical applications.
+CI  - (c) 2022. The Author(s).
+FAU - Park, Jiwoon
+AU  - Park J
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - Laboratory of Virology and Infectious Disease, The Rockefeller University, New 
+      York, NY, 10065, USA.
+FAU - Kim, Junbum
+AU  - Kim J
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Lewy, Tyler
+AU  - Lewy T
+AD  - Laboratory of Virology and Infectious Disease, The Rockefeller University, New 
+      York, NY, 10065, USA.
+FAU - Rice, Charles M
+AU  - Rice CM
+AD  - Laboratory of Virology and Infectious Disease, The Rockefeller University, New 
+      York, NY, 10065, USA.
+FAU - Elemento, Olivier
+AU  - Elemento O
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Caryl and Israel Englander Institute for Precision Medicine, Weill Cornell 
+      Medicine, New York, NY, USA.
+FAU - Rendeiro, Andre F
+AU  - Rendeiro AF
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Caryl and Israel Englander Institute for Precision Medicine, Weill Cornell 
+      Medicine, New York, NY, USA.
+AD  - CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences, 
+      Vienna, Austria.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, 
+      New York, NY, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, USA. chm2042@med.cornell.edu.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - T32 AI070084/AI/NIAID NIH HHS/United States
+GR  - R01 AI161444/AI/NIAID NIH HHS/United States
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - R01 AI158676/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Review
+DEP - 20221213
+PL  - England
+TA  - Genome Biol
+JT  - Genome biology
+JID - 100960660
+SB  - IM
+MH  - *Genomics/methods
+MH  - *Proteomics/methods
+MH  - Prospective Studies
+PMC - PMC9746133
+COIS- C.E.M. is a scientific advisor of NanoString Inc. O.E. is scientific advisor and 
+      equity holder in Freenome, Owkin, Volastra Therapeutics and OneThree Biotech. The 
+      remaining authors declare no competing or relevant interests.
+EDAT- 2022/12/14 06:00
+MHDA- 2022/12/16 06:00
+PMCR- 2022/12/13
+CRDT- 2022/12/13 23:58
+PHST- 2022/05/06 00:00 [received]
+PHST- 2022/11/29 00:00 [accepted]
+PHST- 2022/12/13 23:58 [entrez]
+PHST- 2022/12/14 06:00 [pubmed]
+PHST- 2022/12/16 06:00 [medline]
+PHST- 2022/12/13 00:00 [pmc-release]
+AID - 10.1186/s13059-022-02824-6 [pii]
+AID - 2824 [pii]
+AID - 10.1186/s13059-022-02824-6 [doi]
+PST - epublish
+SO  - Genome Biol. 2022 Dec 13;23(1):256. doi: 10.1186/s13059-022-02824-6.

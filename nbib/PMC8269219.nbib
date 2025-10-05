@@ -1,0 +1,206 @@
+PMID- 33947809
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210803
+IS  - 2379-5077 (Print)
+IS  - 2379-5077 (Electronic)
+IS  - 2379-5077 (Linking)
+VI  - 6
+IP  - 3
+DP  - 2021 May 4
+TI  - Correction for Vangay et al., "Microbiome Metadata Standards: Report of the 
+      National Microbiome Data Collaborative's Workshop and Follow-On Activities".
+LID - 10.1128/mSystems.00273-21 [doi]
+LID - e00273-21
+FAU - Vangay, Pajau
+AU  - Vangay P
+AUID- ORCID: 0000-0002-9231-0692
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Burgin, Josephine
+AU  - Burgin J
+AUID- ORCID: 0000-0002-9818-1094
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute, 
+      Wellcome Genome Campus, Hinxton, Cambridge, UK.
+FAU - Johnston, Anjanette
+AU  - Johnston A
+AD  - National Center for Biotechnology Information, National Library of Medicine, 
+      National Institutes of Health, Bethesda, Maryland, USA.
+FAU - Beck, Kristen L
+AU  - Beck KL
+AUID- ORCID: 0000-0002-4603-0235
+AD  - IBM Almaden Research Center, San Jose, California, USA.
+FAU - Berrios, Daniel C
+AU  - Berrios DC
+AUID- ORCID: 0000-0003-4312-9552
+AD  - NASA Ames Research Center, Moffett Field, California, USA.
+FAU - Blumberg, Kai
+AU  - Blumberg K
+AUID- ORCID: 0000-0002-3410-4655
+AD  - Biosystems Engineering Department, University of Arizona, Tucson, Arizona, USA.
+FAU - Canon, Shane
+AU  - Canon S
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Chain, Patrick
+AU  - Chain P
+AD  - Los Alamos National Laboratory, Los Alamos, New Mexico, USA.
+FAU - Chandonia, John-Marc
+AU  - Chandonia JM
+AUID- ORCID: 0000-0002-5153-9079
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Christianson, Danielle
+AU  - Christianson D
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - NASA Ames Research Center, Moffett Field, California, USA.
+FAU - Damerow, Joan
+AU  - Damerow J
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Duncan, William D
+AU  - Duncan WD
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Dundore-Arias, Jose Pablo
+AU  - Dundore-Arias JP
+AUID- ORCID: 0000-0002-4944-0125
+AD  - California State University, Monterey Bay, California, USA.
+FAU - Fagnan, Kjiersten
+AU  - Fagnan K
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AUID- ORCID: 0000-0002-4153-0249
+AD  - NASA Ames Research Center, Moffett Field, California, USA.
+FAU - Gibbons, Sean M
+AU  - Gibbons SM
+AUID- ORCID: 0000-0002-8724-7916
+AD  - Institute for Systems Biology, Seattle, Washington, USA.
+AD  - Department of Bioengineering, University of Washington, Seattle, Washington, USA.
+FAU - Hays, David
+AU  - Hays D
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Hervey, Judson
+AU  - Hervey J
+AUID- ORCID: 0000-0003-3285-6754
+AD  - Center for Bio/Molecular Science & Engineering, Naval Research Laboratory, 
+      Washington, DC, USA.
+FAU - Hu, Bin
+AU  - Hu B
+AUID- ORCID: 0000-0002-0278-8466
+AD  - Los Alamos National Laboratory, Los Alamos, New Mexico, USA.
+FAU - Hurwitz, Bonnie L
+AU  - Hurwitz BL
+AUID- ORCID: 0000-0001-8699-957X
+AD  - Biosystems Engineering Department, University of Arizona, Tucson, Arizona, USA.
+FAU - Jaiswal, Pankaj
+AU  - Jaiswal P
+AUID- ORCID: 0000-0002-1005-8383
+AD  - Department of Botany and Plant Pathology, Oregon State University, Corvallis, 
+      Oregon, USA.
+FAU - Joachimiak, Marcin P
+AU  - Joachimiak MP
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Kinkel, Linda
+AU  - Kinkel L
+AD  - Department of Plant Pathology, University of Minnesota, St. Paul, Minnesota, USA.
+FAU - Ladau, Joshua
+AU  - Ladau J
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Martin, Stanton L
+AU  - Martin SL
+AD  - Oak Ridge National Laboratory, Oak Ridge, Tennessee, USA.
+FAU - McCue, Lee Ann
+AU  - McCue LA
+AUID- ORCID: 0000-0003-4456-517X
+AD  - Pacific Northwest National Laboratory, Richland, Washington, USA.
+FAU - Miller, Kayd
+AU  - Miller K
+AUID- ORCID: 0000-0002-0798-6605
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Mouncey, Nigel
+AU  - Mouncey N
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Mungall, Chris
+AU  - Mungall C
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Pafilis, Evangelos
+AU  - Pafilis E
+AUID- ORCID: 0000-0001-5079-0125
+AD  - Institute of Marine Biology Biotechnology and Aquaculture, Hellenic Centre for 
+      Marine Research, Heraklion, Crete, Greece.
+FAU - Reddy, T B K
+AU  - Reddy TBK
+AUID- ORCID: 0000-0002-0871-5567
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Richardson, Lorna
+AU  - Richardson L
+AUID- ORCID: 0000-0002-3655-5660
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute, 
+      Wellcome Genome Campus, Hinxton, Cambridge, UK.
+FAU - Roux, Simon
+AU  - Roux S
+AUID- ORCID: 0000-0002-5831-5895
+AD  - Department of Energy Joint Genome Institute, Berkeley, California, USA.
+FAU - Schriml, Lynn M
+AU  - Schriml LM
+AD  - University of Maryland School of Medicine, Institute for Genome Sciences, 
+      Baltimore, Maryland, USA.
+FAU - Shaffer, Justin P
+AU  - Shaffer JP
+AUID- ORCID: 0000-0002-9371-6336
+AD  - Department of Pediatrics, School of Medicine, University of California, San 
+      Diego, California, USA.
+FAU - Sundaramurthi, Jagadish Chandrabose
+AU  - Sundaramurthi JC
+AUID- ORCID: 0000-0002-6670-9157
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Thompson, Luke R
+AU  - Thompson LR
+AUID- ORCID: 0000-0002-3911-1280
+AD  - Northern Gulf Institute, Mississippi State University, Mississippi State, 
+      Mississippi, USA.
+AD  - Ocean Chemistry and Ecosystems Division, Atlantic Oceanographic and 
+      Meteorological Laboratory, National Oceanic and Atmospheric Administration, 
+      Miami, Florida, USA.
+FAU - Timme, Ruth E
+AU  - Timme RE
+AUID- ORCID: 0000-0002-9705-5897
+AD  - US Food and Drug Administration, Center for Food Safety and Applied Nutrition, 
+      College Park, Maryland, USA.
+FAU - Zheng, Jie
+AU  - Zheng J
+AUID- ORCID: 0000-0002-2999-0103
+AD  - Department of Genetics, Perelman School of Medicine, University of Pennsylvania, 
+      Philadelphia, Pennsylvania, USA.
+FAU - Wood-Charlson, Elisha M
+AU  - Wood-Charlson EM
+AUID- ORCID: 0000-0001-9557-7715
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA.
+FAU - Eloe-Fadrosh, Emiley A
+AU  - Eloe-Fadrosh EA
+AUID- ORCID: 0000-0002-8162-1276
+AD  - Lawrence Berkeley National Laboratory, Berkeley, California, USA 
+      eaeloefadrosh@lbl.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Published Erratum
+DEP - 20210504
+PL  - United States
+TA  - mSystems
+JT  - mSystems
+JID - 101680636
+EFR - mSystems. 2021 Feb 23;6(1):e01194-20. doi: 10.1128/mSystems.01194-20. PMID: 
+      33622857
+PMC - PMC8269219
+EDAT- 2021/05/06 06:00
+MHDA- 2021/05/06 06:01
+PMCR- 2021/05/04
+CRDT- 2021/05/05 05:54
+PHST- 2021/05/05 05:54 [entrez]
+PHST- 2021/05/06 06:00 [pubmed]
+PHST- 2021/05/06 06:01 [medline]
+PHST- 2021/05/04 00:00 [pmc-release]
+AID - 6/3/e00273-21 [pii]
+AID - mSystems00273-21 [pii]
+AID - 10.1128/mSystems.00273-21 [doi]
+PST - epublish
+SO  - mSystems. 2021 May 4;6(3):e00273-21. doi: 10.1128/mSystems.00273-21.

@@ -1,0 +1,107 @@
+PMID- 30246146
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20201001
+IS  - 2379-5077 (Print)
+IS  - 2379-5077 (Electronic)
+IS  - 2379-5077 (Linking)
+VI  - 3
+IP  - 5
+DP  - 2018 Sep-Oct
+TI  - Characterization of Aspergillus niger Isolated from the International Space 
+      Station.
+LID - 10.1128/mSystems.00112-18 [doi]
+LID - e00112-18
+AB  - The initial characterization of the Aspergillus niger isolate JSC-093350089, 
+      collected from U.S. segment surfaces of the International Space Station (ISS), is 
+      reported, along with a comparison to the extensively studied strain ATCC 1015. 
+      Whole-genome sequencing of the ISS isolate enabled its phylogenetic placement 
+      within the A. niger/welwitschiae/lacticoffeatus clade and revealed that the 
+      genome of JSC-093350089 is within the observed genetic variance of other 
+      sequenced A. niger strains. The ISS isolate exhibited an increased rate of growth 
+      and pigment distribution compared to a terrestrial strain. Analysis of the 
+      isolate's proteome revealed significant differences in the molecular phenotype of 
+      JSC-093350089, including increased abundance of proteins involved in the A. niger 
+      starvation response, oxidative stress resistance, cell wall modulation, and 
+      nutrient acquisition. Together, these data reveal the existence of a distinct 
+      strain of A. niger on board the ISS and provide insight into the characteristics 
+      of melanized fungal species inhabiting spacecraft environments. IMPORTANCE A 
+      thorough understanding of how fungi respond and adapt to the various stimuli 
+      encountered during spaceflight presents many economic benefits and is imperative 
+      for the health of crew. As A. niger is a predominant ISS isolate frequently 
+      detected in built environments, studies of A. niger strains inhabiting closed 
+      systems may reveal information fundamental to the success of long-duration space 
+      missions. This investigation provides valuable insights into the adaptive 
+      mechanisms of fungi in extreme environments as well as countermeasures to 
+      eradicate unfavorable microbes. Further, it enhances understanding of 
+      host-microbe interactions in closed systems, which can help NASA's Human Research 
+      Program maintain a habitat healthy for crew during long-term manned space 
+      missions.
+FAU - Romsdahl, Jillian
+AU  - Romsdahl J
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, California, USA.
+FAU - Blachowicz, Adriana
+AU  - Blachowicz A
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, California, USA.
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+FAU - Chiang, Abby J
+AU  - Chiang AJ
+AD  - Department of Molecular Immunology, Beckman Research Institute of City of Hope, 
+      Duarte, California, USA.
+FAU - Singh, Nitin
+AU  - Singh N
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+FAU - Stajich, Jason E
+AU  - Stajich JE
+AUID- ORCID: 0000-0002-7591-0020
+AD  - Department of Microbiology and Plant Pathology and Institute of Integrative 
+      Genome Biology, University of California-Riverside, Riverside, California, USA.
+FAU - Kalkum, Markus
+AU  - Kalkum M
+AD  - Department of Molecular Immunology, Beckman Research Institute of City of Hope, 
+      Duarte, California, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, California, USA.
+AD  - Department of Chemistry, Dornsife College of Letters, Arts, and Sciences, 
+      University of Southern California, Los Angeles, California, USA.
+LA  - eng
+GR  - P30 CA033572/CA/NCI NIH HHS/United States
+GR  - S10 OD016290/OD/NIH HHS/United States
+PT  - Journal Article
+DEP - 20180918
+PL  - United States
+TA  - mSystems
+JT  - mSystems
+JID - 101680636
+PMC - PMC6143729
+OTO - NOTNLM
+OT  - Aspergillus niger
+OT  - International Space Station
+OT  - phylogenetic analysis
+OT  - proteomics
+EDAT- 2018/09/25 06:00
+MHDA- 2018/09/25 06:01
+PMCR- 2018/09/18
+CRDT- 2018/09/25 06:00
+PHST- 2018/07/02 00:00 [received]
+PHST- 2018/08/20 00:00 [accepted]
+PHST- 2018/09/25 06:00 [entrez]
+PHST- 2018/09/25 06:00 [pubmed]
+PHST- 2018/09/25 06:01 [medline]
+PHST- 2018/09/18 00:00 [pmc-release]
+AID - mSystems00112-18 [pii]
+AID - 10.1128/mSystems.00112-18 [doi]
+PST - epublish
+SO  - mSystems. 2018 Sep 18;3(5):e00112-18. doi: 10.1128/mSystems.00112-18. eCollection 
+      2018 Sep-Oct.

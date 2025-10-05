@@ -1,0 +1,104 @@
+PMID- 36431005
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20221213
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 11
+DP  - 2022 Nov 13
+TI  - Utilizing the KSC Fixation Tube to Conduct Human-Tended Plant Biology Experiments 
+      on a Suborbital Spaceflight.
+LID - 10.3390/life12111871 [doi]
+LID - 1871
+AB  - Suborbital spaceflights now enable human-tended research investigating short-term 
+      gravitational effects in biological systems, eliminating the need for complex 
+      automation. Here, we discuss a method utilizing KSC Fixation Tubes (KFTs) to both 
+      carry biology to suborbital space as well as fix that biology at certain stages 
+      of flight. Plants on support media were inserted into the sample side of KFTs 
+      preloaded with RNAlater in the fixation chamber. The KFTs were activated at 
+      various stages of a simulated flight to fix the plants. RNA-seq analysis 
+      conducted on tissue samples housed in KFTs, showed that plants behaved 
+      consistently in KFTs when compared to petri-plates. Over the time course, roots 
+      adjusted to hypoxia and leaves adjusted to changes in photosynthesis. These 
+      responses were due in part to the environment imposed by the encased triple 
+      containment of the KFTs, which is a requirement for flight in human spacecraft. 
+      While plants exhibited expected reproducible transcriptomic alteration over time 
+      in the KFTs, responses to clinorotation during the simulated flight suggest that 
+      transcriptomic responses to suborbital spaceflight can be examined using this 
+      approach.
+FAU - Haveman, Natasha J
+AU  - Haveman NJ
+AUID- ORCID: 0000-0001-7083-5925
+AD  - Department of Horticultural Sciences, University of Florida, 2550 Hull Road, 
+      Fifield Hall, Gainesville, FL 32611, USA.
+FAU - Zhou, Mingqi
+AU  - Zhou M
+AUID- ORCID: 0000-0002-4605-5467
+AD  - Department of Horticultural Sciences, University of Florida, 2550 Hull Road, 
+      Fifield Hall, Gainesville, FL 32611, USA.
+FAU - Callaham, Jordan
+AU  - Callaham J
+AD  - Department of Horticultural Sciences, University of Florida, 2550 Hull Road, 
+      Fifield Hall, Gainesville, FL 32611, USA.
+FAU - Strickland, Hunter F
+AU  - Strickland HF
+AD  - Department of Horticultural Sciences, University of Florida, 2550 Hull Road, 
+      Fifield Hall, Gainesville, FL 32611, USA.
+AD  - Plant Molecular and Cellular Biology Program, University of Florida, 2550 Hull 
+      Road, Fifield Hall, Gainesville, FL 32611, USA.
+FAU - Houze, Donald
+AU  - Houze D
+AD  - Aegis Aerospace Inc., Kennedy Space Center, Merritt Island, FL 32889, USA.
+FAU - Manning-Roach, Susan
+AU  - Manning-Roach S
+AD  - Aegis Aerospace Inc., Kennedy Space Center, Merritt Island, FL 32889, USA.
+FAU - Newsham, Gerard
+AU  - Newsham G
+AD  - Consolidated Safety Services, Inc., Merritt Island, FL 32953, USA.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AUID- ORCID: 0000-0003-2211-2604
+AD  - Department of Horticultural Sciences, University of Florida, 2550 Hull Road, 
+      Fifield Hall, Gainesville, FL 32611, USA.
+AD  - Interdisciplinary Center for Biotechnology Research, University of Florida, 2033 
+      Mowry Road, Gainesville, FL 32610, USA.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Department of Horticultural Sciences, University of Florida, 2550 Hull Road, 
+      Fifield Hall, Gainesville, FL 32611, USA.
+AD  - Office of Research, University of Florida, 1523 Union Rd, Grinter Hall, 
+      Gainesville, FL 32611, USA.
+LA  - eng
+GR  - 80NSSC18K1294/NASA Flight Opportunities and Biological and Physical Sciences/
+PT  - Journal Article
+DEP - 20221113
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9693084
+OTO - NOTNLM
+OT  - KSC fixation tubes
+OT  - RNA-seq
+OT  - arabidopsis
+OT  - suborbital space
+OT  - transcriptomics
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/11/27 06:00
+MHDA- 2022/11/27 06:01
+PMCR- 2022/11/13
+CRDT- 2022/11/26 01:21
+PHST- 2022/09/30 00:00 [received]
+PHST- 2022/10/31 00:00 [revised]
+PHST- 2022/11/09 00:00 [accepted]
+PHST- 2022/11/26 01:21 [entrez]
+PHST- 2022/11/27 06:00 [pubmed]
+PHST- 2022/11/27 06:01 [medline]
+PHST- 2022/11/13 00:00 [pmc-release]
+AID - life12111871 [pii]
+AID - life-12-01871 [pii]
+AID - 10.3390/life12111871 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Nov 13;12(11):1871. doi: 10.3390/life12111871.

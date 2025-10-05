@@ -1,0 +1,123 @@
+PMID- 37664111
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240924
+IS  - 1664-302X (Print)
+IS  - 1664-302X (Electronic)
+IS  - 1664-302X (Linking)
+VI  - 14
+DP  - 2023
+TI  - Reviewing the state of biosensors and lab-on-a- chip technologies: opportunities 
+      for extreme environments and space exploration.
+PG  - 1215529
+LID - 10.3389/fmicb.2023.1215529 [doi]
+LID - 1215529
+AB  - The space race is entering a new era of exploration, in which the number of 
+      robotic and human missions to various places in our solar system is rapidly 
+      increasing. Despite the recent advances in propulsion and life support 
+      technologies, there is a growing need to perform analytical measurements and 
+      laboratory experiments across diverse domains of science, while keeping low 
+      payload requirements. In this context, lab-on-a-chip nanobiosensors appear to be 
+      an emerging technology capable of revolutionizing space exploration, given their 
+      low footprint, high accuracy, and low payload requirements. To date, only some 
+      approaches for monitoring astronaut health in spacecraft environments have been 
+      reported. Although non-invasive molecular diagnostics, like lab-on-a-chip 
+      technology, are expected to improve the quality of long-term space missions, 
+      their application to monitor microbiological and environmental variables is 
+      rarely reported, even for analogous extreme environments on Earth. The 
+      possibility of evaluating the occurrence of unknown or unexpected species, 
+      identifying redox gradients relevant to microbial metabolism, or testing for 
+      specific possible biosignatures, will play a key role in the future of space 
+      microbiology. In this review, we will examine the current and potential roles of 
+      lab-on-a-chip technology in space exploration and in extreme environment 
+      investigation, reporting what has been tested so far, and clarifying the 
+      direction toward which the newly developed technologies of portable lab-on-a-chip 
+      sensors are heading for exploration in extreme environments and in space.
+CI  - Copyright (c) 2023 Cinti, Singh, Covone, Tonietti, Ricciardelli, Cordone, Iacono, 
+      Mazzoli, Moracci, Rotundi and Giovannelli.
+FAU - Cinti, Stefano
+AU  - Cinti S
+AD  - Department of Pharmacy, University of Naples Federico II, Naples, Italy.
+AD  - BAT Center-Interuniversity Center for Studies on Bioinspired Agro-Environmental 
+      Technology, University of Napoli Federico II, Naples, Italy.
+AD  - Bioelectronics Task Force at University of Naples Federico II, Naples, Italy.
+FAU - Singh, Sima
+AU  - Singh S
+AD  - Department of Pharmacy, University of Naples Federico II, Naples, Italy.
+FAU - Covone, Giovanni
+AU  - Covone G
+AD  - Department of Physics, University of Naples Federico II, Naples, Italy.
+FAU - Tonietti, Luca
+AU  - Tonietti L
+AD  - Department of Science and Technology, University of Naples Parthenope, Naples, 
+      Italy.
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+FAU - Ricciardelli, Annarita
+AU  - Ricciardelli A
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+FAU - Cordone, Angelina
+AU  - Cordone A
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+FAU - Iacono, Roberta
+AU  - Iacono R
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+FAU - Mazzoli, Arianna
+AU  - Mazzoli A
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+FAU - Moracci, Marco
+AU  - Moracci M
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+AD  - Task Force on Microbiome Studies, University of Naples Federico II, Naples, 
+      Italy.
+AD  - NBFC, National Biodiversity Future Center, Palermo, Italy.
+AD  - Institute of Biosciences and Bioresources, National Research Council of Italy, 
+      Naples, Italy.
+FAU - Rotundi, Alessandra
+AU  - Rotundi A
+AD  - Department of Science and Technology, University of Naples Parthenope, Naples, 
+      Italy.
+AD  - INAF-IAPS, Istituto di Astrofisica e Planetologie Spaziali, Rome, Italy.
+FAU - Giovannelli, Donato
+AU  - Giovannelli D
+AD  - Department of Biology, University of Naples Federico II, Naples, Italy.
+AD  - Task Force on Microbiome Studies, University of Naples Federico II, Naples, 
+      Italy.
+AD  - National Research Council-Institute of Marine Biological Resources and 
+      Biotechnologies-CNR-IRBIM, Ancona, Italy.
+AD  - Earth-Life Science Institute, Tokyo Institute of Technology, Tokyo, Japan.
+AD  - Marine Chemistry and Geochemistry Department, Woods Hole Oceanographic 
+      Institution, Woods Hole, MA, United States.
+AD  - Department of Marine and Coastal Science, Rutgers University, New Brunswick, NJ, 
+      United States.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20230817
+PL  - Switzerland
+TA  - Front Microbiol
+JT  - Frontiers in microbiology
+JID - 101548977
+PMC - PMC10470837
+OTO - NOTNLM
+OT  - biosensors
+OT  - extreme environment
+OT  - lab on chip
+OT  - point of care
+OT  - space exploration
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2023/09/04 06:42
+MHDA- 2023/09/04 06:43
+PMCR- 2023/08/17
+CRDT- 2023/09/04 05:10
+PHST- 2023/05/02 00:00 [received]
+PHST- 2023/07/31 00:00 [accepted]
+PHST- 2023/09/04 06:43 [medline]
+PHST- 2023/09/04 06:42 [pubmed]
+PHST- 2023/09/04 05:10 [entrez]
+PHST- 2023/08/17 00:00 [pmc-release]
+AID - 10.3389/fmicb.2023.1215529 [doi]
+PST - epublish
+SO  - Front Microbiol. 2023 Aug 17;14:1215529. doi: 10.3389/fmicb.2023.1215529. 
+      eCollection 2023.

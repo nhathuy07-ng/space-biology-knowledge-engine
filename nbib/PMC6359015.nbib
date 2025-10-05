@@ -1,0 +1,106 @@
+PMID- 30658467
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190501
+LR  - 20200225
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 20
+IP  - 2
+DP  - 2019 Jan 17
+TI  - HSFA2 Functions in the Physiological Adaptation of Undifferentiated Plant Cells 
+      to Spaceflight.
+LID - 10.3390/ijms20020390 [doi]
+LID - 390
+AB  - Heat Shock Factor A2 (HsfA2) is part of the Heat Shock Factor (HSF) network, and 
+      plays an essential role beyond heat shock in environmental stress responses and 
+      cellular homeostatic control. Arabidopsis thaliana cell cultures derived from 
+      wild type (WT) ecotype Col-0 and a knockout line deficient in the gene encoding 
+      HSFA2 (HSFA2 KO) were grown aboard the International Space Station (ISS) to 
+      ascertain whether the HSF network functions in the adaptation to the novel 
+      environment of spaceflight. Microarray gene expression data were analyzed using a 
+      two-part comparative approach. First, genes differentially expressed between the 
+      two environments (spaceflight to ground) were identified within the same 
+      genotype, which represented physiological adaptation to spaceflight. Second, gene 
+      expression profiles were compared between the two genotypes (HSFA2 KO to WT) 
+      within the same environment, which defined genes uniquely required by each 
+      genotype on the ground and in spaceflight-adapted states. Results showed that the 
+      endoplasmic reticulum (ER) stress and unfolded protein response (UPR) define the 
+      HSFA2 KO cells' physiological state irrespective of the environment, and likely 
+      resulted from a deficiency in the chaperone-mediated protein folding machinery in 
+      the mutant. Results further suggested that additional to its universal stress 
+      response role, HsfA2 also has specific roles in the physiological adaptation to 
+      spaceflight through cell wall remodeling, signal perception and transduction, and 
+      starch biosynthesis. Disabling HsfA2 altered the physiological state of the 
+      cells, and impacted the mechanisms induced to adapt to spaceflight, and 
+      identified HsfA2-dependent genes that are important to the adaption of wild type 
+      cells to spaceflight. Collectively these data indicate a non-thermal role for the 
+      HSF network in spaceflight adaptation.
+FAU - Zupanska, Agata K
+AU  - Zupanska AK
+AD  - Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, USA. zupanska@live.com.
+FAU - LeFrois, Collin
+AU  - LeFrois C
+AD  - Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, USA. clefrois@ufl.edu.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, USA. robferl@ufl.edu.
+AD  - Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL 32610, USA. robferl@ufl.edu.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AUID- ORCID: 0000-0003-2211-2604
+AD  - Horticultural Science Department, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, USA. alp@ufl.edu.
+LA  - eng
+GR  - NNX12AK80G and NNX12AN69G/National Aeronautics and Space Administration/
+PT  - Journal Article
+DEP - 20190117
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Heat Shock Transcription Factors)
+SB  - IM
+MH  - Adaptation, Biological/*genetics
+MH  - *Cell Differentiation/genetics
+MH  - Cells, Cultured
+MH  - Gene Expression Profiling
+MH  - Gene Expression Regulation, Plant
+MH  - Gene Knockout Techniques
+MH  - Genotype
+MH  - Heat Shock Transcription Factors/*genetics/metabolism
+MH  - Models, Biological
+MH  - Plant Cells/*metabolism/*radiation effects
+MH  - *Space Flight
+MH  - Weightlessness
+PMC - PMC6359015
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - heat shock
+OT  - microgravity
+OT  - plant cell culture
+OT  - spaceflight
+OT  - undifferentiated cells
+COIS- The authors declare no conflict of interest. The funders had no role in the 
+      design of the study; in the collection, analyses, or interpretation of data; in 
+      the writing of the manuscript, and in the decision to publish the results.
+EDAT- 2019/01/20 06:00
+MHDA- 2019/05/02 06:00
+PMCR- 2019/01/01
+CRDT- 2019/01/20 06:00
+PHST- 2018/11/21 00:00 [received]
+PHST- 2018/12/29 00:00 [revised]
+PHST- 2019/01/11 00:00 [accepted]
+PHST- 2019/01/20 06:00 [entrez]
+PHST- 2019/01/20 06:00 [pubmed]
+PHST- 2019/05/02 06:00 [medline]
+PHST- 2019/01/01 00:00 [pmc-release]
+AID - ijms20020390 [pii]
+AID - ijms-20-00390 [pii]
+AID - 10.3390/ijms20020390 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2019 Jan 17;20(2):390. doi: 10.3390/ijms20020390.

@@ -1,0 +1,75 @@
+PMID- 23698585
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20130806
+LR  - 20220318
+IS  - 1471-0080 (Electronic)
+IS  - 1471-0072 (Print)
+IS  - 1471-0072 (Linking)
+VI  - 14
+IP  - 6
+DP  - 2013 Jun
+TI  - Organization of the ER-Golgi interface for membrane traffic control.
+PG  - 382-92
+LID - 10.1038/nrm3588 [doi]
+AB  - Coat protein complex I (COPI) and COPII are required for bidirectional membrane 
+      trafficking between the endoplasmic reticulum (ER) and the Golgi. While these 
+      core coat machineries and other transport factors are highly conserved across 
+      species, high-resolution imaging studies indicate that the organization of the 
+      ER-Golgi interface is varied in eukaryotic cells. Regulation of COPII assembly, 
+      in some cases to manage distinct cellular cargo, is emerging as one important 
+      component in determining this structure. Comparison of the ER-Golgi interface 
+      across different systems, particularly mammalian and plant cells, reveals 
+      fundamental elements and distinct organization of this interface. A better 
+      understanding of how these interfaces are regulated to meet varying cellular 
+      secretory demands should provide key insights into the mechanisms that control 
+      efficient trafficking of proteins and lipids through the secretory pathway.
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AD  - DOE Plant Research Laboratory and Department of Plant Biology, Michigan State 
+      University, East Lansing, Michigan 48824, USA.
+FAU - Barlowe, Charles
+AU  - Barlowe C
+LA  - eng
+GR  - R01 GM052549/GM/NIGMS NIH HHS/United States
+GR  - R01 GM101038/GM/NIGMS NIH HHS/United States
+GR  - R37 GM052549/GM/NIGMS NIH HHS/United States
+GR  - R01 GM52549/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Review
+PL  - England
+TA  - Nat Rev Mol Cell Biol
+JT  - Nature reviews. Molecular cell biology
+JID - 100962782
+RN  - 0 (Coat Protein Complex I)
+SB  - IM
+CIN - Nat Rev Mol Cell Biol. 2014 Mar;15(3):1. doi: 10.1038/nrm3588-c2. PMID: 24496388
+CIN - Nat Rev Mol Cell Biol. 2014 Mar;15(3):1. doi: 10.1038/nrm3588-c1. PMID: 24496389
+MH  - Animals
+MH  - Biological Transport, Active/physiology
+MH  - COP-Coated Vesicles/metabolism
+MH  - Coat Protein Complex I/metabolism
+MH  - Endoplasmic Reticulum/*metabolism
+MH  - Golgi Apparatus/*metabolism
+MH  - Humans
+MH  - Intracellular Membranes/*metabolism
+MH  - Plant Cells/metabolism
+MH  - Plants
+PMC - PMC4064004
+MID - NIHMS581152
+COIS- Competing interests statement The authors declare no competing financial 
+      interests.
+EDAT- 2013/05/24 06:00
+MHDA- 2013/08/07 06:00
+PMCR- 2014/06/20
+CRDT- 2013/05/24 06:00
+PHST- 2013/05/24 06:00 [entrez]
+PHST- 2013/05/24 06:00 [pubmed]
+PHST- 2013/08/07 06:00 [medline]
+PHST- 2014/06/20 00:00 [pmc-release]
+AID - nrm3588 [pii]
+AID - 10.1038/nrm3588 [doi]
+PST - ppublish
+SO  - Nat Rev Mol Cell Biol. 2013 Jun;14(6):382-92. doi: 10.1038/nrm3588.

@@ -1,0 +1,88 @@
+PMID- 34575109
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20211001
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 11
+IP  - 9
+DP  - 2021 Sep 13
+TI  - Simulated Microgravity Promotes Horizontal Gene Transfer of Antimicrobial 
+      Resistance Genes between Bacterial Genera in the Absence of Antibiotic Selective 
+      Pressure.
+LID - 10.3390/life11090960 [doi]
+LID - 960
+AB  - Bacteria are able to adapt and survive in harsh and changing environments through 
+      many mechanisms, with one of them being horizontal gene transfer (HGT). This 
+      process is one of the leading culprits in the spread of antimicrobial resistance 
+      (AMR) within bacterial communities and could pose a significant health threat to 
+      astronauts if they fell ill, especially on long-duration space missions. In order 
+      to better understand the degree of HGT activity that could occur in space, 
+      biosafety level-2, donor and recipient bacteria were co-cultured under simulated 
+      microgravity (SMG) on Earth with concomitant 1G controls. Two AMR genes, 
+      bla(OXA-500) and ISAba1, from the donor Acinetobacter pittii, were tracked in 
+      four recipient strains of Staphylococcus aureus (which did not harbor those 
+      genes) using polymerase chain reaction. All four S. aureus strains that were 
+      co-cultured with A. pittii under SMG had a significantly higher number of 
+      isolates that were now bla(OXA-500)- and ISAba1-positive compared to growth at 
+      1G. The acquisition of these genes by the recipient induced a phenotypic change, 
+      as these isolates were now resistant to oxacillin, which they were previously 
+      susceptible to. This is a novel study, presenting, for the first time, increased 
+      HGT activity under SMG and the potential impact of the space environment in 
+      promoting increased gene dissemination within bacterial communities.
+FAU - Urbaniak, Camilla
+AU  - Urbaniak C
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 
+      91109, USA.
+AD  - ZIN Technologies Inc., Middleburg Heights, OH 44130, USA.
+FAU - Grams, Tristan
+AU  - Grams T
+AUID- ORCID: 0000-0002-2230-3745
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 
+      91109, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY 
+      10065, USA.
+AD  - The World Quant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY 10065, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 
+      91109, USA.
+LA  - eng
+GR  - 80NSSC21K0320/NASA Space Biology/
+PT  - Journal Article
+DEP - 20210913
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC8468678
+OTO - NOTNLM
+OT  - Acinetobacter pittii
+OT  - Staphylococcus aureus
+OT  - antimicrobial resistance
+OT  - high aspect ratio vessel (HARV)
+OT  - horizontal gene transfer
+OT  - simulated microgravity
+OT  - space environment
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/09/29 06:00
+MHDA- 2021/09/29 06:01
+PMCR- 2021/09/13
+CRDT- 2021/09/28 01:14
+PHST- 2021/08/24 00:00 [received]
+PHST- 2021/09/05 00:00 [revised]
+PHST- 2021/09/09 00:00 [accepted]
+PHST- 2021/09/28 01:14 [entrez]
+PHST- 2021/09/29 06:00 [pubmed]
+PHST- 2021/09/29 06:01 [medline]
+PHST- 2021/09/13 00:00 [pmc-release]
+AID - life11090960 [pii]
+AID - life-11-00960 [pii]
+AID - 10.3390/life11090960 [doi]
+PST - epublish
+SO  - Life (Basel). 2021 Sep 13;11(9):960. doi: 10.3390/life11090960.

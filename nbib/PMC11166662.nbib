@@ -1,0 +1,224 @@
+PMID- 38862509
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240924
+LR  - 20240924
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Collection of biospecimens from the inspiration4 mission establishes the 
+      standards for the space omics and medical atlas (SOMA).
+PG  - 4964
+LID - 10.1038/s41467-024-48806-z [doi]
+LID - 4964
+AB  - The SpaceX Inspiration4 mission provided a unique opportunity to study the impact 
+      of spaceflight on the human body. Biospecimen samples were collected from four 
+      crew members longitudinally before (Launch: L-92, L-44, L-3 days), during (Flight 
+      Day: FD1, FD2, FD3), and after (Return: R + 1, R + 45, R + 82, R + 194 days) 
+      spaceflight, spanning a total of 289 days across 2021-2022. The collection 
+      process included venous whole blood, capillary dried blood spot cards, saliva, 
+      urine, stool, body swabs, capsule swabs, SpaceX Dragon capsule HEPA filter, and 
+      skin biopsies. Venous whole blood was further processed to obtain aliquots of 
+      serum, plasma, extracellular vesicles and particles, and peripheral blood 
+      mononuclear cells. In total, 2,911 sample aliquots were shipped to our central 
+      lab at Weill Cornell Medicine for downstream assays and biobanking. This paper 
+      provides an overview of the extensive biospecimen collection and highlights their 
+      processing procedures and long-term biobanking techniques, facilitating future 
+      molecular tests and evaluations.As such, this study details a robust framework 
+      for obtaining and preserving high-quality human, microbial, and environmental 
+      samples for aerospace medicine in the Space Omics and Medical Atlas (SOMA) 
+      initiative, which can aid future human spaceflight and space biology experiments.
+CI  - (c) 2024. The Author(s).
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - BioAstra, Inc, New York, NY, USA.
+AD  - Center for STEM, University of Austin, Austin, TX, 78701, USA.
+FAU - Ryon, Krista
+AU  - Ryon K
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Klotz, Remi
+AU  - Klotz R
+AUID- ORCID: 0000-0003-2100-0635
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+AD  - Department of Pharmacology, University of Maryland School of Medicine, Baltimore, 
+      MD, 21201, USA.
+FAU - Ortiz, Veronica
+AU  - Ortiz V
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+FAU - Mullane, Sean
+AU  - Mullane S
+AD  - Space Exploration Technologies Corporation, Hawthorne, CA, USA.
+FAU - Schmidt, Julian C
+AU  - Schmidt JC
+AD  - Sovaris Aerospace, Boulder, Colorado, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, Colorado, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Najjar, Deena
+AU  - Najjar D
+AUID- ORCID: 0009-0009-7950-2866
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Matei, Irina
+AU  - Matei I
+AUID- ORCID: 0000-0002-5712-8430
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+FAU - Patras, Laura
+AU  - Patras L
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Department of Molecular Biology and Biotechnology, Center of Systems Biology, 
+      Biodiversity and Bioresources, Faculty of Biology and Geology, Babes-Bolyai 
+      University, Cluj-Napoca, Romania.
+FAU - Garcia Medina, J Sebastian
+AU  - Garcia Medina JS
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Kleinman, Ashley S
+AU  - Kleinman AS
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Wain Hirschberg, Jeremy
+AU  - Wain Hirschberg J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Proszynski, Jacqueline
+AU  - Proszynski J
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Narayanan, S Anand
+AU  - Narayanan SA
+AD  - Florida State University, College of Education, Health, and Human Sciences, 
+      Department of Health, Nutrition, and Food Sciences, Tallahassee, FL, USA.
+FAU - Schmidt, Caleb M
+AU  - Schmidt CM
+AD  - Sovaris Aerospace, Boulder, Colorado, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, Colorado, USA.
+AD  - Department of Systems Engineering, Colorado State University, Fort Collins, 
+      Colorado, USA.
+FAU - Afshin, Evan E
+AU  - Afshin EE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Innes, Lucinda
+AU  - Innes L
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA.
+FAU - Saldarriaga, Mateo Mejia
+AU  - Saldarriaga MM
+AD  - Hematology and Oncology Division, Weill Cornell Medicine, New York, NY, USA.
+FAU - Schmidt, Michael A
+AU  - Schmidt MA
+AD  - Sovaris Aerospace, Boulder, Colorado, USA.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, Colorado, USA.
+FAU - Granstein, Richard D
+AU  - Granstein RD
+AD  - Department of Dermatology, Weill Cornell Medicine, New York, NY, USA.
+FAU - Shirah, Bader
+AU  - Shirah B
+AUID- ORCID: 0000-0001-6493-2155
+AD  - Department of Neuroscience, King Faisal Specialist Hospital & Research Centre, 
+      Jeddah, Saudi Arabia.
+FAU - Yu, Min
+AU  - Yu M
+AD  - Department of Stem Cell Biology and Regenerative Medicine, Keck School of 
+      Medicine, University of Southern California, Los Angeles, CA, USA.
+AD  - Department of Pharmacology, University of Maryland School of Medicine, Baltimore, 
+      MD, 21201, USA.
+FAU - Lyden, David
+AU  - Lyden D
+AUID- ORCID: 0000-0003-0193-4131
+AD  - Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics 
+      and Cell and Developmental Biology, Drukier Institute for Children's Health, 
+      Weill Cornell Medicine, New York, NY, USA.
+AD  - Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA.
+FAU - Mateus, Jaime
+AU  - Mateus J
+AD  - Space Exploration Technologies Corporation, Hawthorne, CA, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell 
+      University, New York, NY, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. 
+      chm2042@med.cornell.edu.
+AD  - BioAstra, Inc, New York, NY, USA. chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, 10021, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - R01 ES032638/ES/NIEHS NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+DEP - 20240611
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+UOF - bioRxiv. 2023 May 02:2023.05.02.539108. doi: 10.1101/2023.05.02.539108. PMID: 
+      37205403
+MH  - *Specimen Handling/standards
+MH  - Humans
+MH  - *Space Flight
+MH  - *Biological Specimen Banks/standards
+MH  - Exobiology
+MH  - *Preservation, Biological/standards
+MH  - Metagenomics/standards
+PMC - PMC11166662
+COIS- CEM is co-Founder of Cosmica Biosciences. BTT is compensated for consulting with 
+      Seed Health and Enzymetrics Biosciences on microbiome study design and holds an 
+      ownership stake in the former. CMS, JCS, and MAS hold shares in Sovaris Holdings, 
+      LLC. MY is the founder and president of CanTraCer Biosciences Inc. Authors not 
+      listed here do not have competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:16
+PHST- 2023/05/02 00:00 [received]
+PHST- 2024/05/15 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:16 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41467-024-48806-z [pii]
+AID - 48806 [pii]
+AID - 10.1038/s41467-024-48806-z [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jun 11;15(1):4964. doi: 10.1038/s41467-024-48806-z.

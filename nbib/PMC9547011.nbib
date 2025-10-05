@@ -1,0 +1,91 @@
+PMID- 36207342
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20221011
+LR  - 20241121
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2022 Oct 7
+TI  - A multi-omics longitudinal study of the murine retinal response to chronic 
+      low-dose irradiation and simulated microgravity.
+PG  - 16825
+LID - 10.1038/s41598-022-19360-9 [doi]
+LID - 16825
+AB  - The space environment includes unique hazards like radiation and microgravity 
+      which can adversely affect biological systems. We assessed a multi-omics NASA 
+      GeneLab dataset where mice were hindlimb unloaded and/or gamma irradiated for 
+      21 days followed by retinal analysis at 7 days, 1 month or 4 months 
+      post-exposure. We compared time-matched epigenomic and transcriptomic retinal 
+      profiles resulting in a total of 4178 differentially methylated loci or regions, 
+      and 457 differentially expressed genes. Highest correlation in methylation 
+      difference was seen across different conditions at the same time point. 
+      Nucleotide metabolism biological processes were enriched in all groups with 
+      activation at 1 month and suppression at 7 days and 4 months. Genes and processes 
+      related to Notch and Wnt signaling showed alterations 4 months post-exposure. A 
+      total of 23 genes showed significant changes in methylation and expression 
+      compared to unexposed controls, including genes involved in retinal function and 
+      inflammatory response. This multi-omics analysis interrogates the epigenomic and 
+      transcriptomic impacts of radiation and hindlimb unloading on the retina in 
+      isolation and in combination and highlights important molecular mechanisms at 
+      different post-exposure stages.
+CI  - (c) 2022. The Author(s).
+FAU - Kothiyal, Prachi
+AU  - Kothiyal P
+AD  - Scimentis LLC, Statham, GA, 30666, USA. pkothiyal@symbioseq.com.
+FAU - Eley, Greg
+AU  - Eley G
+AD  - Scimentis LLC, Statham, GA, 30666, USA.
+FAU - Ilangovan, Hari
+AU  - Ilangovan H
+AD  - Science Applications International Corporation (SAIC), Reston, VA, 20190, USA.
+FAU - Hoadley, Katherine A
+AU  - Hoadley KA
+AD  - Department of Genetics, Lineberger Comprehensive Cancer Center, University of 
+      North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA.
+FAU - Elgart, S Robin
+AU  - Elgart SR
+AD  - University of Houston, Houston, TX, 77204, USA.
+FAU - Mao, Xiao W
+AU  - Mao XW
+AD  - Basic Sciences, Loma Linda University, Loma Linda, CA, 92350, USA.
+FAU - Eslami, Parastou
+AU  - Eslami P
+AD  - Universal Artificial Intelligence Inc., Boston, MA, 02130, USA.
+LA  - eng
+GR  - P30 ES010126/ES/NIEHS NIH HHS/United States
+GR  - NNX13AL97G/NASA/NASA/United States
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20221007
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+RN  - 0 (Nucleotides)
+SB  - IM
+MH  - Animals
+MH  - Hindlimb Suspension/physiology
+MH  - Longitudinal Studies
+MH  - Mice
+MH  - Nucleotides
+MH  - Retina
+MH  - *Weightlessness
+PMC - PMC9547011
+COIS- The authors declare no competing interests.
+EDAT- 2022/10/08 06:00
+MHDA- 2022/10/12 06:00
+PMCR- 2022/10/07
+CRDT- 2022/10/07 23:19
+PHST- 2022/04/12 00:00 [received]
+PHST- 2022/08/29 00:00 [accepted]
+PHST- 2022/10/07 23:19 [entrez]
+PHST- 2022/10/08 06:00 [pubmed]
+PHST- 2022/10/12 06:00 [medline]
+PHST- 2022/10/07 00:00 [pmc-release]
+AID - 10.1038/s41598-022-19360-9 [pii]
+AID - 19360 [pii]
+AID - 10.1038/s41598-022-19360-9 [doi]
+PST - epublish
+SO  - Sci Rep. 2022 Oct 7;12(1):16825. doi: 10.1038/s41598-022-19360-9.

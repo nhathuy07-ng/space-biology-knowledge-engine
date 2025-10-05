@@ -1,0 +1,119 @@
+PMID- 35252734
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240923
+IS  - 2470-1343 (Electronic)
+IS  - 2470-1343 (Linking)
+VI  - 7
+IP  - 9
+DP  - 2022 Mar 8
+TI  - Blocking SARS-CoV-2 Delta Variant (B.1.617.2) Spike Protein Receptor-Binding 
+      Domain Binding with the ACE2 Receptor of the Host Cell and Inhibiting Virus 
+      Infections Using Human Host Defense Peptide-Conjugated Graphene Quantum Dots.
+PG  - 8150-8157
+LID - 10.1021/acsomega.2c00113 [doi]
+AB  - The emergence of double mutation delta (B.1.617.2) variants has dropped vaccine 
+      effectiveness against SARS-CoV-2 infection. Although COVID-19 is responsible for 
+      more than 5.4 M deaths till now, more than 40% of infected individuals are 
+      asymptomatic carriers as the immune system of the human body can control the 
+      SARS-CoV-2 infection. Herein, we report for the first time that human host 
+      defense neutrophil alpha-defensin HNP1 and human cathelicidin LL-37 
+      peptide-conjugated graphene quantum dots (GQDs) have the capability to prevent 
+      the delta variant virus entry into the host cells via blocking SARS-CoV-2 delta 
+      variant (B.1.617.2) spike protein receptor-binding domain (RBD) binding with host 
+      cells' angiotensin converting enzyme 2 (ACE2). Experimental data shows that due 
+      to the binding between the delta variant spike protein RBD and bioconjugate GQDs, 
+      in the presence of the delta variant spike protein, the fluorescence signal from 
+      GQDs quenched abruptly. Experimental quenching data shows a nonlinear 
+      Stern-Volmer quenching profile, which indicates multiple binding sites. Using the 
+      modified Hill equation, we have determined n = 2.6 and the effective binding 
+      affinity 9 nM, which is comparable with the ACE2-spike protein binding affinity 
+      (8 nM). Using the alpha, beta, and gamma variant spike-RBD, experimental data 
+      shows that the binding affinity for the delta B.1.617.2 variant is higher than 
+      those for the other variants. Further investigation using the HEK293T-human ACE2 
+      cell line indicates that peptide-conjugated GQDs have the capability for 
+      completely inhibiting the entry of delta variant SARS-CoV-2 pseudovirions into 
+      host cells via blocking the ACE2-spike protein binding. Experimental data shows 
+      that the inhibition efficiency for LL-37 peptide- and HNP1 peptide-attached GQDs 
+      are much higher than that of only one type of peptide-attached GQDs.
+CI  - (c) 2022 The Authors. Published by American Chemical Society.
+FAU - Pramanik, Avijit
+AU  - Pramanik A
+AUID- ORCID: 0000-0002-4623-2099
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Sharma, Poonam C
+AU  - Sharma PC
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, Mississippi 39216, United States.
+FAU - Patibandla, Shamily
+AU  - Patibandla S
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Gao, Ye
+AU  - Gao Y
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Ruppa-Kasani, Vinod
+AU  - Ruppa-Kasani V
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Goli, Jagruti
+AU  - Goli J
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Kumar, Animesh
+AU  - Kumar A
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Chatterjee, Abhirup
+AU  - Chatterjee A
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Sinha, Sudarson Sekhar
+AU  - Sinha SS
+AUID- ORCID: 0000-0002-0831-2338
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+FAU - Bates, John T
+AU  - Bates JT
+AUID- ORCID: 0000-0001-5545-6871
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, Mississippi 39216, United States.
+FAU - Bierdeman, Michael A
+AU  - Bierdeman MA
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, Mississippi 39216, United States.
+FAU - Tandon, Ritesh
+AU  - Tandon R
+AD  - Department of Microbiology and Immunology, University of Mississippi Medical 
+      Center, Jackson, Mississippi 39216, United States.
+FAU - Ray, Paresh Chandra
+AU  - Ray PC
+AUID- ORCID: 0000-0001-5398-9930
+AD  - Department of Chemistry and Biochemistry, Jackson State University, Jackson, 
+      Mississippi 39217, United States.
+LA  - eng
+GR  - U54 MD015929/MD/NIMHD NIH HHS/United States
+PT  - Journal Article
+DEP - 20220222
+PL  - United States
+TA  - ACS Omega
+JT  - ACS omega
+JID - 101691658
+PMC - PMC8886715
+COIS- The authors declare no competing financial interest.
+EDAT- 2022/03/08 06:00
+MHDA- 2022/03/08 06:01
+PMCR- 2022/02/22
+CRDT- 2022/03/07 06:09
+PHST- 2022/01/06 00:00 [received]
+PHST- 2022/02/01 00:00 [accepted]
+PHST- 2022/03/07 06:09 [entrez]
+PHST- 2022/03/08 06:00 [pubmed]
+PHST- 2022/03/08 06:01 [medline]
+PHST- 2022/02/22 00:00 [pmc-release]
+AID - 10.1021/acsomega.2c00113 [doi]
+PST - epublish
+SO  - ACS Omega. 2022 Feb 22;7(9):8150-8157. doi: 10.1021/acsomega.2c00113. eCollection 
+      2022 Mar 8.

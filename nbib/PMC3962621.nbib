@@ -1,0 +1,133 @@
+PMID- 24477538
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20140526
+LR  - 20211021
+IS  - 1522-1490 (Electronic)
+IS  - 0363-6119 (Print)
+IS  - 0363-6119 (Linking)
+VI  - 306
+IP  - 7
+DP  - 2014 Apr 1
+TI  - EUK-134 ameliorates nNOSmu translocation and skeletal muscle fiber atrophy during 
+      short-term mechanical unloading.
+PG  - R470-82
+LID - 10.1152/ajpregu.00371.2013 [doi]
+AB  - Reduced mechanical loading during bedrest, spaceflight, and casting, causes rapid 
+      morphological changes in skeletal muscle: fiber atrophy and reduction of 
+      slow-twitch fibers. An emerging signaling event in response to unloading is the 
+      translocation of neuronal nitric oxide synthase (nNOSmu) from the sarcolemma to 
+      the cytosol. We used EUK-134, a cell-permeable mimetic of superoxide dismutase 
+      and catalase, to test the role of redox signaling in nNOSmu translocation and 
+      muscle fiber atrophy as a result of short-term (54 h) hindlimb unloading. 
+      Fischer-344 rats were divided into ambulatory control, hindlimb-unloaded (HU), 
+      and hindlimb-unloaded + EUK-134 (HU-EUK) groups. EUK-134 mitigated the 
+      unloading-induced phenotype, including muscle fiber atrophy and muscle fiber-type 
+      shift from slow to fast. nNOSmu immunolocalization at the sarcolemma of the soleus 
+      was reduced with HU, while nNOSmu protein content in the cytosol increased with 
+      unloading. Translocation of nNOS from the sarcolemma to cytosol was virtually 
+      abolished by EUK-134. EUK-134 also mitigated dephosphorylation at Thr-32 of 
+      FoxO3a during HU. Hindlimb unloading elevated oxidative stress (4-hydroxynonenal) 
+      and increased sarcolemmal localization of Nox2 subunits gp91phox (Nox2) and 
+      p47phox, effects normalized by EUK-134. Thus, our findings are consistent with 
+      the hypothesis that oxidative stress triggers nNOSmu translocation from the 
+      sarcolemma and FoxO3a dephosphorylation as an early event during mechanical 
+      unloading. Thus, redox signaling may serve as a biological switch for nNOS to 
+      initiate morphological changes in skeletal muscle fibers.
+FAU - Lawler, John M
+AU  - Lawler JM
+AD  - Redox Biology and Cell Signaling Laboratory, Department of Health and 
+      Kinesiology, Texas A&M University, College Station, Texas;
+FAU - Kunst, Mary
+AU  - Kunst M
+FAU - Hord, Jeff M
+AU  - Hord JM
+FAU - Lee, Yang
+AU  - Lee Y
+FAU - Joshi, Kumar
+AU  - Joshi K
+FAU - Botchlett, Rachel E
+AU  - Botchlett RE
+FAU - Ramirez, Angelo
+AU  - Ramirez A
+FAU - Martinez, Daniel A
+AU  - Martinez DA
+LA  - eng
+GR  - AR-054084/AR/NIAMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20140129
+PL  - United States
+TA  - Am J Physiol Regul Integr Comp Physiol
+JT  - American journal of physiology. Regulatory, integrative and comparative 
+      physiology
+JID - 100901230
+RN  - 0 (Aldehydes)
+RN  - 0 (Antioxidants)
+RN  - 0 (EUK-134)
+RN  - 0 (FOXO3 protein, rat)
+RN  - 0 (Forkhead Box Protein O3)
+RN  - 0 (Forkhead Transcription Factors)
+RN  - 0 (Membrane Glycoproteins)
+RN  - 0 (Organometallic Compounds)
+RN  - 0 (Salicylates)
+RN  - EC 1.14.13.39 (Nitric Oxide Synthase Type I)
+RN  - EC 1.14.13.39 (Nos1 protein, rat)
+RN  - EC 1.6.3.- (Cybb protein, rat)
+RN  - EC 1.6.3.- (NADPH Oxidase 2)
+RN  - EC 1.6.3.- (NADPH Oxidases)
+RN  - EC 1.6.3.1 (neutrophil cytosolic factor 1)
+RN  - K1CVM13F96 (4-hydroxy-2-nonenal)
+SB  - IM
+MH  - Aldehydes/metabolism
+MH  - Animals
+MH  - Antioxidants/*pharmacology
+MH  - Cytosol/drug effects/enzymology
+MH  - Disease Models, Animal
+MH  - Forkhead Box Protein O3
+MH  - Forkhead Transcription Factors/metabolism
+MH  - *Hindlimb Suspension
+MH  - Membrane Glycoproteins/metabolism
+MH  - Muscle Fibers, Fast-Twitch/drug effects/enzymology/pathology
+MH  - Muscle Fibers, Skeletal/*drug effects/enzymology/pathology
+MH  - Muscle Fibers, Slow-Twitch/drug effects/enzymology/pathology
+MH  - Muscular Atrophy/enzymology/pathology/*prevention & control
+MH  - NADPH Oxidase 2
+MH  - NADPH Oxidases/metabolism
+MH  - Nitric Oxide Synthase Type I/*metabolism
+MH  - Organometallic Compounds/*pharmacology
+MH  - Oxidation-Reduction
+MH  - Oxidative Stress/drug effects
+MH  - Phenotype
+MH  - Phosphorylation
+MH  - Protein Transport
+MH  - Rats
+MH  - Rats, Inbred F344
+MH  - Salicylates/*pharmacology
+MH  - Sarcolemma/drug effects/enzymology
+MH  - Signal Transduction/drug effects
+MH  - Time Factors
+PMC - PMC3962621
+OTO - NOTNLM
+OT  - FoxO3a
+OT  - atrophy
+OT  - disuse
+OT  - nNOS
+OT  - oxidative stress
+OT  - skeletal muscle
+EDAT- 2014/01/31 06:00
+MHDA- 2014/05/27 06:00
+PMCR- 2015/04/01
+CRDT- 2014/01/31 06:00
+PHST- 2014/01/31 06:00 [entrez]
+PHST- 2014/01/31 06:00 [pubmed]
+PHST- 2014/05/27 06:00 [medline]
+PHST- 2015/04/01 00:00 [pmc-release]
+AID - ajpregu.00371.2013 [pii]
+AID - R-00371-2013 [pii]
+AID - 10.1152/ajpregu.00371.2013 [doi]
+PST - ppublish
+SO  - Am J Physiol Regul Integr Comp Physiol. 2014 Apr 1;306(7):R470-82. doi: 
+      10.1152/ajpregu.00371.2013. Epub 2014 Jan 29.

@@ -1,0 +1,216 @@
+PMID- 33242417
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210519
+LR  - 20211126
+IS  - 1097-4172 (Electronic)
+IS  - 0092-8674 (Print)
+IS  - 0092-8674 (Linking)
+VI  - 183
+IP  - 5
+DP  - 2020 Nov 25
+TI  - Comprehensive Multi-omics Analysis Reveals Mitochondrial Stress as a Central 
+      Biological Hub for Spaceflight Impact.
+PG  - 1185-1201.e20
+LID - S0092-8674(20)31461-6 [pii]
+LID - 10.1016/j.cell.2020.11.002 [doi]
+AB  - Spaceflight is known to impose changes on human physiology with unknown molecular 
+      etiologies. To reveal these causes, we used a multi-omics, systems biology 
+      analytical approach using biomedical profiles from fifty-nine astronauts and data 
+      from NASA's GeneLab derived from hundreds of samples flown in space to determine 
+      transcriptomic, proteomic, metabolomic, and epigenetic responses to spaceflight. 
+      Overall pathway analyses on the multi-omics datasets showed significant 
+      enrichment for mitochondrial processes, as well as innate immunity, chronic 
+      inflammation, cell cycle, circadian rhythm, and olfactory functions. Importantly, 
+      NASA's Twin Study provided a platform to confirm several of our principal 
+      findings. Evidence of altered mitochondrial function and DNA damage was also 
+      found in the urine and blood metabolic data compiled from the astronaut cohort 
+      and NASA Twin Study data, indicating mitochondrial stress as a consistent 
+      phenotype of spaceflight.
+CI  - Copyright (c) 2020 Elsevier Inc. All rights reserved.
+FAU - da Silveira, Willian A
+AU  - da Silveira WA
+AD  - Queens University Belfast, Belfast BT9 5DL, UK.
+FAU - Fazelinia, Hossein
+AU  - Fazelinia H
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Rosenthal, Sara Brin
+AU  - Rosenthal SB
+AD  - University of California San Diego, La Jolla, CA 92093, USA.
+FAU - Laiakis, Evagelia C
+AU  - Laiakis EC
+AD  - Georgetown University Medical Center, Washington D.C. 20057, USA.
+FAU - Kim, Man S
+AU  - Kim MS
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AD  - Weill Cornell Medical College, New York, NY 10065, USA.
+FAU - Kidane, Yared
+AU  - Kidane Y
+AD  - Texas Scottish Rite Hospital for Children, Dallas, TX 75219, USA.
+FAU - Rathi, Komal S
+AU  - Rathi KS
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Smith, Scott M
+AU  - Smith SM
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA.
+FAU - Stear, Benjamin
+AU  - Stear B
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Ying, Yue
+AU  - Ying Y
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Zhang, Yuanchao
+AU  - Zhang Y
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Weill Cornell Medical College, New York, NY 10065, USA.
+FAU - Zanello, Susana
+AU  - Zanello S
+AD  - imec USA, Kissimmee, FL 34744, USA.
+FAU - Crucian, Brian
+AU  - Crucian B
+AD  - NASA Johnson Space Center, Houston, TX 77058, USA.
+FAU - Wang, Dong
+AU  - Wang D
+AD  - University of California San Francisco, San Francisco, CA 94115, USA.
+FAU - Nugent, Adrienne
+AU  - Nugent A
+AD  - Hampton University, Hampton, VA 23669, USA.
+FAU - Costa, Helio A
+AU  - Costa HA
+AD  - Stanford University, Stanford, CA 94305, USA.
+FAU - Zwart, Sara R
+AU  - Zwart SR
+AD  - University of Texas Medical Branch, Galveston, TX 77555, USA.
+FAU - Schrepfer, Sonja
+AU  - Schrepfer S
+AD  - University of California San Francisco, San Francisco, CA 94115, USA.
+FAU - Elworth, R A Leo
+AU  - Elworth RAL
+AD  - Rice University, Houston, TX 77005, USA.
+FAU - Sapoval, Nicolae
+AU  - Sapoval N
+AD  - Rice University, Houston, TX 77005, USA.
+FAU - Treangen, Todd
+AU  - Treangen T
+AD  - Rice University, Houston, TX 77005, USA.
+FAU - MacKay, Matthew
+AU  - MacKay M
+AD  - Weill Cornell Medical College, New York, NY 10065, USA.
+FAU - Gokhale, Nandan S
+AU  - Gokhale NS
+AD  - Duke University Medical Center, Durham, NC 27710, USA.
+FAU - Horner, Stacy M
+AU  - Horner SM
+AD  - Duke University Medical Center, Durham, NC 27710, USA.
+FAU - Singh, Larry N
+AU  - Singh LN
+AD  - Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA 19104, USA.
+FAU - Wallace, Douglas C
+AU  - Wallace DC
+AD  - Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of 
+      Philadelphia, Philadelphia, PA 19104, USA; Perelman School of Medicine, 
+      University of Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Willey, Jeffrey S
+AU  - Willey JS
+AD  - Wake Forest School of Medicine, Winston-Salem, NC 27101, USA.
+FAU - Schisler, Jonathan C
+AU  - Schisler JC
+AD  - The University of North Carolina at Chapel Hill, NC 27599, USA.
+FAU - Meller, Robert
+AU  - Meller R
+AD  - Morehouse School of Medicine, Atlanta, GA 30310, USA.
+FAU - McDonald, J Tyson
+AU  - McDonald JT
+AD  - Georgetown University Medical Center, Washington D.C. 20057, USA.
+FAU - Fisch, Kathleen M
+AU  - Fisch KM
+AD  - University of California San Diego, La Jolla, CA 92093, USA.
+FAU - Hardiman, Gary
+AU  - Hardiman G
+AD  - Queens University Belfast, Belfast BT9 5DL, UK; Medical University of South 
+      Carolina, Charleston, SC 29425, USA.
+FAU - Taylor, Deanne
+AU  - Taylor D
+AD  - The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA; Center for 
+      Mitochondrial and Epigenomic Medicine, Children's Hospital of Philadelphia, 
+      Philadelphia, PA 19104, USA; Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Weill Cornell Medical College, New York, NY 10065, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Beheshti, Afshin
+AU  - Beheshti A
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA. Electronic address: 
+      afshin.beheshti@nasa.gov.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - NNX14AH50G/NASA/NASA/United States
+GR  - R01 AG066710/AG/NIA NIH HHS/United States
+GR  - UL1 TR001442/TR/NCATS NIH HHS/United States
+GR  - U54 MD010706/MD/NIMHD NIH HHS/United States
+GR  - NNX17AB26G/NASA/NASA/United States
+GR  - P30 CA051008/CA/NCI NIH HHS/United States
+GR  - U01 DA045300/DA/NIDA NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - United States
+TA  - Cell
+JT  - Cell
+JID - 0413066
+SB  - IM
+MH  - Animals
+MH  - Circadian Rhythm
+MH  - Extracellular Matrix/metabolism
+MH  - *Genomics
+MH  - Humans
+MH  - Immunity, Innate
+MH  - Lipid Metabolism
+MH  - Metabolic Flux Analysis
+MH  - Mice, Inbred BALB C
+MH  - Mice, Inbred C57BL
+MH  - Mitochondria/*pathology
+MH  - Muscles/immunology
+MH  - Organ Specificity
+MH  - Smell/physiology
+MH  - *Space Flight
+MH  - *Stress, Physiological
+PMC - PMC7870178
+MID - NIHMS1645808
+OTO - NOTNLM
+OT  - GeneLab
+OT  - NASA
+OT  - NASA Twin Study
+OT  - Rodent Research Missions
+OT  - lipids
+OT  - microgravity
+OT  - mitochondria
+OT  - space radiation
+OT  - spaceflight
+OT  - transcriptomic
+COIS- Declaration of Interests The authors declare no competing interests.
+EDAT- 2020/11/27 06:00
+MHDA- 2021/05/20 06:00
+PMCR- 2021/11/25
+CRDT- 2020/11/26 20:07
+PHST- 2020/05/26 00:00 [received]
+PHST- 2020/10/01 00:00 [revised]
+PHST- 2020/11/02 00:00 [accepted]
+PHST- 2020/11/26 20:07 [entrez]
+PHST- 2020/11/27 06:00 [pubmed]
+PHST- 2021/05/20 06:00 [medline]
+PHST- 2021/11/25 00:00 [pmc-release]
+AID - S0092-8674(20)31461-6 [pii]
+AID - 10.1016/j.cell.2020.11.002 [doi]
+PST - ppublish
+SO  - Cell. 2020 Nov 25;183(5):1185-1201.e20. doi: 10.1016/j.cell.2020.11.002.

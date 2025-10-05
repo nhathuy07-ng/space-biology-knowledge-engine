@@ -1,0 +1,129 @@
+PMID- 35765106
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220630
+LR  - 20220718
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2022 Jun 29
+TI  - Microbial Tracking-2, a metagenomics analysis of bacteria and fungi onboard the 
+      International Space Station.
+PG  - 100
+LID - 10.1186/s40168-022-01293-0 [doi]
+LID - 100
+AB  - BACKGROUND: The International Space Station (ISS) is a unique and complex built 
+      environment with the ISS surface microbiome originating from crew and cargo or 
+      from life support recirculation in an almost entirely closed system. The 
+      Microbial Tracking 1 (MT-1) project was the first ISS environmental surface study 
+      to report on the metagenome profiles without using whole-genome amplification. 
+      The study surveyed the microbial communities from eight surfaces over a 14-month 
+      period. The Microbial Tracking 2 (MT-2) project aimed to continue the work of 
+      MT-1, sampling an additional four flights from the same locations, over another 
+      14 months. METHODS: Eight surfaces across the ISS were sampled with sterile wipes 
+      and processed upon return to Earth. DNA extracted from the processed samples (and 
+      controls) were treated with propidium monoazide (PMA) to detect intact/viable 
+      cells or left untreated and to detect the total DNA population (free 
+      DNA/compromised cells/intact cells/viable cells). DNA extracted from PMA-treated 
+      and untreated samples were analyzed using shotgun metagenomics. Samples were 
+      cultured for bacteria and fungi to supplement the above results. RESULTS: 
+      Staphylococcus sp. and Malassezia sp. were the most represented bacterial and 
+      fungal species, respectively, on the ISS. Overall, the ISS surface microbiome was 
+      dominated by organisms associated with the human skin. Multi-dimensional scaling 
+      and differential abundance analysis showed significant temporal changes in the 
+      microbial population but no spatial differences. The ISS antimicrobial resistance 
+      gene profiles were however more stable over time, with no differences over the 
+      5-year span of the MT-1 and MT-2 studies. Twenty-nine antimicrobial resistance 
+      genes were detected across all samples, with macrolide/lincosamide/streptogramin 
+      resistance being the most widespread. Metagenomic assembled genomes were 
+      reconstructed from the dataset, resulting in 82 MAGs. Functional assessment of 
+      the collective MAGs showed a propensity for amino acid utilization over 
+      carbohydrate metabolism. Co-occurrence analyses showed strong associations 
+      between bacterial and fungal genera. Culture analysis showed the microbial load 
+      to be on average 3.0 x 10(5) cfu/m(2) CONCLUSIONS: Utilizing various metagenomics 
+      analyses and culture methods, we provided a comprehensive analysis of the ISS 
+      surface microbiome, showing microbial burden, bacterial and fungal species 
+      prevalence, changes in the microbiome, and resistome over time and space, as well 
+      as the functional capabilities and microbial interactions of this unique built 
+      microbiome. Data from this study may help to inform policies for future space 
+      missions to ensure an ISS surface microbiome that promotes astronaut health and 
+      spacecraft integrity. Video Abstract.
+CI  - (c) 2022. The Author(s).
+FAU - Urbaniak, Camilla
+AU  - Urbaniak C
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA.
+FAU - Morrison, Michael D
+AU  - Morrison MD
+AD  - Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Thissen, James B
+AU  - Thissen JB
+AD  - Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AD  - KBRwyle, NASA Ames Research Center, Moffett Field, Mountain View, CA, USA.
+AD  - Department of Pharmaceutical Chemistry, University of California San Francisco, 
+      San Francisco, CA, USA.
+AD  - Blue Marble Space Institute of Science, Exobiology Branch, NASA Ames Research 
+      Center, Moffett Field, CA, 94035, USA.
+FAU - Smith, David J
+AU  - Smith DJ
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      Mountain View, CA, USA.
+FAU - Mehta, Satish
+AU  - Mehta S
+AD  - JesTech, NASA-Johnson Space Center, Houston, TX, USA.
+FAU - Jaing, Crystal
+AU  - Jaing C
+AD  - Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, 
+      Livermore, CA, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA, 91109, USA. 
+      kjvenkat@jpl.nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Video-Audio Media
+DEP - 20220629
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+SB  - IM
+MH  - Bacteria/genetics
+MH  - Humans
+MH  - *Malassezia
+MH  - Metagenome
+MH  - Metagenomics
+MH  - *Microbiota/genetics
+PMC - PMC9241228
+OTO - NOTNLM
+OT  - Built environment
+OT  - International Space Station
+OT  - Metagenomics
+OT  - Microbial monitoring
+OT  - Microbial tracking
+OT  - Microbiome
+COIS- The authors declare that they have no competing interests.
+EDAT- 2022/06/29 06:00
+MHDA- 2022/07/01 06:00
+PMCR- 2022/06/29
+CRDT- 2022/06/28 23:45
+PHST- 2021/09/24 00:00 [received]
+PHST- 2022/05/19 00:00 [accepted]
+PHST- 2022/06/28 23:45 [entrez]
+PHST- 2022/06/29 06:00 [pubmed]
+PHST- 2022/07/01 06:00 [medline]
+PHST- 2022/06/29 00:00 [pmc-release]
+AID - 10.1186/s40168-022-01293-0 [pii]
+AID - 1293 [pii]
+AID - 10.1186/s40168-022-01293-0 [doi]
+PST - epublish
+SO  - Microbiome. 2022 Jun 29;10(1):100. doi: 10.1186/s40168-022-01293-0.

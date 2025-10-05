@@ -1,0 +1,120 @@
+PMID- 38744887
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240518
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2024 May 14
+TI  - Inspiration4 data access through the NASA Open Science Data Repository.
+PG  - 56
+LID - 10.1038/s41526-024-00393-5 [doi]
+LID - 56
+AB  - The increasing accessibility of commercial and private space travel necessitates 
+      a profound understanding of its impact on human health. The NASA Open Science 
+      Data Repository (OSDR) provides transparent and FAIR access to biological 
+      studies, notably the SpaceX Inspiration4 (I4) mission, which amassed extensive 
+      data from civilian astronauts. This dataset encompasses omics and clinical 
+      assays, facilitating comprehensive research on space-induced biological 
+      responses. These data allow for multi-modal, longitudinal assessments, bridging 
+      the gap between human and model organism studies. Crucially, community-driven 
+      data standards established by NASA's OSDR Analysis Working Groups empower 
+      artificial intelligence and machine learning to glean invaluable insights, 
+      guiding future mission planning and health risk mitigation. This article presents 
+      a concise guide to access and analyze I4 data in OSDR, including programmatic 
+      access through GLOpenAPI. This pioneering effort establishes a precedent for 
+      post-mission health monitoring programs within space agencies, propelling 
+      research in the burgeoning field of commercial space travel's impact on human 
+      physiology.
+CI  - (c) 2024. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Sanders, Lauren M
+AU  - Sanders LM
+AUID- ORCID: 0000-0001-9393-0861
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - Blue Marble Space, Seattle, WA, USA.
+FAU - Grigorev, Kirill A
+AU  - Grigorev KA
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - Blue Marble Space, Seattle, WA, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - KBR, Houston, TX, USA.
+FAU - Saravia-Butler, Amanda M
+AU  - Saravia-Butler AM
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - KBR, Houston, TX, USA.
+FAU - Polo, San-Huei Lai
+AU  - Polo SL
+AUID- ORCID: 0000-0003-1460-6647
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - KBR, Houston, TX, USA.
+FAU - Gilbert, Rachel
+AU  - Gilbert R
+AUID- ORCID: 0000-0002-1380-8012
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA.
+AD  - KBR, Houston, TX, USA.
+FAU - Overbey, Eliah G
+AU  - Overbey EG
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - Center for STEM, University of Austin, Austin, TX, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, USA.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AUID- ORCID: 0000-0002-8542-2389
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, CA, 
+      USA. sylvain.v.costes@nasa.gov.
+LA  - eng
+PT  - Journal Article
+DEP - 20240514
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC11094041
+COIS- CEM is a co-Founder of Onegevity, Twin Orbit, and Cosmica Biosciences. All other 
+      authors declare no competing interests.
+EDAT- 2024/05/15 05:45
+MHDA- 2024/05/15 05:46
+PMCR- 2024/05/14
+CRDT- 2024/05/14 23:29
+PHST- 2023/12/14 00:00 [received]
+PHST- 2024/04/03 00:00 [accepted]
+PHST- 2024/05/15 05:46 [medline]
+PHST- 2024/05/15 05:45 [pubmed]
+PHST- 2024/05/14 23:29 [entrez]
+PHST- 2024/05/14 00:00 [pmc-release]
+AID - 10.1038/s41526-024-00393-5 [pii]
+AID - 393 [pii]
+AID - 10.1038/s41526-024-00393-5 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2024 May 14;10(1):56. doi: 10.1038/s41526-024-00393-5.

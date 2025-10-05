@@ -1,0 +1,116 @@
+PMID- 25565653
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160112
+LR  - 20250529
+IS  - 1469-7793 (Electronic)
+IS  - 0022-3751 (Print)
+IS  - 0022-3751 (Linking)
+VI  - 593
+IP  - 8
+DP  - 2015 Apr 15
+TI  - The role of alterations in mitochondrial dynamics and PGC-1alpha over-expression in 
+      fast muscle atrophy following hindlimb unloading.
+PG  - 1981-95
+LID - 10.1113/jphysiol.2014.286740 [doi]
+AB  - KEY POINTS: Skeletal muscle atrophy occurs as a result of disuse. Although 
+      several studies have established that a decrease in protein synthesis and 
+      increase in protein degradation lead to muscle atrophy, little is known about the 
+      triggers underlying such processes. A growing body of evidence challenges 
+      oxidative stress as a trigger of disuse atrophy; furthermore, it is also becoming 
+      evident that mitochondrial dysfunction may play a causative role in determining 
+      muscle atrophy. Mitochondrial fusion and fission have emerged as important 
+      processes that govern mitochondrial function and PGC-1alpha may regulate 
+      fusion/fission events. Although most studies on mice have focused on the 
+      anti-gravitary slow soleus muscle as it is preferentially affected by disuse 
+      atrophy, several fast muscles (including gastrocnemius) go through a significant 
+      loss of mass following unloading. Here we found that in fast muscles an early 
+      down-regulation of pro-fusion proteins, through concomitant AMP-activated protein 
+      kinase (AMPK) activation, can activate catabolic systems, and ultimately cause 
+      muscle mass loss in disuse. Elevated muscle PGC-1alpha completely preserves muscle 
+      mass by preventing the fall in pro-fusion protein expression, AMPK and catabolic 
+      system activation, suggesting that compounds inducing PGC-1alpha expression could be 
+      useful to treat and prevent muscle atrophy. ABSTRACT: The mechanisms triggering 
+      disuse muscle atrophy remain of debate. It is becoming evident that mitochondrial 
+      dysfunction may regulate pathways controlling muscle mass. We have recently shown 
+      that mitochondrial dysfunction plays a major role in disuse atrophy of soleus, a 
+      slow, oxidative muscle. Here we tested the hypothesis that hindlimb 
+      unloading-induced atrophy could be due to mitochondrial dysfunction in fast 
+      muscles too, notwithstanding their much lower mitochondrial content. 
+      Gastrocnemius displayed atrophy following both 3 and 7 days of unloading. SOD1 
+      and catalase up-regulation, no H2 O2 accumulation and no increase of protein 
+      carbonylation suggest the antioxidant defence system efficiently reacted to redox 
+      imbalance in the early phases of disuse. A defective mitochondrial fusion (Mfn1, 
+      Mfn2 and OPA1 down-regulation) occurred together with an impairment of OXPHOS 
+      capacity. Furthermore, at 3 days of unloading higher acetyl-CoA carboxylase (ACC) 
+      phosphorylation was found, suggesting AMP-activated protein kinase (AMPK) pathway 
+      activation. To test the role of mitochondrial alterations we used Tg-mice 
+      overexpressing PGC-1alpha because of the known effect of PGC-1alpha on stimulation of 
+      Mfn2 expression. PGC-alpha overexpression was sufficient to prevent (i) the decrease 
+      of pro-fusion proteins (Mfn1, Mfn2 and OPA1), (ii) activation of the AMPK 
+      pathway, (iii) the inducible expression of MuRF1 and atrogin1 and of authopagic 
+      factors, and (iv) any muscle mass loss in response to disuse. As the effects of 
+      increased PGC-1alpha activity were sustained throughout disuse, compounds inducing 
+      PGC-1alpha expression could be useful to treat and prevent muscle atrophy also in 
+      fast muscles.
+CI  - (c) 2015 The Authors. The Journal of Physiology (c) 2015 The Physiological Society.
+FAU - Cannavino, Jessica
+AU  - Cannavino J
+AD  - Department of Molecular Medicine, University of Pavia, 27100, Pavia, Italy.
+FAU - Brocca, Lorenza
+AU  - Brocca L
+FAU - Sandri, Marco
+AU  - Sandri M
+FAU - Grassi, Bruno
+AU  - Grassi B
+FAU - Bottinelli, Roberto
+AU  - Bottinelli R
+FAU - Pellegrino, Maria Antonietta
+AU  - Pellegrino MA
+LA  - eng
+GR  - TCR09003/TI_/Telethon/Italy
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20150204
+PL  - England
+TA  - J Physiol
+JT  - The Journal of physiology
+JID - 0266262
+RN  - 0 (Peroxisome Proliferator-Activated Receptor Gamma Coactivator 1-alpha)
+RN  - 0 (Ppargc1a protein, mouse)
+RN  - 0 (Transcription Factors)
+RN  - EC 2.7.11.31 (AMP-Activated Protein Kinases)
+RN  - EC 6.4.1.2 (Acetyl-CoA Carboxylase)
+SB  - IM
+CIN - J Physiol. 2015 Apr 15;593(8):1761-2. doi: 10.1113/JP270216. PMID: 25656316
+CIN - J Physiol. 2015 Jul 15;593(14):2993-4. doi: 10.1113/JP270736. PMID: 26173825
+MH  - AMP-Activated Protein Kinases/metabolism
+MH  - Acetyl-CoA Carboxylase/metabolism
+MH  - Animals
+MH  - Hindlimb Suspension/*physiology
+MH  - Male
+MH  - Mice
+MH  - Mice, Transgenic
+MH  - Mitochondria/metabolism
+MH  - Mitochondrial Dynamics/*physiology
+MH  - Muscle, Skeletal/*metabolism/pathology
+MH  - Muscular Atrophy/genetics/*metabolism/pathology
+MH  - Peroxisome Proliferator-Activated Receptor Gamma Coactivator 1-alpha
+MH  - Phosphorylation
+MH  - Transcription Factors/genetics/*metabolism
+MH  - Up-Regulation
+PMC - PMC4405755
+EDAT- 2015/01/08 06:00
+MHDA- 2016/01/13 06:00
+PMCR- 2016/04/15
+CRDT- 2015/01/08 06:00
+PHST- 2014/11/06 00:00 [received]
+PHST- 2015/01/01 00:00 [accepted]
+PHST- 2015/01/08 06:00 [entrez]
+PHST- 2015/01/08 06:00 [pubmed]
+PHST- 2016/01/13 06:00 [medline]
+PHST- 2016/04/15 00:00 [pmc-release]
+AID - 10.1113/jphysiol.2014.286740 [doi]
+PST - ppublish
+SO  - J Physiol. 2015 Apr 15;593(8):1981-95. doi: 10.1113/jphysiol.2014.286740. Epub 
+      2015 Feb 4.

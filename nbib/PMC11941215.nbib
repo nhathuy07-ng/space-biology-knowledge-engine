@@ -1,0 +1,131 @@
+PMID- 40136666
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250326
+LR  - 20250721
+IS  - 2073-4409 (Electronic)
+IS  - 2073-4409 (Linking)
+VI  - 14
+IP  - 6
+DP  - 2025 Mar 12
+TI  - Effects of Space Flight on Inflammasome Activation in the Brain of Mice.
+LID - 10.3390/cells14060417 [doi]
+LID - 417
+AB  - Space flight exposes astronauts to stressors that alter the immune response, 
+      rendering them vulnerable to infections and diseases. In this study, we aimed to 
+      determine the levels of inflammasome activation in the brains of mice that were 
+      housed in the International Space Station (ISS) for 37 days. C57BL/6 mice were 
+      launched to the ISS as part of NASA's Rodent Research 1 Mission on SpaceX-4 CRS-4 
+      Dragon cargo spacecraft from 21 September 2014 to 25 October 2014. Dissected 
+      mouse brains from that mission were analyzed by immunoblotting of inflammasome 
+      signaling proteins and Electrochemiluminescence Immunoassay (ECLIA) for 
+      inflammatory cytokine levels. Our data indicate decreased inflammasome activation 
+      in the brains of mice that were housed in the ISS for 37 days when compared to 
+      the brains of mice that were maintained on the ground, and in mice corresponding 
+      to the baseline group that were sacrificed at the time of launching of SpaceX-4. 
+      Moreover, we did not detect any significant changes in the expression levels of 
+      the pro-inflammatory cytokines TNF-alpha, IL-2, IFN-gamma, IL-5, IL-6, IL-12p70 and IL-10 
+      between the ground control and the flight groups. Together, these studies suggest 
+      that spaceflight results in a decrease in the levels of innate immune signaling 
+      molecules that govern inflammasome signaling in the brain of mice.
+FAU - Roy, Upal
+AU  - Roy U
+AUID- ORCID: 0000-0002-0325-567X
+AD  - Department of Health and Biomedical Science, University of Texas Rio Grande 
+      Valley, Brownsville, TX 78539, USA.
+FAU - Hadad, Roey
+AU  - Hadad R
+AUID- ORCID: 0009-0001-1900-4496
+AD  - Department of Cellular Physiology and Molecular Biophysics, University of Miami 
+      Miller School of Medicine, Miami, FL 33136, USA.
+FAU - Rodriguez, Angel A
+AU  - Rodriguez AA
+AD  - Department of Health and Biomedical Science, University of Texas Rio Grande 
+      Valley, Brownsville, TX 78539, USA.
+FAU - Saju, Alen
+AU  - Saju A
+AD  - Department of Health and Biomedical Science, University of Texas Rio Grande 
+      Valley, Brownsville, TX 78539, USA.
+FAU - Roy, Deepa
+AU  - Roy D
+AD  - Department of Health and Biomedical Science, University of Texas Rio Grande 
+      Valley, Brownsville, TX 78539, USA.
+FAU - Gil, Mario
+AU  - Gil M
+AD  - Department of Psychological Science and School of Medicine Institute of 
+      Neuroscience, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA.
+FAU - Keane, Robert W
+AU  - Keane RW
+AUID- ORCID: 0000-0003-4068-9511
+AD  - Department of Cellular Physiology and Molecular Biophysics, University of Miami 
+      Miller School of Medicine, Miami, FL 33136, USA.
+AD  - Department of Neurological Surgery and the Miami Project to Cure Paralysis, 
+      University of Miami Miller School of Medicine, Miami, FL 33136, USA.
+FAU - Scott, Ryan T
+AU  - Scott RT
+AUID- ORCID: 0000-0003-0654-5661
+AD  - KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 
+      94035, USA.
+FAU - Mao, Xiao W
+AU  - Mao XW
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University, Loma Linda, CA 92354, USA.
+FAU - de Rivero Vaccari, Juan Pablo
+AU  - de Rivero Vaccari JP
+AUID- ORCID: 0000-0002-5460-8834
+AD  - Department of Cellular Physiology and Molecular Biophysics, University of Miami 
+      Miller School of Medicine, Miami, FL 33136, USA.
+AD  - Department of Neurological Surgery and the Miami Project to Cure Paralysis, 
+      University of Miami Miller School of Medicine, Miami, FL 33136, USA.
+LA  - eng
+GR  - P30 AG059305/AG/NIA NIH HHS/United States
+GR  - no number/MUREP/
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20250312
+PL  - Switzerland
+TA  - Cells
+JT  - Cells
+JID - 101600052
+RN  - 0 (Inflammasomes)
+RN  - 0 (Cytokines)
+SB  - IM
+MH  - Animals
+MH  - *Inflammasomes/metabolism
+MH  - *Space Flight
+MH  - Mice, Inbred C57BL
+MH  - *Brain/metabolism
+MH  - Mice
+MH  - Cytokines/metabolism
+MH  - Male
+PMC - PMC11941215
+OTO - NOTNLM
+OT  - International Space Station
+OT  - RR-1
+OT  - inflammasome
+OT  - inflammation
+OT  - innate immunity
+OT  - space biology
+COIS- J.P.d.R.V. and R.W.K. are co-founders and managing members of InflamaCORE and LLC 
+      and have licensed patents on inflammasome proteins as biomarkers of injury and 
+      disease as well as on targeting inflammasome proteins for therapeutic purposes. 
+      J.P.d.R.V. and R.W.K. are Scientific Advisory Board Members of ZyVersa 
+      Therapeutics.
+EDAT- 2025/03/26 12:30
+MHDA- 2025/03/27 06:03
+PMCR- 2025/03/12
+CRDT- 2025/03/26 11:45
+PHST- 2024/12/27 00:00 [received]
+PHST- 2025/03/06 00:00 [revised]
+PHST- 2025/03/07 00:00 [accepted]
+PHST- 2025/03/27 06:03 [medline]
+PHST- 2025/03/26 12:30 [pubmed]
+PHST- 2025/03/26 11:45 [entrez]
+PHST- 2025/03/12 00:00 [pmc-release]
+AID - cells14060417 [pii]
+AID - cells-14-00417 [pii]
+AID - 10.3390/cells14060417 [doi]
+PST - epublish
+SO  - Cells. 2025 Mar 12;14(6):417. doi: 10.3390/cells14060417.

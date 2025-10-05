@@ -1,0 +1,159 @@
+PMID- 33242407
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211108
+LR  - 20240604
+IS  - 2211-1247 (Electronic)
+VI  - 33
+IP  - 10
+DP  - 2020 Dec 8
+TI  - Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates 
+      Remodeling in Drosophila.
+PG  - 108445
+LID - S2211-1247(20)31434-0 [pii]
+LID - 10.1016/j.celrep.2020.108445 [doi]
+AB  - Understanding the effects of microgravity on human organs is crucial to 
+      exploration of low-earth orbit, the moon, and beyond. Drosophila can be sent to 
+      space in large numbers to examine the effects of microgravity on heart structure 
+      and function, which is fundamentally conserved from flies to humans. Flies reared 
+      in microgravity exhibit cardiac constriction with myofibrillar remodeling and 
+      diminished output. RNA sequencing (RNA-seq) in isolated hearts revealed reduced 
+      expression of sarcomeric/extracellular matrix (ECM) genes and dramatically 
+      increased proteasomal gene expression, consistent with the observed compromised, 
+      smaller hearts and suggesting abnormal proteostasis. This was examined further on 
+      a second flight in which we found dramatically elevated proteasome aggregates 
+      co-localizing with increased amyloid and polyQ deposits. Remarkably, in long-QT 
+      causing sei/hERG mutants, proteasomal gene expression at 1g, although less than 
+      the wild-type expression, was nevertheless increased in microgravity. Therefore, 
+      cardiac remodeling and proteostatic stress may be a fundamental response of heart 
+      muscle to microgravity.
+CI  - Copyright (c) 2020 The Authors. Published by Elsevier Inc. All rights reserved.
+FAU - Walls, Stanley
+AU  - Walls S
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Diop, Soda
+AU  - Diop S
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Birse, Ryan
+AU  - Birse R
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Elmen, Lisa
+AU  - Elmen L
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Gan, Zhuohui
+AU  - Gan Z
+AD  - Department of Bioengineering, University of California, San Diego, 9500 Gilman 
+      Drive, La Jolla, CA 92093, USA.
+FAU - Kalvakuri, Sreehari
+AU  - Kalvakuri S
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Pineda, Santiago
+AU  - Pineda S
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Reddy, Curran
+AU  - Reddy C
+AD  - Space Biosciences Division, NASA Ames Research Center, Mailstop 236-5, Moffett 
+      Field, CA 94035, USA.
+FAU - Taylor, Erika
+AU  - Taylor E
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Trinh, Bosco
+AU  - Trinh B
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Vogler, Georg
+AU  - Vogler G
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - Zarndt, Rachel
+AU  - Zarndt R
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.
+FAU - McCulloch, Andrew
+AU  - McCulloch A
+AD  - Department of Bioengineering, University of California, San Diego, 9500 Gilman 
+      Drive, La Jolla, CA 92093, USA.
+FAU - Lee, Peter
+AU  - Lee P
+AD  - Department of Pathology and Laboratory Medicine, Brown University, 69 Brown 
+      Street, Providence, RI 02912, USA.
+FAU - Bhattacharya, Sharmila
+AU  - Bhattacharya S
+AD  - Space Biosciences Division, NASA Ames Research Center, Mailstop 236-5, Moffett 
+      Field, CA 94035, USA.
+FAU - Bodmer, Rolf
+AU  - Bodmer R
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA. 
+      Electronic address: rolf@sbpdiscovery.org.
+FAU - Ocorr, Karen
+AU  - Ocorr K
+AD  - Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical 
+      Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA. 
+      Electronic address: kocorr@sbpdiscovery.org.
+LA  - eng
+GR  - R21 AG058075/AG/NIA NIH HHS/United States
+GR  - R01 HL149992/HL/NHLBI NIH HHS/United States
+GR  - R01 HL054732/HL/NHLBI NIH HHS/United States
+GR  - R01 HL132241/HL/NHLBI NIH HHS/United States
+GR  - R01 HL137100/HL/NHLBI NIH HHS/United States
+GR  - R21 AG061598/AG/NIA NIH HHS/United States
+GR  - R01 HL121754/HL/NHLBI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20201125
+PL  - United States
+TA  - Cell Rep
+JT  - Cell reports
+JID - 101573691
+SB  - IM
+MH  - Animals
+MH  - Atrial Remodeling/physiology
+MH  - Drosophila melanogaster/metabolism
+MH  - Extracellular Matrix/genetics/metabolism
+MH  - Gene Expression/genetics/physiology
+MH  - Heart/physiology
+MH  - Models, Animal
+MH  - Myocardial Contraction/*physiology
+MH  - Myocardium/metabolism/*pathology
+MH  - Sarcomeres/genetics/metabolism
+MH  - Ventricular Remodeling/physiology
+MH  - Weightlessness/*adverse effects
+PMC - PMC7787258
+MID - NIHMS1653536
+OTO - NOTNLM
+OT  - International Space Station
+OT  - arrhythmia
+OT  - collagen
+OT  - extracellular matrix
+OT  - fibrosis
+OT  - heart
+OT  - myofibrillar structure
+OT  - pericardin
+OT  - proteasome
+OT  - transcriptomics
+COIS- Declaration of Interests The authors declare no competing interests.
+EDAT- 2020/11/27 06:00
+MHDA- 2021/11/09 06:00
+PMCR- 2021/01/06
+CRDT- 2020/11/26 20:07
+PHST- 2020/07/30 00:00 [received]
+PHST- 2020/11/01 00:00 [revised]
+PHST- 2020/11/06 00:00 [accepted]
+PHST- 2020/11/27 06:00 [pubmed]
+PHST- 2021/11/09 06:00 [medline]
+PHST- 2020/11/26 20:07 [entrez]
+PHST- 2021/01/06 00:00 [pmc-release]
+AID - S2211-1247(20)31434-0 [pii]
+AID - 10.1016/j.celrep.2020.108445 [doi]
+PST - ppublish
+SO  - Cell Rep. 2020 Dec 8;33(10):108445. doi: 10.1016/j.celrep.2020.108445. Epub 2020 
+      Nov 25.

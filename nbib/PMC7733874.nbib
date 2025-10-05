@@ -1,0 +1,142 @@
+PMID- 33336201
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240804
+IS  - 2666-3899 (Electronic)
+IS  - 2666-3899 (Linking)
+VI  - 1
+IP  - 9
+DP  - 2020 Dec 11
+TI  - A New Era for Space Life Science: International Standards for Space Omics 
+      Processing.
+PG  - 100148
+LID - 10.1016/j.patter.2020.100148 [doi]
+LID - 100148
+AB  - Space agencies have announced plans for human missions to the Moon to prepare for 
+      Mars. However, the space environment presents stressors that include radiation, 
+      microgravity, and isolation. Understanding how these factors affect biology is 
+      crucial for safe and effective crewed space exploration. There is a need to 
+      develop countermeasures, to adapt plants and microbes for nutrient sources and 
+      bioregenerative life support, and to limit pathogen infection. Scientists across 
+      the world are conducting space omics experiments on model organisms and, more 
+      recently, on humans. Optimal extraction of actionable scientific discoveries from 
+      these precious datasets will only occur at the collective level with improved 
+      standardization. To address this shortcoming, we established ISSOP (International 
+      Standards for Space Omics Processing), an international consortium of scientists 
+      who aim to enhance standard guidelines between space biologists at a global 
+      level. Here we introduce our consortium and share past lessons learned and future 
+      challenges related to spaceflight omics.
+CI  - (c) 2020 The Authors.
+FAU - Rutter, Lindsay
+AU  - Rutter L
+AD  - Transborder Medical Research Center and Department of Genome Biology, Faculty of 
+      Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan.
+FAU - Barker, Richard
+AU  - Barker R
+AD  - Department of Botany, University of Wisconsin, Madison, WI 53706, USA.
+FAU - Bezdan, Daniela
+AU  - Bezdan D
+AD  - Institute of Medical Virology and Epidemiology of Viral Diseases, University 
+      Hospital, Tubingen, Germany.
+FAU - Cope, Henry
+AU  - Cope H
+AD  - School of Computer Science, University of Nottingham, Nottingham NG8 1BB, UK.
+FAU - Costes, Sylvain V
+AU  - Costes SV
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Degoricija, Lovorka
+AU  - Degoricija L
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Fisch, Kathleen M
+AU  - Fisch KM
+AD  - Center for Computational Biology & Bioinformatics, Department of Medicine, 
+      University of California, San Diego, La Jolla, CA 92037, USA.
+FAU - Gabitto, Mariano I
+AU  - Gabitto MI
+AD  - Flatiron Institute, Center for Computational Biology, Simons Foundation, New 
+      York, NY 10010, USA.
+FAU - Gebre, Samrawit
+AU  - Gebre S
+AD  - KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.
+FAU - Giacomello, Stefania
+AU  - Giacomello S
+AD  - SciLifeLab, KTH Royal Institute of Technology, Stockholm 17165, Sweden.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - Department of Botany, University of Wisconsin, Madison, WI 53706, USA.
+FAU - Green, Stefan J
+AU  - Green SJ
+AD  - Genome Research Core, University of Illinois at Chicago, Chicago, IL 60612, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY 
+      10065, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY 10065, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY 10065, USA.
+FAU - Reinsch, Sigrid S
+AU  - Reinsch SS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - Ohio Musculoskeletal and Neurological Institute (OMNI), Ohio University, Athens, 
+      OH 45701, USA.
+FAU - Taylor, Deanne M
+AU  - Taylor DM
+AD  - Department of Biomedical and Health Informatics, The Children's Hospital of 
+      Philadelphia, Philadelphia, PA 19104, USA.
+AD  - Department of Pediatrics, Perelman School of Medicine, University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Galazka, Jonathan M
+AU  - Galazka JM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, 
+      USA.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - Centro de Investigaciones Biologicas "Margarita Salas" (CSIC), Ramiro de Maeztu 
+      9, Madrid 28040, Spain.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AD  - Transborder Medical Research Center and Department of Genome Biology, Faculty of 
+      Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan.
+LA  - eng
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - UL1 TR001442/TR/NCATS NIH HHS/United States
+PT  - Journal Article
+PT  - Review
+DEP - 20201125
+PL  - United States
+TA  - Patterns (N Y)
+JT  - Patterns (New York, N.Y.)
+JID - 101767765
+PMC - PMC7733874
+OTO - NOTNLM
+OT  - ESA
+OT  - GeneLab
+OT  - ISSOP
+OT  - JAXA
+OT  - NASA
+OT  - Twins study
+OT  - metadata
+OT  - omics
+OT  - space biology
+OT  - standardization
+EDAT- 2020/12/19 06:00
+MHDA- 2020/12/19 06:01
+PMCR- 2020/11/25
+CRDT- 2020/12/18 05:53
+PHST- 2020/12/18 05:53 [entrez]
+PHST- 2020/12/19 06:00 [pubmed]
+PHST- 2020/12/19 06:01 [medline]
+PHST- 2020/11/25 00:00 [pmc-release]
+AID - S2666-3899(20)30196-3 [pii]
+AID - 100148 [pii]
+AID - 10.1016/j.patter.2020.100148 [doi]
+PST - epublish
+SO  - Patterns (N Y). 2020 Nov 25;1(9):100148. doi: 10.1016/j.patter.2020.100148. 
+      eCollection 2020 Dec 11.

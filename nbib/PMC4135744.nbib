@@ -1,0 +1,79 @@
+PMID- 24878601
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150806
+LR  - 20211021
+IS  - 1098-5336 (Electronic)
+IS  - 0099-2240 (Print)
+IS  - 0099-2240 (Linking)
+VI  - 80
+IP  - 16
+DP  - 2014 Aug
+TI  - Exposure of Bacillus subtilis to low pressure (5 kilopascals) induces several 
+      global regulons, including those involved in the SigB-mediated general stress 
+      response.
+PG  - 4788-94
+LID - 10.1128/AEM.00885-14 [doi]
+AB  - Studies of how microorganisms respond to pressure have been limited mostly to the 
+      extreme high pressures of the deep sea (i.e., the piezosphere). In contrast, 
+      despite the fact that the growth of most bacteria is inhibited at pressures below 
+       approximately 2.5 kPa, little is known of microbial responses to low pressure (LP). To study 
+      the global LP response, we performed transcription microarrays on Bacillus 
+      subtilis cells grown under normal atmospheric pressure ( approximately 101 kPa) and a nearly 
+      inhibitory LP (5 kPa), equivalent to the pressure found at an altitude of  approximately 20 km. 
+      Microarray analysis revealed altered levels of 363 transcripts belonging to 
+      several global regulons (AbrB, CcpA, CodY, Fur, IolR, ResD, Rok, SigH, Spo0A). 
+      Notably, the highest number of upregulated genes, 86, belonged to the 
+      SigB-mediated general stress response (GSR) regulon. Upregulation of the GSR by 
+      LP was confirmed by monitoring the expression of the SigB-dependent ctc-lacZ 
+      reporter fusion. Measuring transcriptome changes resulting from exposure of 
+      bacterial cells to LP reveals insights into cellular processes that may respond 
+      to LP exposure.
+CI  - Copyright (c) 2014, American Society for Microbiology. All Rights Reserved.
+FAU - Waters, Samantha M
+AU  - Waters SM
+AD  - Department of Microbiology and Cell Science, University of Florida, Merritt 
+      Island, Florida, USA.
+FAU - Robles-Martinez, Jose A
+AU  - Robles-Martinez JA
+AD  - Department of Microbiology and Cell Science, University of Florida, Merritt 
+      Island, Florida, USA.
+FAU - Nicholson, Wayne L
+AU  - Nicholson WL
+AD  - Department of Microbiology and Cell Science, University of Florida, Merritt 
+      Island, Florida, USA WLN@ufl.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20140530
+PL  - United States
+TA  - Appl Environ Microbiol
+JT  - Applied and environmental microbiology
+JID - 7605801
+RN  - 0 (Bacterial Proteins)
+RN  - 0 (SigB protein, Bacteria)
+RN  - 0 (Sigma Factor)
+SB  - IM
+MH  - Bacillus subtilis/*chemistry/*genetics/physiology
+MH  - Bacterial Proteins/genetics/*metabolism
+MH  - *Gene Expression Regulation, Bacterial
+MH  - Operon
+MH  - Pressure
+MH  - *Regulon
+MH  - Sigma Factor/genetics/*metabolism
+MH  - Stress, Physiological
+PMC - PMC4135744
+EDAT- 2014/06/01 06:00
+MHDA- 2015/08/08 06:00
+PMCR- 2015/02/01
+CRDT- 2014/06/01 06:00
+PHST- 2014/06/01 06:00 [entrez]
+PHST- 2014/06/01 06:00 [pubmed]
+PHST- 2015/08/08 06:00 [medline]
+PHST- 2015/02/01 00:00 [pmc-release]
+AID - AEM.00885-14 [pii]
+AID - 00885-14 [pii]
+AID - 10.1128/AEM.00885-14 [doi]
+PST - ppublish
+SO  - Appl Environ Microbiol. 2014 Aug;80(16):4788-94. doi: 10.1128/AEM.00885-14. Epub 
+      2014 May 30.

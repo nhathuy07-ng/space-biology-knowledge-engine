@@ -1,0 +1,137 @@
+PMID- 28678877
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171002
+LR  - 20191008
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 12
+IP  - 7
+DP  - 2017
+TI  - Effects of low-dose rate gamma-irradiation combined with simulated microgravity on 
+      markers of oxidative stress, DNA methylation potential, and remodeling in the 
+      mouse heart.
+PG  - e0180594
+LID - 10.1371/journal.pone.0180594 [doi]
+LID - e0180594
+AB  - PURPOSE: Space travel is associated with an exposure to low-dose rate ionizing 
+      radiation and the microgravity environment, both of which may lead to impairments 
+      in cardiac function. We used a mouse model to determine short- and long-term 
+      cardiac effects to simulated microgravity (hindlimb unloading; HU), continuous 
+      low-dose rate gamma-irradiation, or a combination of HU and low-dose rate 
+      gamma-irradiation. METHODS: Cardiac tissue was obtained from female, C57BL/6J mice 7 
+      days, 1 month, 4 months, and 9 months following the completion of a 21 day 
+      exposure to HU or a 21 day exposure to low-dose rate gamma-irradiation (average dose 
+      rate of 0.01 cGy/h to a total of 0.04 Gy), or a 21 day simultaneous exposure to 
+      HU and low-dose rate gamma-irradiation. Immunoblot analysis, rt-PCR, high-performance 
+      liquid chromatography, and histology were used to assess inflammatory cell 
+      infiltration, cardiac remodeling, oxidative stress, and the methylation potential 
+      of cardiac tissue in 3 to 6 animals per group. RESULTS: The combination of HU and 
+      gamma-irradiation demonstrated the strongest increase in reduced to oxidized 
+      glutathione ratios 7 days and 1 month after treatment, but a difference was no 
+      longer apparent after 9 months. On the other hand, no significant changes in 
+      4-hydroxynonenal adducts was seen in any of the groups, at the measured 
+      endpoints. While manganese superoxide dismutase protein levels decreased 9 months 
+      after low-dose gamma-radiation, no changes were observed in expression of catalase or 
+      Nrf2, a transcription factor that determines the expression of several 
+      antioxidant enzymes, at the measured endpoints. Inflammatory marker, CD-2 protein 
+      content was significantly decreased in all groups 4 months after treatment. No 
+      significant differences were observed in alpha-smooth muscle cell actin protein 
+      content, collagen type III protein content or % total collagen. CONCLUSIONS: This 
+      study has provided the first and relatively broad analysis of small molecule and 
+      protein markers of oxidative stress, T-lymphocyte infiltration, and cardiac 
+      remodeling in response to HU with simultaneous exposure to low-dose rate 
+      gamma-radiation. Results from the late observation time points suggest that the 
+      hearts had mostly recovered from these two experimental conditions. However, 
+      further research is needed with larger numbers of animals for a more robust 
+      statistical power to fully characterize the early and late effects of simulated 
+      microgravity combined with exposure to low-dose rate ionizing radiation on the 
+      heart.
+FAU - Seawright, John W
+AU  - Seawright JW
+AUID- ORCID: 0000-0002-3230-7547
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Samman, Yusra
+AU  - Samman Y
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Sridharan, Vijayalakshmi
+AU  - Sridharan V
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Mao, Xiao Wen
+AU  - Mao XW
+AD  - Department of Basic Sciences and Radiation Medicine, Loma Linda University, Loma 
+      Linda, CA, The United States of America.
+FAU - Cao, Maohua
+AU  - Cao M
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Singh, Preeti
+AU  - Singh P
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Melnyk, Stepan
+AU  - Melnyk S
+AD  - Department of Pediatrics, University of Arkansas for Medical Sciences, Little 
+      Rock, AR, The United States of America.
+FAU - Koturbash, Igor
+AU  - Koturbash I
+AD  - Department of Environmental and Occupational Health, University of Arkansas for 
+      Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Nelson, Gregory A
+AU  - Nelson GA
+AD  - Department of Basic Sciences and Radiation Medicine, Loma Linda University, Loma 
+      Linda, CA, The United States of America.
+FAU - Hauer-Jensen, Martin
+AU  - Hauer-Jensen M
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+FAU - Boerma, Marjan
+AU  - Boerma M
+AD  - Division of Radiation Health, Department of Pharmaceutical Sciences, University 
+      of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.
+LA  - eng
+GR  - P20 GM109005/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20170705
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Antioxidants)
+RN  - 0 (Enzymes)
+RN  - 9007-34-5 (Collagen)
+SB  - IM
+MH  - Animals
+MH  - Antioxidants/metabolism
+MH  - Collagen/metabolism
+MH  - DNA Methylation/*radiation effects
+MH  - Dose-Response Relationship, Radiation
+MH  - Enzymes/metabolism
+MH  - Female
+MH  - *Gamma Rays
+MH  - Heart/anatomy & histology/*radiation effects
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Myocardium/enzymology/metabolism
+MH  - Oxidative Stress/*radiation effects
+MH  - *Weightlessness Simulation
+PMC - PMC5498037
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2017/07/06 06:00
+MHDA- 2017/10/03 06:00
+PMCR- 2017/07/05
+CRDT- 2017/07/06 06:00
+PHST- 2016/12/08 00:00 [received]
+PHST- 2017/06/16 00:00 [accepted]
+PHST- 2017/07/06 06:00 [entrez]
+PHST- 2017/07/06 06:00 [pubmed]
+PHST- 2017/10/03 06:00 [medline]
+PHST- 2017/07/05 00:00 [pmc-release]
+AID - PONE-D-16-48566 [pii]
+AID - 10.1371/journal.pone.0180594 [doi]
+PST - epublish
+SO  - PLoS One. 2017 Jul 5;12(7):e0180594. doi: 10.1371/journal.pone.0180594. 
+      eCollection 2017.

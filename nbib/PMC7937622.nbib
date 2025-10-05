@@ -1,0 +1,126 @@
+PMID- 33692763
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240807
+IS  - 1664-302X (Print)
+IS  - 1664-302X (Electronic)
+IS  - 1664-302X (Linking)
+VI  - 12
+DP  - 2021
+TI  - MARSBOx: Fungal and Bacterial Endurance From a Balloon-Flown Analog Mission in 
+      the Stratosphere.
+PG  - 601713
+LID - 10.3389/fmicb.2021.601713 [doi]
+LID - 601713
+AB  - Whether terrestrial life can withstand the martian environment is of paramount 
+      interest for planetary protection measures and space exploration. To understand 
+      microbial survival potential in Mars-like conditions, several fungal and 
+      bacterial samples were launched in September 2019 on a large NASA scientific 
+      balloon flight to the middle stratosphere ( approximately 38 km altitude) where radiation 
+      levels resembled values at the equatorial Mars surface. Fungal spores of 
+      Aspergillus niger and bacterial cells of Salinisphaera shabanensis, 
+      Staphylococcus capitis subsp. capitis, and Buttiauxella sp. MASE-IM-9 were 
+      launched inside the MARSBOx (Microbes in Atmosphere for Radiation, Survival, and 
+      Biological Outcomes Experiment) payload filled with an artificial martian 
+      atmosphere and pressure throughout the mission profile. The dried microorganisms 
+      were either exposed to full UV-VIS radiation (UV dose = 1148 kJ m(-2)) or were 
+      shielded from radiation. After the 5-h stratospheric exposure, samples were 
+      assayed for survival and metabolic changes. Spores from the fungus A. niger and 
+      cells from the Gram-(-) bacterium S. shabanensis were the most resistant with a 
+      2- and 4-log reduction, respectively. Exposed Buttiauxella sp. MASE-IM-9 was 
+      completely inactivated (both with and without UV exposure) and S. capitis subsp. 
+      capitis only survived the UV shielded experimental condition (3-log reduction). 
+      Our results underscore a wide variation in survival phenotypes of spacecraft 
+      associated microorganisms and support the hypothesis that pigmented fungi may be 
+      resistant to the martian surface if inadvertently delivered by spacecraft 
+      missions.
+CI  - Copyright (c) 2021 Cortesao, Siems, Koch, Beblo-Vranesevic, Rabbow, Berger, Lane, 
+      James, Johnson, Waters, Verma, Smith and Moeller.
+FAU - Cortesao, Marta
+AU  - Cortesao M
+AD  - Aerospace Microbiology Research Group, Department of Radiation Biology, Institute 
+      of Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+FAU - Siems, Katharina
+AU  - Siems K
+AD  - Aerospace Microbiology Research Group, Department of Radiation Biology, Institute 
+      of Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+FAU - Koch, Stella
+AU  - Koch S
+AD  - Aerospace Microbiology Research Group, Department of Radiation Biology, Institute 
+      of Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+FAU - Beblo-Vranesevic, Kristina
+AU  - Beblo-Vranesevic K
+AD  - Astrobiology Research Group, Department of Radiation Biology, Institute of 
+      Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+FAU - Rabbow, Elke
+AU  - Rabbow E
+AD  - Astrobiology Research Group, Department of Radiation Biology, Institute of 
+      Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+FAU - Berger, Thomas
+AU  - Berger T
+AD  - Biophysics Research Group, Department of Radiation Biology, Institute of 
+      Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+FAU - Lane, Michael
+AU  - Lane M
+AD  - NASA Kennedy Space Center, Engineering Directorate, Kennedy Space Center, Merritt 
+      Island, FL, United States.
+FAU - James, Leandro
+AU  - James L
+AD  - NASA Kennedy Space Center, Engineering Directorate, Kennedy Space Center, Merritt 
+      Island, FL, United States.
+FAU - Johnson, Prital
+AU  - Johnson P
+AD  - NASA Kennedy Space Center, Engineering Directorate, Kennedy Space Center, Merritt 
+      Island, FL, United States.
+FAU - Waters, Samantha M
+AU  - Waters SM
+AD  - Universities Space Research Association, Moffett Field, CA, United States.
+AD  - NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA, 
+      United States.
+FAU - Verma, Sonali D
+AU  - Verma SD
+AD  - NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA, 
+      United States.
+AD  - Blue Marble Space Institute of Science, Moffett Field, CA, United States.
+FAU - Smith, David J
+AU  - Smith DJ
+AD  - NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA, 
+      United States.
+FAU - Moeller, Ralf
+AU  - Moeller R
+AD  - Aerospace Microbiology Research Group, Department of Radiation Biology, Institute 
+      of Aerospace Medicine, German Aerospace Center, Cologne, Germany.
+LA  - eng
+PT  - Journal Article
+DEP - 20210222
+PL  - Switzerland
+TA  - Front Microbiol
+JT  - Frontiers in microbiology
+JID - 101548977
+PMC - PMC7937622
+OTO - NOTNLM
+OT  - Mars simulation
+OT  - UV
+OT  - balloon flight
+OT  - fungal spores
+OT  - radiation
+OT  - space
+OT  - spore survival
+OT  - stress resistance
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2021/03/12 06:00
+MHDA- 2021/03/12 06:01
+PMCR- 2021/02/22
+CRDT- 2021/03/11 06:35
+PHST- 2020/09/01 00:00 [received]
+PHST- 2021/01/20 00:00 [accepted]
+PHST- 2021/03/11 06:35 [entrez]
+PHST- 2021/03/12 06:00 [pubmed]
+PHST- 2021/03/12 06:01 [medline]
+PHST- 2021/02/22 00:00 [pmc-release]
+AID - 10.3389/fmicb.2021.601713 [doi]
+PST - epublish
+SO  - Front Microbiol. 2021 Feb 22;12:601713. doi: 10.3389/fmicb.2021.601713. 
+      eCollection 2021.

@@ -1,0 +1,89 @@
+PMID- 39143086
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240820
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2024 Aug 14
+TI  - Simulated microgravity impairs human NK cell cytotoxic activity against space 
+      radiation-relevant leukemic cells.
+PG  - 85
+LID - 10.1038/s41526-024-00424-1 [doi]
+LID - 85
+AB  - Natural killer (NK) cells are an important first-line of defense against 
+      malignant cells. Because of the potential for increased cancer risk from 
+      astronaut exposure to space radiation, we determined whether microgravity present 
+      during spaceflight affects the body's defenses against leukemogenesis. Human NK 
+      cells were cultured for 48 h under normal gravity and simulated microgravity 
+      (smuG), and cytotoxicity against K-562 (CML) and MOLT-4 (T-ALL) cells was measured 
+      using standard methodology or under continuous smuG. This brief exposure to smuG 
+      markedly reduced NK cytotoxicity against both leukemias, and these deleterious 
+      effects were more pronounced in continuous smuG. RNA-seq performed on NK cells 
+      from two additional healthy donors provided insight into the mechanism(s) by 
+      which smuG reduced cytotoxicity. Given our prior report of space radiation-induced 
+      human T-ALL in vivo, the reduced cytotoxicity against MOLT-4 is striking and 
+      raises the possibility that muG may increase astronaut risk of leukemogenesis 
+      during prolonged missions beyond LEO.
+CI  - (c) 2024. The Author(s).
+FAU - Kuhlman, Bradford M
+AU  - Kuhlman BM
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.
+FAU - Diaz, Jonathan H
+AU  - Diaz JH
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.
+FAU - Simon, Trang
+AU  - Simon T
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.
+FAU - Reeves, Kimberly D
+AU  - Reeves KD
+AD  - Wake Forest Center for Precision Medicine, Winston Salem, NC, USA.
+AD  - Department of Internal Medicine, Wake Forest University School of Medicine, 
+      Winston Salem, NC, USA.
+FAU - Walker, Stephen J
+AU  - Walker SJ
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.
+FAU - Atala, Anthony
+AU  - Atala A
+AUID- ORCID: 0000-0001-8186-2160
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.
+FAU - Almeida-Porada, Graca
+AU  - Almeida-Porada G
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.
+FAU - Porada, Christopher D
+AU  - Porada CD
+AUID- ORCID: 0000-0002-7321-7556
+AD  - Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA. 
+      cporada@wakehealth.edu.
+LA  - eng
+GR  - T32 EB014836/EB/NIBIB NIH HHS/United States
+GR  - NIBIB 2T32EB014836/U.S. Department of Health & Human Services | National 
+      Institutes of Health (NIH)/
+GR  - NNX17AE49G/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20240814
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+UOF - Res Sq. 2024 Apr 30:rs.3.rs-3972868. doi: 10.21203/rs.3.rs-3972868/v1. PMID: 
+      38746365
+PMC - PMC11324864
+COIS- The authors declare no competing interests.
+EDAT- 2024/08/15 00:41
+MHDA- 2024/08/15 00:42
+PMCR- 2024/08/14
+CRDT- 2024/08/14 23:17
+PHST- 2024/02/20 00:00 [received]
+PHST- 2024/08/04 00:00 [accepted]
+PHST- 2024/08/15 00:42 [medline]
+PHST- 2024/08/15 00:41 [pubmed]
+PHST- 2024/08/14 23:17 [entrez]
+PHST- 2024/08/14 00:00 [pmc-release]
+AID - 10.1038/s41526-024-00424-1 [pii]
+AID - 424 [pii]
+AID - 10.1038/s41526-024-00424-1 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2024 Aug 14;10(1):85. doi: 10.1038/s41526-024-00424-1.

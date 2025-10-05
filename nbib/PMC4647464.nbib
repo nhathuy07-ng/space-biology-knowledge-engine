@@ -1,0 +1,154 @@
+PMID- 26516084
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160226
+LR  - 20181113
+IS  - 1469-9001 (Electronic)
+IS  - 1355-8382 (Print)
+IS  - 1355-8382 (Linking)
+VI  - 21
+IP  - 12
+DP  - 2015 Dec
+TI  - An extensive allelic series of Drosophila kae1 mutants reveals diverse and 
+      tissue-specific requirements for t6A biogenesis.
+PG  - 2103-18
+LID - 10.1261/rna.053934.115 [doi]
+AB  - N(6)-threonylcarbamoyl-adenosine (t6A) is one of the few RNA modifications that 
+      is universally present in life. This modification occurs at high frequency at 
+      position 37 of most tRNAs that decode ANN codons, and stabilizes cognate 
+      anticodon-codon interactions. Nearly all genetic studies of the t6A pathway have 
+      focused on single-celled organisms. In this study, we report the isolation of an 
+      extensive allelic series in the Drosophila ortholog of the core t6A biosynthesis 
+      factor Kae1. kae1 hemizygous larvae exhibit decreases in t6A that correlate with 
+      allele strength; however, we still detect substantial t6A-modified tRNAs even 
+      during the extended larval phase of null alleles. Nevertheless, complementation 
+      of Drosophila Kae1 and other t6A factors in corresponding yeast null mutants 
+      demonstrates that these metazoan genes execute t6A synthesis. Turning to the 
+      biological consequences of t6A loss, we characterize prominent kae1 melanotic 
+      masses and show that they are associated with lymph gland overgrowth and ectopic 
+      generation of lamellocytes. On the other hand, kae1 mutants exhibit other 
+      phenotypes that reflect insufficient tissue growth. Interestingly, whole-tissue 
+      and clonal analyses show that strongly mitotic tissues such as imaginal discs are 
+      exquisitely sensitive to loss of kae1, whereas nonproliferating tissues are less 
+      affected. Indeed, despite overt requirements of t6A for growth of many tissues, 
+      certain strong kae1 alleles achieve and sustain enlarged body size during their 
+      extended larval phase. Our studies highlight tissue-specific requirements of the 
+      t6A pathway in a metazoan context and provide insights into the diverse 
+      biological roles of this fundamental RNA modification during animal development 
+      and disease.
+CI  - (c) 2015 Lin et al.; Published by Cold Spring Harbor Laboratory Press for the RNA 
+      Society.
+FAU - Lin, Ching-Jung
+AU  - Lin CJ
+AD  - Department of Developmental Biology, Sloan-Kettering Institute, New York, New 
+      York 10065, USA.
+FAU - Smibert, Peter
+AU  - Smibert P
+AD  - Department of Developmental Biology, Sloan-Kettering Institute, New York, New 
+      York 10065, USA Research School of Biological Sciences, The Australian National 
+      University, Acton ACT 2601, Australia.
+FAU - Zhao, Xiaoyu
+AU  - Zhao X
+AD  - Department of Biochemistry and Cell Biology, Stony Brook University, Stony Brook, 
+      New York 11794, USA.
+FAU - Hu, Jennifer F
+AU  - Hu JF
+AD  - Department of Biological Engineering, Massachusetts Institute of Technology 
+      (MIT), Cambridge, Massachusetts 02139, USA.
+FAU - Ramroop, Johnny
+AU  - Ramroop J
+AD  - Department of Biology, The City College of the City University of New York, New 
+      York 10031, USA The Graduate Center of the City University of New York, New York 
+      10016, USA.
+FAU - Kellner, Stefanie M
+AU  - Kellner SM
+AD  - Department of Biological Engineering, Massachusetts Institute of Technology 
+      (MIT), Cambridge, Massachusetts 02139, USA.
+FAU - Benton, Matthew A
+AU  - Benton MA
+AD  - Research School of Biological Sciences, The Australian National University, Acton 
+      ACT 2601, Australia.
+FAU - Govind, Shubha
+AU  - Govind S
+AD  - Department of Biology, The City College of the City University of New York, New 
+      York 10031, USA The Graduate Center of the City University of New York, New York 
+      10016, USA.
+FAU - Dedon, Peter C
+AU  - Dedon PC
+AD  - Department of Biological Engineering, Massachusetts Institute of Technology 
+      (MIT), Cambridge, Massachusetts 02139, USA.
+FAU - Sternglanz, Rolf
+AU  - Sternglanz R
+AD  - Department of Biochemistry and Cell Biology, Stony Brook University, Stony Brook, 
+      New York 11794, USA.
+FAU - Lai, Eric C
+AU  - Lai EC
+AD  - Department of Developmental Biology, Sloan-Kettering Institute, New York, New 
+      York 10065, USA.
+LA  - eng
+GR  - ES022858/ES/NIEHS NIH HHS/United States
+GR  - R01 ES017010/ES/NIEHS NIH HHS/United States
+GR  - P01 GM088297/GM/NIGMS NIH HHS/United States
+GR  - R01-GM083300/GM/NIGMS NIH HHS/United States
+GR  - P30 CA008748/CA/NCI NIH HHS/United States
+GR  - P30 ES002109/ES/NIEHS NIH HHS/United States
+GR  - R21 ES022858/ES/NIEHS NIH HHS/United States
+GR  - ES002109/ES/NIEHS NIH HHS/United States
+GR  - R01 NS083833/NS/NINDS NIH HHS/United States
+GR  - P01-GM088297/GM/NIGMS NIH HHS/United States
+GR  - ES017010/ES/NIEHS NIH HHS/United States
+GR  - P30-CA008748/CA/NCI NIH HHS/United States
+GR  - R01-NS083833/NS/NINDS NIH HHS/United States
+GR  - R01 GM083300/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20151029
+PL  - United States
+TA  - RNA
+JT  - RNA (New York, N.Y.)
+JID - 9509184
+RN  - 0 (Drosophila Proteins)
+RN  - 24719-82-2 (N(6)-(N-threonylcarbonyl)adenosine)
+RN  - K72T3FS567 (Adenosine)
+SB  - IM
+MH  - Adenosine/*analogs & derivatives/biosynthesis
+MH  - Alleles
+MH  - Amino Acid Sequence
+MH  - Animals
+MH  - Biosynthetic Pathways
+MH  - Conserved Sequence
+MH  - Drosophila Proteins/*physiology
+MH  - Drosophila melanogaster/cytology/enzymology/*genetics
+MH  - Female
+MH  - Genetic Complementation Test
+MH  - Imaginal Discs/enzymology/growth & development
+MH  - Larva/cytology/enzymology/genetics
+MH  - Male
+MH  - Mitosis
+MH  - Molecular Sequence Data
+MH  - Mutation
+MH  - Organ Specificity
+MH  - Saccharomyces cerevisiae/genetics
+PMC - PMC4647464
+OTO - NOTNLM
+OT  - Drosophila
+OT  - Kae1
+OT  - N6-threonylcarbamoyladenosine
+OT  - t6A
+EDAT- 2015/10/31 06:00
+MHDA- 2016/02/27 06:00
+PMCR- 2016/12/01
+CRDT- 2015/10/31 06:00
+PHST- 2015/08/11 00:00 [received]
+PHST- 2015/09/14 00:00 [accepted]
+PHST- 2015/10/31 06:00 [entrez]
+PHST- 2015/10/31 06:00 [pubmed]
+PHST- 2016/02/27 06:00 [medline]
+PHST- 2016/12/01 00:00 [pmc-release]
+AID - rna.053934.115 [pii]
+AID - RA [pii]
+AID - 10.1261/rna.053934.115 [doi]
+PST - ppublish
+SO  - RNA. 2015 Dec;21(12):2103-18. doi: 10.1261/rna.053934.115. Epub 2015 Oct 29.

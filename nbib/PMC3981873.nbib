@@ -1,0 +1,115 @@
+PMID- 24180465
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20141218
+LR  - 20220318
+IS  - 1365-313X (Electronic)
+IS  - 0960-7412 (Print)
+IS  - 0960-7412 (Linking)
+VI  - 77
+IP  - 1
+DP  - 2014 Jan
+TI  - Inter-regulation of the unfolded protein response and auxin signaling.
+PG  - 97-107
+LID - 10.1111/tpj.12373 [doi]
+AB  - The unfolded protein response (UPR) is a signaling network triggered by overload 
+      of protein-folding demand in the endoplasmic reticulum (ER), a condition termed 
+      ER stress. The UPR is critical for growth and development; nonetheless, 
+      connections between the UPR and other cellular regulatory processes remain 
+      largely unknown. Here, we identify a link between the UPR and the phytohormone 
+      auxin, a master regulator of plant physiology. We show that ER stress triggers 
+      down-regulation of auxin receptors and transporters in Arabidopsis thaliana. We 
+      also demonstrate that an Arabidopsis mutant of a conserved ER stress sensor IRE1 
+      exhibits defects in the auxin response and levels. These data not only support 
+      that the plant IRE1 is required for auxin homeostasis, they also reveal a 
+      species-specific feature of IRE1 in multicellular eukaryotes. Furthermore, by 
+      establishing that UPR activation is reduced in mutants of ER-localized auxin 
+      transporters, including PIN5, we define a long-neglected biological significance 
+      of ER-based auxin regulation. We further examine the functional relationship of 
+      IRE1 and PIN5 by showing that an ire1 pin5 triple mutant enhances defects of UPR 
+      activation and auxin homeostasis in ire1 or pin5. Our results imply that the 
+      plant UPR has evolved a hormone-dependent strategy for coordinating ER function 
+      with physiological processes.
+CI  - (c) 2013 The Authors The Plant Journal (c) 2013 John Wiley & Sons Ltd.
+FAU - Chen, Yani
+AU  - Chen Y
+AD  - Department of Energy Plant Research Laboratory, Department of Plant Biology, 
+      Michigan State University, East Lansing, MI, 48824, USA.
+FAU - Aung, Kyaw
+AU  - Aung K
+FAU - Rolcik, Jakub
+AU  - Rolcik J
+FAU - Walicki, Kathryn
+AU  - Walicki K
+FAU - Friml, Jiri
+AU  - Friml J
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+LA  - eng
+GR  - R01 GM101038/GM/NIGMS NIH HHS/United States
+GR  - R01 GM101038-01/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20131203
+PL  - England
+TA  - Plant J
+JT  - The Plant journal : for cell and molecular biology
+JID - 9207397
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Indoleacetic Acids)
+RN  - 0 (Membrane Transport Proteins)
+RN  - 0 (PIN-FORMED 5 protein, Arabidopsis)
+RN  - 0 (Plant Growth Regulators)
+RN  - 0 (Plant Proteins)
+RN  - 0 (Receptors, Cell Surface)
+RN  - 0 (auxin receptor, plant)
+RN  - EC 2.7.- (Protein Kinases)
+RN  - EC 2.7.1.- (Ire1-1 protein, Arabidopsis)
+RN  - EC 2.7.1.- (Ire1-2 protein, Arabidopsis)
+SB  - IM
+MH  - Arabidopsis/genetics/*physiology
+MH  - Arabidopsis Proteins/genetics/metabolism
+MH  - Biological Transport
+MH  - Down-Regulation
+MH  - Endoplasmic Reticulum/metabolism
+MH  - Endoplasmic Reticulum Stress
+MH  - Gene Expression Regulation, Plant
+MH  - Homeostasis
+MH  - Indoleacetic Acids/analysis/*metabolism
+MH  - Membrane Transport Proteins/*genetics/metabolism
+MH  - Models, Biological
+MH  - Mutation
+MH  - Phenotype
+MH  - Plant Growth Regulators/analysis/*metabolism
+MH  - Plant Proteins/genetics/metabolism
+MH  - Plant Roots/genetics/physiology
+MH  - Protein Kinases/genetics/metabolism
+MH  - Receptors, Cell Surface/genetics/metabolism
+MH  - Seedlings/genetics/physiology
+MH  - *Signal Transduction
+MH  - Species Specificity
+MH  - *Unfolded Protein Response
+PMC - PMC3981873
+MID - NIHMS538200
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - IRE1
+OT  - PIN5
+OT  - auxin response
+OT  - endoplasmic reticulum stress
+OT  - unfolded protein response
+EDAT- 2013/11/05 06:00
+MHDA- 2014/12/19 06:00
+PMCR- 2015/01/01
+CRDT- 2013/11/05 06:00
+PHST- 2013/07/08 00:00 [received]
+PHST- 2013/10/17 00:00 [revised]
+PHST- 2013/10/21 00:00 [accepted]
+PHST- 2013/11/05 06:00 [entrez]
+PHST- 2013/11/05 06:00 [pubmed]
+PHST- 2014/12/19 06:00 [medline]
+PHST- 2015/01/01 00:00 [pmc-release]
+AID - 10.1111/tpj.12373 [doi]
+PST - ppublish
+SO  - Plant J. 2014 Jan;77(1):97-107. doi: 10.1111/tpj.12373. Epub 2013 Dec 3.

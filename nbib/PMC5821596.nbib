@@ -1,0 +1,94 @@
+PMID- 28827451
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 1537-2197 (Electronic)
+IS  - 0002-9122 (Print)
+IS  - 0002-9122 (Linking)
+VI  - 104
+IP  - 8
+DP  - 2017 Aug
+TI  - Comparative transcriptomics indicate changes in cell wall organization and stress 
+      response in seedlings during spaceflight.
+PG  - 1219-1231
+LID - 10.3732/ajb.1700079 [doi]
+AB  - PREMISE OF THE STUDY: Plants will play an important role in the future of space 
+      exploration as part of bioregenerative life support. Thus, it is important to 
+      understand the effects of microgravity and spaceflight on gene expression in 
+      plant development. METHODS: We analyzed the transcriptome of Arabidopsis thaliana 
+      using the Biological Research in Canisters (BRIC) hardware during Space Shuttle 
+      mission STS-131. The bioinformatics methods used included RMA (robust multi-array 
+      average), MAS5 (Microarray Suite 5.0), and PLIER (probe logarithmic intensity 
+      error estimation). Glycome profiling was used to analyze cell wall composition in 
+      the samples. In addition, our results were compared to those of two other groups 
+      using the same hardware on the same mission (BRIC-16). KEY RESULTS: In our 
+      BRIC-16 experiments, we noted expression changes in genes involved in hypoxia and 
+      heat shock responses, DNA repair, and cell wall structure between spaceflight 
+      samples compared to the ground controls. In addition, glycome profiling supported 
+      our expression analyses in that there was a difference in cell wall components 
+      between ground control and spaceflight-grown plants. Comparing our studies to 
+      those of the other BRIC-16 experiments demonstrated that, even with the same 
+      hardware and similar biological materials, differences in results in gene 
+      expression were found among these spaceflight experiments. CONCLUSIONS: A common 
+      theme from our BRIC-16 space experiments and those of the other two groups was 
+      the downregulation of water stress response genes in spaceflight. In addition, 
+      all three studies found differential regulation of genes associated with cell 
+      wall remodeling and stress responses between spaceflight-grown and ground control 
+      plants.
+CI  - (c) 2017 Botanical Society of America.
+FAU - Johnson, Christina M
+AU  - Johnson CM
+AD  - Miami University, Department of Biology 212 Pearson Hall, Oxford, Ohio 45056 USA.
+FAU - Subramanian, Aswati
+AU  - Subramanian A
+AD  - Miami University, Department of Biology 212 Pearson Hall, Oxford, Ohio 45056 USA.
+FAU - Pattathil, Sivakumar
+AU  - Pattathil S
+AD  - University of Georgia Complex Carbohydrate Research Center, 315 Riverbend Road, 
+      Athens, Georgia 30602 USA.
+AD  - Mascoma, LLC (Lallemand Inc.) 67 Etna Road Lebanon, New Hampshire 03766 USA.
+FAU - Correll, Melanie J
+AU  - Correll MJ
+AD  - University of Florida, Department of Agricultural and Biological Engineering 209 
+      Frazier Rogers Hall, Gainesville, Florida 32611 USA.
+FAU - Kiss, John Z
+AU  - Kiss JZ
+AD  - University of North Carolina at Greensboro, Department of Biology, Greensboro, 
+      North Carolina 27412 USA.
+LA  - eng
+GR  - 80NSSC17K0546/NSSC/Shared Services Center NASA/United States
+GR  - NNX10AF44G/NASA/NASA/United States
+GR  - DBI-0421683/NSF Plant Genome Program/
+GR  - IOS-0923922/NSF Plant Genome Program/
+PT  - Journal Article
+PL  - United States
+TA  - Am J Bot
+JT  - American journal of botany
+JID - 0370467
+PMC - PMC5821596
+MID - NIHMS926549
+OTO - NOTNLM
+OT  - AGP
+OT  - FH2
+OT  - XERO1
+OT  - XTH
+OT  - cell wall
+OT  - cytoskeleton
+OT  - dehydration
+OT  - glycome profiling
+OT  - heat shock
+OT  - transcriptome
+EDAT- 2017/08/23 06:00
+MHDA- 2017/08/23 06:01
+PMCR- 2019/02/21
+CRDT- 2017/08/23 06:00
+PHST- 2017/02/24 00:00 [received]
+PHST- 2017/06/16 00:00 [accepted]
+PHST- 2017/08/23 06:00 [pubmed]
+PHST- 2017/08/23 06:01 [medline]
+PHST- 2017/08/23 06:00 [entrez]
+PHST- 2019/02/21 00:00 [pmc-release]
+AID - ajb.1700079 [pii]
+AID - 10.3732/ajb.1700079 [doi]
+PST - ppublish
+SO  - Am J Bot. 2017 Aug;104(8):1219-1231. doi: 10.3732/ajb.1700079.

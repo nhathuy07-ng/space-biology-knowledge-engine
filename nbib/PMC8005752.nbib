@@ -1,0 +1,113 @@
+PMID- 33790880
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210402
+IS  - 1664-302X (Print)
+IS  - 1664-302X (Electronic)
+IS  - 1664-302X (Linking)
+VI  - 12
+DP  - 2021
+TI  - Methylobacterium ajmalii sp. nov., Isolated From the International Space Station.
+PG  - 639396
+LID - 10.3389/fmicb.2021.639396 [doi]
+LID - 639396
+AB  - Four strains belonging to the family of Methylobacteriaceae were isolated from 
+      different locations on the International Space Station (ISS) across two 
+      consecutive flights. Of these, three were identified as Gram-negative, 
+      rod-shaped, catalase-positive, oxidase-positive, motile bacteria, designated as 
+      IF7SW-B2(T), IIF1SW-B5, and IIF4SW-B5, whereas the fourth was identified as 
+      Methylorubrum rhodesianum. The sequence similarity of these three ISS strains, 
+      designated as IF7SW-B2(T), IIF1SW-B5, and IIF4SW-B5, was <99.4% for 16S rRNA 
+      genes and <97.3% for gyrB gene, with the closest being Methylobacterium indicum 
+      SE2.11(T). Furthermore, the multi-locus sequence analysis placed these three ISS 
+      strains in the same clade of M. indicum. The average nucleotide identity (ANI) 
+      values of these three ISS strains were <93% and digital DNA-DNA hybridization 
+      (dDDH) values were <46.4% with any described Methylobacterium species. Based on 
+      the ANI and dDDH analyses, these three ISS strains were considered as novel 
+      species belonging to the genus Methylobacterium. The three ISS strains showed 
+      100% ANI similarity and dDDH values with each other, indicating that these three 
+      ISS strains, isolated during various flights and from different locations, belong 
+      to the same species. These three ISS strains were found to grow optimally at 
+      temperatures from 25 to 30 degrees C, pH 6.0 to 8.0, and NaCl 0 to 1%. Phenotypically, 
+      these three ISS strains resemble M. aquaticum and M. terrae since they assimilate 
+      similar sugars as sole carbon substrate when compared to other Methylobacterium 
+      species. Fatty acid analysis showed that the major fatty acid produced by the ISS 
+      strains are C(18) (:) (1)-omega7c and C(18) (:) (1)-omega6c. The predominant quinone was 
+      ubiquinone 10, and the major polar lipids were diphosphatidylglycerol, 
+      phosphatidylcholine, phosphatidylethanolamine, phosphatidylglycerol, and an 
+      unidentified lipid. Therefore, based on genomic, phylogenetic, biochemical, and 
+      fatty acid analyses, strains IF7SW-B2(T), IIF1SW-B5, and IIF4SW-B5, are assigned 
+      to a novel species within the genus Methylobacterium, and the name 
+      Methylobacterium ajmalii sp. nov. is proposed. The type strain is IF7SW-B2(T) 
+      (NRRL B-65601(T) and LMG 32165(T)).
+CI  - Copyright (c) 2021 Bijlani, Singh, Eedara, Podile, Mason, Wang and Venkateswaran.
+FAU - Bijlani, Swati
+AU  - Bijlani S
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA, United States.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      United States.
+FAU - Eedara, V V Ramprasad
+AU  - Eedara VVR
+AD  - Department of Plant Science, School of Life Sciences, University of Hyderabad, 
+      Hyderabad, India.
+FAU - Podile, Appa Rao
+AU  - Podile AR
+AD  - Department of Plant Science, School of Life Sciences, University of Hyderabad, 
+      Hyderabad, India.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, United States.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA, United States.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 
+      United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20210315
+PL  - Switzerland
+TA  - Front Microbiol
+JT  - Frontiers in microbiology
+JID - 101548977
+PMC - PMC8005752
+OTO - NOTNLM
+OT  - ANI
+OT  - Methylobacterium
+OT  - international space station (ISS)
+OT  - polyphasic taxomony
+OT  - whole genome sequencing
+COIS- The author(s) declare that there are no conflicts of interest. This manuscript 
+      was prepared as an account of work sponsored by NASA, an agency of the US 
+      Government. The US Government, NASA, California Institute of Technology, Jet 
+      Propulsion Laboratory, and their employees make no warranty, expressed or 
+      implied, or assume any liability or responsibility for the accuracy, 
+      completeness, or usefulness of information, apparatus, product, or process 
+      disclosed in this manuscript, or represents that its use would not infringe upon 
+      privately held rights. The use of, and references to any commercial product, 
+      process, or service does not necessarily constitute or imply endorsement, 
+      recommendation, or favoring by the U.S. Government, NASA, California Institute of 
+      Technology, or Jet Propulsion Laboratory. Views and opinions presented herein by 
+      the authors of this manuscript do not necessarily reflect those of the U.S. 
+      Government, NASA, California Institute of Technology, or Jet Propulsion 
+      Laboratory, and shall not be used for advertisements or product endorsements.
+EDAT- 2021/04/02 06:00
+MHDA- 2021/04/02 06:01
+PMCR- 2021/03/15
+CRDT- 2021/04/01 06:26
+PHST- 2020/12/08 00:00 [received]
+PHST- 2021/02/22 00:00 [accepted]
+PHST- 2021/04/01 06:26 [entrez]
+PHST- 2021/04/02 06:00 [pubmed]
+PHST- 2021/04/02 06:01 [medline]
+PHST- 2021/03/15 00:00 [pmc-release]
+AID - 10.3389/fmicb.2021.639396 [doi]
+PST - epublish
+SO  - Front Microbiol. 2021 Mar 15;12:639396. doi: 10.3389/fmicb.2021.639396. 
+      eCollection 2021.

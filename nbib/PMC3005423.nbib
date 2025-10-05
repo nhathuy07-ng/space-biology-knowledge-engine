@@ -1,0 +1,98 @@
+PMID- 20930114
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110308
+LR  - 20211020
+IS  - 1530-6860 (Electronic)
+IS  - 0892-6638 (Print)
+IS  - 0892-6638 (Linking)
+VI  - 25
+IP  - 1
+DP  - 2011 Jan
+TI  - Manipulating the permeation of charged compounds through the MscL nanovalve.
+PG  - 428-34
+LID - 10.1096/fj.10-170076 [doi]
+AB  - MscL is a bacterial mechanosensor that serves as a biological emergency release 
+      valve, releasing cytoplasmic solutes to the environment on osmotic downshock. 
+      Previous studies have recognized that this channel has properties that make it 
+      ideal for use as a triggered nanovalve for vesicular-based targeted drug-release 
+      devices. One can even change the modality of the sensor. Briefly, the 
+      introduction of charges into the MscL pore lumen gates the channel in the absence 
+      of membrane tension; thus, by inserting compounds that acquire a charge on 
+      exposure to an alternative stimulus, such as light or pH, into the pore of the 
+      channel, controllable nanoswitches that detect these alternative modalities have 
+      been engineered. However, a charge in the pore lumen could not only encourage 
+      actuation of the nanopore but also have a significant influence on the permeation 
+      of large charged compounds, which would thus have important implications for the 
+      efficiency of drug-release devices. In this study, we used in vivo and 
+      electrophysiological approaches to demonstrate that the introduction of a charge 
+      into pore lumen of MscL does indeed influence the permeation of charged 
+      molecules. These effects were more drastic for larger compounds and, 
+      surprisingly, were related to the orientation of the MscL channel in the 
+      membrane.
+FAU - Yang, Li-Min
+AU  - Yang LM
+AD  - Department of Physiology, University of Texas Southwestern Medical Center at 
+      Dallas, 5323 Harry Hines Blvd., Dallas, TX 75390, USA.
+FAU - Blount, Paul
+AU  - Blount P
+LA  - eng
+GR  - R01 GM061028/GM/NIGMS NIH HHS/United States
+GR  - GM61028/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20101007
+PL  - United States
+TA  - FASEB J
+JT  - FASEB journal : official publication of the Federation of American Societies for 
+      Experimental Biology
+JID - 8804484
+RN  - 0 (Chlorides)
+RN  - 0 (Escherichia coli Proteins)
+RN  - 0 (Glutamates)
+RN  - 0 (Ion Channels)
+RN  - 0 (Mesylates)
+RN  - 0 (MscL protein, E coli)
+RN  - 0 (Sulfhydryl Reagents)
+RN  - 155450-07-0 ((2-sulfonatoethyl)methanethiosulfonate)
+RN  - 155450-08-1 ((2-(trimethylammonium)ethyl)methanethiosulfonate)
+RN  - 2FZ7Y3VOQX (Spermine)
+RN  - 9NEZ333N27 (Sodium)
+RN  - AB6MNQ6J6L (Succinic Acid)
+RN  - B8WCK70T7I (Trehalose)
+RN  - RWP5GA015D (Potassium)
+SB  - IM
+MH  - Biological Transport/drug effects
+MH  - Cell Membrane/drug effects/metabolism
+MH  - Chlorides/metabolism
+MH  - Electrophysiology/methods
+MH  - Escherichia coli/genetics/metabolism
+MH  - Escherichia coli Proteins/genetics/metabolism/*physiology
+MH  - Glutamates/metabolism
+MH  - Ion Channel Gating/drug effects/*physiology
+MH  - Ion Channels/genetics/metabolism/*physiology
+MH  - Mesylates/pharmacology
+MH  - Mutation
+MH  - *Nanopores
+MH  - Potassium/metabolism
+MH  - Sodium/metabolism
+MH  - Spermine/metabolism
+MH  - Succinic Acid/metabolism
+MH  - Sulfhydryl Reagents/pharmacology
+MH  - Trehalose/metabolism
+PMC - PMC3005423
+EDAT- 2010/10/12 06:00
+MHDA- 2011/03/09 06:00
+PMCR- 2012/01/01
+CRDT- 2010/10/09 06:00
+PHST- 2010/10/09 06:00 [entrez]
+PHST- 2010/10/12 06:00 [pubmed]
+PHST- 2011/03/09 06:00 [medline]
+PHST- 2012/01/01 00:00 [pmc-release]
+AID - fj.10-170076 [pii]
+AID - 10-170076 [pii]
+AID - 10.1096/fj.10-170076 [doi]
+PST - ppublish
+SO  - FASEB J. 2011 Jan;25(1):428-34. doi: 10.1096/fj.10-170076. Epub 2010 Oct 7.

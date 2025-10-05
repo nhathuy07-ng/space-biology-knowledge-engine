@@ -1,0 +1,130 @@
+PMID- 39256883
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240911
+LR  - 20240914
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2024 Sep 10
+TI  - Predicting how varying moisture conditions impact the microbiome of dust 
+      collected from the International Space Station.
+PG  - 171
+LID - 10.1186/s40168-024-01864-3 [doi]
+LID - 171
+AB  - BACKGROUND: The commercialization of space travel will soon lead to many more 
+      people living and working in unique built environments similar to the 
+      International Space Station, which is a specialized closed environment that 
+      contains its own indoor microbiome. Unintended microbial growth can occur in 
+      these environments as in buildings on Earth from elevated moisture, such as from 
+      a temporary ventilation system failure. This growth can drive negative health 
+      outcomes and degrade building materials. We need a predictive approach for 
+      modeling microbial growth in these critical indoor spaces. RESULTS: Here, we 
+      demonstrate that even short exposures to varying elevated relative humidity can 
+      facilitate rapid microbial growth and microbial community composition changes in 
+      dust from spacecraft. We modeled fungal growth in dust from the International 
+      Space Station using the time-of-wetness framework with activation and 
+      deactivation limited growth occurring at 85% and 100% relative humidity, 
+      respectively. Fungal concentrations ranged from an average of 4.4 x 10(6) spore 
+      equivalents per milligram of dust in original dust with no exposure to relative 
+      humidity to up to 2.1 x 10(10) when exposed to 100% relative humidity for 
+      2 weeks. As relative humidity and time-elevated increased, fungal diversity was 
+      significantly reduced for both alpha (Q < 0.05) and beta (R(2) = 0.307, 
+      P = 0.001) diversity metrics. Bacteria were unable to be modeled using the 
+      time-of-wetness framework. However, bacterial communities did change based on 
+      constant relative humidity incubations for both beta (R(2) = 0.22, P = 0.001) and 
+      alpha diversity decreasing with increasing moisture starting at 85% relative 
+      humidity (Q < 0.05). CONCLUSION: Our results demonstrate that moisture conditions 
+      can be used to develop and predict changes in fungal growth and composition 
+      onboard human-occupied spacecraft. This predictive model can be expanded upon to 
+      include other spacecraft environmental factors such as microgravity, elevated 
+      carbon dioxide conditions, and radiation exposure. Understanding microbial growth 
+      in spacecraft can help better protect astronaut health, fortify spacecraft 
+      integrity, and promote planetary protection as human activity increases in 
+      low-Earth orbit, the moon, Mars, and beyond. Video Abstract.
+CI  - (c) 2024. The Author(s).
+FAU - Nastasi, Nicholas
+AU  - Nastasi N
+AD  - Environmental Science Graduate Program, Ohio State University, Columbus, OH, 
+      43210, USA.
+AD  - Department of Civil, College of Engineering, Environmental, and Geodetic 
+      Engineering, Ohio State University, 470 Hitchcock Hall, 2050 Neil Ave, Columbus, 
+      OH, 43210, USA.
+AD  - Division of Environmental Health Sciences, College of Public Health, Ohio State 
+      University, Columbus, OH, 43210, USA.
+FAU - Bope, Ashleigh
+AU  - Bope A
+AD  - Environmental Science Graduate Program, Ohio State University, Columbus, OH, 
+      43210, USA.
+AD  - Department of Civil, College of Engineering, Environmental, and Geodetic 
+      Engineering, Ohio State University, 470 Hitchcock Hall, 2050 Neil Ave, Columbus, 
+      OH, 43210, USA.
+AD  - Division of Environmental Health Sciences, College of Public Health, Ohio State 
+      University, Columbus, OH, 43210, USA.
+FAU - Meyer, Marit E
+AU  - Meyer ME
+AD  - NASA Glenn Research Center, Cleveland, OH, 44135, USA.
+FAU - Horack, John M
+AU  - Horack JM
+AD  - Department of Mechanical and Aerospace Engineering, College of Engineering and 
+      John Glenn College of Public Affairs, Ohio State University, Columbus, OH, 43210, 
+      USA.
+FAU - Dannemiller, Karen C
+AU  - Dannemiller KC
+AD  - Department of Civil, College of Engineering, Environmental, and Geodetic 
+      Engineering, Ohio State University, 470 Hitchcock Hall, 2050 Neil Ave, Columbus, 
+      OH, 43210, USA. Dannemiller.70@osu.edu.
+AD  - Division of Environmental Health Sciences, College of Public Health, Ohio State 
+      University, Columbus, OH, 43210, USA. Dannemiller.70@osu.edu.
+AD  - Sustainability Institute, The Ohio State University, Columbus, OH, 43210, USA. 
+      Dannemiller.70@osu.edu.
+LA  - eng
+GR  - 80NSSC19K0429/NASA Space Biology Grant/
+GR  - 80NSSC19K0429/NASA Space Biology Grant/
+GR  - 80NSSC19K0429/NASA Space Biology Grant/
+GR  - 80NSSC19K0429/NASA Space Biology Grant/
+GR  - 80NSSC19K0429/NASA Space Biology Grant/
+PT  - Journal Article
+DEP - 20240910
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Dust)
+SB  - IM
+MH  - *Dust/analysis
+MH  - *Humidity
+MH  - *Microbiota
+MH  - *Spacecraft
+MH  - *Fungi/classification/isolation & purification
+MH  - *Space Flight
+MH  - Bacteria/classification/isolation & purification
+MH  - Humans
+MH  - Air Microbiology
+PMC - PMC11386075
+OTO - NOTNLM
+OT  - Built environment
+OT  - Fungi
+OT  - Microbiome
+OT  - Moisture
+OT  - Mold
+OT  - Relative humidity
+OT  - Space biology
+OT  - Spacecraft
+COIS- The authors declare that they have no competing financial interests.
+EDAT- 2024/09/11 00:42
+MHDA- 2024/09/11 07:43
+PMCR- 2024/09/10
+CRDT- 2024/09/10 23:54
+PHST- 2024/02/23 00:00 [received]
+PHST- 2024/06/25 00:00 [accepted]
+PHST- 2024/09/11 07:43 [medline]
+PHST- 2024/09/11 00:42 [pubmed]
+PHST- 2024/09/10 23:54 [entrez]
+PHST- 2024/09/10 00:00 [pmc-release]
+AID - 10.1186/s40168-024-01864-3 [pii]
+AID - 1864 [pii]
+AID - 10.1186/s40168-024-01864-3 [doi]
+PST - epublish
+SO  - Microbiome. 2024 Sep 10;12(1):171. doi: 10.1186/s40168-024-01864-3.

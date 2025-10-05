@@ -1,0 +1,105 @@
+PMID- 37396358
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240706
+IS  - 1664-302X (Print)
+IS  - 1664-302X (Electronic)
+IS  - 1664-302X (Linking)
+VI  - 14
+DP  - 2023
+TI  - Comparative genomic analysis of Cohnella hashimotonis sp. nov. isolated from the 
+      International Space Station.
+PG  - 1166013
+LID - 10.3389/fmicb.2023.1166013 [doi]
+LID - 1166013
+AB  - A single strain from the family Paenibacillaceae was isolated from the wall 
+      behind the Waste Hygiene Compartment aboard the International Space Station (ISS) 
+      in April 2018, as part of the Microbial Tracking mission series. This strain was 
+      identified as a gram-positive, rod-shaped, oxidase-positive, catalase-negative 
+      motile bacterium in the genus Cohnella, designated as F6_2S_P_1(T). The 16S 
+      sequence of the F6_2S_P_1(T) strain places it in a clade with C. rhizosphaerae 
+      and C. ginsengisoli, which were originally isolated from plant tissue or 
+      rhizosphere environments. The closest 16S and gyrB matches to strain F6_2S_P_1(T) 
+      are to C. rhizosphaerae with 98.84 and 93.99% sequence similarity, while a core 
+      single-copy gene phylogeny from all publicly available Cohnella genomes places it 
+      as more closely related to C. ginsengisoli. Average nucleotide identity (ANI) and 
+      digital DNA-DNA hybridization (dDDH) values to any described Cohnella species are 
+      <89 and <22%, respectively. The major fatty acids for strain F6_2S_P_1(T) are 
+      anteiso-C(15:0) (51.7%), iso-C(16:0) (23.1%), and iso-C(15:0) (10.5%), and it is 
+      able to metabolize a wide range of carbon compounds. Given the results of the ANI 
+      and dDDH analyses, this ISS strain is a novel species within the genus Cohnella 
+      for which we propose the name Cohnella hashimotonis, with the type strain 
+      F6_2S_P_1(T) (=NRRL B-65657(T) and DSMZ 115098(T)). Because no closely related 
+      Cohnella genomes were available, this study generated the whole-genome sequences 
+      (WGSs) of the type strains for C. rhizosphaerae and C. ginsengisoli. Phylogenetic 
+      and pangenomic analysis reveals that F6_2S_P_1(T), C. rhizosphaerae, and C. 
+      ginsengisoli, along with two uncharacterized Cohnella strains, possess a shared 
+      set of 332 gene clusters which are not shared with any other WGS of Cohnella 
+      species, and form a distinct clade branching off from C. nanjingensis. Functional 
+      traits were predicted for the genomes of strain F6_2S_P_1(T) and other members of 
+      this clade.
+CI  - Copyright (c) 2023 Simpson, Eedara, Singh, Damle, Parker, Karouia, Mason and 
+      Venkateswaran.
+FAU - Simpson, Anna C
+AU  - Simpson AC
+AD  - California Institute of Technology, Jet Propulsion Laboratory, Pasadena, CA, 
+      United States.
+FAU - Eedara, V V Ramprasad
+AU  - Eedara VVR
+AD  - Department of Plant Science, School of Life Sciences, University of Hyderabad, 
+      Hyderabad, India.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - California Institute of Technology, Jet Propulsion Laboratory, Pasadena, CA, 
+      United States.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, and the WorldQuant Initiative for 
+      Quantitative Prediction, Weill Cornell Medicine, New York, NY, United States.
+FAU - Parker, Ceth W
+AU  - Parker CW
+AD  - California Institute of Technology, Jet Propulsion Laboratory, Pasadena, CA, 
+      United States.
+FAU - Karouia, Fathi
+AU  - Karouia F
+AD  - NASA Ames, Moffet Field, CA, United States.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, and the WorldQuant Initiative for 
+      Quantitative Prediction, Weill Cornell Medicine, New York, NY, United States.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - California Institute of Technology, Jet Propulsion Laboratory, Pasadena, CA, 
+      United States.
+LA  - eng
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+DEP - 20230615
+PL  - Switzerland
+TA  - Front Microbiol
+JT  - Frontiers in microbiology
+JID - 101548977
+PMC - PMC10308117
+OTO - NOTNLM
+OT  - Cohnella
+OT  - International Space Station (ISS)
+OT  - novel bacteria
+OT  - pangenome analysis
+OT  - space biology
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2023/07/03 13:05
+MHDA- 2023/07/03 13:06
+PMCR- 2023/06/15
+CRDT- 2023/07/03 11:19
+PHST- 2023/02/14 00:00 [received]
+PHST- 2023/05/24 00:00 [accepted]
+PHST- 2023/07/03 13:06 [medline]
+PHST- 2023/07/03 13:05 [pubmed]
+PHST- 2023/07/03 11:19 [entrez]
+PHST- 2023/06/15 00:00 [pmc-release]
+AID - 10.3389/fmicb.2023.1166013 [doi]
+PST - epublish
+SO  - Front Microbiol. 2023 Jun 15;14:1166013. doi: 10.3389/fmicb.2023.1166013. 
+      eCollection 2023.

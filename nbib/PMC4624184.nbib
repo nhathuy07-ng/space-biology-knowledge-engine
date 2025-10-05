@@ -1,0 +1,128 @@
+PMID- 26502721
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160505
+LR  - 20181113
+IS  - 2049-2618 (Print)
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 3
+DP  - 2015 Oct 27
+TI  - Microbiomes of the dust particles collected from the International Space Station 
+      and Spacecraft Assembly Facilities.
+PG  - 50
+LID - 10.1186/s40168-015-0116-3 [doi]
+LID - 50
+AB  - BACKGROUND: The International Space Station (ISS) is a unique built environment 
+      due to the effects of microgravity, space radiation, elevated carbon dioxide 
+      levels, and especially continuous human habitation. Understanding the composition 
+      of the ISS microbial community will facilitate further development of safety and 
+      maintenance practices. The primary goal of this study was to characterize the 
+      viable microbiome of the ISS-built environment. A second objective was to 
+      determine if the built environments of Earth-based cleanrooms associated with 
+      space exploration are an appropriate model of the ISS environment. RESULTS: 
+      Samples collected from the ISS and two cleanrooms at the Jet Propulsion 
+      Laboratory (JPL, Pasadena, CA) were analyzed by traditional cultivation, 
+      adenosine triphosphate (ATP), and propidium monoazide-quantitative polymerase 
+      chain reaction (PMA-qPCR) assays to estimate viable microbial populations. The 
+      16S rRNA gene Illumina iTag sequencing was used to elucidate microbial diversity 
+      and explore differences between ISS and cleanroom microbiomes. Statistical 
+      analyses showed that members of the phyla Actinobacteria, Firmicutes, and 
+      Proteobacteria were dominant in the samples examined but varied in abundance. 
+      Actinobacteria were predominant in the ISS samples whereas Proteobacteria, least 
+      abundant in the ISS, dominated in the cleanroom samples. The viable bacterial 
+      populations seen by PMA treatment were greatly decreased. However, the treatment 
+      did not appear to have an effect on the bacterial composition (diversity) 
+      associated with each sampling site. CONCLUSIONS: The results of this study 
+      provide strong evidence that specific human skin-associated microorganisms make a 
+      substantial contribution to the ISS microbiome, which is not the case in 
+      Earth-based cleanrooms. For example, Corynebacterium and Propionibacterium 
+      (Actinobacteria) but not Staphylococcus (Firmicutes) species are dominant on the 
+      ISS in terms of viable and total bacterial community composition. The results 
+      obtained will facilitate future studies to determine how stable the ISS 
+      environment is over time. The present results also demonstrate the value of 
+      measuring viable cell diversity and population size at any sampling site. This 
+      information can be used to identify sites that can be targeted for more stringent 
+      cleaning. Finally, the results will allow comparisons with other built sites and 
+      facilitate future improvements on the ISS that will ensure astronaut health.
+FAU - Checinska, Aleksandra
+AU  - Checinska A
+AD  - Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 89-2 4800 Oak Grove Dr., Pasadena, CA, 
+      91109, USA.
+FAU - Probst, Alexander J
+AU  - Probst AJ
+AD  - Department of Earth and Planetary Sciences, University of California, Berkeley, 
+      CA, USA.
+FAU - Vaishampayan, Parag
+AU  - Vaishampayan P
+AD  - Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 89-2 4800 Oak Grove Dr., Pasadena, CA, 
+      91109, USA.
+FAU - White, James R
+AU  - White JR
+AD  - Resphera Biosciences, Baltimore, MD, USA.
+FAU - Kumar, Deepika
+AU  - Kumar D
+AD  - Department of Biology and Biochemistry, University of Houston, Houston, TX, USA.
+FAU - Stepanov, Victor G
+AU  - Stepanov VG
+AD  - Department of Biology and Biochemistry, University of Houston, Houston, TX, USA.
+FAU - Fox, George E
+AU  - Fox GE
+AD  - Department of Biology and Biochemistry, University of Houston, Houston, TX, USA.
+FAU - Nilsson, Henrik R
+AU  - Nilsson HR
+AD  - Department of Biological and Environmental Sciences, University of Gothenburg, 
+      Gothenburg, Sweden.
+FAU - Pierson, Duane L
+AU  - Pierson DL
+AD  - Johnson Space Center, Houston, TX, USA.
+FAU - Perry, Jay
+AU  - Perry J
+AD  - Marshall Space Flight Center, Huntsville, AL, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AD  - Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, 
+      California Institute of Technology, M/S 89-2 4800 Oak Grove Dr., Pasadena, CA, 
+      91109, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20151027
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+RN  - 0 (Dust)
+RN  - 0 (RNA, Ribosomal, 16S)
+SB  - IM
+MH  - *Air Microbiology
+MH  - Archaea/classification/genetics
+MH  - Bacteria/classification/genetics
+MH  - Biodiversity
+MH  - Cluster Analysis
+MH  - *Dust
+MH  - Environment, Controlled
+MH  - Fungi/classification/genetics
+MH  - Humans
+MH  - Metagenome
+MH  - *Microbiota
+MH  - RNA, Ribosomal, 16S/genetics
+MH  - *Spacecraft
+PMC - PMC4624184
+EDAT- 2015/10/28 06:00
+MHDA- 2016/05/06 06:00
+PMCR- 2015/10/27
+CRDT- 2015/10/28 06:00
+PHST- 2015/07/28 00:00 [received]
+PHST- 2015/09/28 00:00 [accepted]
+PHST- 2015/10/28 06:00 [entrez]
+PHST- 2015/10/28 06:00 [pubmed]
+PHST- 2016/05/06 06:00 [medline]
+PHST- 2015/10/27 00:00 [pmc-release]
+AID - 10.1186/s40168-015-0116-3 [pii]
+AID - 116 [pii]
+AID - 10.1186/s40168-015-0116-3 [doi]
+PST - epublish
+SO  - Microbiome. 2015 Oct 27;3:50. doi: 10.1186/s40168-015-0116-3.

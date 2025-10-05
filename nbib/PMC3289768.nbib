@@ -1,0 +1,89 @@
+PMID- 22206349
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20120619
+LR  - 20250529
+IS  - 1936-086X (Electronic)
+IS  - 1936-0851 (Print)
+IS  - 1936-0851 (Linking)
+VI  - 6
+IP  - 2
+DP  - 2012 Feb 28
+TI  - Three routes to modulate the pore size of the MscL channel/nanovalve.
+PG  - 1134-41
+LID - 10.1021/nn203703j [doi]
+AB  - MscL is a bacterial mechanosensitive channel that protects cells from lysis upon 
+      acute decrease in external osmotic environment. It is one of the best 
+      characterized mechanosensors known, thus serving as a paradigm of how such 
+      molecules sense and respond to stimuli. In addition, the fact that it can be 
+      genetically modified, expressed, isolated, and manipulated has led to its 
+      proposed use as a triggered nanovalve for various functions including sensors 
+      within microelectronic array chips, as well as vesicular-based targeted drug 
+      release. X-ray crystallography reveals a homopentameric complex with each subunit 
+      containing two transmembrane alpha-helices (TM1 and TM2) and a single carboxyl 
+      terminal alpha-helix arranging within the complex to form a 5-fold cytoplasmic bundle 
+      (CB), whose function and stability remain unclear. In this study, we show three 
+      routes that throttle the open channel conductance. When the linker between the 
+      TM2 and CB domain is shortened by deletions or constrained by either 
+      cross-linking or heavy metal coordination, the conductance of the channel is 
+      reduced; in the later two cases, even reversibly. While they have implications 
+      for the stability of the CB, these data also provide routes for engineering MscL 
+      sensors that are more versatile for potential nanotech devices.
+FAU - Yang, Li-Min
+AU  - Yang LM
+AD  - Department of Physiology, University of Texas Medical Center at Dallas, Dallas, 
+      Texas, United States.
+FAU - Wray, Robin
+AU  - Wray R
+FAU - Parker, Juandell
+AU  - Parker J
+FAU - Wilson, Danyell
+AU  - Wilson D
+FAU - Duran, Randolph S
+AU  - Duran RS
+FAU - Blount, Paul
+AU  - Blount P
+LA  - eng
+GR  - R01 GM061028/GM/NIGMS NIH HHS/United States
+GR  - GM61028/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20120106
+PL  - United States
+TA  - ACS Nano
+JT  - ACS nano
+JID - 101313589
+RN  - 0 (Escherichia coli Proteins)
+RN  - 0 (Ion Channels)
+RN  - 0 (Metals, Heavy)
+RN  - 0 (MscL protein, E coli)
+SB  - IM
+MH  - Amino Acid Sequence
+MH  - Binding Sites
+MH  - Cell Membrane/metabolism
+MH  - Cytoplasm/metabolism
+MH  - Escherichia coli/cytology
+MH  - Escherichia coli Proteins/*chemistry/*genetics/metabolism
+MH  - Ion Channel Gating
+MH  - Ion Channels/*chemistry/*genetics/metabolism
+MH  - Metals, Heavy/metabolism
+MH  - Models, Molecular
+MH  - Nanotechnology/*instrumentation
+MH  - Porosity
+MH  - Protein Engineering/*methods
+MH  - Protein Structure, Secondary
+PMC - PMC3289768
+MID - NIHMS347401
+EDAT- 2011/12/31 06:00
+MHDA- 2012/06/20 06:00
+PMCR- 2013/02/28
+CRDT- 2011/12/31 06:00
+PHST- 2011/12/31 06:00 [entrez]
+PHST- 2011/12/31 06:00 [pubmed]
+PHST- 2012/06/20 06:00 [medline]
+PHST- 2013/02/28 00:00 [pmc-release]
+AID - 10.1021/nn203703j [doi]
+PST - ppublish
+SO  - ACS Nano. 2012 Feb 28;6(2):1134-41. doi: 10.1021/nn203703j. Epub 2012 Jan 6.

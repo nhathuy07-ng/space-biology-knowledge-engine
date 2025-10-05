@@ -1,0 +1,142 @@
+PMID- 40026331
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250510
+LR  - 20250510
+IS  - 1177-8881 (Electronic)
+IS  - 1177-8881 (Linking)
+VI  - 19
+DP  - 2025
+TI  - Ginsenoside Reshapes Intestinal Microecology to Alleviate Microgravity Stress.
+PG  - 1289-1303
+LID - 10.2147/DDDT.S486371 [doi]
+AB  - BACKGROUND: During medium- to long-duration spaceflights, real-time microgravity 
+      can increase the health risks of astronauts. In particular, the disruption of 
+      intestinal homeostasis is closely related to other health problems, and it is 
+      necessary to monitor related treatment strategies. Ginseng is a well-known 
+      Chinese herbal medicine often used to maintain health. Ginseng total saponins 
+      (GTSs), which are the bioactive components of ginseng, have been reported to 
+      regulate immune homeostasis, anti-inflammation, and anti-oxidation. This study 
+      focused on the regulation of GTSs in intestinal homeostasis imbalance caused by 
+      microgravity. METHODS: A hindlimb suspension (HLS) rat model was established to 
+      evaluate the intestinal protective effects of GTSs. Differentially expressed 
+      genes (DEGs) were screened using RNA-Seq. RT-PCR was performed to further focus 
+      and verify these results. The gut microbiome composition was examined based on 
+      16S rRNA gene amplicon sequencing, and the short-chain fatty acids produced were 
+      further analyzed. RESULTS: We found that GTSs intervention effectively improved 
+      the intestinal injury caused by simulated weightlessness, including reducing the 
+      pathological damage, increasing the expression of tight junction proteins and 
+      reducing the levels of inflammatory factors. Moreover, GTSs treatment 
+      significantly restored the levels of intestinal immunity-related genes and 
+      remodeled the gut microbiota. In particular, GTSs significantly increased the 
+      abundance of short-chain fatty acid metabolism-related bacteria, thereby 
+      increasing the level of propionic acid, butyric acid, isobutyric acid. 
+      CONCLUSION: Our results revealed that GTSs improved intestinal microecological 
+      disorders and impaired immune function caused by the weightlessness simulation. 
+      The underlying mechanism may be related to the "intestinal immune 
+      -microbiota-metabolic" pathway. These findings provide a theoretical basis for 
+      the precise design and development of GTSs for space-health products.
+CI  - (c) 2025 Wang et al.
+FAU - Wang, Yanli
+AU  - Wang Y
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Chen, Tian
+AU  - Chen T
+AD  - College of Chemistry and Life Science, Beijing University of Technology, Beijing, 
+      100124, People's Republic of China.
+FAU - Shi, Zhe
+AU  - Shi Z
+AD  - Division of Stem Cell Regulation and Application, Key Laboratory for Quality 
+      Evaluation of Bulk Herbs of Hunan Province, Hunan University of Chinese Medicine, 
+      Changsha, 410208, People's Republic of China.
+FAU - Dong, Lijinchuan
+AU  - Dong L
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Li, Mengting
+AU  - Li M
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Peng, Bo
+AU  - Peng B
+AUID- ORCID: 0000-0002-2515-7472
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Li, Qi
+AU  - Li Q
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Pan, Ruile
+AU  - Pan R
+AD  - Institute of Medicinal Plant Development, Peking Union Medical College & Chinese 
+      Academy of Medical Sciences, Beijing, 100094, People's Republic of China.
+FAU - Xiao, Shuiming
+AU  - Xiao S
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Yang, Qing
+AU  - Yang Q
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+FAU - Jiang, Ning
+AU  - Jiang N
+AD  - Institute of Medicinal Plant Development, Peking Union Medical College & Chinese 
+      Academy of Medical Sciences, Beijing, 100094, People's Republic of China.
+FAU - Liu, Xinmin
+AU  - Liu X
+AD  - Institute of Medicinal Plant Development, Peking Union Medical College & Chinese 
+      Academy of Medical Sciences, Beijing, 100094, People's Republic of China.
+AD  - Institute of Drug Discovery Technology, Ningbo University, Ningbo, 315000, 
+      People's Republic of China.
+FAU - Hu, Qin
+AU  - Hu Q
+AD  - College of Chemistry and Life Science, Beijing University of Technology, Beijing, 
+      100124, People's Republic of China.
+FAU - Chen, Ying
+AU  - Chen Y
+AD  - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, 
+      Beijing, 100700, People's Republic of China.
+LA  - eng
+PT  - Journal Article
+DEP - 20250224
+PL  - New Zealand
+TA  - Drug Des Devel Ther
+JT  - Drug design, development and therapy
+JID - 101475745
+RN  - 0 (Ginsenosides)
+SB  - IM
+MH  - Animals
+MH  - *Gastrointestinal Microbiome/drug effects
+MH  - Rats
+MH  - *Weightlessness/adverse effects
+MH  - *Ginsenosides/pharmacology/chemistry/isolation & purification
+MH  - Rats, Sprague-Dawley
+MH  - Male
+MH  - Panax/chemistry
+MH  - Hindlimb Suspension
+MH  - *Intestines/drug effects/microbiology
+MH  - Weightlessness Simulation
+PMC - PMC11869762
+OTO - NOTNLM
+OT  - gastrointestinal microbiome
+OT  - ginseng total saponins
+OT  - immunity
+OT  - short-chain fatty acids
+OT  - weightlessness simulation
+COIS- The authors declare that there are no conflicts of interest in this work.
+EDAT- 2025/03/03 17:13
+MHDA- 2025/03/03 17:14
+PMCR- 2025/02/24
+CRDT- 2025/03/03 06:06
+PHST- 2024/09/01 00:00 [received]
+PHST- 2025/02/06 00:00 [accepted]
+PHST- 2025/03/03 17:14 [medline]
+PHST- 2025/03/03 17:13 [pubmed]
+PHST- 2025/03/03 06:06 [entrez]
+PHST- 2025/02/24 00:00 [pmc-release]
+AID - 486371 [pii]
+AID - 10.2147/DDDT.S486371 [doi]
+PST - epublish
+SO  - Drug Des Devel Ther. 2025 Feb 24;19:1289-1303. doi: 10.2147/DDDT.S486371. 
+      eCollection 2025.

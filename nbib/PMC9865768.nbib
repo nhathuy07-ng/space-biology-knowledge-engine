@@ -1,0 +1,99 @@
+PMID- 36678491
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230202
+IS  - 2076-0817 (Print)
+IS  - 2076-0817 (Electronic)
+IS  - 2076-0817 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2023 Jan 14
+TI  - In Silico Analysis of a Drosophila Parasitoid Venom Peptide Reveals Prevalence of 
+      the Cation-Polar-Cation Clip Motif in Knottin Proteins.
+LID - 10.3390/pathogens12010143 [doi]
+LID - 143
+AB  - As generalist parasitoid wasps, Leptopilina heterotoma are highly successful on 
+      many species of fruit flies of the genus Drosophila. The parasitoids produce 
+      specialized multi-strategy extracellular vesicle (EV)-like structures in their 
+      venom. Proteomic analysis identified several immunity-associated proteins, 
+      including the knottin peptide, LhKNOT, containing the structurally conserved 
+      inhibitor cysteine knot (ICK) fold, which is present in proteins from diverse 
+      taxa. Our structural and docking analysis of LhKNOT's 36-residue core knottin 
+      fold revealed that in addition to the knottin motif itself, it also possesses a 
+      Cation-Polar-Cation (CPC) clip. The CPC clip motif is thought to facilitate 
+      antimicrobial activity in heparin-binding proteins. Surprisingly, a majority of 
+      ICKs tested also possess the CPC clip motif, including 75 bona fide plant and 
+      arthropod knottin proteins that share high sequence and/or structural similarity 
+      with LhKNOT. Like LhKNOT and these other 75 knottin proteins, even the Drosophila 
+      Drosomycin antifungal peptide, a canonical target gene of the fly's Toll-NF-kappa 
+      B immune pathway, contains this CPC clip motif. Together, our results suggest a 
+      possible defensive function for the parasitoid LhKNOT. The prevalence of the CPC 
+      clip motif, intrinsic to the cysteine knot within the knottin proteins examined 
+      here, suggests that the resultant 3D topology is important for their biochemical 
+      functions. The CPC clip is likely a highly conserved structural motif found in 
+      many diverse proteins with reported heparin binding capacity, including amyloid 
+      proteins. Knottins are targets for therapeutic drug development, and insights 
+      into their structure-function relationships will advance novel drug design.
+FAU - Arguelles, Joseph
+AU  - Arguelles J
+AUID- ORCID: 0000-0002-7145-1912
+AD  - Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA.
+FAU - Lee, Jenny
+AU  - Lee J
+AUID- ORCID: 0000-0003-4784-1694
+AD  - Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA.
+FAU - Cardenas, Lady V
+AU  - Cardenas LV
+AUID- ORCID: 0000-0002-9333-7280
+AD  - Department of Biology, The City College of New York, New York, NY 10031, USA.
+FAU - Govind, Shubha
+AU  - Govind S
+AUID- ORCID: 0000-0002-6436-639X
+AD  - Department of Biology, The City College of New York, New York, NY 10031, USA.
+AD  - PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, New York, NY 10016, USA.
+AD  - PhD Program in Biology, The Graduate Center of the City University of New York, 
+      New York, NY 10016, USA.
+FAU - Singh, Shaneen
+AU  - Singh S
+AUID- ORCID: 0000-0002-4003-5756
+AD  - Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA.
+AD  - PhD Program in Biochemistry, The Graduate Center of the City University of New 
+      York, New York, NY 10016, USA.
+AD  - PhD Program in Biology, The Graduate Center of the City University of New York, 
+      New York, NY 10016, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20230114
+PL  - Switzerland
+TA  - Pathogens
+JT  - Pathogens (Basel, Switzerland)
+JID - 101596317
+PMC - PMC9865768
+OTO - NOTNLM
+OT  - Cation-Polar-Cation clip
+OT  - Drosophila
+OT  - Leptopilina
+OT  - antimicrobial peptide
+OT  - cysteine knot
+OT  - heparin-binding motif
+OT  - host-parasite
+OT  - knottin fold
+OT  - miniproteins
+COIS- The authors declare no conflict of interest.
+EDAT- 2023/01/22 06:00
+MHDA- 2023/01/22 06:01
+PMCR- 2023/01/14
+CRDT- 2023/01/21 01:48
+PHST- 2022/12/15 00:00 [received]
+PHST- 2023/01/10 00:00 [revised]
+PHST- 2023/01/11 00:00 [accepted]
+PHST- 2023/01/21 01:48 [entrez]
+PHST- 2023/01/22 06:00 [pubmed]
+PHST- 2023/01/22 06:01 [medline]
+PHST- 2023/01/14 00:00 [pmc-release]
+AID - pathogens12010143 [pii]
+AID - pathogens-12-00143 [pii]
+AID - 10.3390/pathogens12010143 [doi]
+PST - epublish
+SO  - Pathogens. 2023 Jan 14;12(1):143. doi: 10.3390/pathogens12010143.

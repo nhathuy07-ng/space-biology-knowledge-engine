@@ -1,0 +1,128 @@
+PMID- 36362993
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230606
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 12
+IP  - 11
+DP  - 2022 Nov 9
+TI  - Mitochondria-Targeted Human Catalase in the Mouse Longevity MCAT Model Mitigates 
+      Head-Tilt Bedrest-Induced Neuro-Inflammation in the Hippocampus.
+LID - 10.3390/life12111838 [doi]
+LID - 1838
+AB  - Microgravity (modeled by head-tilt bedrest and hind-limb unloading), experienced 
+      during prolonged spaceflight, results in neurological consequences, central 
+      nervous system (CNS) dysfunction, and potentially impairment during the 
+      performance of critical tasks. Similar pathologies are observed in bedrest, 
+      sedentary lifestyle, and muscle disuse on Earth. In our previous study, we saw 
+      that head-tilt bedrest together with social isolation upregulated the milieu of 
+      pro-inflammatory cytokines in the hippocampus and plasma. These changes were 
+      mitigated in a MCAT mouse model overexpressing human catalase in the 
+      mitochondria, pointing out the importance of ROS signaling in this stress 
+      response. Here, we used a head-tilt model in socially housed mice to tease out 
+      the effects of head-tilt bedrest without isolation. In order to find the 
+      underlying molecular mechanisms that provoked the cytokine response, we measured 
+      CD68, an indicator of microglial activation in the hippocampus, as well as 
+      changes in normal in-cage behavior. We hypothesized that hindlimb unloading (HU) 
+      will elicit microglial hippocampal activations, which will be mitigated in the 
+      MCAT ROS-quenching mice model. Indeed, we saw an elevation of the activated 
+      microglia CD68 marker following HU in the hippocampus, and this pathology was 
+      mitigated in MCAT mice. Additionally, we identified cytokines in the hippocampus, 
+      which had significant positive correlations with CD68 and negative correlations 
+      with exploratory behaviors, indicating a link between neuroinflammation and 
+      behavioral consequences. Unveiling a correlation between molecular and behavioral 
+      changes could reveal a biomarker indicative of these responses and could also 
+      result in a potential target for the treatment and prevention of cognitive 
+      changes following long space missions and/or muscle disuse on Earth.
+FAU - Rubinstein, Linda
+AU  - Rubinstein L
+AD  - Universities Space Research Association USRA, Columbia, MD 21046, USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+AD  - The Joseph Sagol Neuroscience Center, Sheba Research Hospital, Ramat Gan 52621, 
+      Israel.
+FAU - Kiffer, Frederico
+AU  - Kiffer F
+AUID- ORCID: 0000-0001-5269-3951
+AD  - Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+AD  - Division of Radiation Health Department of Pharmaceutical Sciences, University of 
+      Arkansas for Medical Sciences, Little Rock, AR 72205, USA.
+FAU - Puukila, Stephanie
+AU  - Puukila S
+AD  - Universities Space Research Association USRA, Columbia, MD 21046, USA.
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+FAU - Lowe, Moniece G
+AU  - Lowe MG
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98154, USA.
+FAU - Goo, Brie
+AU  - Goo B
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+FAU - Luthens, Amalia
+AU  - Luthens A
+AD  - KBR, Houston, TX 77002, USA.
+FAU - Schreurs, Ann-Sofie
+AU  - Schreurs AS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+FAU - Torres, Samantha M
+AU  - Torres SM
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98154, USA.
+FAU - Steczina, Sonette
+AU  - Steczina S
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+AD  - Blue Marble Space Institute of Science, Seattle, WA 98154, USA.
+FAU - Tahimic, Candice G T
+AU  - Tahimic CGT
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain 
+      View, CA 94035, USA.
+AD  - KBR, Houston, TX 77002, USA.
+AD  - Department of Biology, University of North Florida, Jacksonville, FL 32224, USA.
+FAU - Allen, Antino R
+AU  - Allen AR
+AD  - Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA.
+AD  - Division of Radiation Health Department of Pharmaceutical Sciences, University of 
+      Arkansas for Medical Sciences, Little Rock, AR 72205, USA.
+AD  - Neurobiology and Developmental Sciences, University of Arkansas for Medical 
+      Sciences, Little Rock, AR 72205, USA.
+LA  - eng
+GR  - R01 CA258673/CA/NCI NIH HHS/United States
+PT  - Journal Article
+DEP - 20221109
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC9695374
+OTO - NOTNLM
+OT  - CNS
+OT  - MCAT
+OT  - ROS
+OT  - hind limb unloading
+OT  - microglia
+OT  - microgravity
+COIS- The authors declare no conflict of interest.
+EDAT- 2022/11/12 06:00
+MHDA- 2022/11/12 06:01
+PMCR- 2022/11/09
+CRDT- 2022/11/11 01:33
+PHST- 2022/08/09 00:00 [received]
+PHST- 2022/10/28 00:00 [revised]
+PHST- 2022/11/03 00:00 [accepted]
+PHST- 2022/11/11 01:33 [entrez]
+PHST- 2022/11/12 06:00 [pubmed]
+PHST- 2022/11/12 06:01 [medline]
+PHST- 2022/11/09 00:00 [pmc-release]
+AID - life12111838 [pii]
+AID - life-12-01838 [pii]
+AID - 10.3390/life12111838 [doi]
+PST - epublish
+SO  - Life (Basel). 2022 Nov 9;12(11):1838. doi: 10.3390/life12111838.

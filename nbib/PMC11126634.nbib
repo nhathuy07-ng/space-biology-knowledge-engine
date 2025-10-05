@@ -1,0 +1,110 @@
+PMID- 38789478
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240524
+LR  - 20240529
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 14
+IP  - 1
+DP  - 2024 May 24
+TI  - Fungal diversity differences in the indoor dust microbiome from built 
+      environments on earth and in space.
+PG  - 11858
+LID - 10.1038/s41598-024-62191-z [doi]
+LID - 11858
+AB  - Human occupied built environments are no longer confined to Earth. In fact, there 
+      have been humans living and working in low-Earth orbit on the International Space 
+      Station (ISS) since November 2000. With NASA's Artemis missions and the age of 
+      commercial space stations set to begin, more human-occupied spacecraft than ever 
+      will be in Earth's orbit and beyond. On Earth and in the ISS, microbes, 
+      especially fungi, can be found in dust and grow when unexpected, elevated 
+      moisture conditions occur. However, we do not yet know how indoor microbiomes in 
+      Earth-based homes and in the ISS differ due to their unique set of environmental 
+      conditions. Here we show that bacterial and fungal communities are different in 
+      dust collected from vacuum bags on Earth and the ISS, with Earth-based homes 
+      being more diverse (465 fungal OTUs and 237 bacterial ASVs) compared to the ISS 
+      (102 fungal OTUs and 102 bacterial ASVs). When dust from these locations were 
+      exposed to varying equilibrium relative humidity conditions (ERH), there were 
+      also significant fungal community composition changes as ERH and time elevated 
+      increased (Bray Curtis: R(2) = 0.35, P = 0.001). These findings can inform future 
+      spacecraft design to promote healthy indoor microbiomes that support crew health, 
+      spacecraft integrity, and planetary protection.
+CI  - (c) 2024. The Author(s).
+FAU - Nastasi, Nicholas
+AU  - Nastasi N
+AD  - Environmental Science Graduate Program, Ohio State University, Columbus, OH, 
+      43210, USA.
+AD  - Department of Civil, Environmental and Geodetic Engineering, College of 
+      Engineering, Environmental Health Sciences, The Ohio State University, 470 
+      Hitchcock Hall, 2050 Neil Ave, Columbus, OH, 43210, USA.
+AD  - Division of Environmental Health Sciences, College of Public Health, Ohio State 
+      University, Columbus, OH, 43210, USA.
+FAU - Haines, Sarah R
+AU  - Haines SR
+AD  - Department of Civil and Mineral Engineering, University of Toronto, Toronto, ON, 
+      Canada.
+FAU - Bope, Ashleigh
+AU  - Bope A
+AD  - Environmental Science Graduate Program, Ohio State University, Columbus, OH, 
+      43210, USA.
+AD  - Department of Civil, Environmental and Geodetic Engineering, College of 
+      Engineering, Environmental Health Sciences, The Ohio State University, 470 
+      Hitchcock Hall, 2050 Neil Ave, Columbus, OH, 43210, USA.
+AD  - Division of Environmental Health Sciences, College of Public Health, Ohio State 
+      University, Columbus, OH, 43210, USA.
+FAU - Meyer, Marit E
+AU  - Meyer ME
+AD  - NASA Glenn Research Center, Cleveland, OH, 44135, USA.
+FAU - Horack, John M
+AU  - Horack JM
+AD  - Department of Mechanical and Aerospace Engineering, College of Engineering and 
+      John Glenn College of Public Affairs, Ohio State University, Columbus, OH, 43210, 
+      USA.
+FAU - Dannemiller, Karen C
+AU  - Dannemiller KC
+AD  - Department of Civil, Environmental and Geodetic Engineering, College of 
+      Engineering, Environmental Health Sciences, The Ohio State University, 470 
+      Hitchcock Hall, 2050 Neil Ave, Columbus, OH, 43210, USA. Dannemiller.70@osu.edu.
+AD  - Division of Environmental Health Sciences, College of Public Health, Ohio State 
+      University, Columbus, OH, 43210, USA. Dannemiller.70@osu.edu.
+AD  - Sustainability Institute, The Ohio State University, Columbus, OH, 43210, USA. 
+      Dannemiller.70@osu.edu.
+LA  - eng
+GR  - Grant #80NSSC19K0429/NASA Space Biology/
+PT  - Journal Article
+DEP - 20240524
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+RN  - 0 (Dust)
+SB  - IM
+MH  - *Dust/analysis
+MH  - *Fungi/isolation & purification/classification
+MH  - *Microbiota
+MH  - Humans
+MH  - *Spacecraft
+MH  - *Air Pollution, Indoor/analysis
+MH  - Built Environment
+MH  - Bacteria/classification/isolation & purification/genetics
+MH  - Air Microbiology
+MH  - Earth, Planet
+MH  - Humidity
+PMC - PMC11126634
+COIS- The authors declare no competing interests.
+EDAT- 2024/05/25 05:44
+MHDA- 2024/05/25 05:45
+PMCR- 2024/05/24
+CRDT- 2024/05/24 23:19
+PHST- 2024/02/29 00:00 [received]
+PHST- 2024/05/14 00:00 [accepted]
+PHST- 2024/05/25 05:45 [medline]
+PHST- 2024/05/25 05:44 [pubmed]
+PHST- 2024/05/24 23:19 [entrez]
+PHST- 2024/05/24 00:00 [pmc-release]
+AID - 10.1038/s41598-024-62191-z [pii]
+AID - 62191 [pii]
+AID - 10.1038/s41598-024-62191-z [doi]
+PST - epublish
+SO  - Sci Rep. 2024 May 24;14(1):11858. doi: 10.1038/s41598-024-62191-z.

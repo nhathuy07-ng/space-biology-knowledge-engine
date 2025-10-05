@@ -1,0 +1,81 @@
+PMID- 30109261
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 4
+DP  - 2018
+TI  - Acceleration profiles and processing methods for parabolic flight.
+PG  - 14
+LID - 10.1038/s41526-018-0050-3 [doi]
+LID - 14
+AB  - Parabolic flights provide cost-effective, time-limited access to "weightless" or 
+      reduced gravity conditions, facilitating research and validation activities that 
+      complement infrequent and costly access to space. Although parabolic flights have 
+      been conducted for decades, reference acceleration profiles and processing 
+      methods are not widely available. Here we present a solution for collecting, 
+      analyzing, and classifying the altered gravity environments experienced during 
+      parabolic flights, which we validated during a Boeing 727-200F flight with 20 
+      parabolas. All data and analysis code are freely available. Our solution can be 
+      integrated with diverse experimental designs, does not depend upon accelerometer 
+      orientation, and allows unsupervised classification of all phases of flight, 
+      providing a consistent and open-source approach to quantifying gravito-inertial 
+      accelerations (GIA), or g levels. As academic, governmental, and commercial use 
+      of space advances, data availability and validated processing methods will enable 
+      better planning, execution, and analysis of parabolic flight experiments, and 
+      thus facilitate future space activities.
+FAU - Carr, Christopher E
+AU  - Carr CE
+AUID- ORCID: 0000-0002-7946-5622
+AD  - 1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute 
+      of Technology, Cambridge, MA USA. ISNI: 0000 0001 2341 2786. GRID: grid.116068.8
+AD  - 2Department of Molecular Biology, Massachusetts General Hospital, Boston, MA USA. 
+      ISNI: 0000 0004 0386 9924. GRID: grid.32224.35
+FAU - Bryan, Noelle C
+AU  - Bryan NC
+AD  - 1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute 
+      of Technology, Cambridge, MA USA. ISNI: 0000 0001 2341 2786. GRID: grid.116068.8
+FAU - Saboda, Kendall N
+AU  - Saboda KN
+AD  - 1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute 
+      of Technology, Cambridge, MA USA. ISNI: 0000 0001 2341 2786. GRID: grid.116068.8
+FAU - Bhattaru, Srinivasa A
+AU  - Bhattaru SA
+AD  - 3Department of Aeronautics and Astronautics, Massachusetts Institute of 
+      Technology, Cambridge, MA USA. ISNI: 0000 0001 2341 2786. GRID: grid.116068.8
+FAU - Ruvkun, Gary
+AU  - Ruvkun G
+AD  - 2Department of Molecular Biology, Massachusetts General Hospital, Boston, MA USA. 
+      ISNI: 0000 0004 0386 9924. GRID: grid.32224.35
+FAU - Zuber, Maria T
+AU  - Zuber MT
+AD  - 1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute 
+      of Technology, Cambridge, MA USA. ISNI: 0000 0001 2341 2786. GRID: grid.116068.8
+LA  - eng
+GR  - 80NSSC17K0688/NSSC/Shared Services Center NASA/United States
+PT  - Journal Article
+DEP - 20180807
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC6081456
+COIS- The authors declare no competing interest.
+EDAT- 2018/08/16 06:00
+MHDA- 2018/08/16 06:01
+PMCR- 2018/08/07
+CRDT- 2018/08/16 06:00
+PHST- 2018/01/04 00:00 [received]
+PHST- 2018/06/25 00:00 [revised]
+PHST- 2018/07/03 00:00 [accepted]
+PHST- 2018/08/16 06:00 [entrez]
+PHST- 2018/08/16 06:00 [pubmed]
+PHST- 2018/08/16 06:01 [medline]
+PHST- 2018/08/07 00:00 [pmc-release]
+AID - 50 [pii]
+AID - 10.1038/s41526-018-0050-3 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2018 Aug 7;4:14. doi: 10.1038/s41526-018-0050-3. eCollection 
+      2018.

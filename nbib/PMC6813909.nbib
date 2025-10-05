@@ -1,0 +1,121 @@
+PMID- 31445224
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20201019
+LR  - 20240721
+IS  - 1873-2763 (Electronic)
+IS  - 8756-3282 (Print)
+IS  - 1873-2763 (Linking)
+VI  - 128
+DP  - 2019 Nov
+TI  - Effects of ex vivo ionizing radiation on collagen structure and whole-bone 
+      mechanical properties of mouse vertebrae.
+PG  - 115043
+LID - S8756-3282(19)30331-X [pii]
+LID - 10.1016/j.bone.2019.115043 [doi]
+AB  - Bone can become brittle when exposed to ionizing radiation across a wide range of 
+      clinically relevant doses that span from radiotherapy (accumulative 50 Gy) to 
+      sterilization (~35,000 Gy). While irradiation-induced embrittlement has been 
+      attributed to changes in the collagen molecular structure, the relative role of 
+      collagen fragmentation versus non-enzymatic collagen crosslinking remains 
+      unclear. To better understand the effects of radiation on the bone material 
+      without cellular activity, we conducted an ex vivo x-ray radiation experiment on 
+      excised mouse lumbar vertebrae. Spinal tissue from twenty-week old, female, 
+      C57BL/6J mice were randomly assigned to a single x-ray radiation dose of either 0 
+      (control), 50, 1000, 17,000, or 35,000 Gy. Measurements were made for collagen 
+      fragmentation, non-enzymatic collagen crosslinking, and both monotonic and 
+      cyclic-loading compressive mechanical properties. We found that the group 
+      differences for mechanical properties were more consistent with those for 
+      collagen fragmentation than for non-enzymatic collagen crosslinking. Monotonic 
+      strength at 17,000 and 35,000 Gy was lower than that of the control by 50% and 
+      73% respectively, (p < 0.001) but at 50 and 1000 Gy was not different than the 
+      control. Consistent with those trends, collagen fragmentation only occurred at 
+      17,000 and 35,000 Gy. By contrast, non-enzymatic collagen crosslinking was 
+      greater than control for all radiation doses (p < 0.001). All results were 
+      consistent both for monotonic and cyclic loading conditions. We conclude that the 
+      reductions in bone compressive monotonic strength and fatigue life due to ex vivo 
+      ionizing radiation are more likely caused by fragmentation of the collagen 
+      backbone than any increases in non-enzymatic collagen crosslinks.
+CI  - Copyright (c) 2019 Elsevier Inc. All rights reserved.
+FAU - Pendleton, Megan M
+AU  - Pendleton MM
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA.
+FAU - Emerzian, Shannon R
+AU  - Emerzian SR
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA.
+FAU - Liu, Jennifer
+AU  - Liu J
+AD  - Department of Orthopaedic Surgery, Washington University, St. Louis, MO, USA.
+FAU - Tang, Simon Y
+AU  - Tang SY
+AD  - Department of Orthopaedic Surgery, Washington University, St. Louis, MO, USA; 
+      Department of Biomedical Engineering, Washington University, St. Louis, MO, USA; 
+      Department of Material Science & Mechanical Engineering, Washington University, 
+      St. Louis, MO, USA.
+FAU - O'Connell, Grace D
+AU  - O'Connell GD
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA; Department of Orthopaedic Surgery, University of California, San Francisco, 
+      CA, USA.
+FAU - Alwood, Joshua S
+AU  - Alwood JS
+AD  - Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA.
+FAU - Keaveny, Tony M
+AU  - Keaveny TM
+AD  - Department of Mechanical Engineering, University of California, Berkeley, CA, 
+      USA; Department of Bioengineering, University of California, Berkeley, CA, USA. 
+      Electronic address: tonykeaveny@berkeley.edu.
+LA  - eng
+GR  - K01 AR069116/AR/NIAMS NIH HHS/United States
+GR  - R01 AR074441/AR/NIAMS NIH HHS/United States
+GR  - R21 AR069804/AR/NIAMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190821
+PL  - United States
+TA  - Bone
+JT  - Bone
+JID - 8504048
+RN  - 9007-34-5 (Collagen)
+SB  - IM
+MH  - Animals
+MH  - Bone Density/*radiation effects
+MH  - Bone and Bones/*metabolism
+MH  - Collagen/*metabolism
+MH  - Compressive Strength/radiation effects
+MH  - Female
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - *Radiation, Ionizing
+MH  - Random Allocation
+MH  - Stress, Mechanical
+MH  - X-Ray Microtomography
+PMC - PMC6813909
+MID - NIHMS1538854
+OTO - NOTNLM
+OT  - Bone strength
+OT  - Bone-graft
+OT  - Collagen
+OT  - Fatigue
+OT  - Ionizing radiation
+OT  - Sterilization
+COIS- Conflict of Interest All authors certify that there are no conflicts of interest 
+      related to the work presented in this manuscript.
+EDAT- 2019/08/25 06:00
+MHDA- 2020/10/21 06:00
+PMCR- 2020/11/01
+CRDT- 2019/08/25 06:00
+PHST- 2019/06/18 00:00 [received]
+PHST- 2019/08/14 00:00 [revised]
+PHST- 2019/08/21 00:00 [accepted]
+PHST- 2019/08/25 06:00 [pubmed]
+PHST- 2020/10/21 06:00 [medline]
+PHST- 2019/08/25 06:00 [entrez]
+PHST- 2020/11/01 00:00 [pmc-release]
+AID - S8756-3282(19)30331-X [pii]
+AID - 10.1016/j.bone.2019.115043 [doi]
+PST - ppublish
+SO  - Bone. 2019 Nov;128:115043. doi: 10.1016/j.bone.2019.115043. Epub 2019 Aug 21.

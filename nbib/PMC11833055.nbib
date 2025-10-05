@@ -1,0 +1,131 @@
+PMID- 39962314
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250508
+LR  - 20250508
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2025 Feb 17
+TI  - Behavioral and multiomics analysis of 3D clinostat simulated microgravity effect 
+      in mice focusing on the central nervous system.
+PG  - 5731
+LID - 10.1038/s41598-025-90212-y [doi]
+LID - 5731
+AB  - A study was conducted to evaluate the three-dimensional clinostat simulated 
+      microgravity effect on mouse models, focusing on the central nervous system. 
+      Eighteen mice were divided into three groups: control, survival box, and 
+      clinostat + survival box. Behavioral tests, femur micro-CT, brain 
+      transcriptomics, serum metabolomics, and fecal microbiomics were performed. 
+      Results showed decreased activity, altered gait, enhanced fear memory, bone loss, 
+      immune/endocrine changes in brain transcriptome, and altered metabolic pathways 
+      in serum and gut microbiota in clinostat-treated mice. The model closely mimics 
+      spaceflight-induced transcriptome changes, suggesting its value in studying 
+      microgravity-related neurological alterations and highlighting the need for 
+      attention to emotional changes in space.
+CI  - (c) 2025. The Author(s).
+FAU - Zhou, Li
+AU  - Zhou L
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Song, Chenchen
+AU  - Song C
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Yang, Hu
+AU  - Yang H
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Zhao, Lianlian
+AU  - Zhao L
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Li, Xianglei
+AU  - Li X
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Sun, Xiuping
+AU  - Sun X
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Gao, Kai
+AU  - Gao K
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China.
+FAU - Guo, Jianguo
+AU  - Guo J
+AD  - Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, 
+      Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, 
+      Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and 
+      Comparative Medicine Center, Peking Union Medical College, Beijing, China. 
+      mybestguo@163.com.
+LA  - eng
+GR  - BSAUEA5740600223/Aerospace Science and Technology Collaborative Innovation Center 
+      Project/
+GR  - 2022YFF0710803/National Key R&D Program of China/
+GR  - General Program, 82070103/National Natural Science Foundation of China/
+GR  - CIFMS, 2021-I2M-1-036/CAMS Innovation Fund for Medical Science/
+GR  - 2023-PT180-01/Non-profit Central Research Institute Fund of the Chinese Academy 
+      of Medical Sciences/
+PT  - Journal Article
+DEP - 20250217
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+MH  - Animals
+MH  - Mice
+MH  - *Weightlessness Simulation/methods
+MH  - *Behavior, Animal/physiology
+MH  - *Central Nervous System/metabolism/physiology
+MH  - Male
+MH  - Transcriptome
+MH  - *Weightlessness
+MH  - Gastrointestinal Microbiome
+MH  - Brain/metabolism
+MH  - Metabolomics
+MH  - Mice, Inbred C57BL
+MH  - X-Ray Microtomography
+MH  - Space Flight
+MH  - Multiomics
+PMC - PMC11833055
+OTO - NOTNLM
+OT  - Animal model
+OT  - Brain
+OT  - Microbiomics
+OT  - Microgravity
+OT  - Serum metabolomics
+OT  - Three-dimensional clinostat
+OT  - Transcriptomics
+COIS- Declarations. Competing interests: The authors declare no competing interests.
+EDAT- 2025/02/18 00:21
+MHDA- 2025/02/18 06:22
+PMCR- 2025/02/17
+CRDT- 2025/02/17 23:35
+PHST- 2024/10/12 00:00 [received]
+PHST- 2025/02/11 00:00 [accepted]
+PHST- 2025/02/18 06:22 [medline]
+PHST- 2025/02/18 00:21 [pubmed]
+PHST- 2025/02/17 23:35 [entrez]
+PHST- 2025/02/17 00:00 [pmc-release]
+AID - 10.1038/s41598-025-90212-y [pii]
+AID - 90212 [pii]
+AID - 10.1038/s41598-025-90212-y [doi]
+PST - epublish
+SO  - Sci Rep. 2025 Feb 17;15(1):5731. doi: 10.1038/s41598-025-90212-y.

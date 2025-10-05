@@ -1,0 +1,93 @@
+PMID- 38259952
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240124
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 14
+DP  - 2023
+TI  - Conserved plant transcriptional responses to microgravity from two consecutive 
+      spaceflight experiments.
+PG  - 1308713
+LID - 10.3389/fpls.2023.1308713 [doi]
+LID - 1308713
+AB  - INTRODUCTION: Understanding how plants adapt to the space environment is 
+      essential, as plants will be a valuable component of long duration space 
+      missions. Several spaceflight experiments have focused on transcriptional 
+      profiling as a means of understanding plant adaptation to microgravity. However, 
+      there is limited overlap between results from different experiments. Differences 
+      in experimental conditions and hardware make it difficult to find a consistent 
+      response across experiments and to distinguish the primary effects of 
+      microgravity from other spaceflight effects. METHODS: Plant Signaling (PS) and 
+      Plant RNA Regulation (PRR) were two separate spaceflight experiments conducted on 
+      the International Space Station utilizing the European Modular Cultivation System 
+      (EMCS). The EMCS provided a lighted environment for plant growth with centrifugal 
+      capabilities providing an onboard 1 g control. RESULTS AND DISCUSSION: An RNA-Seq 
+      analysis of shoot samples from PS and PRR revealed a significant overlap of genes 
+      differentially expressed in microgravity between the two experiments. Relative to 
+      onboard 1 g controls, genes involved in transcriptional regulation, shoot 
+      development, and response to auxin and light were upregulated in microgravity in 
+      both experiments. Conversely, genes involved in defense response, abiotic stress, 
+      Ca(++) signaling, and cell wall modification were commonly downregulated in both 
+      datasets. The downregulation of stress responses in microgravity in these two 
+      experiments is interesting as these pathways have been previously observed as 
+      upregulated in spaceflight compared to ground controls. Similarly, we have 
+      observed many stress response genes to be upregulated in the 1 g onboard control 
+      compared to ground reference controls; however these genes were specifically 
+      downregulated in microgravity. In addition, we analyzed the sRNA landscape of the 
+      1 g and microgravity (mu g) shoot samples from PRR. We identified three miRNAs 
+      (miR319c, miR398b, and miR8683) which were upregulated in microgravity, while 
+      several of their corresponding target genes were found to be downregulated in 
+      microgravity. Interestingly, the downregulated target genes are enriched in those 
+      encoding chloroplast-localized enzymes and proteins. These results uncover 
+      microgravity unique transcriptional changes and highlight the validity and 
+      importance of an onboard 1 g control.
+CI  - Copyright (c) 2024 Land, Sheppard, Doherty and Perera.
+FAU - Land, Eric S
+AU  - Land ES
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, United States.
+FAU - Sheppard, James
+AU  - Sheppard J
+AD  - Department of Molecular and Structural Biochemistry, North Carolina State 
+      University, Raleigh, NC, United States.
+FAU - Doherty, Colleen J
+AU  - Doherty CJ
+AD  - Department of Molecular and Structural Biochemistry, North Carolina State 
+      University, Raleigh, NC, United States.
+FAU - Perera, Imara Y
+AU  - Perera IY
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20240108
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC10800490
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - adaptation to spaceflight
+OT  - microgravity (mug)
+OT  - plants
+OT  - transcriptional profiling
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2024/01/23 12:43
+MHDA- 2024/01/23 12:44
+PMCR- 2023/01/01
+CRDT- 2024/01/23 10:32
+PHST- 2023/10/07 00:00 [received]
+PHST- 2023/12/12 00:00 [accepted]
+PHST- 2024/01/23 12:44 [medline]
+PHST- 2024/01/23 12:43 [pubmed]
+PHST- 2024/01/23 10:32 [entrez]
+PHST- 2023/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2023.1308713 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2024 Jan 8;14:1308713. doi: 10.3389/fpls.2023.1308713. 
+      eCollection 2023.

@@ -1,0 +1,107 @@
+PMID- 31258252
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200225
+IS  - 0938-0108 (Print)
+IS  - 1875-0494 (Electronic)
+IS  - 0938-0108 (Linking)
+VI  - 30
+IP  - 3
+DP  - 2018
+TI  - Physical Forces Modulate Oxidative Status and Stress Defense Meditated Metabolic 
+      Adaptation of Yeast Colonies: Spaceflight and Microgravity Simulations.
+PG  - 195-208
+LID - 10.1007/s12217-017-9588-z [doi]
+AB  - Baker's yeast (Saccharomyces cerevisiae) has broad genetic homology to human 
+      cells. Although typically grown as 1-2mm diameter colonies under certain 
+      conditions yeast can form very large (10 + mm in diameter) or 'giant' colonies on 
+      agar. Giant yeast colonies have been used to study diverse biomedical processes 
+      such as cell survival, aging, and the response to cancer pharmacogenomics. Such 
+      colonies evolve dynamically into complex stratified structures that respond 
+      differentially to environmental cues. Ammonia production, gravity driven ammonia 
+      convection, and shear defense responses are key differentiation signals for cell 
+      death and reactive oxygen system pathways in these colonies. The response to 
+      these signals can be modulated by experimental interventions such as agar 
+      composition, gene deletion and application of pharmaceuticals. In this study we 
+      used physical factors including colony rotation and microgravity to modify 
+      ammonia convection and shear stress as environmental cues and observed 
+      differences in the responses of both ammonia dependent and stress response 
+      dependent pathways We found that the effects of random positioning are distinct 
+      from rotation. Furthermore, both true and simulated microgravity exacerbated both 
+      cellular redox responses and apoptosis. These changes were largely shear-response 
+      dependent but each model had a unique response signature as measured by shear 
+      stress genes and the promoter set which regulates them These physical techniques 
+      permitted a graded manipulation of both convection and ammonia signaling and are 
+      primed to substantially contribute to our understanding of the mechanisms of drug 
+      action, cell aging, and colony differentiation.
+FAU - Hammond, Timothy G
+AU  - Hammond TG
+AUID- ORCID: 0000-0002-5386-3892
+AD  - 1Durham VA Medical Center, Medicine Service Line, 508 Fulton Street, Durham, NC 
+      27705 USA. ISNI: 0000 0004 0419 9846. GRID: grid.410332.7
+AD  - 2Nephrology Division, Department of Medicine, Duke University School of Medicine, 
+      Durham, NC 27710 USA. ISNI: 0000 0004 1936 7961. GRID: grid.26009.3d
+AD  - 3Space Policy Institute, Elliott School of International Affairs, George 
+      Washington University, Washington, DC 20052 USA. ISNI: 0000 0004 1936 9510. GRID: 
+      grid.253615.6
+FAU - Allen, Patricia L
+AU  - Allen PL
+AD  - 1Durham VA Medical Center, Medicine Service Line, 508 Fulton Street, Durham, NC 
+      27705 USA. ISNI: 0000 0004 0419 9846. GRID: grid.410332.7
+FAU - Gunter, Margaret A
+AU  - Gunter MA
+AD  - 4The Institute for Medical Research, Durham, NC 27705 USA. GRID: grid.417532.6
+FAU - Chiang, Jennifer
+AU  - Chiang J
+AD  - 5Department of Pharmaceutical Sciences, The University of British Columbia, 
+      Vancouver, BC V6T 1Z3 Canada. ISNI: 0000 0001 2288 9830. GRID: grid.17091.3e
+FAU - Giaever, Guri
+AU  - Giaever G
+AD  - 5Department of Pharmaceutical Sciences, The University of British Columbia, 
+      Vancouver, BC V6T 1Z3 Canada. ISNI: 0000 0001 2288 9830. GRID: grid.17091.3e
+FAU - Nislow, Corey
+AU  - Nislow C
+AD  - 5Department of Pharmaceutical Sciences, The University of British Columbia, 
+      Vancouver, BC V6T 1Z3 Canada. ISNI: 0000 0001 2288 9830. GRID: grid.17091.3e
+FAU - Birdsall, Holly H
+AU  - Birdsall HH
+AD  - 3Space Policy Institute, Elliott School of International Affairs, George 
+      Washington University, Washington, DC 20052 USA. ISNI: 0000 0004 1936 9510. GRID: 
+      grid.253615.6
+AD  - 6Department of Veterans Affairs, Veterans Healthcare Administration, Office of 
+      Research, Washington, DC 20420 USA. ISNI: 0000 0001 2243 3366. GRID: 
+      grid.417587.8
+AD  - 7Departments of Otorhinolaryngology, Immunology, and Psychiatry, Baylor College 
+      of Medicine, Houston, TX 77030 USA. ISNI: 0000 0001 2160 926X. GRID: 
+      grid.39382.33
+LA  - eng
+PT  - Journal Article
+DEP - 20171229
+PL  - Germany
+TA  - Microgravity Sci Technol
+JT  - Microgravity science and technology
+JID - 100971602
+PMC - PMC6560652
+OTO - NOTNLM
+OT  - Apoptosis
+OT  - Microgravity
+OT  - Random positioning machine
+OT  - Reactive oxygen species
+OT  - Shear stress
+OT  - Spaceflight
+OT  - Yeast
+EDAT- 2018/01/01 00:00
+MHDA- 2018/01/01 00:01
+PMCR- 2017/12/29
+CRDT- 2019/07/02 06:00
+PHST- 2017/07/10 00:00 [received]
+PHST- 2017/12/19 00:00 [accepted]
+PHST- 2019/07/02 06:00 [entrez]
+PHST- 2018/01/01 00:00 [pubmed]
+PHST- 2018/01/01 00:01 [medline]
+PHST- 2017/12/29 00:00 [pmc-release]
+AID - 9588 [pii]
+AID - 10.1007/s12217-017-9588-z [doi]
+PST - ppublish
+SO  - Microgravity Sci Technol. 2018;30(3):195-208. doi: 10.1007/s12217-017-9588-z. 
+      Epub 2017 Dec 29.

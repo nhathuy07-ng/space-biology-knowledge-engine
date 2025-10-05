@@ -1,0 +1,170 @@
+PMID- 38230938
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240208
+LR  - 20241027
+IS  - 2165-0497 (Electronic)
+IS  - 2165-0497 (Linking)
+VI  - 12
+IP  - 2
+DP  - 2024 Feb 6
+TI  - Metabolic model predictions enable targeted microbiome manipulation through 
+      precision prebiotics.
+PG  - e0114423
+LID - 10.1128/spectrum.01144-23 [doi]
+LID - e01144-23
+AB  - While numerous health-beneficial interactions between host and microbiota have 
+      been identified, there is still a lack of targeted approaches for modulating 
+      these interactions. Thus, we here identify precision prebiotics that specifically 
+      modulate the abundance of a microbiome member species of interest. In the first 
+      step, we show that defining precision prebiotics by compounds that are only taken 
+      up by the target species but no other species in a community is usually not 
+      possible due to overlapping metabolic niches. Subsequently, we use metabolic 
+      modeling to identify precision prebiotics for a two-member Caenorhabditis elegans 
+      microbiome community comprising the immune-protective target species Pseudomonas 
+      lurida MYb11 and the persistent colonizer Ochrobactrum vermis MYb71. We 
+      experimentally confirm four of the predicted precision prebiotics, L-serine, 
+      L-threonine, D-mannitol, and gamma-aminobutyric acid, to specifically increase the 
+      abundance of MYb11. L-serine was further assessed in vivo, leading to an increase 
+      in MYb11 abundance also in the worm host. Overall, our findings demonstrate that 
+      metabolic modeling is an effective tool for the design of precision prebiotics as 
+      an important cornerstone for future microbiome-targeted therapies.IMPORTANCEWhile 
+      various mechanisms through which the microbiome influences disease processes in 
+      the host have been identified, there are still only few approaches that allow for 
+      targeted manipulation of microbiome composition as a first step toward 
+      microbiome-based therapies. Here, we propose the concept of precision prebiotics 
+      that allow to boost the abundance of already resident health-beneficial microbial 
+      species in a microbiome. We present a constraint-based modeling pipeline to 
+      predict precision prebiotics for a minimal microbial community in the worm 
+      Caenorhabditis elegans comprising the host-beneficial Pseudomonas lurida MYb11 
+      and the persistent colonizer Ochrobactrum vermis MYb71 with the aim to boost the 
+      growth of MYb11. Experimentally testing four of the predicted precision 
+      prebiotics, we confirm that they are specifically able to increase the abundance 
+      of MYb11 in vitro and in vivo. These results demonstrate that constraint-based 
+      modeling could be an important tool for the development of targeted 
+      microbiome-based therapies against human diseases.
+FAU - Marinos, Georgios
+AU  - Marinos G
+AUID- ORCID: 0000-0002-6443-7696
+AD  - Research Group Medical Systems Biology, University Hospital Schleswig-Holstein 
+      Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany.
+FAU - Hamerich, Inga K
+AU  - Hamerich IK
+AUID- ORCID: 0000-0002-3451-4574
+AD  - Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel 
+      University, Kiel, Schleswig-Holstein, Germany.
+FAU - Debray, Reena
+AU  - Debray R
+AUID- ORCID: 0000-0001-8130-4871
+AD  - Department of Integrative Biology, University of California, Berkeley, 
+      California, USA.
+FAU - Obeng, Nancy
+AU  - Obeng N
+AUID- ORCID: 0000-0001-9639-2130
+AD  - Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel 
+      University, Kiel, Schleswig-Holstein, Germany.
+FAU - Petersen, Carola
+AU  - Petersen C
+AUID- ORCID: 0000-0002-2164-6789
+AD  - Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel 
+      University, Kiel, Schleswig-Holstein, Germany.
+FAU - Taubenheim, Jan
+AU  - Taubenheim J
+AUID- ORCID: 0000-0001-7283-1768
+AD  - Research Group Medical Systems Biology, University Hospital Schleswig-Holstein 
+      Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany.
+FAU - Zimmermann, Johannes
+AU  - Zimmermann J
+AUID- ORCID: 0000-0002-5041-1954
+AD  - Research Group Medical Systems Biology, University Hospital Schleswig-Holstein 
+      Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany.
+AD  - Max-Planck Institute for Evolutionary Biology, Ploen, Schleswig-Holstein, 
+      Germany.
+FAU - Blackburn, Dana
+AU  - Blackburn D
+AUID- ORCID: 0000-0001-5153-3366
+AD  - Alkek Center for Metagenomics and Microbiome Research, Baylor College of 
+      Medicine, Houston, Texas, USA.
+FAU - Samuel, Buck S
+AU  - Samuel BS
+AUID- ORCID: 0000-0002-4347-3997
+AD  - Alkek Center for Metagenomics and Microbiome Research, Baylor College of 
+      Medicine, Houston, Texas, USA.
+FAU - Dierking, Katja
+AU  - Dierking K
+AUID- ORCID: 0000-0002-5129-346X
+AD  - Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel 
+      University, Kiel, Schleswig-Holstein, Germany.
+FAU - Franke, Andre
+AU  - Franke A
+AUID- ORCID: 0000-0003-1530-5811
+AD  - Institute of Clinical Molecular Biology, Kiel University, Kiel, 
+      Schleswig-Holstein, Germany.
+FAU - Laudes, Matthias
+AU  - Laudes M
+AUID- ORCID: 0000-0002-7846-955X
+AD  - Institute of Diabetes and Clinical Metabolic Research, University Hospital 
+      Schleswig-Holstein Campus Kiel, Kiel, Schleswig-Holstein, Germany.
+FAU - Waschina, Silvio
+AU  - Waschina S
+AUID- ORCID: 0000-0002-6290-3593
+AD  - Nutriinformatics, Institute for Human Nutrition and Food Science, Kiel 
+      University, Kiel, Schleswig-Holstein, Germany.
+FAU - Schulenburg, Hinrich
+AU  - Schulenburg H
+AUID- ORCID: 0000-0002-1413-913X
+AD  - Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel 
+      University, Kiel, Schleswig-Holstein, Germany.
+AD  - Max-Planck Institute for Evolutionary Biology, Ploen, Schleswig-Holstein, 
+      Germany.
+FAU - Kaleta, Christoph
+AU  - Kaleta C
+AUID- ORCID: 0000-0001-8004-9514
+AD  - Research Group Medical Systems Biology, University Hospital Schleswig-Holstein 
+      Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany.
+LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - DP2 DK116645/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+DEP - 20240117
+PL  - United States
+TA  - Microbiol Spectr
+JT  - Microbiology spectrum
+JID - 101634614
+RN  - 0 (Prebiotics)
+RN  - 452VLY9402 (Serine)
+RN  - Pseudomonas lurida
+SB  - IM
+UOF - bioRxiv. 2023 Feb 18:2023.02.17.528811. doi: 10.1101/2023.02.17.528811. PMID: 
+      36824941
+MH  - Animals
+MH  - Humans
+MH  - *Prebiotics
+MH  - Caenorhabditis elegans
+MH  - *Microbiota
+MH  - Serine
+MH  - *Pseudomonas
+PMC - PMC10846184
+OTO - NOTNLM
+OT  - Caenorhabditis elegans
+OT  - Ochrobactrum vermis MYb71
+OT  - Pseudomonas lurida MYb11
+OT  - flux balance analysis
+OT  - genome-scale metabolic models
+OT  - nutritional supplements
+OT  - serine
+COIS- The authors declare no conflict of interest.
+EDAT- 2024/01/17 12:43
+MHDA- 2024/02/08 06:42
+PMCR- 2024/01/17
+CRDT- 2024/01/17 09:03
+PHST- 2024/02/08 06:42 [medline]
+PHST- 2024/01/17 12:43 [pubmed]
+PHST- 2024/01/17 09:03 [entrez]
+PHST- 2024/01/17 00:00 [pmc-release]
+AID - 01144-23 [pii]
+AID - spectrum.01144-23 [pii]
+AID - 10.1128/spectrum.01144-23 [doi]
+PST - ppublish
+SO  - Microbiol Spectr. 2024 Feb 6;12(2):e0114423. doi: 10.1128/spectrum.01144-23. Epub 
+      2024 Jan 17.

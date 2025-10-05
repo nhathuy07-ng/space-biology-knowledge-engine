@@ -1,0 +1,106 @@
+PMID- 38396660
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240226
+LR  - 20250213
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 25
+IP  - 4
+DP  - 2024 Feb 6
+TI  - Bone Marrow Adipose Tissue Is Not Required for Reconstitution of the Immune 
+      System Following Irradiation in Male Mice.
+LID - 10.3390/ijms25041980 [doi]
+LID - 1980
+AB  - Bone marrow adipose tissue (BMAT) is hypothesized to serve as an 
+      expandable/contractible fat depot which functions, in part, to minimize energy 
+      requirements for sustaining optimal hematopoiesis. We investigated whether BMAT 
+      is required for immune reconstitution following injury. Male wild type (WBB6F1, 
+      WT) and BMAT-deficient WBB6F1/J-Kit(W)/Kit(W-v)/J (Kit(W/W-v)) mice were lethally 
+      irradiated. Irradiation was followed by adoptive transfer of 1000 purified WT 
+      hematopoietic stem cells (HSCs). The extent of immune reconstitution in blood, 
+      bone marrow, and lymph nodes in the irradiated mice was determined using HSCs 
+      from green fluorescent protein (GFP)-expressing mice. We also evaluated skeletal 
+      response to treatment. Detection of GFP-positive B and T cells in peripheral 
+      blood at 4 and 9 weeks following adoptive transfer and in bone marrow and lymph 
+      nodes following necropsy revealed excellent immune reconstitution in both WT and 
+      BMAT-deficient mice. Adipocytes were numerous in the distal femur of WT mice but 
+      absent or rare in Kit(W/W-v) mice. Bone parameters, including length, mass, 
+      density, bone volume, microarchitecture, and turnover balance, exhibited few 
+      differences between WT and BMAT-deficient mice. The minimal differences suggest 
+      that BMAT is not required for reconstitution of the immune system following 
+      lethal radiation and is not a major contributor to the skeletal phenotypes of kit 
+      signaling-deficient mice.
+FAU - Keune, Jessica A
+AU  - Keune JA
+AD  - Skeletal Biology Laboratory, School of Nutrition and Public Health, Oregon State 
+      University, Corvallis, OR 97331, USA.
+FAU - Wong, Carmen P
+AU  - Wong CP
+AUID- ORCID: 0000-0001-8294-2584
+AD  - Skeletal Biology Laboratory, School of Nutrition and Public Health, Oregon State 
+      University, Corvallis, OR 97331, USA.
+FAU - Branscum, Adam J
+AU  - Branscum AJ
+AD  - Biostatistics Program, School of Nutrition and Public Health, Oregon State 
+      University, Corvallis, OR 97331, USA.
+FAU - Menn, Scott A
+AU  - Menn SA
+AD  - Radiation Center, Oregon State University, Corvallis, OR 97331, USA.
+FAU - Iwaniec, Urszula T
+AU  - Iwaniec UT
+AD  - Skeletal Biology Laboratory, School of Nutrition and Public Health, Oregon State 
+      University, Corvallis, OR 97331, USA.
+AD  - Center for Healthy Aging Research, Oregon State University, Corvallis, OR 97331, 
+      USA.
+FAU - Turner, Russell T
+AU  - Turner RT
+AUID- ORCID: 0000-0002-3031-0398
+AD  - Skeletal Biology Laboratory, School of Nutrition and Public Health, Oregon State 
+      University, Corvallis, OR 97331, USA.
+AD  - Center for Healthy Aging Research, Oregon State University, Corvallis, OR 97331, 
+      USA.
+LA  - eng
+GR  - R01 AR060913/AR/NIAMS NIH HHS/United States
+GR  - 80NSSC19K0430/NASA/NASA/United States
+GR  - AR060913, AR066811/NH/NIH HHS/United States
+PT  - Journal Article
+DEP - 20240206
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Male
+MH  - Animals
+MH  - Mice
+MH  - *Bone Marrow/metabolism
+MH  - *Adipose Tissue/metabolism
+MH  - Adipocytes/metabolism
+MH  - Hematopoietic Stem Cells
+MH  - Bone and Bones
+PMC - PMC10889206
+OTO - NOTNLM
+OT  - BMAT
+OT  - KitW/W-v
+OT  - bone architecture
+OT  - bone marrow adipose tissue
+OT  - histology
+OT  - microcomputed tomography
+COIS- The authors declare no conflict of interest.
+EDAT- 2024/02/24 11:46
+MHDA- 2024/02/26 06:43
+PMCR- 2024/02/06
+CRDT- 2024/02/24 01:02
+PHST- 2023/12/15 00:00 [received]
+PHST- 2024/01/24 00:00 [revised]
+PHST- 2024/01/30 00:00 [accepted]
+PHST- 2024/02/26 06:43 [medline]
+PHST- 2024/02/24 11:46 [pubmed]
+PHST- 2024/02/24 01:02 [entrez]
+PHST- 2024/02/06 00:00 [pmc-release]
+AID - ijms25041980 [pii]
+AID - ijms-25-01980 [pii]
+AID - 10.3390/ijms25041980 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2024 Feb 6;25(4):1980. doi: 10.3390/ijms25041980.

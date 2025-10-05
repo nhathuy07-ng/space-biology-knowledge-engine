@@ -1,0 +1,130 @@
+PMID- 32267726
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210726
+LR  - 20250530
+IS  - 1557-8070 (Electronic)
+IS  - 1531-1074 (Print)
+IS  - 1557-8070 (Linking)
+VI  - 20
+IP  - 8
+DP  - 2020 Aug
+TI  - Molecular Muscle Experiment: Hardware and Operational Lessons for Future 
+      Astrobiology Space Experiments.
+PG  - 935-943
+LID - 10.1089/ast.2019.2181 [doi]
+AB  - Biology experiments in space seek to increase our understanding of what happens 
+      to life beyond Earth and how we can safely send life beyond Earth. Spaceflight is 
+      associated with many (mal)adaptations in physiology, including decline in 
+      musculoskeletal, cardiovascular, vestibular, and immune systems. Biological 
+      experiments in space are inherently challenging to implement. Development of 
+      hardware and validation of experimental conditions are critical to ensure the 
+      collection of high-quality data. The model organism Caenorhabditis elegans has 
+      been studied in space for more than 20 years to better understand 
+      spaceflight-induced (patho)physiology, particularly spaceflight-induced muscle 
+      decline. These experiments have used a variety of hardware configurations. 
+      Despite this, hardware used in the past was not available for our most recent 
+      experiment, the Molecular Muscle Experiment (MME). Therefore, we had to design 
+      and validate flight hardware for MME. MME provides a contemporary example of many 
+      of the challenges faced by researchers conducting C. elegans experiments onboard 
+      the International Space Station. Here, we describe the hardware selection and 
+      validation, in addition to the ground-based experiment scientific validation 
+      testing. These experiences and operational solutions allow others to replicate 
+      and/or improve our experimental design on future missions.
+FAU - Pollard, Amelia K
+AU  - Pollard AK
+AD  - MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR 
+      Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, 
+      Derby, United Kingdom.
+FAU - Gaffney, Christopher J
+AU  - Gaffney CJ
+AD  - Sport and Health Sciences, University of Exeter, Exeter, United Kingdom.
+AD  - Lancaster Medical School, Furness College, Lancaster University, Lancaster, 
+      United Kingdom.
+FAU - Deane, Colleen S
+AU  - Deane CS
+AD  - Sport and Health Sciences, University of Exeter, Exeter, United Kingdom.
+FAU - Balsamo, Michele
+AU  - Balsamo M
+AD  - Kayser Italia, Livorno, Italy.
+FAU - Cooke, Michael
+AU  - Cooke M
+AD  - MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR 
+      Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, 
+      Derby, United Kingdom.
+AD  - Sport and Health Sciences, University of Exeter, Exeter, United Kingdom.
+FAU - Ellwood, Rebecca A
+AU  - Ellwood RA
+AD  - MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR 
+      Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, 
+      Derby, United Kingdom.
+FAU - Hewitt, Jennifer E
+AU  - Hewitt JE
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, Texas.
+FAU - Mierzwa, Beata E
+AU  - Mierzwa BE
+AD  - Department of Cellular and Molecular Medicine, Ludwig Institute for Cancer 
+      Research, University of California San Diego, La Jolla, California.
+FAU - Mariani, Alessandro
+AU  - Mariani A
+AD  - Kayser Italia, Livorno, Italy.
+FAU - Vanapalli, Siva A
+AU  - Vanapalli SA
+AD  - Department of Chemical Engineering, Texas Tech University, Lubbock, Texas.
+FAU - Etheridge, Timothy
+AU  - Etheridge T
+AD  - Sport and Health Sciences, University of Exeter, Exeter, United Kingdom.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR 
+      Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, 
+      Derby, United Kingdom.
+LA  - eng
+GR  - MR/T026014/1/MRC_/Medical Research Council/United Kingdom
+GR  - BB/N015894/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - BB/P025781/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Validation Study
+DEP - 20200408
+PL  - United States
+TA  - Astrobiology
+JT  - Astrobiology
+JID - 101088083
+SB  - IM
+MH  - *Adaptation, Physiological
+MH  - Animals
+MH  - Caenorhabditis elegans/*physiology
+MH  - Cardiovascular Deconditioning
+MH  - Equipment Design
+MH  - Exobiology/*instrumentation/methods
+MH  - Models, Animal
+MH  - Muscles/physiology
+MH  - *Space Flight
+MH  - Weightlessness/*adverse effects
+MH  - Weightlessness Simulation/instrumentation/methods
+PMC - PMC7415877
+OTO - NOTNLM
+OT  - Astrobiology
+OT  - C. elegans-
+OT  - Space biology
+OT  - Spaceflight
+COIS- No competing financial interests exist.
+EDAT- 2020/04/09 06:00
+MHDA- 2021/07/27 06:00
+PMCR- 2020/08/06
+CRDT- 2020/04/09 06:00
+PHST- 2020/04/09 06:00 [pubmed]
+PHST- 2021/07/27 06:00 [medline]
+PHST- 2020/04/09 06:00 [entrez]
+PHST- 2020/08/06 00:00 [pmc-release]
+AID - 10.1089/ast.2019.2181 [pii]
+AID - 10.1089/ast.2019.2181 [doi]
+PST - ppublish
+SO  - Astrobiology. 2020 Aug;20(8):935-943. doi: 10.1089/ast.2019.2181. Epub 2020 Apr 
+      8.

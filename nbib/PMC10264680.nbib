@@ -1,0 +1,123 @@
+PMID- 37324680
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230619
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 14
+DP  - 2023
+TI  - The EXO70 inhibitor Endosidin2 alters plasma membrane protein composition in 
+      Arabidopsis roots.
+PG  - 1171957
+LID - 10.3389/fpls.2023.1171957 [doi]
+LID - 1171957
+AB  - To sustain normal growth and allow rapid responses to environmental cues, plants 
+      alter the plasma membrane protein composition under different conditions 
+      presumably by regulation of delivery, stability, and internalization. Exocytosis 
+      is a conserved cellular process that delivers proteins and lipids to the plasma 
+      membrane or extracellular space in eukaryotes. The octameric exocyst complex 
+      contributes to exocytosis by tethering secretory vesicles to the correct site for 
+      membrane fusion; however, whether the exocyst complex acts universally for all 
+      secretory vesicle cargo or just for specialized subsets used during polarized 
+      growth and trafficking is currently unknown. In addition to its role in 
+      exocytosis, the exocyst complex is also known to participate in membrane 
+      recycling and autophagy. Using a previously identified small molecule inhibitor 
+      of the plant exocyst complex subunit EXO70A1, Endosidin2 (ES2), combined with a 
+      plasma membrane enrichment method and quantitative proteomic analysis, we 
+      examined the composition of plasma membrane proteins in the root of Arabidopsis 
+      seedlings, after inhibition of the ES2-targetted exocyst complex, and verified 
+      our findings by live imaging of GFP-tagged plasma membrane proteins in root 
+      epidermal cells. The abundance of 145 plasma membrane proteins was significantly 
+      reduced following short-term ES2 treatments and these likely represent candidate 
+      cargo proteins of exocyst-mediated trafficking. Gene Ontology analysis showed 
+      that these proteins play diverse functions in cell growth, cell wall 
+      biosynthesis, hormone signaling, stress response, membrane transport, and 
+      nutrient uptake. Additionally, we quantified the effect of ES2 on the spatial 
+      distribution of EXO70A1 with live-cell imaging. Our results indicate that the 
+      plant exocyst complex mediates constitutive dynamic transport of subsets of 
+      plasma membrane proteins during normal root growth.
+CI  - Copyright (c) 2023 Li, Zhu, Chen, Huang, Wang, Newton, Hsu, Lin, Tao, Staiger and 
+      Zhang.
+FAU - Li, Xiaohui
+AU  - Li X
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, 
+      United States.
+AD  - Center for Plant Biology, Purdue University, West Lafayette, IN, United States.
+FAU - Zhu, Peipei
+AU  - Zhu P
+AD  - Department of Biochemistry, Purdue University, West Lafayette, IN, United States.
+AD  - Department of Chemistry, Purdue University, West Lafayette, IN, United States.
+FAU - Chen, Yen-Ju
+AU  - Chen YJ
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, 
+      United States.
+AD  - Center for Plant Biology, Purdue University, West Lafayette, IN, United States.
+FAU - Huang, Lei
+AU  - Huang L
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, 
+      United States.
+AD  - Center for Plant Biology, Purdue University, West Lafayette, IN, United States.
+FAU - Wang, Diwen
+AU  - Wang D
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, 
+      United States.
+AD  - Center for Plant Biology, Purdue University, West Lafayette, IN, United States.
+FAU - Newton, David T
+AU  - Newton DT
+AD  - Department of Statistics, Purdue University, West Lafayette, IN, United States.
+FAU - Hsu, Chuan-Chih
+AU  - Hsu CC
+AD  - Department of Biochemistry, Purdue University, West Lafayette, IN, United States.
+FAU - Lin, Guang
+AU  - Lin G
+AD  - Department of Mathematics, Purdue University, West Lafayette, IN, United States.
+AD  - School of Mechanical Engineering, Purdue University, West Lafayette, IN, United 
+      States.
+FAU - Tao, W Andy
+AU  - Tao WA
+AD  - Department of Biochemistry, Purdue University, West Lafayette, IN, United States.
+AD  - Department of Chemistry, Purdue University, West Lafayette, IN, United States.
+FAU - Staiger, Christopher J
+AU  - Staiger CJ
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, 
+      United States.
+AD  - Center for Plant Biology, Purdue University, West Lafayette, IN, United States.
+AD  - Department of Biological Sciences, Purdue University, West Lafayette, IN, United 
+      States.
+FAU - Zhang, Chunhua
+AU  - Zhang C
+AD  - Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, 
+      United States.
+AD  - Center for Plant Biology, Purdue University, West Lafayette, IN, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20230531
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC10264680
+OTO - NOTNLM
+OT  - exocyst
+OT  - exocytosis
+OT  - plasma membrane protein enrichment
+OT  - proteomics
+OT  - small molecule inhibitors
+COIS- The authors declare that the research was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2023/06/16 06:42
+MHDA- 2023/06/16 06:43
+PMCR- 2023/01/01
+CRDT- 2023/06/16 04:15
+PHST- 2023/02/22 00:00 [received]
+PHST- 2023/05/15 00:00 [accepted]
+PHST- 2023/06/16 06:43 [medline]
+PHST- 2023/06/16 06:42 [pubmed]
+PHST- 2023/06/16 04:15 [entrez]
+PHST- 2023/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2023.1171957 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2023 May 31;14:1171957. doi: 10.3389/fpls.2023.1171957. 
+      eCollection 2023.

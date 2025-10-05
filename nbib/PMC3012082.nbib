@@ -1,0 +1,92 @@
+PMID- 21206750
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20110705
+LR  - 20211020
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 5
+IP  - 12
+DP  - 2010 Dec 29
+TI  - Analysis of interactions of Salmonella type three secretion mutants with 3-D 
+      intestinal epithelial cells.
+PG  - e15750
+LID - 10.1371/journal.pone.0015750 [doi]
+LID - e15750
+AB  - The prevailing paradigm of Salmonella enteropathogenesis based on monolayers 
+      asserts that Salmonella pathogenicity island-1 Type Three Secretion System (SPI-1 
+      T3SS) is required for bacterial invasion into intestinal epithelium. However, 
+      little is known about the role of SPI-1 in mediating gastrointestinal disease in 
+      humans. Recently, SPI-1 deficient nontyphoidal Salmonella strains were isolated 
+      from infected humans and animals, indicating that SPI-1 is not required to cause 
+      enteropathogenesis and demonstrating the need for more in vivo-like models. Here, 
+      we utilized a previously characterized 3-D organotypic model of human intestinal 
+      epithelium to elucidate the role of all characterized Salmonella enterica T3SSs. 
+      Similar to in vivo reports, the Salmonella SPI-1 T3SS was not required to invade 
+      3-D intestinal cells. Additionally, Salmonella strains carrying single (SPI-1 or 
+      SPI-2), double (SPI-1/2) and complete T3SS knockout (SPI-1/SPI-2: flhDC) also 
+      invaded 3-D intestinal cells to wildtype levels. Invasion of wildtype and TTSS 
+      mutants was a Salmonella active process, whereas non-invasive bacterial strains, 
+      bacterial size beads, and heat-killed Salmonella did not invade 3-D cells. 
+      Wildtype and T3SS mutants did not preferentially target different cell types 
+      identified within the 3-D intestinal aggregates, including M-cells/M-like cells, 
+      enterocytes, or Paneth cells. Moreover, each T3SS was necessary for substantial 
+      intracellular bacterial replication within 3-D cells. Collectively, these results 
+      indicate that T3SSs are dispensable for Salmonella invasion into highly 
+      differentiated 3-D models of human intestinal epithelial cells, but are required 
+      for intracellular bacterial growth, paralleling in vivo infection observations 
+      and demonstrating the utility of these models in predicting in vivo-like 
+      pathogenic mechanisms.
+FAU - Radtke, Andrea L
+AU  - Radtke AL
+AD  - School of Life Sciences, Center for Infectious Diseases and Vaccinology, The 
+      Biodesign Institute at Arizona State University, Tempe, Arizona, United States of 
+      America.
+FAU - Wilson, James W
+AU  - Wilson JW
+FAU - Sarker, Shameema
+AU  - Sarker S
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+LA  - eng
+GR  - R21 MH080702/MH/NIMH NIH HHS/United States
+GR  - R21MH080702/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20101229
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+SB  - IM
+MH  - Animals
+MH  - Cell Line
+MH  - Cells, Cultured
+MH  - Gene Expression Profiling
+MH  - Gene Expression Regulation, Bacterial
+MH  - Humans
+MH  - Imaging, Three-Dimensional
+MH  - Intestinal Mucosa/cytology/*metabolism
+MH  - Mice
+MH  - Mice, Knockout
+MH  - Microscopy, Confocal/methods
+MH  - *Mutation
+MH  - Salmonella Infections/microbiology
+MH  - Salmonella enterica/*genetics
+PMC - PMC3012082
+COIS- Competing Interests: The authors have declared that no competing interests exist.
+EDAT- 2011/01/06 06:00
+MHDA- 2011/07/06 06:00
+PMCR- 2010/12/29
+CRDT- 2011/01/06 06:00
+PHST- 2010/11/16 00:00 [received]
+PHST- 2010/11/28 00:00 [accepted]
+PHST- 2011/01/06 06:00 [entrez]
+PHST- 2011/01/06 06:00 [pubmed]
+PHST- 2011/07/06 06:00 [medline]
+PHST- 2010/12/29 00:00 [pmc-release]
+AID - PONE-D-10-05077 [pii]
+AID - 10.1371/journal.pone.0015750 [doi]
+PST - epublish
+SO  - PLoS One. 2010 Dec 29;5(12):e15750. doi: 10.1371/journal.pone.0015750.

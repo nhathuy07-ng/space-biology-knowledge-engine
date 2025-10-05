@@ -1,0 +1,204 @@
+PMID- 38862827
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240611
+LR  - 20241217
+IS  - 2399-3642 (Electronic)
+IS  - 2399-3642 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Telomeric RNA (TERRA) increases in response to spaceflight and high-altitude 
+      climbing.
+PG  - 698
+LID - 10.1038/s42003-024-06014-x [doi]
+LID - 698
+AB  - Telomeres are repetitive nucleoprotein complexes at chromosomal termini essential 
+      for maintaining genome stability. Telomeric RNA, or TERRA, is a previously 
+      presumed long noncoding RNA of heterogeneous lengths that contributes to 
+      end-capping structure and function, and facilitates telomeric recombination in 
+      tumors that maintain telomere length via the telomerase-independent Alternative 
+      Lengthening of Telomeres (ALT) pathway. Here, we investigated TERRA in the 
+      radiation-induced DNA damage response (DDR) across astronauts, high-altitude 
+      climbers, healthy donors, and cellular models. Similar to astronauts in the space 
+      radiation environment and climbers of Mt. Everest, in vitro radiation exposure 
+      prompted increased transcription of TERRA, while simulated microgravity did not. 
+      Data suggest a specific TERRA DDR to telomeric double-strand breaks (DSBs), and 
+      provide direct demonstration of hybridized TERRA at telomere-specific DSB sites, 
+      indicative of protective TERRA:telomeric DNA hybrid formation. Targeted telomeric 
+      DSBs also resulted in accumulation of TERRA foci in G2-phase, supportive of 
+      TERRA's role in facilitating recombination-mediated telomere elongation. Results 
+      have important implications for scenarios involving persistent telomeric DNA 
+      damage, such as those associated with chronic oxidative stress (e.g., aging, 
+      systemic inflammation, environmental and occupational radiation exposures), which 
+      can trigger transient ALT in normal human cells, as well as for targeting TERRA 
+      as a therapeutic strategy against ALT-positive tumors.
+CI  - (c) 2024. The Author(s).
+FAU - Al-Turki, Taghreed M
+AU  - Al-Turki TM
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA.
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO, 
+      USA.
+AD  - Lineberger Comprehensive Cancer Center and Departments of Microbiology and 
+      Immunology, and Biochemistry and Biophysics, University of North Carolina at 
+      Chapel Hill, Chapel Hill, NC, 27599, USA.
+FAU - Maranon, David G
+AU  - Maranon DG
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA.
+AD  - Department of Microbiology, Immunology, and Pathology, Colorado State University, 
+      Fort Collins, CO, USA.
+FAU - Nelson, Christopher B
+AU  - Nelson CB
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA.
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO, 
+      USA.
+AD  - Children's Medical Research Institute, 214 Hawkesbury Road, Westmead, Sydney, 
+      NSW, 2145, Australia.
+FAU - Lewis, Aidan M
+AU  - Lewis AM
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA.
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO, 
+      USA.
+FAU - Luxton, Jared J
+AU  - Luxton JJ
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA.
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO, 
+      USA.
+FAU - Taylor, Lynn E
+AU  - Taylor LE
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA.
+FAU - Altina, Noelia
+AU  - Altina N
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO, 
+      USA.
+AD  - Department of Microbiology, Immunology, and Pathology, Colorado State University, 
+      Fort Collins, CO, USA.
+FAU - Wu, Fei
+AU  - Wu F
+AUID- ORCID: 0000-0002-8353-7676
+AD  - Buck AI Platform, Buck Institute for Research on Aging, Novato, CA, USA.
+FAU - Du, Huixun
+AU  - Du H
+AD  - Buck AI Platform, Buck Institute for Research on Aging, Novato, CA, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine and WorldQuant Initiative for Quantitative Prediction, 
+      Weill Cornell Medicine, New York, NY, USA.
+FAU - Damle, Namita
+AU  - Damle N
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine and WorldQuant Initiative for Quantitative Prediction, 
+      Weill Cornell Medicine, New York, NY, USA.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine and WorldQuant Initiative for Quantitative Prediction, 
+      Weill Cornell Medicine, New York, NY, USA.
+FAU - Meydan, Cem
+AU  - Meydan C
+AUID- ORCID: 0000-0002-0663-6216
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine and WorldQuant Initiative for Quantitative Prediction, 
+      Weill Cornell Medicine, New York, NY, USA.
+FAU - Grigorev, Kirill
+AU  - Grigorev K
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine and WorldQuant Initiative for Quantitative Prediction, 
+      Weill Cornell Medicine, New York, NY, USA.
+FAU - Winer, Daniel A
+AU  - Winer DA
+AD  - Buck AI Platform, Buck Institute for Research on Aging, Novato, CA, USA.
+FAU - Furman, David
+AU  - Furman D
+AD  - Buck AI Platform, Buck Institute for Research on Aging, Novato, CA, USA.
+AD  - Stanford 1000 Immunomes Project, Stanford School of Medicine, Stanford, CA, USA.
+AD  - Instituto de Investigaciones en Medicina Traslacional (IIMT), Universidad 
+      Austral, CONICET, Pilar, Argentina.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine and WorldQuant Initiative for Quantitative Prediction, 
+      Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu.
+FAU - Bailey, Susan M
+AU  - Bailey SM
+AUID- ORCID: 0000-0001-5595-9364
+AD  - Department of Environmental and Radiological Health Sciences, Colorado State 
+      University, Fort Collins, CO, USA. Susan.Bailey@colostate.edu.
+AD  - Cell and Molecular Biology Program, Colorado State University, Fort Collins, CO, 
+      USA. Susan.Bailey@colostate.edu.
+LA  - eng
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+GR  - NNX14AB02G/National Aeronautics and Space Administration (NASA)/
+GR  - NNX16AO69A/National Aeronautics and Space Administration (NASA)/
+GR  - NNX17AB26G/National Aeronautics and Space Administration (NASA)/
+GR  - NNX14AH50G/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC19K0434/National Aeronautics and Space Administration (NASA)/
+GR  - NNH18ZTT001N-FG2/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC22K0254/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20240611
+PL  - England
+TA  - Commun Biol
+JT  - Communications biology
+JID - 101719179
+RN  - 0 (RNA, Long Noncoding)
+SB  - IM
+MH  - Humans
+MH  - *Altitude
+MH  - *Telomere/metabolism/genetics
+MH  - *Space Flight
+MH  - Male
+MH  - RNA, Long Noncoding/genetics/metabolism
+MH  - Adult
+MH  - Middle Aged
+MH  - DNA Breaks, Double-Stranded
+MH  - Female
+MH  - DNA Damage
+MH  - Mountaineering
+MH  - Telomere Homeostasis
+PMC - PMC11167063
+COIS- The authors declare the following competing interests: C.E.M. is a co-Founder of 
+      Onegevity, and Cosmica Biosciences; S.M.B. is a co-founder and Scientific 
+      Advisory Board member of KromaTiD, Inc. All other authors declare no competing 
+      interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:33
+PHST- 2023/12/03 00:00 [received]
+PHST- 2024/03/06 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:33 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s42003-024-06014-x [pii]
+AID - 6014 [pii]
+AID - 10.1038/s42003-024-06014-x [doi]
+PST - epublish
+SO  - Commun Biol. 2024 Jun 11;7(1):698. doi: 10.1038/s42003-024-06014-x.

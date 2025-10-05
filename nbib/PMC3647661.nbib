@@ -1,0 +1,110 @@
+PMID- 23622517
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20131021
+LR  - 20240109
+IS  - 1080-6059 (Electronic)
+IS  - 1080-6040 (Print)
+IS  - 1080-6040 (Linking)
+VI  - 19
+IP  - 3
+DP  - 2013 Mar
+TI  - Lack of norovirus replication and histo-blood group antigen expression in 
+      3-dimensional intestinal epithelial cells.
+PG  - 431-8
+LID - 10.3201/eid1903.121029 [doi]
+AB  - Noroviruses (NoVs) are a leading cause of gastroenteritis worldwide. An in vitro 
+      model for NoV replication remains elusive, making study of the virus difficult. A 
+      previous study, which used a 3-dimensional (3-D) intestinal model derived from 
+      INT-407 cells reported NoV replication and extensive cytopathic effects (CPE). 
+      Using the same 3-D model, but with highly purified Norwalk virus (NV), we 
+      attempted to replicate this study. Our results showed no evidence of NV 
+      replication by real-time PCR of viral RNA or by immunocytochemical detection of 
+      viral structural and nonstructural proteins. Immunocytochemical analysis of the 
+      3-D cultures also showed no detectable presence of histo-blood group antigens 
+      that participate in NV binding and host tropism. To determine the potential cause 
+      of CPE observed in the previous study, we exposed 3-D cultures to 
+      lipopolysaccharide concentrations consistent with contaminated stool samples and 
+      observed morphologic features similar to CPE. We conclude that the 3-D INT-407 
+      model does not support NV replication.
+FAU - Herbst-Kralovetz, Melissa M
+AU  - Herbst-Kralovetz MM
+AD  - Department of Basic Medical Sciences, University of Arizona, Phoenix, AZ 
+      85004-3902, USA. mherbst1@email.arizona.edu
+FAU - Radtke, Andrea L
+AU  - Radtke AL
+FAU - Lay, Margarita K
+AU  - Lay MK
+FAU - Hjelm, Brooke E
+AU  - Hjelm BE
+FAU - Bolick, Alice N
+AU  - Bolick AN
+FAU - Sarker, Shameema S
+AU  - Sarker SS
+FAU - Atmar, Robert L
+AU  - Atmar RL
+FAU - Kingsley, David H
+AU  - Kingsley DH
+FAU - Arntzen, Charles J
+AU  - Arntzen CJ
+FAU - Estes, Mary K
+AU  - Estes MK
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+LA  - eng
+GR  - P01 AI057788/AI/NIAID NIH HHS/United States
+GR  - P30 DK056338/DK/NIDDK NIH HHS/United States
+GR  - IU19 A1062150-01/PHS HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PL  - United States
+TA  - Emerg Infect Dis
+JT  - Emerging infectious diseases
+JID - 9508155
+RN  - 0 (Blood Group Antigens)
+RN  - 0 (Lipopolysaccharides)
+RN  - 0 (RNA, Viral)
+RN  - 0 (Viral Nonstructural Proteins)
+RN  - 0 (Viral Structural Proteins)
+SB  - IM
+MH  - Blood Group Antigens/metabolism
+MH  - Cell Aggregation
+MH  - Cell Culture Techniques
+MH  - Cell Line
+MH  - Epithelial Cells/immunology/*virology
+MH  - Gastroenteritis/immunology/pathology/*virology
+MH  - Humans
+MH  - Intestinal Mucosa/immunology/pathology/*virology
+MH  - Lipopolysaccharides/pharmacology
+MH  - Norovirus/*physiology
+MH  - RNA, Viral/genetics
+MH  - Real-Time Polymerase Chain Reaction
+MH  - Viral Nonstructural Proteins/metabolism
+MH  - Viral Structural Proteins/metabolism
+MH  - Viral Tropism
+MH  - *Virus Replication
+PMC - PMC3647661
+OTO - NOTNLM
+OT  - 3-D intestinal epithelial cell culture
+OT  - INT-407
+OT  - Lewis blood-group system
+OT  - Norwalk virus
+OT  - blood group H type antigens
+OT  - human intestinal epithelial cells
+OT  - norovirus replication
+OT  - rotating wall vessel bioreactor
+OT  - viruses
+EDAT- 2013/04/30 06:00
+MHDA- 2013/10/22 06:00
+PMCR- 2013/03/01
+CRDT- 2013/04/30 06:00
+PHST- 2013/04/30 06:00 [entrez]
+PHST- 2013/04/30 06:00 [pubmed]
+PHST- 2013/10/22 06:00 [medline]
+PHST- 2013/03/01 00:00 [pmc-release]
+AID - 12-1029 [pii]
+AID - 10.3201/eid1903.121029 [doi]
+PST - ppublish
+SO  - Emerg Infect Dis. 2013 Mar;19(3):431-8. doi: 10.3201/eid1903.121029.

@@ -1,0 +1,79 @@
+PMID- 34585163
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220408
+LR  - 20220512
+IS  - 2666-1667 (Electronic)
+IS  - 2666-1667 (Linking)
+VI  - 2
+IP  - 4
+DP  - 2021 Dec 17
+TI  - Telomere length assessments of muscle stem cells in rodent and human skeletal 
+      muscle sections.
+PG  - 100830
+LID - 10.1016/j.xpro.2021.100830 [doi]
+LID - 100830
+AB  - Measurements of telomere length in skeletal muscle stem cells (MuSCs), a rare 
+      cell population within muscles, provide insights into cellular dysfunction in 
+      diseased conditions. Here, we describe a protocol (cryosection muscle 
+      quantitative fluorescent in situhybridization) using skeletal muscle cryosections 
+      for assessments of telomere length in MuSCs, in their native environment. Using a 
+      free software, telomere length measurements are assessed on a single-cell level. 
+      We also provide methodology to perform data analyses in several ways. For 
+      complete details on the use and execution of this protocol, please refer to Tichy 
+      et al. (2021).
+CI  - (c) 2021 The Author(s).
+FAU - Tichy, Elisia D
+AU  - Tichy ED
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, The University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+FAU - Mourkioti, Foteini
+AU  - Mourkioti F
+AD  - Department of Orthopaedic Surgery, Perelman School of Medicine, The University of 
+      Pennsylvania, Philadelphia, PA 19104, USA.
+AD  - Department of Cell and Developmental Biology, Perelman School of Medicine, The 
+      University of Pennsylvania, Philadelphia, PA 19104, USA.
+AD  - Institute of Regenerative Medicine, Musculoskeletal Regeneration Program, 
+      Perelman School of Medicine, The University of Pennsylvania, Philadelphia, PA 
+      19104, USA.
+LA  - eng
+GR  - R01 AR075914/AR/NIAMS NIH HHS/United States
+GR  - R01 HL146662/HL/NHLBI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210914
+PL  - United States
+TA  - STAR Protoc
+JT  - STAR protocols
+JID - 101769501
+MH  - Animals
+MH  - Humans
+MH  - Muscle Fibers, Skeletal
+MH  - Muscle, Skeletal
+MH  - *Myoblasts
+MH  - *Rodentia
+MH  - Telomere/genetics
+PMC - PMC8450295
+OTO - NOTNLM
+OT  - Cell Biology
+OT  - Cell isolation
+OT  - Cell-based Assays
+OT  - In Situ Hybridization
+OT  - Microscopy
+OT  - Stem Cells
+COIS- The authors declare no competing interests.
+EDAT- 2021/09/30 06:00
+MHDA- 2021/09/30 06:01
+PMCR- 2021/09/14
+CRDT- 2021/09/29 07:00
+PHST- 2021/09/29 07:00 [entrez]
+PHST- 2021/09/30 06:00 [pubmed]
+PHST- 2021/09/30 06:01 [medline]
+PHST- 2021/09/14 00:00 [pmc-release]
+AID - S2666-1667(21)00536-0 [pii]
+AID - 100830 [pii]
+AID - 10.1016/j.xpro.2021.100830 [doi]
+PST - epublish
+SO  - STAR Protoc. 2021 Sep 14;2(4):100830. doi: 10.1016/j.xpro.2021.100830. 
+      eCollection 2021 Dec 17.

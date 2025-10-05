@@ -1,0 +1,122 @@
+PMID- 25883241
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160229
+LR  - 20220318
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 168
+IP  - 2
+DP  - 2015 Jun
+TI  - Vesicles versus Tubes: Is Endoplasmic Reticulum-Golgi Transport in Plants 
+      Fundamentally Different from Other Eukaryotes?
+PG  - 393-406
+LID - 10.1104/pp.15.00124 [doi]
+AB  - The endoplasmic reticulum (ER) is the gateway to the secretory pathway in all 
+      eukaryotic cells. Its products subsequently pass through the Golgi apparatus on 
+      the way to the cell surface (true secretion) or to the lytic compartment of the 
+      cell (vacuolar protein transport). In animal cells, the Golgi apparatus is 
+      present as a stationary larger order complex near the nucleus, and transport 
+      between the cortical ER and the Golgi complex occurs via an intermediate 
+      compartment which is transported on microtubules. By contrast, higher plant cells 
+      have discrete mobile Golgi stacks that move along the cortical ER, and the 
+      intermediate compartment is absent. Although many of the major molecular players 
+      involved in ER-Golgi trafficking in mammalian and yeast (Saccharomyces 
+      cerevisiae) cells have homologs in higher plants, the narrow interface (less than 
+      500 nm) between the Golgi and the ER, together with the motility factor, makes 
+      the identification of the transport vectors responsible for bidirectional traffic 
+      between these two organelles much more difficult. Over the years, a controversy 
+      has arisen over the two major possibilities by which transfer can occur: through 
+      vesicles or direct tubular connections. In this article, four leading plant cell 
+      biologists attempted to resolve this issue. Unfortunately, their opinions are so 
+      divergent and often opposing that it was not possible to reach a consensus. Thus, 
+      we decided to let each tell his or her version individually. The review begins 
+      with an article by Federica Brandizzi that provides the necessary molecular 
+      background on coat protein complexes in relation to the so-called secretory units 
+      model for ER-Golgi transport in highly vacuolated plant cells. The second 
+      article, written by Chris Hawes, presents the evidence in favor of tubules. It is 
+      followed by an article from David Robinson defending the classical notion that 
+      transport occurs via vesicles. The last article, by Akihiko Nakano, introduces 
+      the reader to possible alternatives to vesicles or tubules, which are now 
+      emerging as a result of exciting new developments in high-resolution light 
+      microscopy in yeast.
+CI  - (c) 2015 American Society of Plant Biologists. All Rights Reserved.
+FAU - Robinson, David G
+AU  - Robinson DG
+AD  - Centre for Organismal Studies, University of Heidelberg, D-69120 Heidelberg, 
+      Germany (D.G.R.);Department of Plant Biology and Michigan State 
+      University-Department of Energy Plant Research Laboratory, Michigan State 
+      University, East Lansing, Michigan 48824 (F.B.);Department of Biological and 
+      Medical Sciences, Oxford Brookes University, Oxford OX3 0BP, United Kingdom 
+      (C.H.); Department of Biological Sciences, Graduate School of Science, The 
+      University of Tokyo, Bunkyo-ku, Tokyo 113-0033, Japan (A.N.); andLive Cell 
+      Super-Resolution Imaging Research Team, RIKEN Center for Advanced Photonics, 
+      Wako, Saitama 351-0198, Japan (A.N.) david.robinson@urz.uni-heidelberg.de.
+FAU - Brandizzi, Federica
+AU  - Brandizzi F
+AD  - Centre for Organismal Studies, University of Heidelberg, D-69120 Heidelberg, 
+      Germany (D.G.R.);Department of Plant Biology and Michigan State 
+      University-Department of Energy Plant Research Laboratory, Michigan State 
+      University, East Lansing, Michigan 48824 (F.B.);Department of Biological and 
+      Medical Sciences, Oxford Brookes University, Oxford OX3 0BP, United Kingdom 
+      (C.H.); Department of Biological Sciences, Graduate School of Science, The 
+      University of Tokyo, Bunkyo-ku, Tokyo 113-0033, Japan (A.N.); andLive Cell 
+      Super-Resolution Imaging Research Team, RIKEN Center for Advanced Photonics, 
+      Wako, Saitama 351-0198, Japan (A.N.).
+FAU - Hawes, Chris
+AU  - Hawes C
+AUID- ORCID: 0000-0003-4856-7690
+AD  - Centre for Organismal Studies, University of Heidelberg, D-69120 Heidelberg, 
+      Germany (D.G.R.);Department of Plant Biology and Michigan State 
+      University-Department of Energy Plant Research Laboratory, Michigan State 
+      University, East Lansing, Michigan 48824 (F.B.);Department of Biological and 
+      Medical Sciences, Oxford Brookes University, Oxford OX3 0BP, United Kingdom 
+      (C.H.); Department of Biological Sciences, Graduate School of Science, The 
+      University of Tokyo, Bunkyo-ku, Tokyo 113-0033, Japan (A.N.); andLive Cell 
+      Super-Resolution Imaging Research Team, RIKEN Center for Advanced Photonics, 
+      Wako, Saitama 351-0198, Japan (A.N.).
+FAU - Nakano, Akihiko
+AU  - Nakano A
+AD  - Centre for Organismal Studies, University of Heidelberg, D-69120 Heidelberg, 
+      Germany (D.G.R.);Department of Plant Biology and Michigan State 
+      University-Department of Energy Plant Research Laboratory, Michigan State 
+      University, East Lansing, Michigan 48824 (F.B.);Department of Biological and 
+      Medical Sciences, Oxford Brookes University, Oxford OX3 0BP, United Kingdom 
+      (C.H.); Department of Biological Sciences, Graduate School of Science, The 
+      University of Tokyo, Bunkyo-ku, Tokyo 113-0033, Japan (A.N.); andLive Cell 
+      Super-Resolution Imaging Research Team, RIKEN Center for Advanced Photonics, 
+      Wako, Saitama 351-0198, Japan (A.N.).
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Review
+DEP - 20150416
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+SB  - IM
+MH  - Biological Transport
+MH  - Endoplasmic Reticulum/*metabolism/ultrastructure
+MH  - Eukaryota/*metabolism
+MH  - Golgi Apparatus/*metabolism/ultrastructure
+MH  - Models, Biological
+MH  - Plants/*metabolism
+PMC - PMC4453782
+EDAT- 2015/04/18 06:00
+MHDA- 2016/03/02 06:00
+PMCR- 2016/06/01
+CRDT- 2015/04/18 06:00
+PHST- 2015/01/25 00:00 [received]
+PHST- 2015/04/16 00:00 [accepted]
+PHST- 2015/04/18 06:00 [entrez]
+PHST- 2015/04/18 06:00 [pubmed]
+PHST- 2016/03/02 06:00 [medline]
+PHST- 2016/06/01 00:00 [pmc-release]
+AID - pp.15.00124 [pii]
+AID - PP201500124 [pii]
+AID - 10.1104/pp.15.00124 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2015 Jun;168(2):393-406. doi: 10.1104/pp.15.00124. Epub 2015 Apr 
+      16.

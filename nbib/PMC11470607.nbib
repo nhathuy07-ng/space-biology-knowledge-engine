@@ -1,0 +1,127 @@
+PMID- 39342744
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241104
+LR  - 20250430
+IS  - 2213-2317 (Electronic)
+IS  - 2213-2317 (Linking)
+VI  - 77
+DP  - 2024 Nov
+TI  - Over-activation of iNKT cells aggravate lung injury in bronchopulmonary dysplasia 
+      mice.
+PG  - 103370
+LID - S2213-2317(24)00348-3 [pii]
+LID - 10.1016/j.redox.2024.103370 [doi]
+LID - 103370
+AB  - Bronchopulmonary dysplasia (BPD) is a severe lung disease in preterm infants, the 
+      abnormal proliferate and differentiate ability of type II epithelial cells (AEC 
+      II) is the key to the pathological basis of BPD. Mechanisms regarding abnormal 
+      AEC II in BPD remain unclear. The present work investigated the role and 
+      mechanisms of invariant natural killer T (iNKT) cells in lung disorder in BPD 
+      using public datasets, clinical samples, a hyperoxia-induced BPD mouse model and 
+      AEC II-iNKT cells transwell co-culture system. Firstly, we found that the NKT 
+      cells development factor IL-15 increased over time in patients with BPD in public 
+      databases, and clinically collected peripheral blood NKT cells in patients with 
+      BPD were increased. Subsequently, the percentage of iNKT cells increased in 
+      hyperoxia group compared with normoxia group, with the highest at P7, accompanied 
+      by increased activation with abnormal lung development. The administration of 
+      anti-CD1d neutralizing antibody to inhibit iNKT cells could alleviate the 
+      abnormal lung development of hyperoxia group mice, while alpha-GalCer administration 
+      could aggravate lung injury in hyperoxia group mice, and adoptive transfer of 
+      iNKT cells could aggravate the abnormal lung development in hyperoxia group mice. 
+      In addition, to further verify the role of iNKT cells on AEC II, AEC II-iNKT 
+      cells co-culture system was established. The presence of iNKT cells could 
+      aggravate the abnormal expression of SP-C and T1alpha under hyperoxia. Meanwhile, 
+      RNA-seq analysis showed that ferroptosis-related genes were highly expressed in 
+      AEC II co-cultured with iNKT cells under hyperoxia. We further validated the 
+      effect of the presence of iNKT cells under hyperoxia environment on AEC II 
+      ferroptosis levels, suggested that iNKT cells promote AEC II ferroptosis under 
+      hyperoxia, accompanied by decreased expression of SP-C and T1alpha. Our study found 
+      that the recruitment of iNKT cells in the lung may be an important cause of 
+      alveolarization disorder in BPD.
+CI  - Copyright (c) 2024 The Authors. Published by Elsevier B.V. All rights reserved.
+FAU - Wang, Ming-Yan
+AU  - Wang MY
+AD  - Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 
+      Jiefang Road, Zhenjiang, 212001, China.
+FAU - Yi, Meng-Xu
+AU  - Yi MX
+AD  - Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 
+      Jiefang Road, Zhenjiang, 212001, China.
+FAU - Mo, Xing-Yu
+AU  - Mo XY
+AD  - Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 
+      Jiefang Road, Zhenjiang, 212001, China.
+FAU - Wei, Shan-Jie
+AU  - Wei SJ
+AD  - Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 
+      Jiefang Road, Zhenjiang, 212001, China.
+FAU - Qiao, Yu
+AU  - Qiao Y
+AD  - Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 
+      Jiefang Road, Zhenjiang, 212001, China.
+FAU - Zhang, Zheng
+AU  - Zhang Z
+AD  - International Genome Center, Jiangsu University, 301 Xuefu Road, Zhenjiang, 
+      212013, China.
+FAU - Su, Zhao-Liang
+AU  - Su ZL
+AD  - International Genome Center, Jiangsu University, 301 Xuefu Road, Zhenjiang, 
+      212013, China; Institute for Medical Immunology, The Affiliated Hospital of 
+      Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China. Electronic 
+      address: szl30@ujs.edu.cn.
+FAU - Lu, Hong-Yan
+AU  - Lu HY
+AD  - Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 
+      Jiefang Road, Zhenjiang, 212001, China. Electronic address: hylu@ujs.edu.cn.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20240924
+PL  - Netherlands
+TA  - Redox Biol
+JT  - Redox biology
+JID - 101605639
+RN  - 0 (Interleukin-15)
+SB  - IM
+MH  - Animals
+MH  - *Natural Killer T-Cells/immunology/metabolism
+MH  - Mice
+MH  - *Bronchopulmonary Dysplasia/immunology/pathology/metabolism
+MH  - Humans
+MH  - *Disease Models, Animal
+MH  - Lung Injury/pathology/immunology/etiology/metabolism
+MH  - Hyperoxia/immunology/metabolism
+MH  - Coculture Techniques
+MH  - Interleukin-15/metabolism/genetics
+MH  - Lymphocyte Activation/immunology
+MH  - Female
+MH  - Ferroptosis
+MH  - Lung/immunology/pathology/metabolism
+PMC - PMC11470607
+OTO - NOTNLM
+OT  - Alveolar type II epithelial cells
+OT  - Bronchopulmonary dysplasia
+OT  - Differentiation
+OT  - Ferroptosis
+OT  - Invariant natural killer T cells
+COIS- Declaration of competing interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2024/09/30 00:42
+MHDA- 2024/11/04 06:24
+PMCR- 2024/09/24
+CRDT- 2024/09/29 18:03
+PHST- 2024/08/07 00:00 [received]
+PHST- 2024/09/09 00:00 [revised]
+PHST- 2024/09/23 00:00 [accepted]
+PHST- 2024/11/04 06:24 [medline]
+PHST- 2024/09/30 00:42 [pubmed]
+PHST- 2024/09/29 18:03 [entrez]
+PHST- 2024/09/24 00:00 [pmc-release]
+AID - S2213-2317(24)00348-3 [pii]
+AID - 103370 [pii]
+AID - 10.1016/j.redox.2024.103370 [doi]
+PST - ppublish
+SO  - Redox Biol. 2024 Nov;77:103370. doi: 10.1016/j.redox.2024.103370. Epub 2024 Sep 
+      24.

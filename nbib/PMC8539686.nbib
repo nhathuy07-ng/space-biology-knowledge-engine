@@ -1,0 +1,87 @@
+PMID- 34685382
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20211026
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 11
+IP  - 10
+DP  - 2021 Sep 24
+TI  - Uncovering Transcriptional Responses to Fractional Gravity in Arabidopsis Roots.
+LID - 10.3390/life11101010 [doi]
+LID - 1010
+AB  - Although many reports characterize the transcriptional response of Arabidopsis 
+      seedlings to microgravity, few investigate the effect of partial or fractional 
+      gravity on gene expression. Understanding plant responses to fractional gravity 
+      is relevant for plant growth on lunar and Martian surfaces. The plant signaling 
+      flight experiment utilized the European Modular Cultivation System (EMCS) onboard 
+      the International Space Station (ISS). The EMCS consisted of two rotors within a 
+      controlled chamber allowing for two experimental conditions, microgravity 
+      (stationary rotor) and simulated gravity in space. Seedlings were grown for 5 
+      days under continuous light in seed cassettes. The arrangement of the seed 
+      cassettes within each experimental container results in a gradient of fractional 
+      g (in the spinning rotor). To investigate whether gene expression patterns are 
+      sensitive to fractional g, we carried out transcriptional profiling of root 
+      samples exposed to microgravity or partial g (ranging from 0.53 to 0.88 g). Data 
+      were analyzed using DESeq2 with fractional g as a continuous variable in the 
+      design model in order to query gene expression across the gravity continuum. We 
+      identified a subset of genes whose expression correlates with changes in 
+      fractional g. Interestingly, the most responsive genes include those encoding 
+      transcription factors, defense, and cell wall-related proteins and heat shock 
+      proteins.
+FAU - Sheppard, James
+AU  - Sheppard J
+AD  - Department of Molecular and Structural Biochemistry, North Carolina State 
+      University, Raleigh, NC 27607, USA.
+FAU - Land, Eric S
+AU  - Land ES
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC 27607, USA.
+FAU - Toennisson, Tiffany Aurora
+AU  - Toennisson TA
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC 27607, USA.
+FAU - Doherty, Colleen J
+AU  - Doherty CJ
+AUID- ORCID: 0000-0003-1126-5592
+AD  - Department of Molecular and Structural Biochemistry, North Carolina State 
+      University, Raleigh, NC 27607, USA.
+FAU - Perera, Imara Y
+AU  - Perera IY
+AUID- ORCID: 0000-0001-9421-1420
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC 27607, USA.
+LA  - eng
+GR  - NNX10AM72G/NASA/
+PT  - Journal Article
+DEP - 20210924
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC8539686
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - RNA-seq
+OT  - fractional gravity
+OT  - gene expression
+OT  - heat shock proteins
+OT  - spaceflight
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/10/24 06:00
+MHDA- 2021/10/24 06:01
+PMCR- 2021/09/24
+CRDT- 2021/10/23 01:21
+PHST- 2021/08/28 00:00 [received]
+PHST- 2021/09/14 00:00 [revised]
+PHST- 2021/09/17 00:00 [accepted]
+PHST- 2021/10/23 01:21 [entrez]
+PHST- 2021/10/24 06:00 [pubmed]
+PHST- 2021/10/24 06:01 [medline]
+PHST- 2021/09/24 00:00 [pmc-release]
+AID - life11101010 [pii]
+AID - life-11-01010 [pii]
+AID - 10.3390/life11101010 [doi]
+PST - epublish
+SO  - Life (Basel). 2021 Sep 24;11(10):1010. doi: 10.3390/life11101010.

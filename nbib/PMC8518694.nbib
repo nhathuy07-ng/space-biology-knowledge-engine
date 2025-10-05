@@ -1,0 +1,123 @@
+PMID- 34250670
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220126
+LR  - 20240508
+IS  - 1365-313X (Electronic)
+IS  - 0960-7412 (Print)
+IS  - 0960-7412 (Linking)
+VI  - 107
+IP  - 5
+DP  - 2021 Sep
+TI  - Cadaverine regulates biotin synthesis to modulate primary root growth in 
+      Arabidopsis.
+PG  - 1283-1298
+LID - 10.1111/tpj.15417 [doi]
+AB  - Cadaverine, a polyamine, has been linked to modification of root growth 
+      architecture and response to environmental stresses in plants. However, the 
+      molecular mechanisms that govern the regulation of root growth by cadaverine are 
+      largely unexplored. Here we conducted a forward genetic screen and isolated a 
+      mutation, cadaverine hypersensitive 3 (cdh3), which resulted in increased 
+      root-growth sensitivity to cadaverine, but not other polyamines. This mutation 
+      affects the BIO3-BIO1 biotin biosynthesis gene. Exogenous supply of biotin and a 
+      pathway intermediate downstream of BIO1, 7,8-diaminopelargonic acid, suppressed 
+      this cadaverine sensitivity phenotype. An in vitro enzyme assay showed cadaverine 
+      inhibits the BIO3-BIO1 activity. Furthermore, cadaverine-treated seedlings 
+      displayed reduced biotinylation of Biotin Carboxyl Carrier Protein 1 of the 
+      acetyl-coenzyme A carboxylase complex involved in de novo fatty acid 
+      biosynthesis, resulting in decreased accumulation of triacylglycerides. Taken 
+      together, these results revealed an unexpected role of cadaverine in the 
+      regulation of biotin biosynthesis, which leads to modulation of primary root 
+      growth of plants.
+CI  - (c) 2021 The Authors. The Plant Journal published by Society for Experimental 
+      Biology and John Wiley & Sons Ltd.
+FAU - Gibbs, Nicole M
+AU  - Gibbs NM
+AUID- ORCID: 0000-0002-2166-731X
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA.
+FAU - Su, Shih-Heng
+AU  - Su SH
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA.
+FAU - Lopez-Nieves, Samuel
+AU  - Lopez-Nieves S
+AUID- ORCID: 0000-0002-3583-0392
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI, 53706, USA.
+FAU - Mann, Stephane
+AU  - Mann S
+AD  - Museum National d'Histoire Naturelle, UMR 7245, CNRS, MNHN, Molecules de 
+      Communication et Adaptation des Micro-organismes, CP 54, 57 Rue Cuvier, Paris, 
+      75005, France.
+FAU - Alban, Claude
+AU  - Alban C
+AUID- ORCID: 0000-0003-3587-6339
+AD  - Universite Grenoble Alpes, INRAE, CEA, CNRS, IRIG, LPCV, Grenoble, 38000, France.
+FAU - Maeda, Hiroshi A
+AU  - Maeda HA
+AUID- ORCID: 0000-0003-0246-694X
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI, 53706, USA.
+FAU - Masson, Patrick H
+AU  - Masson PH
+AUID- ORCID: 0000-0001-5029-8296
+AD  - Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA.
+LA  - eng
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+GR  - S10 RR013790/RR/NCRR NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20210812
+PL  - England
+TA  - Plant J
+JT  - The Plant journal : for cell and molecular biology
+JID - 9207397
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (BIO3-BIO1 fusion protein, Arabidopsis)
+RN  - 0 (Fatty Acids)
+RN  - 6SO6U10H04 (Biotin)
+RN  - EC 2.6.1.- (Transaminases)
+RN  - EC 6.- (Fatty Acid Synthase, Type II)
+RN  - EC 6.3.- (Carbon-Nitrogen Ligases)
+RN  - EC 6.4.1.2 (Acetyl-CoA Carboxylase)
+RN  - EC 6.4.1.2 (biotin carboxyl carrier protein)
+RN  - L90BEN6OLL (Cadaverine)
+SB  - IM
+CIN - Plant J. 2021 Sep;107(5):1281-1282. doi: 10.1111/tpj.15471. PMID: 34535941
+MH  - Acetyl-CoA Carboxylase/genetics/*metabolism
+MH  - Arabidopsis/*genetics/growth & development/metabolism
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Biotin/*biosynthesis
+MH  - Biotinylation
+MH  - Cadaverine/*metabolism
+MH  - Carbon-Nitrogen Ligases/genetics/*metabolism
+MH  - Fatty Acid Synthase, Type II/genetics/metabolism
+MH  - Fatty Acids/metabolism
+MH  - Gene Expression Regulation, Plant
+MH  - Mutation
+MH  - Phenotype
+MH  - Plant Roots/genetics/growth & development/metabolism
+MH  - Seedlings/genetics/growth & development/metabolism
+MH  - Transaminases/genetics/*metabolism
+PMC - PMC8518694
+OTO - NOTNLM
+OT  - Arabidopsis thaliana
+OT  - biotin
+OT  - cadaverine
+OT  - polyamines
+OT  - root architecture
+COIS- The authors declare that they have no competing interests.
+EDAT- 2021/07/13 06:00
+MHDA- 2022/01/27 06:00
+PMCR- 2021/10/15
+CRDT- 2021/07/12 06:15
+PHST- 2021/06/23 00:00 [revised]
+PHST- 2021/03/17 00:00 [received]
+PHST- 2021/07/06 00:00 [accepted]
+PHST- 2021/07/13 06:00 [pubmed]
+PHST- 2022/01/27 06:00 [medline]
+PHST- 2021/07/12 06:15 [entrez]
+PHST- 2021/10/15 00:00 [pmc-release]
+AID - TPJ15417 [pii]
+AID - 10.1111/tpj.15417 [doi]
+PST - ppublish
+SO  - Plant J. 2021 Sep;107(5):1283-1298. doi: 10.1111/tpj.15417. Epub 2021 Aug 12.

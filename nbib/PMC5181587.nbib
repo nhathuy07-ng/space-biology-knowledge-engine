@@ -1,0 +1,110 @@
+PMID- 27816929
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171121
+LR  - 20181202
+IS  - 1460-2431 (Electronic)
+IS  - 0022-0957 (Print)
+IS  - 0022-0957 (Linking)
+VI  - 67
+IP  - 22
+DP  - 2016 Dec
+TI  - Wortmannin-induced vacuole fusion enhances amyloplast dynamics in Arabidopsis 
+      zigzag1 hypocotyls.
+PG  - 6459-6472
+AB  - Gravitropism in Arabidopsis shoots depends on the sedimentation of amyloplasts in 
+      the endodermis, and a complex interplay between the vacuole and F-actin. Gravity 
+      response is inhibited in zigzag-1 (zig-1), a mutant allele of VTI11, which 
+      encodes a SNARE protein involved in vacuole fusion. zig-1 seedlings have 
+      fragmented vacuoles that fuse after treatment with wortmannin, an inhibitor of 
+      phosphatidylinositol 3-kinase, and underscore a role of phosphoinositides in 
+      vacuole fusion. Using live-cell imaging with a vertical stage microscope, we 
+      determined that young endodermal cells below the apical hook that are smaller 
+      than 70 mum in length are the graviperceptive cells in dark-grown hypocotyls. This 
+      result was confirmed by local wortmannin application to the top of zig-1 
+      hypocotyls, which enhanced shoot gravitropism in zig-1 mutants. Live-cell imaging 
+      of zig-1 hypocotyl endodermal cells indicated that amyloplasts are trapped 
+      between juxtaposed vacuoles and their movement is severely restricted. 
+      Wortmannin-induced fusion of vacuoles in zig-1 seedlings increased the formation 
+      of transvacuolar strands, enhanced amyloplast sedimentation and partially 
+      suppressed the agravitropic phenotype of zig-1 seedlings. Hypergravity conditions 
+      at 10 g were not sufficient to displace amyloplasts in zig-1, suggesting the 
+      existence of a physical tether between the vacuole and amyloplasts. Our results 
+      overall suggest that vacuole membrane remodeling may be involved in regulating 
+      the association of vacuoles and amyloplasts during graviperception.
+CI  - (c) The Author 2016. Published by Oxford University Press on behalf of the Society 
+      for Experimental Biology.
+FAU - Alvarez, Ashley Ann
+AU  - Alvarez AA
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Han, Sang Won
+AU  - Han SW
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Toyota, Masatsugu
+AU  - Toyota M
+AD  - Japan Science and Technology Agency (JST), Precursory Research for Embryonic 
+      Science and Technology (PRESTO), Saitama, Japan.
+AD  - Department of Botany, University of Wisconsin, Madison, WI, USA.
+AD  - Department of Biochemistry and Molecular Biology, Saitama University, Saitama, 
+      Japan.
+FAU - Brillada, Carla
+AU  - Brillada C
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Zheng, Jiameng
+AU  - Zheng J
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Department of Botany, University of Wisconsin, Madison, WI, USA.
+FAU - Rojas-Pierce, Marcela
+AU  - Rojas-Pierce M
+AUID- ORCID: 0000-0003-1051-1827
+AD  - Department of Plant and Microbial Biology, North Carolina State University, 
+      Raleigh, NC, USA mrojasp@ncsu.edu.
+LA  - eng
+PT  - Journal Article
+DEP - 20161105
+PL  - England
+TA  - J Exp Bot
+JT  - Journal of experimental botany
+JID - 9882906
+RN  - 0 (Androstadienes)
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Qb-SNARE Proteins)
+RN  - 0 (vesicle transport v-SNARE 11 protein, Arabidopsis)
+RN  - XVA4O219QW (Wortmannin)
+SB  - IM
+MH  - Androstadienes/*pharmacology
+MH  - Arabidopsis/drug effects/*growth & development/ultrastructure
+MH  - Arabidopsis Proteins/*genetics/physiology
+MH  - Gravitropism/drug effects/physiology
+MH  - Hypocotyl/drug effects/growth & development
+MH  - Microscopy
+MH  - Qb-SNARE Proteins/*genetics/physiology
+MH  - Vacuoles/*drug effects/physiology/ultrastructure
+MH  - Wortmannin
+PMC - PMC5181587
+OTO - NOTNLM
+OT  - Amyloplasts
+OT  - SNARE
+OT  - cytoskeleton
+OT  - gravitropism
+OT  - vacuole
+OT  - wortmannin.
+EDAT- 2016/11/07 06:00
+MHDA- 2017/11/29 06:00
+PMCR- 2016/11/05
+CRDT- 2016/11/07 06:00
+PHST- 2016/11/07 06:00 [pubmed]
+PHST- 2017/11/29 06:00 [medline]
+PHST- 2016/11/07 06:00 [entrez]
+PHST- 2016/11/05 00:00 [pmc-release]
+AID - erw418 [pii]
+AID - 10.1093/jxb/erw418 [doi]
+PST - ppublish
+SO  - J Exp Bot. 2016 Dec;67(22):6459-6472. doi: 10.1093/jxb/erw418. Epub 2016 Nov 5.

@@ -1,0 +1,122 @@
+PMID- 27261066
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170922
+LR  - 20250530
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 171
+IP  - 3
+DP  - 2016 Jul
+TI  - A ROS-Assisted Calcium Wave Dependent on the AtRBOHD NADPH Oxidase and TPC1 
+      Cation Channel Propagates the Systemic Response to Salt Stress.
+PG  - 1771-84
+LID - 10.1104/pp.16.00215 [doi]
+AB  - Plants exhibit rapid, systemic signaling systems that allow them to coordinate 
+      physiological and developmental responses throughout the plant body, even to 
+      highly localized and quickly changing environmental stresses. The propagation of 
+      these signals is thought to include processes ranging from electrical and 
+      hydraulic networks to waves of reactive oxygen species (ROS) and cytoplasmic 
+      Ca(2+) traveling throughout the plant. For the Ca(2+) wave system, the 
+      involvement of the vacuolar ion channel TWO PORE CHANNEL1 (TPC1) has been 
+      reported. However, the precise role of this channel and the mechanism of 
+      cell-to-cell propagation of the wave have remained largely undefined. Here, we 
+      use the fire-diffuse-fire model to analyze the behavior of a Ca(2+) wave 
+      originating from Ca(2+) release involving the TPC1 channel in Arabidopsis 
+      (Arabidopsis thaliana). We conclude that a Ca(2+) diffusion-dominated 
+      calcium-induced calcium-release mechanism is insufficient to explain the observed 
+      wave transmission speeds. The addition of a ROS-triggered element, however, is 
+      able to quantitatively reproduce the observed transmission characteristics. The 
+      treatment of roots with the ROS scavenger ascorbate and the NADPH oxidase 
+      inhibitor diphenyliodonium and analysis of Ca(2+) wave propagation in the 
+      Arabidopsis respiratory burst oxidase homolog D (AtrbohD) knockout background all 
+      led to reductions in Ca(2+) wave transmission speeds consistent with this model. 
+      Furthermore, imaging of extracellular ROS production revealed a systemic spread 
+      of ROS release that is dependent on both AtRBOHD and TPC1 These results suggest 
+      that, in the root, plant systemic signaling is supported by a ROS-assisted 
+      calcium-induced calcium-release mechanism intimately involving ROS production by 
+      AtRBOHD and Ca(2+) release dependent on the vacuolar channel TPC1.
+CI  - (c) 2016 American Society of Plant Biologists. All Rights Reserved.
+FAU - Evans, Matthew J
+AU  - Evans MJ
+AD  - Computational and Systems Biology and Department of Crop Genetics, John Innes 
+      Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom (M.J.E., R.J.M.); 
+      andDepartment of Botany, University of Wisconsin, Madison, Wisconsin 53706 
+      (W.-G.C., S.G.).
+FAU - Choi, Won-Gyu
+AU  - Choi WG
+AD  - Computational and Systems Biology and Department of Crop Genetics, John Innes 
+      Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom (M.J.E., R.J.M.); 
+      andDepartment of Botany, University of Wisconsin, Madison, Wisconsin 53706 
+      (W.-G.C., S.G.).
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Computational and Systems Biology and Department of Crop Genetics, John Innes 
+      Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom (M.J.E., R.J.M.); 
+      andDepartment of Botany, University of Wisconsin, Madison, Wisconsin 53706 
+      (W.-G.C., S.G.) sgilroy@wisc.edu richard.morris@jic.ac.uk.
+FAU - Morris, Richard J
+AU  - Morris RJ
+AUID- ORCID: 0000-0003-3080-2613
+AD  - Computational and Systems Biology and Department of Crop Genetics, John Innes 
+      Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom (M.J.E., R.J.M.); 
+      andDepartment of Botany, University of Wisconsin, Madison, Wisconsin 53706 
+      (W.-G.C., S.G.) sgilroy@wisc.edu richard.morris@jic.ac.uk.
+LA  - eng
+GR  - BBS/E/J/00000611/BB_/Biotechnology and Biological Sciences Research 
+      Council/United Kingdom
+GR  - BB/J004553/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+PT  - Journal Article
+DEP - 20160603
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Biphenyl Compounds)
+RN  - 0 (Calcium Channels)
+RN  - 0 (Onium Compounds)
+RN  - 0 (Reactive Oxygen Species)
+RN  - 0 (TPC1 protein, Arabidopsis)
+RN  - 10182-84-0 (diphenyliodonium)
+RN  - 27432CM55Q (Serum Albumin, Bovine)
+RN  - EC 1.6.- (AT5G47910 protein, Arabidopsis)
+RN  - EC 1.6.3.- (NADPH Oxidases)
+RN  - PQ6CK8PD0R (Ascorbic Acid)
+SB  - IM
+MH  - Arabidopsis/drug effects/*physiology
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Ascorbic Acid/metabolism/pharmacology
+MH  - Biphenyl Compounds/pharmacology
+MH  - Calcium Channels/genetics/*metabolism
+MH  - *Calcium Signaling
+MH  - Gene Knockout Techniques
+MH  - Models, Biological
+MH  - Molecular Imaging/methods
+MH  - NADPH Oxidases/genetics/*metabolism
+MH  - Onium Compounds/pharmacology
+MH  - Plant Roots/metabolism
+MH  - Reactive Oxygen Species/metabolism
+MH  - Salt Tolerance/*physiology
+MH  - Serum Albumin, Bovine
+MH  - Stress, Physiological
+PMC - PMC4936552
+EDAT- 2016/06/05 06:00
+MHDA- 2017/09/25 06:00
+PMCR- 2016/06/03
+CRDT- 2016/06/05 06:00
+PHST- 2016/02/09 00:00 [received]
+PHST- 2016/06/02 00:00 [accepted]
+PHST- 2016/06/05 06:00 [entrez]
+PHST- 2016/06/05 06:00 [pubmed]
+PHST- 2017/09/25 06:00 [medline]
+PHST- 2016/06/03 00:00 [pmc-release]
+AID - pp.16.00215 [pii]
+AID - PP201600215R1 [pii]
+AID - 10.1104/pp.16.00215 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2016 Jul;171(3):1771-84. doi: 10.1104/pp.16.00215. Epub 2016 Jun 
+      3.

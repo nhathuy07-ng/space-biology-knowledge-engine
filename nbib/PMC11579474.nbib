@@ -1,0 +1,236 @@
+PMID- 39567640
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241120
+LR  - 20241125
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 14
+IP  - 1
+DP  - 2024 Nov 20
+TI  - Impact of microgravity and lunar gravity on murine skeletal and immune systems 
+      during space travel.
+PG  - 28774
+LID - 10.1038/s41598-024-79315-0 [doi]
+LID - 28774
+AB  - Long-duration spaceflight creates a variety of stresses due to the unique 
+      environment, which can lead to compromised functioning of the skeletal and immune 
+      systems. However, the mechanisms by which organisms respond to this stress remain 
+      unclear. The present study aimed to investigate the impact of three different 
+      gravitational loadings (microgravity, 1/6 g [lunar gravity], and 1 g) on the 
+      behavior, bone, thymus, and spleen of mice housed for 25-35 days in the 
+      International Space Station. The bone density reduction under microgravity was 
+      mostly recovered by 1 g but only partially recovered by 1/6 g. Both 1 g and 1/6 g 
+      suppressed microgravity-induced changes in some osteoblast and osteoclast marker 
+      gene expression. Thymus atrophy induced by microgravity was half recovered by 
+      both 1 g and 1/6 g, but gene expression changes were not fully recovered by 
+      1/6 g. While no histological changes were observed due to low gravity, 
+      alterations in gene expression were noted in the spleen. We found that in bone 
+      and thymus, lunar gravity reduced microgravity-induced histological alterations 
+      and partially reversed gene expression changes. This study highlighted 
+      organ-specific variations in responsiveness to gravity, serving as an animal test 
+      for establishing a molecular-level gravity threshold for maintaining a healthy 
+      state during future spaceflight.
+CI  - (c) 2024. The Author(s).
+FAU - Okamura, Yui
+AU  - Okamura Y
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+AD  - College of Medicine, School of Medicine and Health Sciences, University of 
+      Tsukuba, Tsukuba, 305-8575, Japan.
+FAU - Gochi, Kei
+AU  - Gochi K
+AD  - Department of Cellular Physiological Chemistry, Graduate School of Medical and 
+      Dental Sciences, Institute of Science Tokyo, Tokyo, 113-8549, Japan.
+AD  - Department of Rehabilitation for Movement Functions, Research Institute, National 
+      Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan.
+FAU - Ishikawa, Tatsuya
+AU  - Ishikawa T
+AD  - Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, 
+      Yokohama, 230-0045, Japan.
+AD  - Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City 
+      University, Yokohama, 230-0045, Japan.
+FAU - Hayashi, Takuto
+AU  - Hayashi T
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Fuseya, Sayaka
+AU  - Fuseya S
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+AD  - Cellular and Molecular Biotechnology Research Institute, National Institute of 
+      Advanced Industrial Science and Technology, Tsukuba, Ibaraki, 305-8565, Japan.
+FAU - Suzuki, Riku
+AU  - Suzuki R
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Kanai, Maho
+AU  - Kanai M
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Inoue, Yuri
+AU  - Inoue Y
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Murakami, Yuka
+AU  - Murakami Y
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+AD  - Ph.D. Program in Human Biology, School of Integrative and Global Majors, 
+      University of Tsukuba, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Sadaki, Shunya
+AU  - Sadaki S
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+AD  - Ph.D. Program in Humanics, School of Integrative and Global Majors, University of 
+      Tsukuba, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Jeon, Hyojung
+AU  - Jeon H
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Hayama, Mio
+AU  - Hayama M
+AD  - Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, 
+      Yokohama, 230-0045, Japan.
+AD  - Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City 
+      University, Yokohama, 230-0045, Japan.
+FAU - Ishii, Hiroto
+AU  - Ishii H
+AD  - Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, 
+      Yokohama, 230-0045, Japan.
+AD  - Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City 
+      University, Yokohama, 230-0045, Japan.
+FAU - Tsunakawa, Yuki
+AU  - Tsunakawa Y
+AD  - Department of Rehabilitation for Movement Functions, Research Institute, National 
+      Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan.
+FAU - Ochi, Hiroki
+AU  - Ochi H
+AD  - Department of Rehabilitation for Movement Functions, Research Institute, National 
+      Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan.
+FAU - Sato, Shingo
+AU  - Sato S
+AD  - Center for Innovative Cancer Treatment, Institute of Science Tokyo, Tokyo, 
+      113-8510, Japan.
+FAU - Hamada, Michito
+AU  - Hamada M
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan.
+FAU - Abe, Chikara
+AU  - Abe C
+AD  - Department of Physiology, Gifu University Graduate School of Medicine, Gifu, 
+      501-1194, Japan.
+FAU - Morita, Hironobu
+AU  - Morita H
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan.
+AD  - Department of Nutrition Management, Tokai Gakuin University, Gifu, 504-8511, 
+      Japan.
+FAU - Okada, Risa
+AU  - Okada R
+AD  - Space Environment Utilization Center, Human Spaceflight Technology Directorate, 
+      JAXA, Tsukuba, Ibaraki, 305-8505, Japan.
+FAU - Shiba, Dai
+AU  - Shiba D
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan.
+AD  - Space Environment Utilization Center, Human Spaceflight Technology Directorate, 
+      JAXA, Tsukuba, Ibaraki, 305-8505, Japan.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan.
+AD  - Department of Genome Biology, Transborder Medical Research Center, Institute of 
+      Medicine, University of Tsukuba, Tsukuba, Ibaraki, 305-8575, Japan.
+FAU - Shinohara, Masahiro
+AU  - Shinohara M
+AD  - Department of Rehabilitation for Movement Functions, Research Institute, National 
+      Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan.
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan.
+FAU - Akiyama, Taishin
+AU  - Akiyama T
+AD  - Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, 
+      Yokohama, 230-0045, Japan.
+AD  - Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City 
+      University, Yokohama, 230-0045, Japan.
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan.
+FAU - Kudo, Takashi
+AU  - Kudo T
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan. 
+      t-kudo@md.tsukuba.ac.jp.
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan. t-kudo@md.tsukuba.ac.jp.
+FAU - Takahashi, Satoru
+AU  - Takahashi S
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, and 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan. 
+      satoruta@md.tsukuba.ac.jp.
+AD  - Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, 
+      Tsukuba, Japan. satoruta@md.tsukuba.ac.jp.
+LA  - eng
+GR  - 14YPTK-005512/Japan Aerospace Exploration Agency/
+GR  - 19YT000341/Japan Aerospace Exploration Agency/
+GR  - 20YT000259/Japan Aerospace Exploration Agency/
+GR  - 21YT000128/Japan Aerospace Exploration Agency/
+GR  - 18H04965/Scientific Research on Innovative Area from MEXT/
+GR  - JPMJPF2017/the Japan Science and Technology Agency/
+PT  - Journal Article
+DEP - 20241120
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+MH  - Animals
+MH  - *Space Flight
+MH  - *Weightlessness/adverse effects
+MH  - Mice
+MH  - *Spleen/metabolism/immunology
+MH  - *Thymus Gland/metabolism/immunology
+MH  - Male
+MH  - Moon
+MH  - Bone and Bones/metabolism
+MH  - Immune System
+MH  - Bone Density
+MH  - Mice, Inbred C57BL
+PMC - PMC11579474
+OTO - NOTNLM
+OT  - Bone
+OT  - Gene expression
+OT  - Microgravity
+OT  - Spaceflight
+OT  - Spleen
+OT  - Thymus
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2024/11/21 00:22
+MHDA- 2024/11/21 00:23
+PMCR- 2024/11/20
+CRDT- 2024/11/20 23:40
+PHST- 2024/01/25 00:00 [received]
+PHST- 2024/11/07 00:00 [accepted]
+PHST- 2024/11/21 00:23 [medline]
+PHST- 2024/11/21 00:22 [pubmed]
+PHST- 2024/11/20 23:40 [entrez]
+PHST- 2024/11/20 00:00 [pmc-release]
+AID - 10.1038/s41598-024-79315-0 [pii]
+AID - 79315 [pii]
+AID - 10.1038/s41598-024-79315-0 [doi]
+PST - epublish
+SO  - Sci Rep. 2024 Nov 20;14(1):28774. doi: 10.1038/s41598-024-79315-0.

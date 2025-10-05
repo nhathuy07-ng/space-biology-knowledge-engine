@@ -1,0 +1,87 @@
+PMID- 38862543
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240614
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2024 Jun 11
+TI  - Bioreactor development for skeletal muscle hypertrophy and atrophy by 
+      manipulating uniaxial cyclic strain: proof of concept.
+PG  - 62
+LID - 10.1038/s41526-023-00320-0 [doi]
+LID - 62
+AB  - Skeletal muscles overcome terrestrial, gravitational loading by producing tensile 
+      forces that produce movement through joint rotation. Conversely, the microgravity 
+      of spaceflight reduces tensile loads in working skeletal muscles, causing an 
+      adaptive muscle atrophy. Unfortunately, the design of stable, physiological 
+      bioreactors to model skeletal muscle tensile loading during spaceflight 
+      experiments remains challenging. Here, we tested a bioreactor that uses 
+      initiation and cessation of cyclic, tensile strain to induce hypertrophy and 
+      atrophy, respectively, in murine lineage (C2C12) skeletal muscle myotubes. 
+      Uniaxial cyclic stretch of myotubes was conducted using a StrexCell(R) (STB-1400) 
+      stepper motor system (0.75 Hz, 12% strain, 60 min day;-1). Myotube groups were 
+      assigned as follows: (a) quiescent over 2- or (b) 5-day (no stretch), (c) 
+      experienced 2-days (2dHY) or (d) 5-days (5dHY) of cyclic stretch, or (e) 2-days 
+      of cyclic stretch followed by a 3-day cessation of stretch (3dAT). Using 
+      ss-sarcoglycan as a sarcolemmal marker, mean myotube diameter increased 
+      significantly following 2dAT (51%) and 5dAT (94%) vs. matched controls. The 
+      hypertrophic, anabolic markers talin and Akt phosphorylation (Thr308) were 
+      elevated with 2dHY but not in 3dAT myotubes. Inflammatory, catabolic markers 
+      IL-1ss, IL6, and NF-kappaB p65 subunit were significantly higher in the 3dAT group 
+      vs. all other groups. The ratio of phosphorylated FoxO3a/total FoxO3a was 
+      significantly lower in 3dAT than in the 2dHY group, consistent with elevated 
+      catabolic signaling during unloading. In summary, we demonstrated 
+      proof-of-concept for a spaceflight research bioreactor, using uniaxial cyclic 
+      stretch to produce myotube hypertrophy with increased tensile loading, and 
+      myotube atrophy with subsequent cessation of stretch.
+CI  - (c) 2024. The Author(s).
+FAU - Kamal, Khaled Y
+AU  - Kamal KY
+AUID- ORCID: 0000-0002-6909-8056
+AD  - Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, 
+      Graduate Faculty of Nutrition, Texas A&M University, College Station, TX, USA. 
+      kymoustafa@tamu.edu.
+FAU - Othman, Mariam Atef
+AU  - Othman MA
+AUID- ORCID: 0000-0002-3927-9892
+AD  - Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, 
+      Graduate Faculty of Nutrition, Texas A&M University, College Station, TX, USA.
+FAU - Kim, Joo-Hyun
+AU  - Kim JH
+AD  - Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, 
+      Graduate Faculty of Nutrition, Texas A&M University, College Station, TX, USA.
+FAU - Lawler, John M
+AU  - Lawler JM
+AD  - Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, 
+      Graduate Faculty of Nutrition, Texas A&M University, College Station, TX, USA.
+AD  - Department of Nutrition, Texas A&M University, College Station, TX, USA.
+LA  - eng
+GR  - NNX13AE45G/National Aeronautics and Space Administration (NASA)/
+GR  - 80NSSC19K0432/National Aeronautics and Space Administration (NASA)/
+GR  - NNX13AE45G/National Aeronautics and Space Administration (NASA)/
+PT  - Journal Article
+DEP - 20240611
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC11167039
+COIS- The authors declare no competing interests.
+EDAT- 2024/06/12 00:42
+MHDA- 2024/06/12 00:43
+PMCR- 2024/06/11
+CRDT- 2024/06/11 23:19
+PHST- 2023/01/02 00:00 [received]
+PHST- 2023/08/15 00:00 [accepted]
+PHST- 2024/06/12 00:43 [medline]
+PHST- 2024/06/12 00:42 [pubmed]
+PHST- 2024/06/11 23:19 [entrez]
+PHST- 2024/06/11 00:00 [pmc-release]
+AID - 10.1038/s41526-023-00320-0 [pii]
+AID - 320 [pii]
+AID - 10.1038/s41526-023-00320-0 [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2024 Jun 11;10(1):62. doi: 10.1038/s41526-023-00320-0.

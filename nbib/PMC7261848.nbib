@@ -1,0 +1,103 @@
+PMID- 32523594
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200928
+IS  - 1664-462X (Print)
+IS  - 1664-462X (Electronic)
+IS  - 1664-462X (Linking)
+VI  - 11
+DP  - 2020
+TI  - Competitive Growth Assay of Mutagenized Chlamydomonas reinhardtii Compatible With 
+      the International Space Station Veggie Plant Growth Chamber.
+PG  - 631
+LID - 10.3389/fpls.2020.00631 [doi]
+LID - 631
+AB  - A biological life support system for spaceflight would capture carbon dioxide 
+      waste produced by living and working in space to generate useful organic 
+      compounds. Photosynthesis is the primary mechanism to fix carbon into organic 
+      molecules. Microalgae are highly efficient at converting light, water, and carbon 
+      dioxide into biomass, particularly under limiting, artificial light conditions 
+      that are a necessity in space photosynthetic production. Although there is great 
+      promise in developing algae for chemical or food production in space, most 
+      spaceflight algae growth studies have been conducted on solid agar-media to avoid 
+      handling liquids in microgravity. Here we report that breathable plastic tissue 
+      culture bags can support robust growth of Chlamydomonas reinhardtii in the Veggie 
+      plant growth chamber, which is used on the International Space Station (ISS) to 
+      grow terrestrial plants. Live cultures can be stored for at least 1 month in the 
+      bags at room temperature. The gene set required for growth in these 
+      photobioreactors was tested using a competitive growth assay with mutations 
+      induced by short-wave ultraviolet light (UVC) mutagenesis in either wild-type 
+      (CC-5082) or cw15 mutant (CC-1883) strains at the start of the assay. Genome 
+      sequencing identified UVC-induced mutations, which were enriched for 
+      transversions and non-synonymous mutations relative to natural variants among 
+      laboratory strains. Genes with mutations indicating positive selection were 
+      enriched for information processing genes related to DNA repair, RNA processing, 
+      translation, cytoskeletal motors, kinases, and ABC transporters. These data 
+      suggest that modification of DNA repair, signal transduction, and metabolite 
+      transport may be needed to improve growth rates in this spaceflight production 
+      system.
+CI  - Copyright (c) 2020 Zhang, Muller, Tyre, Hersh, Bai, Hu, Resende, Rathinasabapathi 
+      and Settles.
+FAU - Zhang, Junya
+AU  - Zhang J
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Muller, Barbara S F
+AU  - Muller BSF
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Tyre, Kevin N
+AU  - Tyre KN
+AD  - Center for the Advancement of Science in Space, Melbourne, FL, United States.
+FAU - Hersh, Hope L
+AU  - Hersh HL
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Bai, Fang
+AU  - Bai F
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Hu, Ying
+AU  - Hu Y
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Resende, Marcio F R Jr
+AU  - Resende MFR Jr
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Rathinasabapathi, Bala
+AU  - Rathinasabapathi B
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+FAU - Settles, A Mark
+AU  - Settles AM
+AD  - Horticultural Sciences Department, University of Florida, Gainesville, FL, United 
+      States.
+LA  - eng
+PT  - Journal Article
+DEP - 20200525
+PL  - Switzerland
+TA  - Front Plant Sci
+JT  - Frontiers in plant science
+JID - 101568200
+PMC - PMC7261848
+OTO - NOTNLM
+OT  - Chlamydomonas reinhardtii
+OT  - algae
+OT  - genetic fitness
+OT  - population genetics
+OT  - space environment
+EDAT- 2020/06/12 06:00
+MHDA- 2020/06/12 06:01
+PMCR- 2020/01/01
+CRDT- 2020/06/12 06:00
+PHST- 2020/01/09 00:00 [received]
+PHST- 2020/04/24 00:00 [accepted]
+PHST- 2020/06/12 06:00 [entrez]
+PHST- 2020/06/12 06:00 [pubmed]
+PHST- 2020/06/12 06:01 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+AID - 10.3389/fpls.2020.00631 [doi]
+PST - epublish
+SO  - Front Plant Sci. 2020 May 25;11:631. doi: 10.3389/fpls.2020.00631. eCollection 
+      2020.

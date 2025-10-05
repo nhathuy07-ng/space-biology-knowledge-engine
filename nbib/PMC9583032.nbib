@@ -1,0 +1,131 @@
+PMID- 36277820
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20221025
+IS  - 2666-3899 (Electronic)
+IS  - 2666-3899 (Linking)
+VI  - 3
+IP  - 10
+DP  - 2022 Oct 14
+TI  - Routine omics collection is a golden opportunity for European human research in 
+      space and analog environments.
+PG  - 100550
+LID - 10.1016/j.patter.2022.100550 [doi]
+LID - 100550
+AB  - Widespread generation and analysis of omics data have revolutionized molecular 
+      medicine on Earth, yet its power to yield new mechanistic insights and improve 
+      occupational health during spaceflight is still to be fully realized in humans. 
+      Nevertheless, rapid technological advancements and ever-regular spaceflight 
+      programs mean that longitudinal, standardized, and cost-effective collection of 
+      human space omics data are firmly within reach. Here, we consider the 
+      practicality and scientific return of different sampling methods and omic types 
+      in the context of human spaceflight. We also appraise ethical and legal 
+      considerations pertinent to omics data derived from European astronauts and 
+      spaceflight participants (SFPs). Ultimately, we propose that a routine omics 
+      collection program in spaceflight and analog environments presents a golden 
+      opportunity. Unlocking this bright future of artificial intelligence (AI)-driven 
+      analyses and personalized medicine approaches will require further investigation 
+      into best practices, including policy design and standardization of omics data, 
+      metadata, and sampling methods.
+CI  - (c) 2022 The Authors.
+FAU - Cope, Henry
+AU  - Cope H
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+FAU - Willis, Craig R G
+AU  - Willis CRG
+AD  - Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio 
+      University, Athens, OH 45701, USA.
+AD  - Ohio Musculoskeletal and Neurological Institute, Ohio University, Athens, OH 
+      45701, USA.
+AD  - School of Chemistry and Biosciences, Faculty of Life Sciences, University of 
+      Bradford, Bradford BD7 1DP, UK.
+FAU - MacKay, Matthew J
+AU  - MacKay MJ
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Rutter, Lindsay A
+AU  - Rutter LA
+AD  - Transborder Medical Research Center, and Department of Genome Biology, Faculty of 
+      Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan.
+FAU - Toh, Li Shean
+AU  - Toh LS
+AD  - School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK.
+FAU - Williams, Philip M
+AU  - Williams PM
+AD  - School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK.
+FAU - Herranz, Raul
+AU  - Herranz R
+AD  - Centro de Investigaciones Biologicas Margarita Salas (CSIC), 28040 Madrid, Spain.
+FAU - Borg, Joseph
+AU  - Borg J
+AD  - Department of Applied Biomedical Science, Faculty of Health Sciences, University 
+      of Malta, Msida MSD 2080, Malta.
+FAU - Bezdan, Daniela
+AU  - Bezdan D
+AD  - Institute of Medical Genetics and Applied Genomics, University of Tubingen, 
+      Tubingen, Germany.
+AD  - NGS Competence Center Tubingen (NCCT), University of Tubingen, Tubingen, Germany.
+AD  - yuri GmbH, Meckenbeuren, Germany.
+FAU - Giacomello, Stefania
+AU  - Giacomello S
+AD  - Science for Life Laboratory, KTH Royal Institute of Technology, 17165 Stockholm, 
+      Sweden.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AD  - Transborder Medical Research Center, and Department of Genome Biology, Faculty of 
+      Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New 
+      York, NY, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, USA.
+FAU - Etheridge, Timothy
+AU  - Etheridge T
+AD  - Department of Sport and Health Science, College of Life and Environmental 
+      Sciences, University of Exeter, Exeter EX1 2LU, UK.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AD  - School of Medicine, University of Nottingham, Derby DE22 3DT, UK.
+AD  - Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio 
+      University, Athens, OH 45701, USA.
+AD  - Ohio Musculoskeletal and Neurological Institute, Ohio University, Athens, OH 
+      45701, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20220730
+PL  - United States
+TA  - Patterns (N Y)
+JT  - Patterns (New York, N.Y.)
+JID - 101767765
+PMC - PMC9583032
+OTO - NOTNLM
+OT  - European Space Agency
+OT  - GDPR
+OT  - International Space Station
+OT  - artificial intelligence
+OT  - astronaut ethics
+OT  - biobank
+OT  - commercial spaceflight
+OT  - longitudinal monitoring
+OT  - multiomics
+OT  - personalized medicine
+EDAT- 2022/10/25 06:00
+MHDA- 2022/10/25 06:01
+PMCR- 2022/07/30
+CRDT- 2022/10/24 04:39
+PHST- 2022/10/24 04:39 [entrez]
+PHST- 2022/10/25 06:00 [pubmed]
+PHST- 2022/10/25 06:01 [medline]
+PHST- 2022/07/30 00:00 [pmc-release]
+AID - S2666-3899(22)00155-6 [pii]
+AID - 100550 [pii]
+AID - 10.1016/j.patter.2022.100550 [doi]
+PST - epublish
+SO  - Patterns (N Y). 2022 Jul 30;3(10):100550. doi: 10.1016/j.patter.2022.100550. 
+      eCollection 2022 Oct 14.

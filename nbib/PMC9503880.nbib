@@ -1,0 +1,109 @@
+PMID- 36144316
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20220928
+IS  - 2076-2607 (Print)
+IS  - 2076-2607 (Electronic)
+IS  - 2076-2607 (Linking)
+VI  - 10
+IP  - 9
+DP  - 2022 Aug 25
+TI  - Microbial Burden Estimation of Food Items, Built Environments, and the 
+      International Space Station Using Film Media.
+LID - 10.3390/microorganisms10091714 [doi]
+LID - 1714
+AB  - The use of film media involves considerably less preparation, waste, and 
+      incubator space than conventional agar-media-based assays and has proven in past 
+      studies to provide counts of cultivable microbes similar to those of traditional 
+      agar media. Film media also have the advantage of allowing sample volumes similar 
+      to those used in pour plates and, therefore, are well-suited for cultivable 
+      microbial counts in extremely low-biomass environments such as clean rooms or 
+      space habitats, particularly where the subsequent isolation of colonies is 
+      necessary. As the preparation of film media plates relies on water 
+      cohesion/adhesion rather than manual spreading, they may have future applications 
+      in low- or microgravity settings. In this study, cultivable microbial count 
+      performance was compared between agar media and film media in three kinds of 
+      samples: food items, surfaces in built environments on Earth (homes), and on the 
+      environmental surfaces of the International Space Station (ISS). Easy Plates 
+      (Kikkoman Corporation) and Petrifilm (3M) were compared with traditional agar 
+      plating for food and home surfaces, while only Easy Plates were compared with 
+      agar for ISS samples. For both food items and built environments on Earth, both 
+      types of film media performed comparably to agar media for bacterial counts, with 
+      R(2) values of 0.94-0.96. Fungal counts for built-environment samples had a lower 
+      correlation between film and agar counts, with R(2) values of 0.72-0.73. Samples 
+      from the ISS, which ranged from below detection to 10(3) CFU per 100 cm(2), had 
+      R(2) values of 0.80 for bacterial counts and 0.73 for fungal counts, partially 
+      due to multiple samples recording below the detection limit for agar or too 
+      numerous to count, and the growth of fungal species on R2A medium. The species 
+      compositions of isolates picked from agar vs. film media plates were similar; 
+      however, further phylogenetic analysis is needed to confirm the differential 
+      microbial diversity composition. Overall, film media such as Easy Plates and 
+      Petrifilm are viable alternatives to agar plates for low-biomass built 
+      environments as well as for food samples, and the two brands tested in this study 
+      performed equally well.
+FAU - Simpson, Anna C
+AU  - Simpson AC
+AD  - Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove 
+      Drive, Pasadena, CA 91109, USA.
+FAU - Suzuki, Takeo
+AU  - Suzuki T
+AUID- ORCID: 0000-0002-9886-8558
+AD  - Research & Development Division, Kikkoman Corporation, Noda 278-0037, Japan.
+FAU - Miller, Daniel R
+AU  - Miller DR
+AD  - Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove 
+      Drive, Pasadena, CA 91109, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove 
+      Drive, Pasadena, CA 91109, USA.
+LA  - eng
+GR  - 80NSSC19K1604/NASA/NASA/United States
+GR  - n/a/Kikkoman (Japan)/
+PT  - Journal Article
+DEP - 20220825
+PL  - Switzerland
+TA  - Microorganisms
+JT  - Microorganisms
+JID - 101625893
+PMC - PMC9503880
+OTO - NOTNLM
+OT  - CFU
+OT  - Easy Plate
+OT  - International Space Station
+OT  - Petrifilm
+OT  - agar media
+OT  - environmental microbiome
+OT  - film media
+COIS- T.S. is employed by Kikkoman Corp. which produces and markets Easy Plate 
+      products. However, K.V. and A.C.S. declare that there are no conflicts of 
+      interest. This manuscript was prepared as an account of work sponsored by NASA, 
+      an agency of the US Government. The US Government, NASA, California Institute of 
+      Technology, Jet Propulsion Laboratory, and their employees make no warranty, 
+      expressed or implied, or assume any liability or responsibility for the accuracy, 
+      completeness, or usefulness of information, apparatus, product, or process 
+      disclosed in this manuscript, or represents that its use would not infringe upon 
+      privately held rights. The use of, and references to, any commercial product, 
+      process, or service does not necessarily constitute or imply endorsement, 
+      recommendation, or favoring by the US Government, NASA, California Institute of 
+      Technology, or Jet Propulsion Laboratory. The views and opinions presented herein 
+      by the authors of this manuscript do not necessarily reflect those of the US 
+      Government, NASA, California Institute of Technology, or Jet Propulsion 
+      Laboratory and shall not be used for advertisements or product endorsements.
+EDAT- 2022/09/24 06:00
+MHDA- 2022/09/24 06:01
+PMCR- 2022/08/25
+CRDT- 2022/09/23 01:35
+PHST- 2022/08/04 00:00 [received]
+PHST- 2022/08/22 00:00 [revised]
+PHST- 2022/08/23 00:00 [accepted]
+PHST- 2022/09/23 01:35 [entrez]
+PHST- 2022/09/24 06:00 [pubmed]
+PHST- 2022/09/24 06:01 [medline]
+PHST- 2022/08/25 00:00 [pmc-release]
+AID - microorganisms10091714 [pii]
+AID - microorganisms-10-01714 [pii]
+AID - 10.3390/microorganisms10091714 [doi]
+PST - epublish
+SO  - Microorganisms. 2022 Aug 25;10(9):1714. doi: 10.3390/microorganisms10091714.

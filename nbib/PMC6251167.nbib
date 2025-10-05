@@ -1,0 +1,131 @@
+PMID- 30466389
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190815
+LR  - 20190815
+IS  - 1471-2180 (Electronic)
+IS  - 1471-2180 (Linking)
+VI  - 18
+IP  - 1
+DP  - 2018 Nov 23
+TI  - Multi-drug resistant Enterobacter bugandensis species isolated from the 
+      International Space Station and comparative genomic analyses with human 
+      pathogenic strains.
+PG  - 175
+LID - 10.1186/s12866-018-1325-2 [doi]
+LID - 175
+AB  - BACKGROUND: The antimicrobial resistance (AMR) phenotypic properties, multiple 
+      drug resistance (MDR) gene profiles, and genes related to potential virulence and 
+      pathogenic properties of five Enterobacter bugandensis strains isolated from the 
+      International Space Station (ISS) were carried out and compared with genomes of 
+      three clinical strains. Whole genome sequences of ISS strains were characterized 
+      using the hybrid de novo assembly of Nanopore and Illumina reads. In addition to 
+      traditional microbial taxonomic approaches, multilocus sequence typing (MLST) 
+      analysis was performed to classify the phylogenetic lineage. Agar diffusion discs 
+      assay was performed to test antibiotics susceptibility. The draft genomes after 
+      assembly and scaffolding were annotated with the Rapid Annotations using 
+      Subsystems Technology and RNAmmer servers for downstream analysis. RESULTS: 
+      Molecular phylogeny and whole genome analysis of the ISS strains with all 
+      publicly available Enterobacter genomes revealed that ISS strains were E. 
+      bugandensis and similar to the type strain EB-247(T) and two clinical isolates 
+      (153_ECLO and MBRL 1077). Comparative genomic analyses of all eight E. 
+      bungandensis strains showed, a total of 4733 genes were associated with 
+      carbohydrate metabolism (635 genes), amino acid and derivatives (496 genes), 
+      protein metabolism (291 genes), cofactors, vitamins, prosthetic groups, pigments 
+      (275 genes), membrane transport (247 genes), and RNA metabolism (239 genes). In 
+      addition, 112 genes identified in the ISS strains were involved in virulence, 
+      disease, and defense. Genes associated with resistance to antibiotics and toxic 
+      compounds, including the MDR tripartite system were also identified in the ISS 
+      strains. A multiple antibiotic resistance (MAR) locus or MAR operon encoding 
+      MarA, MarB, MarC, and MarR, which regulate more than 60 genes, including 
+      upregulation of drug efflux systems that have been reported in Escherichia coli 
+      K12, was also observed in the ISS strains. CONCLUSION: Given the MDR results for 
+      these ISS Enterobacter genomes and increased chance of pathogenicity 
+      (PathogenFinder algorithm with > 79% probability), these species pose important 
+      health considerations for future missions. Thorough genomic characterization of 
+      the strains isolated from ISS can help to understand the pathogenic potential, 
+      and inform future missions, but analyzing them in in-vivo systems is required to 
+      discern the influence of microgravity on their pathogenicity.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 
+      91109, USA.
+FAU - Bezdan, Daniela
+AU  - Bezdan D
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+FAU - Checinska Sielaff, Aleksandra
+AU  - Checinska Sielaff A
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 
+      91109, USA.
+AD  - Present address: Washington State University (WSU) Extension - Youth and Families 
+      Program, WSU, Pullman, WA, USA.
+FAU - Wheeler, Kevin
+AU  - Wheeler K
+AD  - Allosource, Centennial, CO, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 
+      91109, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+GR  - R01 ES021006/ES/NIEHS NIH HHS/United States
+GR  - R21 AI129851/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20181123
+PL  - England
+TA  - BMC Microbiol
+JT  - BMC microbiology
+JID - 100966981
+RN  - 0 (Anti-Bacterial Agents)
+MH  - Anti-Bacterial Agents/pharmacology
+MH  - *Drug Resistance, Multiple, Bacterial
+MH  - Enterobacter/classification/*drug effects/*genetics/isolation & purification
+MH  - Enterobacteriaceae Infections/*microbiology
+MH  - Genome, Bacterial
+MH  - Genomics
+MH  - Humans
+MH  - Microbial Sensitivity Tests
+MH  - Multilocus Sequence Typing
+MH  - Phylogeny
+MH  - *Spacecraft/statistics & numerical data
+MH  - Whole Genome Sequencing
+PMC - PMC6251167
+OTO - NOTNLM
+OT  - Enterobacter
+OT  - International Space Station
+OT  - Phylogenomic analyses
+COIS- ETHICS APPROVAL AND CONSENT TO PARTICIPATE: No formal ethics approval was 
+      required in this particular study. CONSENT FOR PUBLICATION: Not applicable. 
+      COMPETING INTERESTS: The authors declare that they have no competing interests 
+      PUBLISHER'S NOTE: Springer Nature remains neutral with regard to jurisdictional 
+      claims in published maps and institutional affiliations.
+EDAT- 2018/11/24 06:00
+MHDA- 2019/08/16 06:00
+PMCR- 2018/11/23
+CRDT- 2018/11/24 06:00
+PHST- 2018/03/12 00:00 [received]
+PHST- 2018/10/24 00:00 [accepted]
+PHST- 2018/11/24 06:00 [entrez]
+PHST- 2018/11/24 06:00 [pubmed]
+PHST- 2019/08/16 06:00 [medline]
+PHST- 2018/11/23 00:00 [pmc-release]
+AID - 10.1186/s12866-018-1325-2 [pii]
+AID - 1325 [pii]
+AID - 10.1186/s12866-018-1325-2 [doi]
+PST - epublish
+SO  - BMC Microbiol. 2018 Nov 23;18(1):175. doi: 10.1186/s12866-018-1325-2.

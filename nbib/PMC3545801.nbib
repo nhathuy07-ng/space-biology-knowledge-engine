@@ -1,0 +1,89 @@
+PMID- 23267097
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20130307
+LR  - 20211021
+IS  - 1091-6490 (Electronic)
+IS  - 0027-8424 (Print)
+IS  - 0027-8424 (Linking)
+VI  - 110
+IP  - 2
+DP  - 2013 Jan 8
+TI  - Growth of Carnobacterium spp. from permafrost under low pressure, temperature, 
+      and anoxic atmosphere has implications for Earth microbes on Mars.
+PG  - 666-71
+LID - 10.1073/pnas.1209793110 [doi]
+AB  - The ability of terrestrial microorganisms to grow in the near-surface environment 
+      of Mars is of importance to the search for life and protection of that planet 
+      from forward contamination by human and robotic exploration. Because most water 
+      on present-day Mars is frozen in the regolith, permafrosts are considered to be 
+      terrestrial analogs of the martian subsurface environment. Six bacterial isolates 
+      were obtained from a permafrost borehole in northeastern Siberia capable of 
+      growth under conditions of low temperature (0  degrees C), low pressure (7 mbar), and a 
+      CO(2)-enriched anoxic atmosphere. By 16S ribosomal DNA analysis, all six 
+      permafrost isolates were identified as species of the genus Carnobacterium, most 
+      closely related to C. inhibens (five isolates) and C. viridans (one isolate). 
+      Quantitative growth assays demonstrated that the six permafrost isolates, as well 
+      as nine type species of Carnobacterium (C. alterfunditum, C. divergens, C. 
+      funditum, C. gallinarum, C. inhibens, C. maltaromaticum, C. mobile, C. 
+      pleistocenium, and C. viridans) were all capable of growth under cold, 
+      low-pressure, anoxic conditions, thus extending the low-pressure extreme at which 
+      life can function.
+FAU - Nicholson, Wayne L
+AU  - Nicholson WL
+AD  - Department of Microbiology and Cell Science, Space Life Sciences Laboratory, 
+      University of Florida, Merritt Island, FL 32953, USA. WLN@ufl.edu
+FAU - Krivushin, Kirill
+AU  - Krivushin K
+FAU - Gilichinsky, David
+AU  - Gilichinsky D
+FAU - Schuerger, Andrew C
+AU  - Schuerger AC
+LA  - eng
+SI  - GENBANK/JX110652
+SI  - GENBANK/JX110653
+SI  - GENBANK/JX110654
+SI  - GENBANK/JX110655
+SI  - GENBANK/JX110656
+SI  - GENBANK/JX110657
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20121224
+PL  - United States
+TA  - Proc Natl Acad Sci U S A
+JT  - Proceedings of the National Academy of Sciences of the United States of America
+JID - 7505876
+RN  - 0 (DNA, Ribosomal)
+SB  - IM
+MH  - Anaerobiosis
+MH  - Atmospheric Pressure
+MH  - Base Sequence
+MH  - Carnobacterium/*genetics/*growth & development
+MH  - Cluster Analysis
+MH  - DNA, Ribosomal/genetics
+MH  - Exobiology
+MH  - *Extraterrestrial Environment
+MH  - *Mars
+MH  - Molecular Sequence Data
+MH  - Phylogeny
+MH  - Sequence Analysis, DNA
+MH  - Siberia
+MH  - *Soil Microbiology
+MH  - Species Specificity
+MH  - Temperature
+PMC - PMC3545801
+COIS- The authors declare no conflict of interest.
+EDAT- 2012/12/26 06:00
+MHDA- 2013/03/08 06:00
+PMCR- 2013/07/08
+CRDT- 2012/12/26 06:00
+PHST- 2012/12/26 06:00 [entrez]
+PHST- 2012/12/26 06:00 [pubmed]
+PHST- 2013/03/08 06:00 [medline]
+PHST- 2013/07/08 00:00 [pmc-release]
+AID - 1209793110 [pii]
+AID - 201209793 [pii]
+AID - 10.1073/pnas.1209793110 [doi]
+PST - ppublish
+SO  - Proc Natl Acad Sci U S A. 2013 Jan 8;110(2):666-71. doi: 10.1073/pnas.1209793110. 
+      Epub 2012 Dec 24.

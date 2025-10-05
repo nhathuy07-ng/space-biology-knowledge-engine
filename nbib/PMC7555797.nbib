@@ -1,0 +1,101 @@
+PMID- 32942630
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210224
+LR  - 20210224
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 21
+IP  - 18
+DP  - 2020 Sep 15
+TI  - Changes in Nuclear Shape and Gene Expression in Response to Simulated 
+      Microgravity Are LINC Complex-Dependent.
+LID - 10.3390/ijms21186762 [doi]
+LID - 6762
+AB  - Microgravity is known to affect the organization of the cytoskeleton, cell and 
+      nuclear morphology and to elicit differential expression of genes associated with 
+      the cytoskeleton, focal adhesions and the extracellular matrix. Although the 
+      nucleus is mechanically connected to the cytoskeleton through the Linker of 
+      Nucleoskeleton and Cytoskeleton (LINC) complex, the role of this group of 
+      proteins in these responses to microgravity has yet to be defined. In our study, 
+      we used a simulated microgravity device, a 3-D clinostat (Gravite), to 
+      investigate whether the LINC complex mediates cellular responses to the simulated 
+      microgravity environment. We show that nuclear shape and differential gene 
+      expression are both responsive to simulated microgravity in a LINC-dependent 
+      manner and that this response changes with the duration of exposure to simulated 
+      microgravity. These LINC-dependent genes likely represent elements normally 
+      regulated by the mechanical forces imposed by gravity on Earth.
+FAU - Neelam, Srujana
+AU  - Neelam S
+AD  - Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space 
+      Center, Merritt Island, FL 32899, USA.
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA.
+AD  - Universities Space Research Association, Columbia, MD 21046, USA.
+FAU - Richardson, Brian
+AU  - Richardson B
+AD  - Department of Population and Quantitative Health Sciences, Case Western Reserve 
+      University, Cleveland, OH 44106, USA.
+FAU - Barker, Richard
+AU  - Barker R
+AUID- ORCID: 0000-0001-5681-9857
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA.
+FAU - Udave, Ceasar
+AU  - Udave C
+AD  - Department of Biomedical Engineering, Arizona State University, Tempe, AZ 85281, 
+      USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AUID- ORCID: 0000-0001-9597-6839
+AD  - Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA.
+FAU - Cameron, Mark J
+AU  - Cameron MJ
+AD  - Department of Population and Quantitative Health Sciences, Case Western Reserve 
+      University, Cleveland, OH 44106, USA.
+FAU - Levine, Howard G
+AU  - Levine HG
+AD  - Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space 
+      Center, Merritt Island, FL 32899, USA.
+FAU - Zhang, Ye
+AU  - Zhang Y
+AD  - Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space 
+      Center, Merritt Island, FL 32899, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20200915
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Cell Line
+MH  - Cell Nucleus/*physiology
+MH  - Cytoskeleton/*physiology
+MH  - Extracellular Matrix/physiology
+MH  - Focal Adhesions/physiology
+MH  - Gene Expression/*physiology
+MH  - Humans
+MH  - Nuclear Matrix/*physiology
+MH  - Weightlessness
+MH  - Weightlessness Simulation/methods
+PMC - PMC7555797
+OTO - NOTNLM
+OT  - LINC complex
+OT  - nuclear morphology
+OT  - simulated microgravity
+COIS- There are no conflicts to declare.
+EDAT- 2020/09/19 06:00
+MHDA- 2021/02/25 06:00
+PMCR- 2020/09/01
+CRDT- 2020/09/18 01:02
+PHST- 2020/07/02 00:00 [received]
+PHST- 2020/09/04 00:00 [revised]
+PHST- 2020/09/08 00:00 [accepted]
+PHST- 2020/09/18 01:02 [entrez]
+PHST- 2020/09/19 06:00 [pubmed]
+PHST- 2021/02/25 06:00 [medline]
+PHST- 2020/09/01 00:00 [pmc-release]
+AID - ijms21186762 [pii]
+AID - ijms-21-06762 [pii]
+AID - 10.3390/ijms21186762 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2020 Sep 15;21(18):6762. doi: 10.3390/ijms21186762.

@@ -1,0 +1,111 @@
+PMID- 35121798
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220309
+LR  - 20220309
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 12
+IP  - 1
+DP  - 2022 Feb 4
+TI  - Production of reactive oxygen species and involvement of bioprotectants during 
+      anhydrobiosis in the tardigrade Paramacrobiotus spatialis.
+PG  - 1938
+LID - 10.1038/s41598-022-05734-6 [doi]
+LID - 1938
+AB  - Water unavailability is an abiotic stress causing unfavourable conditions for 
+      life. Nevertheless, some animals evolved anhydrobiosis, a strategy allowing for 
+      the reversible organism dehydration and suspension of metabolism as a direct 
+      response to habitat desiccation. Anhydrobiotic animals undergo biochemical 
+      changes synthesizing bioprotectants to help combat desiccation stresses. One 
+      stress is the generation of reactive oxygen species (ROS). In this study, the 
+      eutardigrade Paramacrobiotus spatialis was used to investigate the occurrence of 
+      ROS associated with the desiccation process. We observed that the production of 
+      ROS significantly increases as a function of time spent in anhydrobiosis and 
+      represents a direct demonstration of oxidative stress in tardigrades. The degree 
+      of involvement of bioprotectants, including those combating ROS, in the P. 
+      spatialis was evaluated by perturbing their gene functions using RNA interference 
+      and assessing the successful recovery of animals after desiccation/rehydration. 
+      Targeting the glutathione peroxidase gene compromised survival during drying and 
+      rehydration, providing evidence for the role of the gene in desiccation 
+      tolerance. Targeting genes encoding glutathione reductase and catalase indicated 
+      that these molecules play roles during rehydration. Our study also confirms the 
+      involvement of aquaporins 3 and 10 during rehydration. Therefore, desiccation 
+      tolerance depends on the synergistic action of many different molecules working 
+      together.
+CI  - (c) 2022. The Author(s).
+FAU - Giovannini, Ilaria
+AU  - Giovannini I
+AD  - Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 
+      213/D, 41125, Modena, Italy. yllygiovannini1986@gmail.com.
+FAU - Boothby, Thomas C
+AU  - Boothby TC
+AD  - Department of Molecular Biology, University of Wyoming, Laramie, WY, USA.
+AD  - Department of Biology, University of North Carolina at Chapel Hill, Chapel Hill, 
+      NC, USA.
+FAU - Cesari, Michele
+AU  - Cesari M
+AD  - Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 
+      213/D, 41125, Modena, Italy.
+FAU - Goldstein, Bob
+AU  - Goldstein B
+AD  - Department of Biology, University of North Carolina at Chapel Hill, Chapel Hill, 
+      NC, USA.
+FAU - Guidetti, Roberto
+AU  - Guidetti R
+AD  - Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 
+      213/D, 41125, Modena, Italy.
+FAU - Rebecchi, Lorena
+AU  - Rebecchi L
+AD  - Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 
+      213/D, 41125, Modena, Italy.
+LA  - eng
+GR  - P20 GM103432/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20220204
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+RN  - 0 (Antioxidants)
+RN  - 0 (Reactive Oxygen Species)
+RN  - 059QF0KO0R (Water)
+RN  - 158801-98-0 (Aquaporin 3)
+RN  - B8WCK70T7I (Trehalose)
+RN  - EC 2.4.1.- (Glucosyltransferases)
+RN  - EC 2.4.1.15 (trehalose-6-phosphate synthase)
+SB  - IM
+MH  - Animals
+MH  - Antioxidants/metabolism
+MH  - Aquaporin 3/genetics/metabolism
+MH  - *Dehydration
+MH  - Gene Expression Regulation, Enzymologic
+MH  - Glucosyltransferases/genetics/metabolism
+MH  - *Organism Hydration Status
+MH  - *Oxidative Stress
+MH  - Reactive Oxygen Species/*metabolism
+MH  - *Stress, Physiological
+MH  - Tardigrada/genetics/*metabolism
+MH  - Time Factors
+MH  - Trehalose/metabolism
+MH  - Water/*metabolism
+PMC - PMC8816950
+COIS- The authors declare no competing interests.
+EDAT- 2022/02/06 06:00
+MHDA- 2022/03/11 06:00
+PMCR- 2022/02/04
+CRDT- 2022/02/05 05:49
+PHST- 2021/08/03 00:00 [received]
+PHST- 2021/12/06 00:00 [accepted]
+PHST- 2022/02/05 05:49 [entrez]
+PHST- 2022/02/06 06:00 [pubmed]
+PHST- 2022/03/11 06:00 [medline]
+PHST- 2022/02/04 00:00 [pmc-release]
+AID - 10.1038/s41598-022-05734-6 [pii]
+AID - 5734 [pii]
+AID - 10.1038/s41598-022-05734-6 [doi]
+PST - epublish
+SO  - Sci Rep. 2022 Feb 4;12(1):1938. doi: 10.1038/s41598-022-05734-6.

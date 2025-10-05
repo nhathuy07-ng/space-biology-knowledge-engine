@@ -1,0 +1,120 @@
+PMID- 35791019
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220707
+LR  - 20240831
+IS  - 2049-2618 (Electronic)
+IS  - 2049-2618 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2022 Jul 6
+TI  - Metabolic modeling of the International Space Station microbiome reveals key 
+      microbial interactions.
+PG  - 102
+LID - 10.1186/s40168-022-01279-y [doi]
+LID - 102
+AB  - BACKGROUND: Recent studies have provided insights into the persistence and 
+      succession of microbes aboard the International Space Station (ISS), notably the 
+      dominance of Klebsiella pneumoniae. However, the interactions between the various 
+      microbes aboard the ISS and how they shape the microbiome remain to be clearly 
+      understood. In this study, we apply a computational approach to predict possible 
+      metabolic interactions in the ISS microbiome and shed further light on its 
+      organization. RESULTS: Through a combination of a systems-based graph-theoretical 
+      approach, and a constraint-based community metabolic modeling approach, we 
+      demonstrated several key interactions in the ISS microbiome. These complementary 
+      approaches provided insights into the metabolic interactions and dependencies 
+      present amongst various microbes in a community, highlighting key interactions 
+      and keystone species. Our results showed that the presence of K. pneumoniae is 
+      beneficial to many other microorganisms it coexists with, notably those from the 
+      Pantoea genus. Species belonging to the Enterobacteriaceae family were often 
+      found to be the most beneficial for the survival of other microorganisms in the 
+      ISS microbiome. However, K. pneumoniae was found to exhibit parasitic and 
+      amensalistic interactions with Aspergillus and Penicillium species, respectively. 
+      To prove this metabolic prediction, K. pneumoniae and Aspergillus fumigatus were 
+      co-cultured under normal and simulated microgravity, where K. pneumoniae cells 
+      showed parasitic characteristics to the fungus. The electron micrography revealed 
+      that the presence of K. pneumoniae compromised the morphology of fungal conidia 
+      and degenerated its biofilm-forming structures. CONCLUSION: Our study underscores 
+      the importance of K. pneumoniae in the ISS, and its potential positive and 
+      negative interactions with other microbes, including potential pathogens. This 
+      integrated modeling approach, combined with experiments, demonstrates the 
+      potential for understanding the organization of other such microbiomes, 
+      unravelling key organisms and their interdependencies. Video Abstract.
+CI  - (c) 2022. The Author(s).
+FAU - Kumar, Rachita K
+AU  - Kumar RK
+AUID- ORCID: 0000-0003-4863-403X
+AD  - Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), 
+      Indian Institute of Technology Madras, Chennai, 600 036, India.
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600 036, India.
+FAU - Singh, Nitin Kumar
+AU  - Singh NK
+AUID- ORCID: 0000-0001-5344-1190
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, M/S 
+      89-2, 4800 Oak Grove Dr, Pasadena, CA, CA 91109, USA.
+FAU - Balakrishnan, Sanjaay
+AU  - Balakrishnan S
+AUID- ORCID: 0000-0003-3393-0557
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600 036, India.
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600 036, India.
+FAU - Parker, Ceth W
+AU  - Parker CW
+AUID- ORCID: 0000-0002-4328-490X
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, M/S 
+      89-2, 4800 Oak Grove Dr, Pasadena, CA, CA 91109, USA.
+FAU - Raman, Karthik
+AU  - Raman K
+AUID- ORCID: 0000-0002-9311-7093
+AD  - Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), 
+      Indian Institute of Technology Madras, Chennai, 600 036, India. 
+      kraman@iitm.ac.in.
+AD  - Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of 
+      Technology Madras, Chennai, 600 036, India. kraman@iitm.ac.in.
+AD  - Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian 
+      Institute of Technology Madras, Chennai, 600 036, India. kraman@iitm.ac.in.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, M/S 
+      89-2, 4800 Oak Grove Dr, Pasadena, CA, CA 91109, USA. kjvenkat@jpl.nasa.gov.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Video-Audio Media
+DEP - 20220706
+PL  - England
+TA  - Microbiome
+JT  - Microbiome
+JID - 101615147
+SB  - IM
+MH  - Biofilms
+MH  - Coculture Techniques
+MH  - Enterobacteriaceae
+MH  - *Microbial Interactions
+MH  - *Microbiota
+PMC - PMC9258157
+OTO - NOTNLM
+OT  - Community modeling
+OT  - Metabolic networks
+OT  - Microbial communities
+OT  - Network biology
+OT  - Space microbiome
+COIS- The authors declare that they have no competing interests.
+EDAT- 2022/07/06 06:00
+MHDA- 2022/07/08 06:00
+PMCR- 2022/07/06
+CRDT- 2022/07/05 23:35
+PHST- 2022/01/04 00:00 [received]
+PHST- 2022/04/08 00:00 [accepted]
+PHST- 2022/07/05 23:35 [entrez]
+PHST- 2022/07/06 06:00 [pubmed]
+PHST- 2022/07/08 06:00 [medline]
+PHST- 2022/07/06 00:00 [pmc-release]
+AID - 10.1186/s40168-022-01279-y [pii]
+AID - 1279 [pii]
+AID - 10.1186/s40168-022-01279-y [doi]
+PST - epublish
+SO  - Microbiome. 2022 Jul 6;10(1):102. doi: 10.1186/s40168-022-01279-y.

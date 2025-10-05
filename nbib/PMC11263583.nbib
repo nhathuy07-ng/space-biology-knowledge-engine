@@ -1,0 +1,167 @@
+PMID- 39039045
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240722
+LR  - 20240725
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2024 Jul 22
+TI  - Protective alleles and precision healthcare in crewed spaceflight.
+PG  - 6158
+LID - 10.1038/s41467-024-49423-6 [doi]
+LID - 6158
+AB  - Common and rare alleles are now being annotated across millions of human genomes, 
+      and omics technologies are increasingly being used to develop health and 
+      treatment recommendations. However, these alleles have not yet been 
+      systematically characterized relative to aerospace medicine. Here, we review 
+      published alleles naturally found in human cohorts that have a likely protective 
+      effect, which is linked to decreased cancer risk and improved bone, muscular, and 
+      cardiovascular health. Although some technical and ethical challenges remain, 
+      research into these protective mechanisms could translate into improved 
+      nutrition, exercise, and health recommendations for crew members during deep 
+      space missions.
+CI  - (c) 2024. The Author(s).
+FAU - Rutter, Lindsay A
+AU  - Rutter LA
+AUID- ORCID: 0000-0003-2123-3949
+AD  - Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, 
+      Japan.
+AD  - Department of Genome Biology, Institute of Medicine, University of Tsukuba, 
+      Ibaraki, 305-8575, Japan.
+AD  - School of Chemistry, University of Glasgow, Glasgow, G12 8QQ, UK.
+FAU - MacKay, Matthew J
+AU  - MacKay MJ
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10065, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, 10065, USA.
+FAU - Cope, Henry
+AU  - Cope H
+AUID- ORCID: 0000-0002-4984-0567
+AD  - School of Medicine, University of Nottingham, Nottingham, DE22 3DT, UK.
+FAU - Szewczyk, Nathaniel J
+AU  - Szewczyk NJ
+AUID- ORCID: 0000-0003-4425-9746
+AD  - School of Medicine, University of Nottingham, Nottingham, DE22 3DT, UK.
+AD  - Ohio Musculoskeletal and Neurological Institute (OMNI), Heritage College of 
+      Osteopathic Medicine, Ohio University, Athens, OH, 45701, USA.
+FAU - Kim, JangKeun
+AU  - Kim J
+AUID- ORCID: 0000-0002-8733-9925
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10065, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Overbey, Eliah
+AU  - Overbey E
+AUID- ORCID: 0000-0002-2866-8294
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10065, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Tierney, Braden T
+AU  - Tierney BT
+AUID- ORCID: 0000-0002-7533-8802
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10065, USA.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA.
+FAU - Muratani, Masafumi
+AU  - Muratani M
+AUID- ORCID: 0000-0002-0276-8000
+AD  - Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, 
+      Japan.
+AD  - Department of Genome Biology, Institute of Medicine, University of Tsukuba, 
+      Ibaraki, 305-8575, Japan.
+FAU - Lamm, Ben
+AU  - Lamm B
+AD  - Colossal Biosciences, 1401 Lavaca St, Unit #155 Austin, Austin, TX, 78701, USA.
+FAU - Bezdan, Daniela
+AU  - Bezdan D
+AUID- ORCID: 0000-0002-1203-8239
+AD  - Institute of Medical Genetics and Applied Genomics, University of Tubingen, 
+      Tubingen, Germany.
+AD  - NGS Competence Center Tubingen (NCCT), University of Tubingen, Tubingen, Germany.
+AD  - Yuri GmbH, Meckenbeuren, Germany.
+FAU - Paul, Amber M
+AU  - Paul AM
+AD  - Embry-Riddle Aeronautical University, Department of Human Factors and Behavioral 
+      Neurobiology, Daytona Beach, FL, 32114, USA.
+FAU - Schmidt, Michael A
+AU  - Schmidt MA
+AD  - Sovaris Aerospace, Boulder, CO, 80302, USA. mschmidtphd@patternanalysis.org.
+AD  - Advanced Pattern Analysis & Human Performance Group, Boulder, CO, 80302, USA. 
+      mschmidtphd@patternanalysis.org.
+FAU - Church, George M
+AU  - Church GM
+AUID- ORCID: 0000-0001-6232-9969
+AD  - GC Therapeutics Inc, Cambridge, MA, 02139, USA. gc@hms.harvard.edu.
+AD  - Department of Genetics, Harvard Medical School, Boston, MA, 02115, USA. 
+      gc@hms.harvard.edu.
+AD  - Wyss Institute for Biologically Inspired Engineering, Harvard University, 
+      Cambridge, MA, 02115, USA. gc@hms.harvard.edu.
+FAU - Giacomello, Stefania
+AU  - Giacomello S
+AUID- ORCID: 0000-0003-0738-1574
+AD  - SciLifeLab, KTH Royal Institute of Technology, Stockholm, 17165, Sweden. 
+      stefania.giacomello@scilifelab.se.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 
+      10065, USA. chm2042@med.cornell.edu.
+AD  - The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for 
+      Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA. 
+      chm2042@med.cornell.edu.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY, 10065, USA. chm2042@med.cornell.edu.
+AD  - Wyss Institute for Biologically Inspired Engineering, Harvard University, 
+      Cambridge, MA, 02115, USA. chm2042@med.cornell.edu.
+AD  - The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+      York, NY, 10065, USA. chm2042@med.cornell.edu.
+LA  - eng
+GR  - P01 CA214274/CA/NCI NIH HHS/United States
+GR  - R01 AI151059/AI/NIAID NIH HHS/United States
+GR  - R01 CA249054/CA/NCI NIH HHS/United States
+GR  - R01 MH117406/MH/NIMH NIH HHS/United States
+PT  - Journal Article
+PT  - Review
+DEP - 20240722
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+SB  - IM
+MH  - Humans
+MH  - *Space Flight
+MH  - *Alleles
+MH  - *Precision Medicine/methods
+MH  - Aerospace Medicine
+MH  - Genome, Human
+MH  - Neoplasms/genetics/therapy
+PMC - PMC11263583
+COIS- Christopher E. Mason is the Co-Founder of Onegevity Health. Daniela Bezdan is the 
+      Co-founder of Poppy Health, Inc. and CSO of Yuri GmbH. Stefania Giacomello is 
+      scientific advisor to 10x Genomics, which holds IP rights to the ST technology 
+      and holds stocks. George M. Church is an advisor to 10x Genomics, Colossal, 
+      Copernicus, etc, details here: v.ht/PHNc. The remaining authors declare no 
+      competing interests.
+EDAT- 2024/07/23 00:42
+MHDA- 2024/07/23 00:43
+PMCR- 2024/07/22
+CRDT- 2024/07/22 23:14
+PHST- 2023/01/17 00:00 [received]
+PHST- 2024/06/05 00:00 [accepted]
+PHST- 2024/07/23 00:43 [medline]
+PHST- 2024/07/23 00:42 [pubmed]
+PHST- 2024/07/22 23:14 [entrez]
+PHST- 2024/07/22 00:00 [pmc-release]
+AID - 10.1038/s41467-024-49423-6 [pii]
+AID - 49423 [pii]
+AID - 10.1038/s41467-024-49423-6 [doi]
+PST - epublish
+SO  - Nat Commun. 2024 Jul 22;15(1):6158. doi: 10.1038/s41467-024-49423-6.

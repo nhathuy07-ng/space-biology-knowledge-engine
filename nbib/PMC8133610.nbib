@@ -1,0 +1,79 @@
+PMID- 33793939
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210811
+LR  - 20250530
+IS  - 1532-2548 (Electronic)
+IS  - 0032-0889 (Print)
+IS  - 0032-0889 (Linking)
+VI  - 185
+IP  - 3
+DP  - 2021 Apr 2
+TI  - The fast and the furious: rapid long-range signaling in plants.
+PG  - 694-706
+LID - 10.1093/plphys/kiaa098 [doi]
+AB  - Plants possess a systemic signaling system whereby local stimuli can lead to 
+      rapid, plant-wide responses. In addition to the redistribution of chemical 
+      messengers that range from RNAs and peptides to hormones and metabolites, a 
+      communication system acting through the transmission of electrical, Ca2+, 
+      reactive oxygen species and potentially even hydraulic signals has also been 
+      discovered. This latter system can propagate signals across many cells each 
+      second and researchers are now beginning to uncover the molecular machineries 
+      behind this rapid communications network. Thus, elements such as the reactive 
+      oxygen species producing NAPDH oxidases and ion channels of the two pore channel, 
+      glutamate receptor-like and cyclic nucleotide gated families are all required for 
+      the rapid propagation of these signals. Upon arrival at their distant targets, 
+      these changes trigger responses ranging from the production of hormones, to 
+      changes in the levels of primary metabolites and shifts in patterns of gene 
+      expression. These systemic responses occur within seconds to minutes of 
+      perception of the initial, local signal, allowing for the rapid deployment of 
+      plant-wide responses. For example, an insect starting to chew on just a single 
+      leaf triggers preemptive antiherbivore defenses throughout the plant well before 
+      it has a chance to move on to the next leaf on its menu.
+FAU - Johns, Sarah
+AU  - Johns S
+AD  - Department of Botany, University of Wisconsin-Madison, Birge Hall, 430 Lincoln 
+      Drive, Madison, WI 35706, USA.
+FAU - Hagihara, Takuma
+AU  - Hagihara T
+AD  - Department of Biochemistry and Molecular Biology, Saitama University, 255 
+      Shimo-Okubo, Sakura-ku, Saitama 338-8570, Japan.
+FAU - Toyota, Masatsugu
+AU  - Toyota M
+AD  - Department of Biochemistry and Molecular Biology, Saitama University, 255 
+      Shimo-Okubo, Sakura-ku, Saitama 338-8570, Japan.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - Department of Botany, University of Wisconsin-Madison, Birge Hall, 430 Lincoln 
+      Drive, Madison, WI 35706, USA.
+LA  - eng
+GR  - 80NSSC19K0126/NSSC/Shared Services Center NASA/United States
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+PT  - Review
+PL  - United States
+TA  - Plant Physiol
+JT  - Plant physiology
+JID - 0401224
+SB  - IM
+MH  - Cell Membrane/*physiology
+MH  - Mechanotransduction, Cellular/*physiology
+MH  - *Plant Physiological Phenomena
+MH  - Time Factors
+PMC - PMC8133610
+EDAT- 2021/04/02 06:00
+MHDA- 2021/08/12 06:00
+PMCR- 2022/01/07
+CRDT- 2021/04/01 17:40
+PHST- 2020/08/18 00:00 [received]
+PHST- 2020/12/08 00:00 [accepted]
+PHST- 2021/04/02 06:00 [pubmed]
+PHST- 2021/08/12 06:00 [medline]
+PHST- 2021/04/01 17:40 [entrez]
+PHST- 2022/01/07 00:00 [pmc-release]
+AID - 6067413 [pii]
+AID - kiaa098 [pii]
+AID - 10.1093/plphys/kiaa098 [doi]
+PST - ppublish
+SO  - Plant Physiol. 2021 Apr 2;185(3):694-706. doi: 10.1093/plphys/kiaa098.

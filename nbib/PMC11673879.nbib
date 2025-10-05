@@ -1,0 +1,82 @@
+PMID- 39765755
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250108
+IS  - 2079-7737 (Print)
+IS  - 2079-7737 (Electronic)
+IS  - 2079-7737 (Linking)
+VI  - 13
+IP  - 12
+DP  - 2024 Dec 23
+TI  - Thermal Plasticity and Evolutionary Constraints in Bacillus: Implications for 
+      Climate Change Adaptation.
+LID - 10.3390/biology13121088 [doi]
+LID - 1088
+AB  - The ongoing rise in global temperatures poses significant challenges to 
+      ecosystems, particularly impacting bacterial communities that are central to 
+      biogeochemical cycles. The resilience of wild mesophilic bacteria to temperature 
+      increases of 2-4  degrees C remains poorly understood. In this study, we conducted 
+      experimental evolution on six wild Bacillus strains from two lineages (Bacillus 
+      cereus and Bacillus subtilis) to examine their thermal adaptation strategies. We 
+      exposed the bacteria to gradually increasing temperatures to assess their thermal 
+      plasticity, focusing on the genetic mechanisms underlying adaptation. While B. 
+      subtilis lineages improved growth at highly critical temperatures, only one 
+      increased its thermal niche to 4  degrees C above their natural range. This finding is 
+      concerning given climate change projections. B. cereus strains exhibited higher 
+      mutation rates but were not able to grow at increasing temperatures, while B. 
+      subtilis required fewer genetic changes to increase heat tolerance, indicating 
+      distinct adaptive strategies. We observed convergent evolution in five evolved 
+      lines, with mutations in genes involved in c-di-AMP synthesis, which is crucial 
+      for potassium transport, implicating this chemical messenger for the first time 
+      in heat tolerance. These insights highlight the vulnerability of bacteria to 
+      climate change and underscore the importance of genetic background in shaping 
+      thermal adaptation.
+FAU - Hurtado-Bautista, Enrique
+AU  - Hurtado-Bautista E
+AD  - Departamento de Ingenieria Genetica, Unidad Irapuato, Cinvestav 36824, Mexico.
+FAU - Islas-Robles, Africa
+AU  - Islas-Robles A
+AD  - Departamento de Ingenieria Genetica, Unidad Irapuato, Cinvestav 36824, Mexico.
+FAU - Moreno-Hagelsieb, Gabriel
+AU  - Moreno-Hagelsieb G
+AUID- ORCID: 0000-0002-2457-4450
+AD  - Department of Biology, Wilfrid Laurier University, Waterloo, ON N2L 3C5, Canada.
+FAU - Olmedo-Alvarez, Gabriela
+AU  - Olmedo-Alvarez G
+AD  - Departamento de Ingenieria Genetica, Unidad Irapuato, Cinvestav 36824, Mexico.
+LA  - eng
+PT  - Journal Article
+DEP - 20241223
+PL  - Switzerland
+TA  - Biology (Basel)
+JT  - Biology
+JID - 101587988
+PMC - PMC11673879
+OTO - NOTNLM
+OT  - c-di-AMP
+OT  - convergent evolution
+OT  - critical high temperature
+OT  - evolutionary rescue
+OT  - experimental evolution
+OT  - norms of reaction to temperature
+OT  - phenotypic plasticity
+OT  - thermal niche
+OT  - thermal plasticity
+OT  - upper thermal limit
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/01/08 06:21
+MHDA- 2025/01/08 06:22
+PMCR- 2024/12/23
+CRDT- 2025/01/08 01:02
+PHST- 2024/11/22 00:00 [received]
+PHST- 2024/12/18 00:00 [revised]
+PHST- 2024/12/20 00:00 [accepted]
+PHST- 2025/01/08 06:22 [medline]
+PHST- 2025/01/08 06:21 [pubmed]
+PHST- 2025/01/08 01:02 [entrez]
+PHST- 2024/12/23 00:00 [pmc-release]
+AID - biology13121088 [pii]
+AID - biology-13-01088 [pii]
+AID - 10.3390/biology13121088 [doi]
+PST - epublish
+SO  - Biology (Basel). 2024 Dec 23;13(12):1088. doi: 10.3390/biology13121088.

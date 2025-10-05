@@ -1,0 +1,82 @@
+PMID- 40273127
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250424
+LR  - 20250426
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 20
+IP  - 4
+DP  - 2025
+TI  - Development of a size-separation technique to isolate Caenorhabditis elegans 
+      embryos using mesh filters.
+PG  - e0318143
+LID - 10.1371/journal.pone.0318143 [doi]
+LID - e0318143
+AB  - The free-living nematode Caenorhabditis elegans has been routinely used to study 
+      gene functions, genetic interactions, and conserved signaling pathways. Most 
+      experiments require that the animals are synchronized to be at the same specific 
+      developmental stage. Bleach synchronization is traditionally used to obtain a 
+      population of staged embryos, but the method can have harmful effects on the 
+      embryos. The physical separation of differently sized animals is preferred but 
+      often difficult to perform because some developmental stages are the same sizes 
+      as others. Microfluidic device filters have been used as alternatives, but they 
+      are expensive and require customization to scale up the preparation of staged 
+      animals. Here, we present a protocol for the synchronization of embryos using 
+      mesh filters. Using filtration, we obtained a higher yield of embryos per plate 
+      than using the standard bleach synchronization protocol and at a scale beyond 
+      microfluidic devices. Importantly, filtration has no deleterious effects on 
+      downstream larval development assays. In conclusion, we have exploited the 
+      differences in the sizes of C. elegans developmental stages to isolate embryo 
+      cultures suitable for use in high-throughput assays.
+CI  - Copyright: (c) 2025 Jhaveri et al. This is an open access article distributed under 
+      the terms of the Creative Commons Attribution License, which permits unrestricted 
+      use, distribution, and reproduction in any medium, provided the original author 
+      and source are credited.
+FAU - Jhaveri, Nikita S
+AU  - Jhaveri NS
+AD  - Department of Biology, Johns Hopkins University, Baltimore, Maryland, United 
+      States of America.
+FAU - Mastronardo, Maya K
+AU  - Mastronardo MK
+AD  - Department of Biology, Johns Hopkins University, Baltimore, Maryland, United 
+      States of America.
+FAU - Collins, J B
+AU  - Collins JB
+AUID- ORCID: 0000-0003-0808-5216
+AD  - Department of Biology, Johns Hopkins University, Baltimore, Maryland, United 
+      States of America.
+FAU - Andersen, Erik C
+AU  - Andersen EC
+AUID- ORCID: 0000-0003-0229-9651
+AD  - Department of Biology, Johns Hopkins University, Baltimore, Maryland, United 
+      States of America.
+LA  - eng
+PT  - Journal Article
+DEP - 20250424
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+SB  - IM
+MH  - Animals
+MH  - *Caenorhabditis elegans/embryology
+MH  - *Embryo, Nonmammalian/cytology
+MH  - *Filtration/methods/instrumentation
+PMC - PMC12021249
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2025/04/24 18:54
+MHDA- 2025/04/24 18:55
+PMCR- 2025/04/24
+CRDT- 2025/04/24 13:44
+PHST- 2025/01/12 00:00 [received]
+PHST- 2025/03/14 00:00 [accepted]
+PHST- 2025/04/24 18:55 [medline]
+PHST- 2025/04/24 18:54 [pubmed]
+PHST- 2025/04/24 13:44 [entrez]
+PHST- 2025/04/24 00:00 [pmc-release]
+AID - PONE-D-25-01958 [pii]
+AID - 10.1371/journal.pone.0318143 [doi]
+PST - epublish
+SO  - PLoS One. 2025 Apr 24;20(4):e0318143. doi: 10.1371/journal.pone.0318143. 
+      eCollection 2025.

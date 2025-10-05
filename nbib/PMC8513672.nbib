@@ -1,0 +1,144 @@
+PMID- 33793057
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210823
+LR  - 20211015
+IS  - 1748-1716 (Electronic)
+IS  - 1748-1708 (Print)
+IS  - 1748-1708 (Linking)
+VI  - 232
+IP  - 4
+DP  - 2021 Aug
+TI  - Dichotomous effects on lymphatic transport with loss of caveolae in mice.
+PG  - e13656
+LID - 10.1111/apha.13656 [doi]
+AB  - AIM: Fluid and macromolecule transport from the interstitium into and through 
+      lymphatic vessels is necessary for tissue homeostasis. While lymphatic capillary 
+      structure suggests that passive, paracellular transport would be the predominant 
+      route of macromolecule entry, active caveolae-mediated transcellular transport 
+      has been identified in lymphatic endothelial cells (LECs) in vitro. Caveolae also 
+      mediate a wide array of endothelial cell processes, including nitric oxide 
+      regulation. Thus, how does the lack of caveolae impact "lymphatic function"? 
+      METHODS: Various aspects of lymphatic transport were measured in mice 
+      constitutively lacking caveolin-1 ("CavKO"), the protein required for caveolae 
+      formation in endothelial cells, and in mice with a LEC-specific Cav1 gene 
+      deletion (Lyve1-Cre x Cav1(flox/flox) ; "LyCav") and ex vivo in their vessels and 
+      cells. RESULTS: In each model, lymphatic architecture was largely unchanged. The 
+      lymphatic conductance, or initial tissue uptake, was significantly higher in both 
+      CavKO mice and LyCav mice by quantitative microlymphangiography and the 
+      permeability to 70 kDa dextran was significantly increased in monolayers of LECs 
+      isolated from CavKO mice. Conversely, transport within the lymphatic system to 
+      the sentinel node was significantly reduced in anaesthetized CavKO and LyCav 
+      mice. Isolated, cannulated collecting vessel studies identified significantly 
+      reduced phasic contractility when lymphatic endothelium lacks caveolae. 
+      Inhibition of nitric oxide synthase was able to partially restore ex vivo vessel 
+      contractility. CONCLUSION: Macromolecule transport across lymphatics is increased 
+      with loss of caveolae, yet phasic contractility reduced, resulting in reduced 
+      overall lymphatic transport function. These studies identify lymphatic caveolar 
+      biology as a key regulator of active lymphatic transport functions.
+CI  - (c) 2021 Scandinavian Physiological Society. Published by John Wiley & Sons Ltd.
+FAU - Baranwal, Gaurav
+AU  - Baranwal G
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Creed, Heidi A
+AU  - Creed HA
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Cromer, Walter E
+AU  - Cromer WE
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Wang, Wei
+AU  - Wang W
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Upchurch, Bradley D
+AU  - Upchurch BD
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Smithhart, Matt C
+AU  - Smithhart MC
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Vadlamani, Suman S
+AU  - Vadlamani SS
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Clark, Mary-Catherine C
+AU  - Clark MC
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Busbuso, Napoleon C
+AU  - Busbuso NC
+FAU - Blais, Stephanie N
+AU  - Blais SN
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Reyna, Andrea J
+AU  - Reyna AJ
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Dongaonkar, Ranjeet M
+AU  - Dongaonkar RM
+AD  - Department of Veterinary Physiology & Pharmacology, Texas A&M University College 
+      of Veterinary Medicine & Biomedical Sciences, College Station, TX, USA.
+FAU - Zawieja, David C
+AU  - Zawieja DC
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+FAU - Rutkowski, Joseph M
+AU  - Rutkowski JM
+AUID- ORCID: 0000-0002-4197-0236
+AD  - Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M 
+      University College of Medicine, Bryan, TX, USA.
+LA  - eng
+GR  - R01 DK119497/DK/NIDDK NIH HHS/United States
+GR  - R01 DK120493/DK/NIDDK NIH HHS/United States
+GR  - U01 HL123420/HL/NHLBI NIH HHS/United States
+GR  - U01HL123420/HL/NHLBI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20210409
+PL  - England
+TA  - Acta Physiol (Oxf)
+JT  - Acta physiologica (Oxford, England)
+JID - 101262545
+RN  - 0 (Caveolin 1)
+RN  - EC 1.14.13.39 (Nitric Oxide Synthase)
+SB  - IM
+CIN - Acta Physiol (Oxf). 2021 Aug;232(4):e13697. doi: 10.1111/apha.13697. PMID: 
+      34057826
+MH  - Animals
+MH  - *Caveolae/metabolism
+MH  - Caveolin 1
+MH  - Endothelial Cells/metabolism
+MH  - Endothelium, Vascular/metabolism
+MH  - *Lymphatic Vessels
+MH  - Mice
+MH  - Nitric Oxide Synthase/metabolism
+PMC - PMC8513672
+MID - NIHMS1745158
+OTO - NOTNLM
+OT  - caveolin-1
+OT  - lymph propulsion
+OT  - lymphatic contractility
+OT  - lymphatic permeability
+OT  - nitric oxide
+COIS- CONFLICT OF INTEREST The authors have no conflicts of interest to disclose.
+EDAT- 2021/04/02 06:00
+MHDA- 2021/08/24 06:00
+PMCR- 2021/10/13
+CRDT- 2021/04/01 12:52
+PHST- 2021/03/26 00:00 [revised]
+PHST- 2020/10/29 00:00 [received]
+PHST- 2021/03/29 00:00 [accepted]
+PHST- 2021/04/02 06:00 [pubmed]
+PHST- 2021/08/24 06:00 [medline]
+PHST- 2021/04/01 12:52 [entrez]
+PHST- 2021/10/13 00:00 [pmc-release]
+AID - 10.1111/apha.13656 [doi]
+PST - ppublish
+SO  - Acta Physiol (Oxf). 2021 Aug;232(4):e13656. doi: 10.1111/apha.13656. Epub 2021 
+      Apr 9.

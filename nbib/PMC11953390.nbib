@@ -1,0 +1,140 @@
+PMID- 40155631
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250514
+LR  - 20250514
+IS  - 2045-2322 (Electronic)
+IS  - 2045-2322 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2025 Mar 28
+TI  - Identification of therapeutic targets for chronic kidney disease through 
+      Mendelian randomization analysis of druggable genes.
+PG  - 10779
+LID - 10.1038/s41598-025-94761-0 [doi]
+LID - 10779
+AB  - Chronic Kidney Disease (CKD) is a multifaceted and gradually advancing condition 
+      characterized by a complex pathogenesis. The current therapeutic options for CKD 
+      remain limited in efficacy. Consequently, the identification and exploration of 
+      novel drug targets for CKD are of paramount importance. We identified 
+      cis-expression quantitative trait loci (cis-eQTLs) with potential as drug targets 
+      from the eQTLGen Consortium database to serve as the exposure. For the outcome, 
+      we utilized a genome-wide association study (GWAS) of chronic kidney disease 
+      (CKD) from the FinnGen database, which comprised a case group of 11,265 
+      individuals and a control group of 436,208 individuals. MR analysis was employed 
+      to investigate druggable genes closely associated with CKD. Subsequently, Gene 
+      Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) enrichment 
+      analyses were conducted to elucidate the functional roles of these significant 
+      genes. Finally, a colocalization analysis was conducted to determine the 
+      likelihood that a cis-eQTL for a druggable gene and CKD share a causal variant. 
+      The expression of 12 genes was found to be significantly associated with CKD 
+      risk, with a false discovery rate (FDR) of less than 0.05. GO and KEGG enrichment 
+      analyses indicated that these genes are primarily involved in the regulation of 
+      MAP kinase activity, regulation of protein serine/threonine kinase activity, Gap 
+      junction, Platelet activation and Oxytocin signaling pathway. The colocalization 
+      analysis results suggested that CKD and the TUBB gene may share a causal variant, 
+      with a posterior probability (PP.H4) exceeding 80% (TUBB: 97.27%). Compelling 
+      statistical evidence indicates that TUBB represents the most promising 
+      pharmacological target for the treatment of CKD. This study not only identifies 
+      potential therapeutic targets but also offers valuable insights for future drug 
+      development in the context of CKD.
+CI  - (c) 2025. The Author(s).
+FAU - Liang, Run-Sen
+AU  - Liang RS
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China.
+FAU - Su, Jin-Qi
+AU  - Su JQ
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China.
+FAU - Wu, Xiang-Qi
+AU  - Wu XQ
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China.
+FAU - Wang, Qi
+AU  - Wang Q
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China.
+FAU - Cai, Yong-Mei
+AU  - Cai YM
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China.
+FAU - Su, Hong-Yong
+AU  - Su HY
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China.
+FAU - Tang, Ji-Xin
+AU  - Tang JX
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China. 
+      tangjixin@gdmu.edu.cn.
+FAU - Yao, Cui-Wei
+AU  - Yao CW
+AD  - Guangdong Provincial Key Laboratory of Autophagy and Major Chronic 
+      Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic 
+      Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital 
+      of Guangdong Medical University, Zhanjiang, Guangdong, China. 
+      yaocuiwei@gdmu.edu.cn.
+LA  - eng
+GR  - 2023A1515012187, 2024A1515030281/The Natural Science Foundation of Guangdong 
+      Province/
+GR  - 10403Z20180001/National Clinical Key Specialty Construction Project (Institute of 
+      Nephrology, Affiliated Hospital of Guangdong Medical University), The Affiliated 
+      Hospital of Guangdong Medical University funded the research of high-level 
+      talents/
+GR  - 2021A05083/Zhanjiang City Science and Technology Development Special Funds 
+      Competitive Allocation Project/
+PT  - Journal Article
+DEP - 20250328
+PL  - England
+TA  - Sci Rep
+JT  - Scientific reports
+JID - 101563288
+SB  - IM
+MH  - Humans
+MH  - *Renal Insufficiency, Chronic/genetics/drug therapy
+MH  - Genome-Wide Association Study
+MH  - *Mendelian Randomization Analysis
+MH  - Quantitative Trait Loci/genetics
+MH  - Genetic Predisposition to Disease
+MH  - Polymorphism, Single Nucleotide
+MH  - Gene Ontology
+MH  - Databases, Genetic
+PMC - PMC11953390
+OTO - NOTNLM
+OT  - Chronic kidney disease
+OT  - Druggable genes
+OT  - Mendelian randomization analysis
+OT  - TUBB
+COIS- Declarations. Ethical statement: The study protocol received approval from the 
+      Medical Ethics Committee of the Affiliated Hospital of Guangdong Medical 
+      University. Competing interests: The authors declare no competing interests.
+EDAT- 2025/03/29 16:13
+MHDA- 2025/03/29 16:14
+PMCR- 2025/03/28
+CRDT- 2025/03/29 00:26
+PHST- 2024/09/14 00:00 [received]
+PHST- 2025/03/17 00:00 [accepted]
+PHST- 2025/03/29 16:14 [medline]
+PHST- 2025/03/29 16:13 [pubmed]
+PHST- 2025/03/29 00:26 [entrez]
+PHST- 2025/03/28 00:00 [pmc-release]
+AID - 10.1038/s41598-025-94761-0 [pii]
+AID - 94761 [pii]
+AID - 10.1038/s41598-025-94761-0 [doi]
+PST - epublish
+SO  - Sci Rep. 2025 Mar 28;15(1):10779. doi: 10.1038/s41598-025-94761-0.

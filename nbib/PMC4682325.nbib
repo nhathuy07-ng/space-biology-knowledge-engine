@@ -1,0 +1,139 @@
+PMID- 26410302
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20170905
+LR  - 20240324
+IS  - 1532-298X (Electronic)
+IS  - 1040-4651 (Print)
+IS  - 1040-4651 (Linking)
+VI  - 27
+IP  - 10
+DP  - 2015 Oct
+TI  - Transcriptional and Hormonal Regulation of Gravitropism of Woody Stems in 
+      Populus.
+PG  - 2800-13
+LID - 10.1105/tpc.15.00531 [doi]
+AB  - Angiosperm trees reorient their woody stems by asymmetrically producing a 
+      specialized xylem tissue, tension wood, which exerts a strong contractile force 
+      resulting in negative gravitropism of the stem. Here, we show, in Populus trees, 
+      that initial gravity perception and response occurs in specialized cells through 
+      sedimentation of starch-filled amyloplasts and relocalization of the auxin 
+      transport protein, PIN3. Gibberellic acid treatment stimulates the rate of 
+      tension wood formation and gravibending and enhances tissue-specific expression 
+      of an auxin-responsive reporter. Gravibending, maturation of contractile fibers, 
+      and gibberellic acid (GA) stimulation of tension wood formation are all sensitive 
+      to transcript levels of the Class I KNOX homeodomain transcription 
+      factor-encoding gene ARBORKNOX2 (ARK2). We generated genome-wide transcriptomes 
+      for trees in which gene expression was perturbed by gravistimulation, GA 
+      treatment, and modulation of ARK2 expression. These data were employed in 
+      computational analyses to model the transcriptional networks underlying wood 
+      formation, including identification and dissection of gene coexpression modules 
+      associated with wood phenotypes, GA response, and ARK2 binding to genes within 
+      modules. We propose a model for gravitropism in the woody stem in which the 
+      peripheral location of PIN3-expressing cells relative to the cambium results in 
+      auxin transport toward the cambium in the top of the stem, triggering tension 
+      wood formation, while transport away from the cambium in the bottom of the stem 
+      triggers opposite wood formation.
+CI  - (c) 2015 American Society of Plant Biologists. All rights reserved.
+FAU - Gerttula, Suzanne
+AU  - Gerttula S
+AD  - US Forest Service, Pacific Southwest Research Station, Davis, California 95618.
+FAU - Zinkgraf, Matthew
+AU  - Zinkgraf M
+AD  - US Forest Service, Pacific Southwest Research Station, Davis, California 95618.
+FAU - Muday, Gloria K
+AU  - Muday GK
+AUID- ORCID: 0000-0002-0377-4517
+AD  - Wake Forest University, Winston-Salem, North Carolina 27106.
+FAU - Lewis, Daniel R
+AU  - Lewis DR
+AD  - Wake Forest University, Winston-Salem, North Carolina 27106.
+FAU - Ibatullin, Farid M
+AU  - Ibatullin FM
+AUID- ORCID: 0000-0002-7660-4172
+AD  - Division of Glycoscience, School of Biotechnology, Royal Institute of Technology, 
+      AlbaNova University Centre, S-106 91 Stockholm, Sweden Biophysics Division, 
+      Petersburg Nuclear Physics Institute, National Research Center Kurchatov 
+      Institute, Gatchina 188300, Russia.
+FAU - Brumer, Harry
+AU  - Brumer H
+AD  - Division of Glycoscience, School of Biotechnology, Royal Institute of Technology, 
+      AlbaNova University Centre, S-106 91 Stockholm, Sweden Michael Smith Laboratories 
+      and Department of Chemistry, University of British Columbia, Vancouver, British 
+      Columbia V6T 1Z4, Canada.
+FAU - Hart, Foster
+AU  - Hart F
+AD  - Department of Wood Science, University of British Columbia, Vancouver, British 
+      Columbia V6T 1Z4, Canada.
+FAU - Mansfield, Shawn D
+AU  - Mansfield SD
+AUID- ORCID: 0000-0002-0175-554X
+AD  - Department of Wood Science, University of British Columbia, Vancouver, British 
+      Columbia V6T 1Z4, Canada.
+FAU - Filkov, Vladimir
+AU  - Filkov V
+AD  - Department of Computer Science, University of California, Davis, California 
+      95618.
+FAU - Groover, Andrew
+AU  - Groover A
+AUID- ORCID: 0000-0002-6686-5774
+AD  - US Forest Service, Pacific Southwest Research Station, Davis, California 95618 
+      Department of Plant Biology, University of California, Davis, California 95618 
+      agroover@fs.fed.us.
+LA  - eng
+SI  - BioProject/PRJNA284622
+SI  - SRA/SRP0533
+GR  - S10 RR027303/RR/NCRR NIH HHS/United States
+GR  - S10 RR029668/RR/NCRR NIH HHS/United States
+GR  - S10RR027303/RR/NCRR NIH HHS/United States
+GR  - S10RR029668/RR/NCRR NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20150926
+PL  - England
+TA  - Plant Cell
+JT  - The Plant cell
+JID - 9208688
+RN  - 0 (Gibberellins)
+RN  - 0 (Homeodomain Proteins)
+RN  - 0 (Indoleacetic Acids)
+RN  - 0 (Plant Growth Regulators)
+RN  - 0 (Plant Proteins)
+RN  - 0 (Transcription Factors)
+RN  - BU0A7MWB6L (gibberellic acid)
+SB  - IM
+CIN - Plant Cell. 2015 Oct;27(10):2674. doi: 10.1105/tpc.15.00824. PMID: 26419671
+MH  - Cambium/cytology/genetics/physiology
+MH  - Gene Expression Profiling
+MH  - Gibberellins/metabolism
+MH  - Gravitropism/*genetics
+MH  - Homeodomain Proteins/genetics/metabolism
+MH  - Indoleacetic Acids/metabolism
+MH  - Organ Specificity
+MH  - Plant Growth Regulators/*metabolism
+MH  - Plant Proteins/genetics/metabolism
+MH  - Plant Stems/cytology/genetics/physiology
+MH  - Plants, Genetically Modified
+MH  - Plastids/genetics/physiology
+MH  - Populus/cytology/*genetics/physiology
+MH  - Transcription Factors/genetics/metabolism
+MH  - Trees
+MH  - Wood/cytology/genetics/physiology
+MH  - Xylem/genetics/physiology
+PMC - PMC4682325
+EDAT- 2015/09/28 06:00
+MHDA- 2017/09/07 06:00
+PMCR- 2015/09/28
+CRDT- 2015/09/28 06:00
+PHST- 2015/06/15 00:00 [received]
+PHST- 2015/09/04 00:00 [accepted]
+PHST- 2015/09/28 06:00 [entrez]
+PHST- 2015/09/28 06:00 [pubmed]
+PHST- 2017/09/07 06:00 [medline]
+PHST- 2015/09/28 00:00 [pmc-release]
+AID - tpc.15.00531 [pii]
+AID - TPC201500531RAR1 [pii]
+AID - 10.1105/tpc.15.00531 [doi]
+PST - ppublish
+SO  - Plant Cell. 2015 Oct;27(10):2800-13. doi: 10.1105/tpc.15.00531. Epub 2015 Sep 26.

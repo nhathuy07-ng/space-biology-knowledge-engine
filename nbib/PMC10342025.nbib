@@ -1,0 +1,127 @@
+PMID- 37446313
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230717
+LR  - 20230718
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 24
+IP  - 13
+DP  - 2023 Jul 6
+TI  - The Impact of SRT2104 on Skeletal Muscle Mitochondrial Function, Redox Biology, 
+      and Loss of Muscle Mass in Hindlimb Unloaded Rats.
+LID - 10.3390/ijms241311135 [doi]
+LID - 11135
+AB  - Mechanical unloading during microgravity causes skeletal muscle atrophy and 
+      impairs mitochondrial energetics. The elevated production of reactive oxygen 
+      species (ROS) by mitochondria and Nox2, coupled with impairment of stress 
+      protection (e.g., SIRT1, antioxidant enzymes), contribute to atrophy. We tested 
+      the hypothesis that the SIRT1 activator, SRT2104 would rescue unloading-induced 
+      mitochondrial dysfunction. Mitochondrial function in rat gastrocnemius and soleus 
+      muscles were evaluated under three conditions (10 days): ambulatory control 
+      (CON), hindlimb unloaded (HU), and hindlimb-unloaded-treated with SRT2104 (SIRT). 
+      Oxidative phosphorylation, electron transfer capacities, H(2)O(2) production, and 
+      oxidative and antioxidant enzymes were quantified using high-resolution 
+      respirometry and colorimetry. In the gastrocnemius, (1) integrative (per mg 
+      tissue) proton LEAK was lesser in SIRT than in HU or CON; (2) intrinsic (relative 
+      to citrate synthase) maximal noncoupled electron transfer capacity (E(CI+II)) was 
+      lesser, while complex I-supported oxidative phosphorylation to E(CI+II) was 
+      greater in HU than CON; (3) the contribution of LEAK to E(CI+II) was greatest, 
+      but cytochrome c oxidase activity was lowest in HU. In both muscles, H(2)O(2) 
+      production and concentration was greatest in SIRT, as was gastrocnemius 
+      superoxide dismutase activity. In the soleus, H(2)O(2) concentration was greater 
+      in HU compared to CON. These results indicate that SRT2104 preserves 
+      mitochondrial function in unloaded skeletal muscle, suggesting its potential to 
+      support healthy muscle cells in microgravity by promoting necessary energy 
+      production in mitochondria.
+FAU - Wesolowski, Lauren T
+AU  - Wesolowski LT
+AUID- ORCID: 0000-0002-3877-9297
+AD  - Department of Animal Science, College of Agriculture and Life Science, Texas A&M 
+      University and Texas A&M AgriLife Research, College Station, TX 77843, USA.
+FAU - Simons, Jessica L
+AU  - Simons JL
+AD  - Department of Animal Science, College of Agriculture and Life Science, Texas A&M 
+      University and Texas A&M AgriLife Research, College Station, TX 77843, USA.
+FAU - Semanchik, Pier L
+AU  - Semanchik PL
+AD  - Department of Animal Science, College of Agriculture and Life Science, Texas A&M 
+      University and Texas A&M AgriLife Research, College Station, TX 77843, USA.
+FAU - Othman, Mariam A
+AU  - Othman MA
+AUID- ORCID: 0000-0002-3927-9892
+AD  - Department of Kinesiology & Sport Management, School of Education and Human 
+      Development, Texas A&M University, College Station, TX 77843, USA.
+FAU - Kim, Joo-Hyun
+AU  - Kim JH
+AD  - Department of Kinesiology & Sport Management, School of Education and Human 
+      Development, Texas A&M University, College Station, TX 77843, USA.
+FAU - Lawler, John M
+AU  - Lawler JM
+AD  - Department of Kinesiology & Sport Management, School of Education and Human 
+      Development, Texas A&M University, College Station, TX 77843, USA.
+AD  - Department of Nutrition, Texas A&M University, College Station, TX 77843, USA.
+FAU - Kamal, Khaled Y
+AU  - Kamal KY
+AUID- ORCID: 0000-0002-6909-8056
+AD  - Department of Kinesiology & Sport Management, School of Education and Human 
+      Development, Texas A&M University, College Station, TX 77843, USA.
+FAU - White-Springer, Sarah H
+AU  - White-Springer SH
+AUID- ORCID: 0000-0002-1449-8837
+AD  - Department of Animal Science, College of Agriculture and Life Science, Texas A&M 
+      University and Texas A&M AgriLife Research, College Station, TX 77843, USA.
+LA  - eng
+GR  - 80NSSC19K0432/NASA/NASA/United States
+GR  - NNX13AE45G/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20230706
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+RN  - 0 (Antioxidants)
+RN  - EC 3.5.1.- (Sirtuin 1)
+RN  - 0 (SRT2104)
+RN  - BBX060AN9V (Hydrogen Peroxide)
+SB  - IM
+MH  - Rats
+MH  - Animals
+MH  - *Antioxidants/pharmacology
+MH  - *Sirtuin 1/metabolism
+MH  - Hydrogen Peroxide/metabolism
+MH  - Oxidative Stress
+MH  - Muscle, Skeletal/metabolism
+MH  - Oxidation-Reduction
+MH  - Muscular Atrophy/metabolism
+MH  - Mitochondria/metabolism
+MH  - Hindlimb/metabolism
+MH  - Biology
+PMC - PMC10342025
+OTO - NOTNLM
+OT  - SRT2104
+OT  - antioxidants
+OT  - electron transfer system
+OT  - hindlimb unloading
+OT  - mitochondria
+OT  - oxidative stress
+OT  - respiration
+OT  - skeletal muscle
+OT  - spaceflight
+COIS- The authors declare no real or perceived conflict of interest.
+EDAT- 2023/07/14 13:05
+MHDA- 2023/07/17 06:42
+PMCR- 2023/07/06
+CRDT- 2023/07/14 01:16
+PHST- 2023/05/24 00:00 [received]
+PHST- 2023/07/01 00:00 [revised]
+PHST- 2023/07/03 00:00 [accepted]
+PHST- 2023/07/17 06:42 [medline]
+PHST- 2023/07/14 13:05 [pubmed]
+PHST- 2023/07/14 01:16 [entrez]
+PHST- 2023/07/06 00:00 [pmc-release]
+AID - ijms241311135 [pii]
+AID - ijms-24-11135 [pii]
+AID - 10.3390/ijms241311135 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2023 Jul 6;24(13):11135. doi: 10.3390/ijms241311135.

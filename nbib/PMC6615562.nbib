@@ -1,0 +1,141 @@
+PMID- 31121355
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20200803
+LR  - 20240202
+IS  - 1873-2763 (Electronic)
+IS  - 8756-3282 (Print)
+IS  - 1873-2763 (Linking)
+VI  - 125
+DP  - 2019 Aug
+TI  - The Ca(V)1.2 L-type calcium channel regulates bone homeostasis in the middle and 
+      inner ear.
+PG  - 160-168
+LID - S8756-3282(19)30207-8 [pii]
+LID - 10.1016/j.bone.2019.05.024 [doi]
+AB  - Bone remodeling of the auditory ossicles and the otic capsule is highly 
+      restricted and tightly controlled by the osteoprotegerin (OPG)/receptor activator 
+      of nuclear factor kappa-Beta ligand (RANKL)/receptor activator of nuclear factor 
+      kappa-Beta (RANK) system. In these bony structures, a pathological decrease in OPG 
+      expression stimulates osteoclast differentiation and excessive resorption 
+      followed by accrual of sclerotic bone, ultimately resulting in the development of 
+      otosclerosis, a leading cause of deafness in adults. Understanding the signaling 
+      pathways involved in maintaining OPG expression in the ear would shed light on 
+      the pathophysiology of otosclerosis and other ear bone-related diseases. We and 
+      others previously demonstrated that Ca(2+) signaling through the L-type Ca(V)1.2 
+      Ca(2+) channel positively regulates OPG expression and secretion in long bone 
+      osteoblasts and their precursor cells in vitro and in vivo. Whether Ca(V)1.2 
+      regulates OPG expression in ear bones has not been investigated. We drove 
+      expression of a gain-of-function Ca(V)1.2 mutant channel (Ca(V)1.2(TS)) using 
+      Col2a1-Cre, which we found to target osteochondral/osteoblast progenitors in the 
+      auditory ossicles and the otic capsule. Col2a1-Cre;Ca(V)1.2(TS) mice displayed 
+      osteopetrosis of these bones shown by muCT 3D reconstruction, histological 
+      analysis, and lack of bone sculpting, findings similar to phenotypes seen in mice 
+      with an osteoclast defect. Consistent with those observations, we found that 
+      Col2a1-Cre;Ca(V)1.2(TS) mutant mice showed reduced osteoclasts in the otic 
+      capsule, upregulated mRNA expression of Opg and Opg/Rankl ratio, and increased 
+      mRNA expression of osteoblast differentiation marker genes in the otic capsule, 
+      suggesting both an anti-catabolic and anabolic effect of Ca(V)1.2(TS) mutant 
+      channel contributed to the observed morphological changes of the ear bones. 
+      Further, we found that Col2a1-Cre;Ca(V)1.2(TS) mice experienced hearing loss and 
+      displayed defects of body balance in behavior tests, confirming that the 
+      Ca(V)1.2-dependent Ca(2+) influx affects bone structure in the ear and consequent 
+      hearing and vestibular functions. Together, these data support our hypothesis 
+      that Ca(2+) influx through Ca(V)1.2(TS) promotes OPG expression from osteoblasts, 
+      thereby affecting bone modeling/remodeling in the auditory ossicles and the otic 
+      capsule. These data provide insight into potential pathological mechanisms 
+      underlying perturbed OPG expression and otosclerosis.
+CI  - Copyright (c) 2019 Elsevier Inc. All rights reserved.
+FAU - Cao, Chike
+AU  - Cao C
+AD  - Cardiovascular Research Institute, Weill Cornell Medical College, 413 East 69th 
+      St., New York, NY 10021, USA. Electronic address: chc2076@med.cornell.edu.
+FAU - Oswald, Aaron B
+AU  - Oswald AB
+AD  - Howard Hughes Medical Institute and Laboratory of Sensory Neuroscience, The 
+      Rockefeller University, 1230 York Avenue, New York, NY 10065, USA.
+FAU - Fabella, Brian A
+AU  - Fabella BA
+AD  - Howard Hughes Medical Institute and Laboratory of Sensory Neuroscience, The 
+      Rockefeller University, 1230 York Avenue, New York, NY 10065, USA.
+FAU - Ren, Yinshi
+AU  - Ren Y
+AD  - Department of Orthopaedic Surgery, Duke University School of Medicine, 450 
+      Research Drive, Durham, NC 27710, USA; Department of Cell Biology, Duke 
+      University School of Medicine, 450 Research Drive, Durham, NC 27710, USA.
+FAU - Rodriguiz, Ramona
+AU  - Rodriguiz R
+AD  - Mouse Behavioral and Neuroendocrine Analysis Core Facility, Duke University 
+      School of Medicine, 308 Research Drive, Durham, NC 27708, USA.
+FAU - Trainor, George
+AU  - Trainor G
+AD  - Harrington Discovery Institute, Innovation Support Center, 2103 Cornell Road, 
+      Cleveland, OH 44106, USA.
+FAU - Greenblatt, Matthew B
+AU  - Greenblatt MB
+AD  - Department of Pathology and Laboratory Medicine, Weill Cornell Medical College, 
+      New York, NY 10021, USA; Research Division, Hospital for Special Surgery, New 
+      York, NY 10021, USA.
+FAU - Hilton, Matthew J
+AU  - Hilton MJ
+AD  - Department of Orthopaedic Surgery, Duke University School of Medicine, 450 
+      Research Drive, Durham, NC 27710, USA; Department of Cell Biology, Duke 
+      University School of Medicine, 450 Research Drive, Durham, NC 27710, USA.
+FAU - Pitt, Geoffrey S
+AU  - Pitt GS
+AD  - Cardiovascular Research Institute, Weill Cornell Medical College, 413 East 69th 
+      St., New York, NY 10021, USA.
+LA  - eng
+GR  - R01 AR063071/AR/NIAMS NIH HHS/United States
+GR  - R01 HD090132/HD/NICHD NIH HHS/United States
+GR  - R01 AR071722/AR/NIAMS NIH HHS/United States
+GR  - R01 HL113136/HL/NHLBI NIH HHS/United States
+GR  - R01 HL146149/HL/NHLBI NIH HHS/United States
+GR  - T32 HL160520/HL/NHLBI NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20190520
+PL  - United States
+TA  - Bone
+JT  - Bone
+JID - 8504048
+RN  - 0 (Calcium Channels, L-Type)
+RN  - 0 (Osteoprotegerin)
+SB  - IM
+MH  - Animals
+MH  - Bone Diseases/metabolism
+MH  - Bone and Bones/*metabolism
+MH  - Calcium Channels, L-Type/genetics/*metabolism
+MH  - Calcium Signaling/*physiology
+MH  - Ear Ossicles
+MH  - Ear, Inner/*metabolism
+MH  - Ear, Middle/*metabolism
+MH  - Female
+MH  - Male
+MH  - Mice
+MH  - Osteoprotegerin/metabolism
+PMC - PMC6615562
+MID - NIHMS1531213
+OTO - NOTNLM
+OT  - Ca(2+) signaling
+OT  - Ca(V)1.2
+OT  - Osteoclast
+OT  - Osteoprotegerin
+OT  - Otosclerosis
+COIS- Conflicts of interest All authors have nothing to disclose.
+EDAT- 2019/05/24 06:00
+MHDA- 2020/08/04 06:00
+PMCR- 2020/08/01
+CRDT- 2019/05/24 06:00
+PHST- 2019/01/28 00:00 [received]
+PHST- 2019/05/01 00:00 [revised]
+PHST- 2019/05/18 00:00 [accepted]
+PHST- 2019/05/24 06:00 [pubmed]
+PHST- 2020/08/04 06:00 [medline]
+PHST- 2019/05/24 06:00 [entrez]
+PHST- 2020/08/01 00:00 [pmc-release]
+AID - S8756-3282(19)30207-8 [pii]
+AID - 10.1016/j.bone.2019.05.024 [doi]
+PST - ppublish
+SO  - Bone. 2019 Aug;125:160-168. doi: 10.1016/j.bone.2019.05.024. Epub 2019 May 20.

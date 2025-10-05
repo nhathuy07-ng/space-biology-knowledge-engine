@@ -1,0 +1,101 @@
+PMID- 32938754
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210602
+LR  - 20250103
+IS  - 1532-298X (Electronic)
+IS  - 1040-4651 (Print)
+IS  - 1040-4651 (Linking)
+VI  - 32
+IP  - 11
+DP  - 2020 Nov
+TI  - Vascular Bundles Mediate Systemic Reactive Oxygen Signaling during Light Stress.
+PG  - 3425-3435
+LID - 10.1105/tpc.20.00453 [doi]
+AB  - Systemic signaling and systemic acquired acclimation (SAA) are essential for 
+      plant survival during episodes of environmental stress. Recent studies 
+      highlighted a key role for reactive oxygen species (ROS) signaling in mediating 
+      systemic responses and SAA during light stress in Arabidopsis (Arabidopsis 
+      thaliana). These studies further identified the RESPIRATORY BURST OXIDASE HOMOLOG 
+      D (RBOHD) protein as a key player in mediating rapid systemic ROS responses. 
+      Here, we report that tissue-specific expression of RBOHD in phloem or xylem 
+      parenchyma cells of the rbohD mutant restores systemic ROS signaling, systemic 
+      stress-response transcript expression, and SAA to a local treatment of light 
+      stress. We further demonstrate that RBOHD and RBOHF are both required for local 
+      and systemic ROS signaling at the vascular bundles of Arabidopsis. Taken 
+      together, our findings highlight a key role for RBOHD-driven ROS production at 
+      the vascular bundles of Arabidopsis in mediating light stress-induced systemic 
+      signaling and SAA. In addition, they suggest that the integration of ROS, 
+      calcium, electric, and hydraulic signals, during systemic signaling, occurs at 
+      the vascular bundles.
+CI  - (c) 2020 American Society of Plant Biologists. All rights reserved.
+FAU - Zandalinas, Sara I
+AU  - Zandalinas SI
+AUID- ORCID: 0000-0002-1256-9371
+AD  - Division of Plant Sciences, College of Agriculture Food and Natural Resources, 
+      and Interdisciplinary Plant Group, Christopher S. Bond Life Sciences Center, 
+      University of Missouri, Columbia, Missouri 65201.
+FAU - Fichman, Yosef
+AU  - Fichman Y
+AUID- ORCID: 0000-0002-3094-688X
+AD  - Division of Plant Sciences, College of Agriculture Food and Natural Resources, 
+      and Interdisciplinary Plant Group, Christopher S. Bond Life Sciences Center, 
+      University of Missouri, Columbia, Missouri 65201.
+FAU - Mittler, Ron
+AU  - Mittler R
+AUID- ORCID: 0000-0003-3192-7450
+AD  - Division of Plant Sciences, College of Agriculture Food and Natural Resources, 
+      and Interdisciplinary Plant Group, Christopher S. Bond Life Sciences Center, 
+      University of Missouri, Columbia, Missouri 65201 mittlerr@missouri.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20200915
+PL  - England
+TA  - Plant Cell
+JT  - The Plant cell
+JID - 9208688
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Reactive Oxygen Species)
+RN  - 0 (Transcription Factors)
+RN  - 0 (ZAT12 protein, Arabidopsis)
+RN  - 147336-22-9 (Green Fluorescent Proteins)
+RN  - EC 1.6.- (AT5G47910 protein, Arabidopsis)
+RN  - EC 1.6.3.- (NADPH Oxidases)
+RN  - EC 1.6.3.1 (RbohF protein, Arabidopsis)
+RN  - O414PZ4LPZ (Salicylic Acid)
+SB  - IM
+MH  - Arabidopsis/drug effects/metabolism/*physiology
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Gene Expression Regulation, Plant
+MH  - Green Fluorescent Proteins/genetics
+MH  - Light
+MH  - Mutation
+MH  - NADPH Oxidases/genetics/*metabolism
+MH  - Plants, Genetically Modified
+MH  - Promoter Regions, Genetic
+MH  - Reactive Oxygen Species/*metabolism
+MH  - Salicylic Acid/metabolism/pharmacology
+MH  - Signal Transduction
+MH  - Stress, Physiological/*physiology
+MH  - Transcription Factors/genetics/metabolism
+MH  - Xylem/metabolism
+PMC - PMC7610290
+EDAT- 2020/09/18 06:00
+MHDA- 2021/06/03 06:00
+PMCR- 2020/09/15
+CRDT- 2020/09/17 05:38
+PHST- 2020/06/11 00:00 [received]
+PHST- 2020/08/26 00:00 [revised]
+PHST- 2020/09/11 00:00 [accepted]
+PHST- 2020/09/18 06:00 [pubmed]
+PHST- 2021/06/03 06:00 [medline]
+PHST- 2020/09/17 05:38 [entrez]
+PHST- 2020/09/15 00:00 [pmc-release]
+AID - tpc.20.00453 [pii]
+AID - 202000453DR1 [pii]
+AID - 10.1105/tpc.20.00453 [doi]
+PST - ppublish
+SO  - Plant Cell. 2020 Nov;32(11):3425-3435. doi: 10.1105/tpc.20.00453. Epub 2020 Sep 
+      15.

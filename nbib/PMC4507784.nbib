@@ -1,0 +1,124 @@
+PMID- 26136267
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160524
+LR  - 20220410
+IS  - 1460-2431 (Electronic)
+IS  - 0022-0957 (Print)
+IS  - 0022-0957 (Linking)
+VI  - 66
+IP  - 15
+DP  - 2015 Aug
+TI  - Brassinazole resistant 1 (BZR1)-dependent brassinosteroid signalling pathway 
+      leads to ectopic activation of quiescent cell division and suppresses columella 
+      stem cell differentiation.
+PG  - 4835-49
+LID - 10.1093/jxb/erv316 [doi]
+AB  - Previous publications have shown that BRI1 EMS suppressor 1 (BES1), a positive 
+      regulator of the brassinosteroid (BR) signalling pathway, enhances cell divisions 
+      in the quiescent centre (QC) and stimulates columella stem cell differentiation. 
+      Here, it is demonstrated that BZR1, a BES1 homologue, also promotes cell 
+      divisions in the QC, but it suppresses columella stem cell differentiation, 
+      opposite to the action of BES1. In addition, BR and its BZR1-mediated signalling 
+      pathway are shown to alter the expression/subcellular distribution of pin-formed 
+      (PINs), which may result in changes in auxin movement. BR promotes intense 
+      nuclear accumulation of BZR1 in the root tip area, and the binding of BZR1 to the 
+      promoters of several root development-regulating genes, modulating their 
+      expression in the root stem cell niche area. These BZR1-mediated signalling 
+      cascades may account for both the ectopic activation of QC cell divisions as well 
+      as the suppression of the columella stem cell differentiation. They could also 
+      inhibit auxin-dependent distal stem cell differentiation by antagonizing the 
+      auxin/WOX5-dependent pathway. In conclusion, BZR1-/BES1-mediated BR signalling 
+      pathways show differential effects on the maintenance of root apical meristem 
+      activities: they stimulate ectopic QC division while they show opposite effects 
+      on the differentiation of distal columella stem cells in a BR concentration- and 
+      BZR1-/BES1-dependent manner.
+CI  - (c) The Author 2015. Published by Oxford University Press on behalf of the Society 
+      for Experimental Biology.
+FAU - Lee, Hak-Soo
+AU  - Lee HS
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea.
+FAU - Kim, Yoon
+AU  - Kim Y
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea.
+FAU - Pham, Giang
+AU  - Pham G
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea.
+FAU - Kim, Ju Won
+AU  - Kim JW
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea.
+FAU - Song, Ji-Hye
+AU  - Song JH
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea.
+FAU - Lee, Yew
+AU  - Lee Y
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea Department of Life Science, Hanyang University, Seoul, 133-791, 
+      Republic of Korea.
+FAU - Hwang, Yong-Sic
+AU  - Hwang YS
+AD  - Department of Bioscience and Biotechnology, Konkuk University, Seoul 143-701, 
+      Republic of Korea.
+FAU - Roux, Stanley J
+AU  - Roux SJ
+AD  - Department of Molecular Biosciences, University of Texas, Austin, TX 78712, USA.
+FAU - Kim, Soo-Hwan
+AU  - Kim SH
+AD  - Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, 
+      Republic of Korea soohwan@yonsei.ac.kr.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20150701
+PL  - England
+TA  - J Exp Bot
+JT  - Journal of experimental botany
+JID - 9882906
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (BZR1 protein, Arabidopsis)
+RN  - 0 (Brassinosteroids)
+RN  - 0 (DNA-Binding Proteins)
+RN  - 0 (Indoleacetic Acids)
+RN  - 0 (Nuclear Proteins)
+RN  - 0 (Plant Growth Regulators)
+RN  - 0 (Triazoles)
+RN  - N9XRW3TF90 (brassinazole)
+SB  - IM
+MH  - Arabidopsis/*genetics/*growth & development/metabolism
+MH  - Arabidopsis Proteins/*genetics/metabolism
+MH  - Brassinosteroids/metabolism
+MH  - DNA-Binding Proteins
+MH  - Down-Regulation
+MH  - *Gene Expression Regulation, Plant
+MH  - Indoleacetic Acids/metabolism
+MH  - Nuclear Proteins/*genetics/metabolism
+MH  - Plant Growth Regulators/metabolism
+MH  - Plant Roots/metabolism
+MH  - Triazoles/*pharmacology
+PMC - PMC4507784
+OTO - NOTNLM
+OT  - Auxin
+OT  - BZR1
+OT  - PINs
+OT  - brassinosteroid
+OT  - columella stem cell
+OT  - quiescent centre (QC)
+OT  - root apical meristem
+OT  - root development.
+EDAT- 2015/07/03 06:00
+MHDA- 2016/05/25 06:00
+PMCR- 2015/07/01
+CRDT- 2015/07/03 06:00
+PHST- 2015/07/03 06:00 [entrez]
+PHST- 2015/07/03 06:00 [pubmed]
+PHST- 2016/05/25 06:00 [medline]
+PHST- 2015/07/01 00:00 [pmc-release]
+AID - erv316 [pii]
+AID - 10.1093/jxb/erv316 [doi]
+PST - ppublish
+SO  - J Exp Bot. 2015 Aug;66(15):4835-49. doi: 10.1093/jxb/erv316. Epub 2015 Jul 1.

@@ -1,0 +1,83 @@
+PMID- 35282036
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230304
+IS  - 1932-1058 (Print)
+IS  - 1932-1058 (Electronic)
+IS  - 1932-1058 (Linking)
+VI  - 16
+IP  - 2
+DP  - 2022 Mar
+TI  - The interaction of vortical flows with red cells in venous valve mimics.
+PG  - 024103
+LID - 10.1063/5.0078337 [doi]
+LID - 024103
+AB  - The motion of cells orthogonal to the direction of main flow is of importance in 
+      natural and engineered systems. The lateral movement of red blood cells (RBCs) 
+      distal to sudden expansion is considered to influence the formation and 
+      progression of thrombosis in venous valves, aortic aneurysms, and 
+      blood-circulating devices and is also a determining parameter for cell separation 
+      applications in flow-focusing microfluidic devices. Although it is known that the 
+      unique geometry of venous valves alters the blood flow patterns and cell 
+      distribution in venous valve sinuses, the interactions between fluid flow and 
+      RBCs have not been elucidated. Here, using a dilute cell suspension in an in 
+      vitro microfluidic model of a venous valve, we quantified the spatial 
+      distribution of RBCs by microscopy and image analysis, and using micro-particle 
+      image velocimetry and 3D computational fluid dynamics simulations, we analyzed 
+      the complex flow patterns. The results show that the local hematocrit in the 
+      valve pockets is spatially heterogeneous and is significantly different from the 
+      feed hematocrit. Above a threshold shear rate, the inertial separation of 
+      streamlines and lift forces contribute to an uneven distribution of RBCs in the 
+      vortices, the entrapment of RBCs in the vortices, and non-monotonic wall shear 
+      stresses in the valve pockets. Our experimental and computational 
+      characterization provides insights into the complex interactions between fluid 
+      flow, RBC distribution, and wall shear rates in venous valve mimics, which is of 
+      relevance to understanding the pathophysiology of thrombosis and improving cell 
+      separation efficiency.
+CI  - (c) 2022 Author(s).
+FAU - Sanchez, Zyrina Alura C
+AU  - Sanchez ZAC
+AUID- ORCID: 0000-0001-7682-4733
+AD  - Department of Chemical and Materials Engineering, San Jose State University, San 
+      Jose, California 95192, USA.
+FAU - Vijayananda, Vignesha
+AU  - Vijayananda V
+AUID- ORCID: 0000-0002-6820-8284
+AD  - Department of Chemical and Materials Engineering, San Jose State University, San 
+      Jose, California 95192, USA.
+FAU - Virassammy, Devin M
+AU  - Virassammy DM
+AD  - Department of Chemical and Materials Engineering, San Jose State University, San 
+      Jose, California 95192, USA.
+FAU - Rosenfeld, Liat
+AU  - Rosenfeld L
+AD  - Department of Chemical and Materials Engineering, San Jose State University, San 
+      Jose, California 95192, USA.
+FAU - Ramasubramanian, Anand K
+AU  - Ramasubramanian AK
+AUID- ORCID: 0000-0002-7057-8663
+AD  - Department of Chemical and Materials Engineering, San Jose State University, San 
+      Jose, California 95192, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20220303
+PL  - United States
+TA  - Biomicrofluidics
+JT  - Biomicrofluidics
+JID - 101293825
+PMC - PMC8896891
+EDAT- 2022/03/15 06:00
+MHDA- 2022/03/15 06:01
+PMCR- 2023/03/03
+CRDT- 2022/03/14 05:30
+PHST- 2021/11/12 00:00 [received]
+PHST- 2022/02/08 00:00 [accepted]
+PHST- 2022/03/14 05:30 [entrez]
+PHST- 2022/03/15 06:00 [pubmed]
+PHST- 2022/03/15 06:01 [medline]
+PHST- 2023/03/03 00:00 [pmc-release]
+AID - 5.0078337 [pii]
+AID - 10.1063/5.0078337 [doi]
+PST - epublish
+SO  - Biomicrofluidics. 2022 Mar 3;16(2):024103. doi: 10.1063/5.0078337. eCollection 
+      2022 Mar.

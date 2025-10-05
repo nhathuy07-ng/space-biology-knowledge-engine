@@ -1,0 +1,100 @@
+PMID- 34637435
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211123
+LR  - 20211123
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 16
+IP  - 10
+DP  - 2021
+TI  - RNAseq and RNA molecular barcoding reveal differential gene expression in 
+      cortical bone following hindlimb unloading in female mice.
+PG  - e0250715
+LID - 10.1371/journal.pone.0250715 [doi]
+LID - e0250715
+AB  - Disuse-induced bone loss is seen following spinal cord injury, prolonged bed 
+      rest, and exposure to microgravity. We performed whole transcriptomic profiling 
+      of cortical bone using RNA sequencing (RNAseq) and RNA molecular barcoding 
+      (NanoString) on a hindlimb unloading (HLU) mouse model to identify genes whose 
+      mRNA transcript abundances change in response to disuse. Eleven-week old female 
+      C57BL/6 mice were exposed to ambulatory loading or HLU for 7 days (n = 8/group). 
+      Total RNA from marrow-flushed femoral cortical bone was analyzed on HiSeq and 
+      NanoString platforms. The expression of several previously reported genes 
+      associated with Wnt signaling and metabolism was altered by HLU. Furthermore, the 
+      increased abundance of transcripts, such as Pfkfb3 and Mss51, after HLU imply 
+      these genes also have roles in the cortical bone's response to altered mechanical 
+      loading. Our study demonstrates that an unbiased approach to assess the whole 
+      transcriptomic profile of cortical bone can reveal previously unidentified 
+      mechanosensitive genes and may eventually lead to novel targets to prevent 
+      disuse-induced osteoporosis.
+FAU - Spatz, Jordan M
+AU  - Spatz JM
+AD  - Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center, 
+      Boston, Massachusetts, United States of America.
+AD  - University of California San Francisco School of Medicine, San Francisco, 
+      California, United States of America.
+AD  - Harvard Medical School, Boston, Massachusetts, United States of America.
+FAU - Ko, Frank C
+AU  - Ko FC
+AUID- ORCID: 0000-0001-7305-7946
+AD  - Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center, 
+      Boston, Massachusetts, United States of America.
+AD  - Harvard Medical School, Boston, Massachusetts, United States of America.
+FAU - Ayturk, Ugur M
+AU  - Ayturk UM
+AD  - Harvard Medical School, Boston, Massachusetts, United States of America.
+AD  - Boston Children's Hospital, Boston, Massachusetts, United States of America.
+FAU - Warman, Matthew L
+AU  - Warman ML
+AD  - Harvard Medical School, Boston, Massachusetts, United States of America.
+AD  - Boston Children's Hospital, Boston, Massachusetts, United States of America.
+FAU - Bouxsein, Mary L
+AU  - Bouxsein ML
+AD  - Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center, 
+      Boston, Massachusetts, United States of America.
+AD  - Harvard Medical School, Boston, Massachusetts, United States of America.
+LA  - eng
+GR  - R21 AR057522/AR/NIAMS NIH HHS/United States
+GR  - R01 AR053237/AR/NIAMS NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20211012
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 63231-63-0 (RNA)
+SB  - IM
+MH  - Animals
+MH  - Bone Density/genetics
+MH  - Cortical Bone/*physiology
+MH  - Female
+MH  - Femur/physiology
+MH  - Gene Expression/*genetics
+MH  - Hindlimb Suspension/physiology
+MH  - Mice
+MH  - Mice, Inbred C57BL
+MH  - Osteoporosis/genetics
+MH  - RNA/*genetics
+MH  - Sequence Analysis, RNA/methods
+MH  - Weightlessness
+MH  - X-Ray Microtomography/methods
+PMC - PMC8509868
+COIS- No authors have competing interests.
+EDAT- 2021/10/13 06:00
+MHDA- 2021/11/24 06:00
+PMCR- 2021/10/12
+CRDT- 2021/10/12 17:18
+PHST- 2021/01/06 00:00 [received]
+PHST- 2021/04/12 00:00 [accepted]
+PHST- 2021/10/12 17:18 [entrez]
+PHST- 2021/10/13 06:00 [pubmed]
+PHST- 2021/11/24 06:00 [medline]
+PHST- 2021/10/12 00:00 [pmc-release]
+AID - PONE-D-21-00486 [pii]
+AID - 10.1371/journal.pone.0250715 [doi]
+PST - epublish
+SO  - PLoS One. 2021 Oct 12;16(10):e0250715. doi: 10.1371/journal.pone.0250715. 
+      eCollection 2021.

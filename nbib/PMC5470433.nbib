@@ -1,0 +1,70 @@
+PMID- 28649584
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20200930
+IS  - 2352-3409 (Print)
+IS  - 2352-3409 (Electronic)
+IS  - 2352-3409 (Linking)
+VI  - 13
+DP  - 2017 Aug
+TI  - Data for characterization of SALK_084889, a T-DNA insertion line of Arabidopsis 
+      thaliana.
+PG  - 253-258
+LID - 10.1016/j.dib.2017.05.047 [doi]
+AB  - In this article we report the identification of T-DNA (transfer DNA) insertion 
+      sites within two different gene regions in the genome of an Arabidopsis mutant 
+      line, SALK_084889. The T-DNA positions are in the 3' UTR (untranslated region) of 
+      DREB2A (Dehydration-responsive element-binding protein 2A) (AT5G05410) and 
+      promoter of LOX1 (Lipoxygenase 1) (AT1G55020) as determined by DNA-PCR and sanger 
+      sequencing. The expression levels of DREB2A and LOX1 were also analyzed using 
+      quantitative realtime PCR (qPCR) in SALK_084889 and wild type Arabidopsis (Col, 
+      Columbia). Further, the comparison of drought and heat tolerance between Col and 
+      SALK_084889 were conducted by stress treatments. The present data indicate that 
+      in SALK_084889, the expression of DREB2A is not downregulated under normal growth 
+      conditions but can be affected only in roots under drought treatment, while LOX1 
+      is significantly downregulated in both roots and shoots under all tested 
+      conditions. These data are original and have not been published elsewhere.
+FAU - Zhou, Mingqi
+AU  - Zhou M
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, United States.
+FAU - Paul, Anna-Lisa
+AU  - Paul AL
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, United States.
+FAU - Ferl, Robert J
+AU  - Ferl RJ
+AD  - Department of Horticultural Sciences, Program in Plant Molecular and Cellular 
+      Biology, University of Florida, Gainesville, FL 32611, United States.
+AD  - Interdisciplinary Center for Biotechnology Research, University of Florida, 
+      Gainesville, FL 32610, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20170531
+PL  - Netherlands
+TA  - Data Brief
+JT  - Data in brief
+JID - 101654995
+PMC - PMC5470433
+OTO - NOTNLM
+OT  - Arabidopsis
+OT  - DREB2A
+OT  - LOX1
+OT  - SALK_084889
+OT  - T-DNA
+EDAT- 2017/06/27 06:00
+MHDA- 2017/06/27 06:01
+PMCR- 2017/05/31
+CRDT- 2017/06/27 06:00
+PHST- 2017/04/26 00:00 [received]
+PHST- 2017/05/14 00:00 [revised]
+PHST- 2017/05/22 00:00 [accepted]
+PHST- 2017/06/27 06:00 [entrez]
+PHST- 2017/06/27 06:00 [pubmed]
+PHST- 2017/06/27 06:01 [medline]
+PHST- 2017/05/31 00:00 [pmc-release]
+AID - S2352-3409(17)30238-X [pii]
+AID - 10.1016/j.dib.2017.05.047 [doi]
+PST - epublish
+SO  - Data Brief. 2017 May 31;13:253-258. doi: 10.1016/j.dib.2017.05.047. eCollection 
+      2017 Aug.

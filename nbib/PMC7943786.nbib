@@ -1,0 +1,159 @@
+PMID- 33750813
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20230129
+IS  - 2373-8065 (Print)
+IS  - 2373-8065 (Electronic)
+IS  - 2373-8065 (Linking)
+VI  - 7
+IP  - 1
+DP  - 2021 Mar 9
+TI  - Evaluating the effect of spaceflight on the host-pathogen interaction between 
+      human intestinal epithelial cells and Salmonella Typhimurium.
+PG  - 9
+LID - 10.1038/s41526-021-00136-w [doi]
+LID - 9
+AB  - Spaceflight uniquely alters the physiology of both human cells and microbial 
+      pathogens, stimulating cellular and molecular changes directly relevant to 
+      infectious disease. However, the influence of this environment on host-pathogen 
+      interactions remains poorly understood. Here we report our results from the 
+      STL-IMMUNE study flown aboard Space Shuttle mission STS-131, which investigated 
+      multi-omic responses (transcriptomic, proteomic) of human intestinal epithelial 
+      cells to infection with Salmonella Typhimurium when both host and pathogen were 
+      simultaneously exposed to spaceflight. To our knowledge, this was the first 
+      in-flight infection and dual RNA-seq analysis using human cells.
+FAU - Barrila, Jennifer
+AU  - Barrila J
+AUID- ORCID: 0000-0002-6597-3001
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Arizona State 
+      University, Tempe, AZ, USA.
+AD  - Biodesign Center for Infectious Diseases and Vaccinology, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Sarker, Shameema F
+AU  - Sarker SF
+AD  - Biodesign Center for Infectious Diseases and Vaccinology, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Hansmeier, Nicole
+AU  - Hansmeier N
+AD  - Swette Center for Environmental Biotechnology, The Biodesign Institute, Arizona 
+      State University, Tempe, AZ, USA.
+AD  - Luther College at University of Regina, Department of Biology, Regina, 
+      Saskatchewan, Canada.
+FAU - Yang, Shanshan
+AU  - Yang S
+AD  - Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Buss, Kristina
+AU  - Buss K
+AD  - Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Briones, Natalia
+AU  - Briones N
+AD  - Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State 
+      University, Tempe, AZ, USA.
+AD  - Integrated Cancer Genomics Division, The Translational Genomics Research 
+      Institute, Phoenix, AZ, USA.
+FAU - Park, Jin
+AU  - Park J
+AD  - Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Davis, Richard R
+AU  - Davis RR
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Arizona State 
+      University, Tempe, AZ, USA.
+AD  - Biodesign Center for Infectious Diseases and Vaccinology, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Forsyth, Rebecca J
+AU  - Forsyth RJ
+AD  - Biodesign Center for Infectious Diseases and Vaccinology, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Ott, C Mark
+AU  - Ott CM
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX, USA.
+FAU - Sato, Kevin
+AU  - Sato K
+AD  - NASA Ames Research Center, Mountain View, CA, USA.
+FAU - Kosnik, Cristine
+AU  - Kosnik C
+AD  - Tissue Genesis, Inc, Honolulu, HI, USA.
+FAU - Yang, Anthony
+AU  - Yang A
+AD  - Tissue Genesis, Inc, Honolulu, HI, USA.
+FAU - Shimoda, Cheryl
+AU  - Shimoda C
+AD  - Tissue Genesis, Inc, Honolulu, HI, USA.
+FAU - Rayl, Nicole
+AU  - Rayl N
+AD  - NASA Ames Research Center, Mountain View, CA, USA.
+AD  - NASA Headquarters, Washington, D.C., USA.
+FAU - Ly, Diana
+AU  - Ly D
+AD  - NASA Ames Research Center, Mountain View, CA, USA.
+FAU - Landenberger, Aaron
+AU  - Landenberger A
+AD  - DoD Space Test Program, Houston, TX, USA.
+FAU - Wilson, Stephanie D
+AU  - Wilson SD
+AD  - Astronaut Office, NASA Johnson Space Center, Houston, TX, USA.
+FAU - Yamazaki, Naoko
+AU  - Yamazaki N
+AD  - Space Biomedical Research Office, Human Space Technology and Astronauts 
+      Department, Japan Aerospace Exploration Agency (JAXA), Tokyo, Japan.
+FAU - Steel, Jason
+AU  - Steel J
+AD  - Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Montano, Camila
+AU  - Montano C
+AD  - Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State 
+      University, Tempe, AZ, USA.
+FAU - Halden, Rolf U
+AU  - Halden RU
+AD  - Biodesign Center for Environmental Health Engineering, School of Sustainable 
+      Engineering and the Built Environment, Arizona State University, Tempe, AZ, USA.
+FAU - Cannon, Tom
+AU  - Cannon T
+AD  - Tissue Genesis, Inc, Honolulu, HI, USA.
+FAU - Castro-Wallace, Sarah L
+AU  - Castro-Wallace SL
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, TX, USA.
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+AUID- ORCID: 0000-0002-9804-9739
+AD  - Biodesign Center for Fundamental and Applied Microbiomics, Arizona State 
+      University, Tempe, AZ, USA. Cheryl.Nickerson@asu.edu.
+AD  - Biodesign Center for Infectious Diseases and Vaccinology, Arizona State 
+      University, Tempe, AZ, USA. Cheryl.Nickerson@asu.edu.
+AD  - School of Life Sciences, Arizona State University, Tempe, AZ, USA. 
+      Cheryl.Nickerson@asu.edu.
+LA  - eng
+GR  - NNX09AH40G/NASA | Ames Research Center/
+GR  - NNX09AH40G/NASA | Ames Research Center/
+GR  - 80NSSC18K1478/NASA | Kennedy Space Center (KSC, Inc.)/
+GR  - 80NSSC18K1478/NASA | Kennedy Space Center (KSC, Inc.)/
+PT  - Journal Article
+DEP - 20210309
+PL  - United States
+TA  - NPJ Microgravity
+JT  - NPJ microgravity
+JID - 101703605
+PMC - PMC7943786
+COIS- C.A.N is the Editor-in-Chief for npj Microgravity, C.M.O is Deputy Editor, J.B. 
+      is an Associate Editor and K.S. is on the Editorial board.
+EDAT- 2021/03/23 06:00
+MHDA- 2021/03/23 06:01
+PMCR- 2021/03/09
+CRDT- 2021/03/22 18:39
+PHST- 2020/08/27 00:00 [received]
+PHST- 2021/02/03 00:00 [accepted]
+PHST- 2021/03/22 18:39 [entrez]
+PHST- 2021/03/23 06:00 [pubmed]
+PHST- 2021/03/23 06:01 [medline]
+PHST- 2021/03/09 00:00 [pmc-release]
+AID - 10.1038/s41526-021-00136-w [pii]
+AID - 136 [pii]
+AID - 10.1038/s41526-021-00136-w [doi]
+PST - epublish
+SO  - NPJ Microgravity. 2021 Mar 9;7(1):9. doi: 10.1038/s41526-021-00136-w.

@@ -1,0 +1,112 @@
+PMID- 34381960
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240903
+IS  - 2516-0230 (Electronic)
+IS  - 2516-0230 (Linking)
+VI  - 3
+IP  - 6
+DP  - 2021 Mar 21
+TI  - The rapid diagnosis and effective inhibition of coronavirus using spike antibody 
+      attached gold nanoparticles.
+PG  - 1588-1596
+LID - 10.1039/d0na01007c [doi]
+AB  - Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), the cause of the 
+      coronavirus disease that began in 2019 (COVID-19), has been responsible for 1.4 
+      million deaths worldwide as of 13 November 2020. Because at the time of writing 
+      no vaccine is yet available, a rapid diagnostic assay is very urgently needed. 
+      Herein, we present the development of anti-spike antibody attached gold 
+      nanoparticles for the rapid diagnosis of specific COVID-19 viral antigen or virus 
+      via a simple colorimetric change observation within a 5 minute time period. For 
+      rapid and highly sensitive identification, surface enhanced Raman spectroscopy 
+      (SERS) was employed using 4-aminothiophenol as a reporter molecule, which is 
+      attached to the gold nanoparticle via an Au-S bond. In the presence of COVID-19 
+      antigen or virus particles, owing to the antigen-antibody interaction, the gold 
+      nanoparticles undergo aggregation, changing color from pink to blue, which allows 
+      for the determination of the presence of antigen or virus very rapidly by the 
+      naked eye, even at concentrations of 1 nanogram (ng) per mL for COVID-19 antigen 
+      and 1000 virus particles per mL for SARS-CoV-2 spike protein pseudotyped 
+      baculovirus. Importantly, the aggregated gold nanoparticles form "hot spots" to 
+      provide very strong SERS signal enhancement from anti-spike antibody and 
+      4-aminothiophenol attached gold nanoparticles via light-matter interactions. 
+      Finite-difference time-domain (FDTD) simulation data indicate a 
+      4-orders-of-magnitude Raman enhancement in "hot spot" positions when gold 
+      nanoparticles form aggregates. Using a portable Raman analyzer, our reported data 
+      demonstrate that our antibody and 4-aminothiophenol attached gold 
+      nanoparticle-based SERS probe has the capability to detect COVID-19 antigen even 
+      at a concentration of 4 picograms (pg) per mL and virus at a concentration of 18 
+      virus particles per mL within a 5 minute time period. Using HEK293T cells, which 
+      express angiotensin-converting enzyme 2 (ACE2), by which SARS-CoV-2 enters human 
+      cells, we show that anti-spike antibody attached gold nanoparticles have the 
+      capability to inhibit infection by the virus. Our reported data show that 
+      antibody attached gold nanoparticles bind to SARS-CoV-2 spike protein, thereby 
+      inhibiting the virus from binding to cell receptors, which stops virus infection 
+      and spread. It also has the capability to destroy the lipid membrane of the 
+      virus.
+CI  - This journal is (c) The Royal Society of Chemistry.
+FAU - Pramanik, Avijit
+AU  - Pramanik A
+AD  - Department of Chemistry and Biochemistry, Jackson State University Jackson MS 
+      39217 USA paresh.c.ray@jsums.edu.
+FAU - Gao, Ye
+AU  - Gao Y
+AUID- ORCID: 0000-0002-0943-2358
+AD  - Department of Chemistry and Biochemistry, Jackson State University Jackson MS 
+      39217 USA paresh.c.ray@jsums.edu.
+FAU - Patibandla, Shamily
+AU  - Patibandla S
+AD  - Department of Chemistry and Biochemistry, Jackson State University Jackson MS 
+      39217 USA paresh.c.ray@jsums.edu.
+FAU - Mitra, Dipanwita
+AU  - Mitra D
+AUID- ORCID: 0000-0002-4413-0195
+AD  - Department: Microbiology and Immunology, University of Mississippi Medical Center 
+      Jackson MS 39216 USA.
+FAU - McCandless, Martin G
+AU  - McCandless MG
+AUID- ORCID: 0000-0002-9068-8683
+AD  - Department: Microbiology and Immunology, University of Mississippi Medical Center 
+      Jackson MS 39216 USA.
+FAU - Fassero, Lauren A
+AU  - Fassero LA
+AD  - Department: Microbiology and Immunology, University of Mississippi Medical Center 
+      Jackson MS 39216 USA.
+FAU - Gates, Kalein
+AU  - Gates K
+AD  - Department of Chemistry and Biochemistry, Jackson State University Jackson MS 
+      39217 USA paresh.c.ray@jsums.edu.
+FAU - Tandon, Ritesh
+AU  - Tandon R
+AUID- ORCID: 0000-0001-8996-8840
+AD  - Department: Microbiology and Immunology, University of Mississippi Medical Center 
+      Jackson MS 39216 USA.
+FAU - Chandra Ray, Paresh
+AU  - Chandra Ray P
+AUID- ORCID: 0000-0001-5398-9930
+AD  - Department of Chemistry and Biochemistry, Jackson State University Jackson MS 
+      39217 USA paresh.c.ray@jsums.edu.
+LA  - eng
+GR  - U54 MD015929/MD/NIMHD NIH HHS/United States
+PT  - Journal Article
+DEP - 20210118
+PL  - England
+TA  - Nanoscale Adv
+JT  - Nanoscale advances
+JID - 101738708
+PMC - PMC8323809
+COIS- There are no conflicts of interest to declare.
+EDAT- 2021/08/13 06:00
+MHDA- 2021/08/13 06:01
+PMCR- 2021/01/18
+CRDT- 2021/08/12 06:39
+PHST- 2020/12/01 00:00 [received]
+PHST- 2021/01/18 00:00 [accepted]
+PHST- 2021/08/12 06:39 [entrez]
+PHST- 2021/08/13 06:00 [pubmed]
+PHST- 2021/08/13 06:01 [medline]
+PHST- 2021/01/18 00:00 [pmc-release]
+AID - d0na01007c [pii]
+AID - 10.1039/d0na01007c [doi]
+PST - epublish
+SO  - Nanoscale Adv. 2021 Jan 18;3(6):1588-1596. doi: 10.1039/d0na01007c. eCollection 
+      2021 Mar 21.

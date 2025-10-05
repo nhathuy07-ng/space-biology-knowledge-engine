@@ -1,0 +1,116 @@
+PMID- 26276131
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20160527
+LR  - 20181113
+IS  - 1530-6860 (Electronic)
+IS  - 0892-6638 (Print)
+IS  - 0892-6638 (Linking)
+VI  - 29
+IP  - 12
+DP  - 2015 Dec
+TI  - Spaceflight alters expression of microRNA during T-cell activation.
+PG  - 4893-900
+LID - 10.1096/fj.15-277392 [doi]
+AB  - Altered immune function has been demonstrated in astronauts during spaceflights 
+      dating back to Apollo and Skylab; this could be a major barrier to long-term 
+      space exploration. We tested the hypothesis that spaceflight causes changes in 
+      microRNA (miRNA) expression. Human leukocytes were stimulated with mitogens on 
+      board the International Space Station using an onboard normal gravity control. 
+      Bioinformatics showed that miR-21 was significantly up-regulated 2-fold during 
+      early T-cell activation in normal gravity, and gene expression was suppressed 
+      under microgravity. This was confirmed using quantitative real-time PCR (n = 4). 
+      This is the first report that spaceflight regulates miRNA expression. Global 
+      microarray analysis showed significant (P < 0.05) suppression of 85 genes under 
+      microgravity conditions compared to normal gravity samples. EGR3, FASLG, BTG2, 
+      SPRY2, and TAGAP are biologically confirmed targets and are co-up-regulated with 
+      miR-21. These genes share common promoter regions with pre-mir-21; as the miR-21 
+      matures and accumulates, it most likely will inhibit translation of its target 
+      genes and limit the immune response. These data suggest that gravity regulates 
+      T-cell activation not only by transcription promotion but also by blocking 
+      translation via noncoding RNA mechanisms. Moreover, this study suggests that 
+      T-cell activation itself may induce a sequence of gene expressions that is 
+      self-limited by miR-21.
+CI  - (c) FASEB.
+FAU - Hughes-Fulford, Millie
+AU  - Hughes-Fulford M
+AD  - *Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San 
+      Francisco Department of Veterans Affairs Medical Center, San Francisco, 
+      California, USA; and Northern California Institute for Research and Education, 
+      Department of Medicine, and Department of Surgery, University of California, San 
+      Francisco, California, USA milliehf@gmail.com.
+FAU - Chang, Tammy T
+AU  - Chang TT
+AD  - *Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San 
+      Francisco Department of Veterans Affairs Medical Center, San Francisco, 
+      California, USA; and Northern California Institute for Research and Education, 
+      Department of Medicine, and Department of Surgery, University of California, San 
+      Francisco, California, USA.
+FAU - Martinez, Emily M
+AU  - Martinez EM
+AD  - *Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San 
+      Francisco Department of Veterans Affairs Medical Center, San Francisco, 
+      California, USA; and Northern California Institute for Research and Education, 
+      Department of Medicine, and Department of Surgery, University of California, San 
+      Francisco, California, USA.
+FAU - Li, Chai-Fei
+AU  - Li CF
+AD  - *Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San 
+      Francisco Department of Veterans Affairs Medical Center, San Francisco, 
+      California, USA; and Northern California Institute for Research and Education, 
+      Department of Medicine, and Department of Surgery, University of California, San 
+      Francisco, California, USA.
+LA  - eng
+GR  - K08 DK093708/DK/NIDDK NIH HHS/United States
+GR  - P30 DK026743/DK/NIDDK NIH HHS/United States
+GR  - UH3 AG037628/AG/NIA NIH HHS/United States
+GR  - 5UH3AG037628/AG/NIA NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, U.S. Gov't, P.H.S.
+DEP - 20150814
+PL  - United States
+TA  - FASEB J
+JT  - FASEB journal : official publication of the Federation of American Societies for 
+      Experimental Biology
+JID - 8804484
+RN  - 0 (3' Untranslated Regions)
+RN  - 0 (MIRN21 microRNA, human)
+RN  - 0 (MicroRNAs)
+RN  - 0 (Transcription Factors)
+SB  - IM
+MH  - 3' Untranslated Regions
+MH  - Adult
+MH  - *Gene Expression Regulation
+MH  - Humans
+MH  - *Lymphocyte Activation
+MH  - MicroRNAs/*genetics
+MH  - Middle Aged
+MH  - Oligonucleotide Array Sequence Analysis
+MH  - Promoter Regions, Genetic
+MH  - *Space Flight
+MH  - T-Lymphocytes/*immunology
+MH  - Transcription Factors/metabolism
+MH  - Weightlessness
+MH  - Young Adult
+PMC - PMC4653058
+OTO - NOTNLM
+OT  - epigenetics
+OT  - gene expression
+OT  - immune response
+OT  - microgravity
+EDAT- 2015/08/16 06:00
+MHDA- 2016/05/28 06:00
+PMCR- 2016/12/01
+CRDT- 2015/08/16 06:00
+PHST- 2015/06/11 00:00 [received]
+PHST- 2015/07/27 00:00 [accepted]
+PHST- 2015/08/16 06:00 [entrez]
+PHST- 2015/08/16 06:00 [pubmed]
+PHST- 2016/05/28 06:00 [medline]
+PHST- 2016/12/01 00:00 [pmc-release]
+AID - fj.15-277392 [pii]
+AID - FJ_277392 [pii]
+AID - 10.1096/fj.15-277392 [doi]
+PST - ppublish
+SO  - FASEB J. 2015 Dec;29(12):4893-900. doi: 10.1096/fj.15-277392. Epub 2015 Aug 14.

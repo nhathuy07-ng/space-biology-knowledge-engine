@@ -1,0 +1,142 @@
+PMID- 30181350
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20190412
+LR  - 20190611
+IS  - 1098-5522 (Electronic)
+IS  - 0019-9567 (Print)
+IS  - 0019-9567 (Linking)
+VI  - 86
+IP  - 11
+DP  - 2018 Nov
+TI  - Modeling Host-Pathogen Interactions in the Context of the Microenvironment: 
+      Three-Dimensional Cell Culture Comes of Age.
+LID - 10.1128/IAI.00282-18 [doi]
+LID - e00282-18
+AB  - Tissues and organs provide the structural and biochemical landscapes upon which 
+      microbial pathogens and commensals function to regulate health and disease. While 
+      flat two-dimensional (2-D) monolayers composed of a single cell type have 
+      provided important insight into understanding host-pathogen interactions and 
+      infectious disease mechanisms, these reductionist models lack many essential 
+      features present in the native host microenvironment that are known to regulate 
+      infection, including three-dimensional (3-D) architecture, multicellular 
+      complexity, commensal microbiota, gas exchange and nutrient gradients, and 
+      physiologically relevant biomechanical forces (e.g., fluid shear, stretch, 
+      compression). A major challenge in tissue engineering for infectious disease 
+      research is recreating this dynamic 3-D microenvironment (biological, chemical, 
+      and physical/mechanical) to more accurately model the initiation and progression 
+      of host-pathogen interactions in the laboratory. Here we review selected 3-D 
+      models of human intestinal mucosa, which represent a major portal of entry for 
+      infectious pathogens and an important niche for commensal microbiota. We 
+      highlight seminal studies that have used these models to interrogate 
+      host-pathogen interactions and infectious disease mechanisms, and we present this 
+      literature in the appropriate historical context. Models discussed include 3-D 
+      organotypic cultures engineered in the rotating wall vessel (RWV) bioreactor, 
+      extracellular matrix (ECM)-embedded/organoid models, and organ-on-a-chip (OAC) 
+      models. Collectively, these technologies provide a more physiologically relevant 
+      and predictive framework for investigating infectious disease mechanisms and 
+      antimicrobial therapies at the intersection of the host, microbe, and their local 
+      microenvironments.
+FAU - Barrila, Jennifer
+AU  - Barrila J
+AUID- ORCID: 0000-0002-6597-3001
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Crabbe, Aurelie
+AU  - Crabbe A
+AUID- ORCID: 0000-0003-3084-4418
+AD  - Laboratory of Pharmaceutical Microbiology, Ghent University, Ghent, Belgium.
+FAU - Yang, Jiseon
+AU  - Yang J
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Franco, Karla
+AU  - Franco K
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Nydam, Seth D
+AU  - Nydam SD
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Forsyth, Rebecca J
+AU  - Forsyth RJ
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Davis, Richard R
+AU  - Davis RR
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Gangaraju, Sandhya
+AU  - Gangaraju S
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA.
+FAU - Ott, C Mark
+AU  - Ott CM
+AD  - Biomedical Research and Environmental Sciences Division, NASA Johnson Space 
+      Center, Houston, Texas, USA.
+FAU - Coyne, Carolyn B
+AU  - Coyne CB
+AUID- ORCID: 0000-0002-1884-6309
+AD  - Department of Pediatrics, University of Pittsburgh, Pittsburgh, Pennsylvania, 
+      USA.
+FAU - Bissell, Mina J
+AU  - Bissell MJ
+AD  - Division Biological Systems and Engineering, Lawrence Berkeley National 
+      Laboratory, Berkeley, California, USA.
+FAU - Nickerson, Cheryl A
+AU  - Nickerson CA
+AUID- ORCID: 0000-0002-9804-9739
+AD  - Center for Immunotherapy, Vaccines and Virotherapy, The Biodesign Institute, 
+      Arizona State University, Tempe, Arizona, USA Cheryl.Nickerson@asu.edu.
+AD  - School of Life Sciences, Arizona State University, Tempe, Arizona, USA.
+LA  - eng
+GR  - R01 AI081759/AI/NIAID NIH HHS/United States
+GR  - R01 CA064786/CA/NCI NIH HHS/United States
+GR  - R25 GM099650/GM/NIGMS NIH HHS/United States
+PT  - Historical Article
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Review
+DEP - 20181025
+PL  - United States
+TA  - Infect Immun
+JT  - Infection and immunity
+JID - 0246127
+SB  - IM
+MH  - *Cellular Microenvironment
+MH  - History, 20th Century
+MH  - History, 21st Century
+MH  - *Host-Pathogen Interactions
+MH  - Humans
+MH  - Intestinal Mucosa/*physiology
+MH  - Models, Biological
+MH  - Organ Culture Techniques/history/*methods
+MH  - *Organoids
+MH  - Tissue Engineering/history/*methods
+PMC - PMC6204695
+OTO - NOTNLM
+OT  - 3-D
+OT  - 3D
+OT  - RWV
+OT  - gut-on-a-chip
+OT  - host-microbe interaction
+OT  - host-pathogen interactions
+OT  - mechanotransduction
+OT  - organ-on-a-chip
+OT  - organoid
+OT  - rotating wall vessel
+EDAT- 2018/09/06 06:00
+MHDA- 2019/04/13 06:00
+PMCR- 2018/10/25
+CRDT- 2018/09/06 06:00
+PHST- 2018/09/06 06:00 [pubmed]
+PHST- 2019/04/13 06:00 [medline]
+PHST- 2018/09/06 06:00 [entrez]
+PHST- 2018/10/25 00:00 [pmc-release]
+AID - IAI.00282-18 [pii]
+AID - 00282-18 [pii]
+AID - 10.1128/IAI.00282-18 [doi]
+PST - epublish
+SO  - Infect Immun. 2018 Oct 25;86(11):e00282-18. doi: 10.1128/IAI.00282-18. Print 2018 
+      Nov.

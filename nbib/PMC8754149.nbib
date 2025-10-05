@@ -1,0 +1,132 @@
+PMID- 35019675
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20220314
+LR  - 20231023
+IS  - 2165-0497 (Electronic)
+IS  - 2165-0497 (Linking)
+VI  - 10
+IP  - 1
+DP  - 2022 Feb 23
+TI  - Genomic Characterization of Potential Plant Growth-Promoting Features of 
+      Sphingomonas Strains Isolated from the International Space Station.
+PG  - e0199421
+LID - 10.1128/spectrum.01994-21 [doi]
+LID - e01994-21
+AB  - In an ongoing microbial tracking investigation of the International Space Station 
+      (ISS), several Sphingomonas strains were isolated. Based on the 16S rRNA gene 
+      sequence, phylogenetic analysis identified the ISS strains as Sphingomonas 
+      sanguinis (n = 2) and one strain isolated from the Kennedy Space Center cleanroom 
+      (used to assemble various Mars mission spacecraft components) as Sphingomonas 
+      paucimobilis. Metagenomic sequence analyses of different ISS locations identified 
+      23 Sphingomonas species. An abundance of shotgun metagenomic reads were detected 
+      for S. sanguinis in the location from where the ISS strains were isolated. A 
+      complete metagenome-assembled genome was generated from the shotgun reads 
+      metagenome, and its comparison with the whole-genome sequences (WGS) of the ISS 
+      S. sanguinis isolates revealed that they were highly similar. In addition to the 
+      phylogeny, the WGS of these Sphingomonas strains were compared with the WGS of 
+      the type strains to elucidate genes that can potentially aid in plant growth 
+      promotion. Furthermore, the WGS comparison of these strains with the 
+      well-characterized Sphingomonas sp. LK11, an arid desert strain, identified 
+      several genes responsible for the production of phytohormones and for stress 
+      tolerance. Production of one of the phytohormones, indole-3-acetic acid, was 
+      further confirmed in the ISS strains using liquid chromatography-mass 
+      spectrometry. Pathways associated with phosphate uptake, metabolism, and 
+      solubilization in soil were conserved across all the S. sanguinis and S. 
+      paucimobilis strains tested. Furthermore, genes thought to promote plant 
+      resistance to abiotic stress, including heat/cold shock response, heavy metal 
+      resistance, and oxidative and osmotic stress resistance, appear to be present in 
+      these space-related S. sanguinis and S. paucimobilis strains. Characterizing 
+      these biotechnologically important microorganisms found on the ISS and harnessing 
+      their key features will aid in the development of self-sustainable long-term 
+      space missions in the future. IMPORTANCESphingomonas is ubiquitous in nature, 
+      including the anthropogenically contaminated extreme environments. Members of the 
+      Sphingomonas genus have been identified as potential candidates for space 
+      biomining beyond earth. This study describes the isolation and identification of 
+      Sphingomonas members from the ISS, which are capable of producing the 
+      phytohormone indole-3-acetic acid. Microbial production of phytohormones will 
+      help future in situ studies, grow plants beyond low earth orbit, and establish 
+      self-sustainable life support systems. Beyond phytohormone production, stable 
+      genomic elements of abiotic stress resistance, heavy metal resistance, and 
+      oxidative and osmotic stress resistance were identified, rendering the ISS 
+      Sphingomonas isolate a strong candidate for biotechnology-related applications.
+FAU - Lombardino, Jonathan
+AU  - Lombardino J
+AD  - University of Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Bijlani, Swati
+AU  - Bijlani S
+AUID- ORCID: 0000-0002-1846-7878
+AD  - University of Southern Californiagrid.42505.36, Los Angeles, California, USA.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+FAU - Wood, Jason M
+AU  - Wood JM
+AUID- ORCID: 0000-0002-0847-4695
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+FAU - Barker, Richard
+AU  - Barker R
+AD  - University of Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Gilroy, Simon
+AU  - Gilroy S
+AD  - University of Wisconsin-Madison, Madison, Wisconsin, USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - University of Southern Californiagrid.42505.36, Los Angeles, California, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, California, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20220112
+PL  - United States
+TA  - Microbiol Spectr
+JT  - Microbiology spectrum
+JID - 101634614
+RN  - 0 (Indoleacetic Acids)
+RN  - 0 (Plant Growth Regulators)
+RN  - 0 (RNA, Ribosomal, 16S)
+RN  - 6U1S09C61L (indoleacetic acid)
+RN  - Sphingomonas paucimobilis
+RN  - Sphingomonas sanguinis
+SB  - IM
+MH  - *Genomics
+MH  - Indoleacetic Acids
+MH  - Metagenome
+MH  - Metagenomics
+MH  - Phylogeny
+MH  - Plant Development/genetics/*physiology
+MH  - Plant Growth Regulators/genetics
+MH  - RNA, Ribosomal, 16S
+MH  - Spacecraft
+MH  - Sphingomonas/classification/*genetics/*isolation & purification/*physiology
+MH  - Whole Genome Sequencing
+PMC - PMC8754149
+OTO - NOTNLM
+OT  - International Space Station
+OT  - Sphingomonas
+OT  - phytohormones
+OT  - plant growth promotion
+COIS- The authors declare no conflict of interest. Reference herein to any specific 
+      commercial product, process, or service by trade name, trademark, manufacturer, 
+      or otherwise does not constitute or imply its endorsement by the U.S. Government 
+      or the Jet Propulsion Laboratory, California Institute of Technology.
+EDAT- 2022/01/13 06:00
+MHDA- 2022/03/15 06:00
+PMCR- 2022/01/12
+CRDT- 2022/01/12 12:19
+PHST- 2022/01/13 06:00 [pubmed]
+PHST- 2022/03/15 06:00 [medline]
+PHST- 2022/01/12 12:19 [entrez]
+PHST- 2022/01/12 00:00 [pmc-release]
+AID - 01994-21 [pii]
+AID - spectrum.01994-21 [pii]
+AID - 10.1128/spectrum.01994-21 [doi]
+PST - ppublish
+SO  - Microbiol Spectr. 2022 Feb 23;10(1):e0199421. doi: 10.1128/spectrum.01994-21. 
+      Epub 2022 Jan 12.

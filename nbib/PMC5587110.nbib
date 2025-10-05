@@ -1,0 +1,234 @@
+PMID- 28877184
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171016
+LR  - 20191210
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 12
+IP  - 9
+DP  - 2017
+TI  - Microgravity validation of a novel system for RNA isolation and multiplex 
+      quantitative real time PCR analysis of gene expression on the International Space 
+      Station.
+PG  - e0183480
+LID - 10.1371/journal.pone.0183480 [doi]
+LID - e0183480
+AB  - The International Space Station (ISS) National Laboratory is dedicated to 
+      studying the effects of space on life and physical systems, and to developing new 
+      science and technologies for space exploration. A key aspect of achieving these 
+      goals is to operate the ISS National Lab more like an Earth-based laboratory, 
+      conducting complex end-to-end experimentation, not limited to simple microgravity 
+      exposure. Towards that end NASA developed a novel suite of molecular biology 
+      laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to 
+      operate in microgravity, and to process biological samples for real-time gene 
+      expression analysis on-orbit. This includes a novel fluidic RNA Sample 
+      Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, 
+      centrifuge, and a real-time PCR thermal cycler. Here we describe the results from 
+      the WetLab-2 validation experiments conducted in microgravity during ISS 
+      increment 47/SPX-8. Specifically, quantitative PCR was performed on a 
+      concentration series of DNA calibration standards, and Reverse 
+      Transcriptase-quantitative PCR was conducted on RNA extracted and purified 
+      on-orbit from frozen Escherichia coli and mouse liver tissue. Cycle threshold 
+      (Ct) values and PCR efficiencies obtained on-orbit from DNA standards were 
+      similar to Earth (1 g) controls. Also, on-orbit multiplex analysis of gene 
+      expression from bacterial cells and mammalian tissue RNA samples was successfully 
+      conducted in about 3 h, with data transmitted within 2 h of experiment 
+      completion. Thermal cycling in microgravity resulted in the trapping of gas 
+      bubbles inside septa cap assay tubes, causing small but measurable increases in 
+      Ct curve noise and variability. Bubble formation was successfully suppressed in a 
+      rapid follow-up on-orbit experiment using standard caps to pressurize PCR tubes 
+      and reduce gas release during heating cycles. The WetLab-2 facility now provides 
+      a novel operational on-orbit research capability for molecular biology and 
+      demonstrates the feasibility of more complex wet bench experiments in the ISS 
+      National Lab environment.
+FAU - Parra, Macarena
+AU  - Parra M
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+FAU - Jung, Jimmy
+AU  - Jung J
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - KBRWyle, Mountain View, California, United States of America.
+FAU - Boone, Travis D
+AU  - Boone TD
+AD  - Office of the Director, NASA Ames Research Center, Moffett Field, California, 
+      United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Tran, Luan
+AU  - Tran L
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - KBRWyle, Mountain View, California, United States of America.
+FAU - Blaber, Elizabeth A
+AU  - Blaber EA
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Universities Space Research Association, Mountain View, California, United States 
+      of America.
+FAU - Brown, Mark
+AU  - Brown M
+AD  - Applications Development, Claremont Biosolutions, Upland, California, United 
+      States of America.
+FAU - Chin, Matthew
+AU  - Chin M
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Chinn, Tori
+AU  - Chinn T
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Cohen, Jacob
+AU  - Cohen J
+AD  - Office of the Director, NASA Ames Research Center, Moffett Field, California, 
+      United States of America.
+FAU - Doebler, Robert
+AU  - Doebler R
+AD  - Applications Development, Claremont Biosolutions, Upland, California, United 
+      States of America.
+FAU - Hoang, Dzung
+AU  - Hoang D
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Hyde, Elizabeth
+AU  - Hyde E
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Lera, Matthew
+AU  - Lera M
+AD  - KBRWyle, Mountain View, California, United States of America.
+AD  - Flight Systems Implementation Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+FAU - Luzod, Louie T
+AU  - Luzod LT
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+FAU - Mallinson, Mark
+AU  - Mallinson M
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+FAU - Marcu, Oana
+AU  - Marcu O
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - KBRWyle, Mountain View, California, United States of America.
+FAU - Mohamedaly, Youssef
+AU  - Mohamedaly Y
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Ricco, Antonio J
+AU  - Ricco AJ
+AD  - Mission Design Division, NASA Ames Research Center, Moffett Field, California, 
+      United States of America.
+AD  - Stanford University, Palo Alto, California, United States of America.
+FAU - Rubins, Kathleen
+AU  - Rubins K
+AD  - NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of 
+      America.
+FAU - Sgarlato, Gregory D
+AU  - Sgarlato GD
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - KBRWyle, Mountain View, California, United States of America.
+FAU - Talavera, Rafael O
+AU  - Talavera RO
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Tong, Peter
+AU  - Tong P
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - Millenium Engineering & Integration Co, Mountain View, California, United States 
+      of America.
+FAU - Uribe, Eddie
+AU  - Uribe E
+AD  - Universities Space Research Association, Mountain View, California, United States 
+      of America.
+FAU - Williams, Jeffrey
+AU  - Williams J
+AD  - NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of 
+      America.
+FAU - Wu, Diana
+AU  - Wu D
+AD  - KBRWyle, Mountain View, California, United States of America.
+AD  - Mission Design Division, NASA Ames Research Center, Moffett Field, California, 
+      United States of America.
+FAU - Yousuf, Rukhsana
+AU  - Yousuf R
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+AD  - KBRWyle, Mountain View, California, United States of America.
+FAU - Richey, Charles S
+AU  - Richey CS
+AD  - Universities Space Research Association, Mountain View, California, United States 
+      of America.
+FAU - Schonfeld, Julie
+AU  - Schonfeld J
+AD  - Engineering Systems Division, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+FAU - Almeida, Eduardo A C
+AU  - Almeida EAC
+AUID- ORCID: 0000-0002-3420-6651
+AD  - Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, 
+      California, United States of America.
+LA  - eng
+PT  - Journal Article
+PT  - Validation Study
+DEP - 20170906
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 63231-63-0 (RNA)
+SB  - IM
+MH  - Animals
+MH  - Escherichia coli/genetics
+MH  - Freeze Drying
+MH  - *Gene Expression Regulation
+MH  - Liver/metabolism
+MH  - Mice
+MH  - Multiplex Polymerase Chain Reaction/*methods
+MH  - RNA/genetics/*isolation & purification
+MH  - Real-Time Polymerase Chain Reaction/*methods
+MH  - Reproducibility of Results
+MH  - *Spacecraft
+MH  - *Weightlessness
+PMC - PMC5587110
+COIS- Competing Interests: NASA provided both the funding and employs the majority of 
+      the authors that conducted this study, which may be perceived as a competing 
+      interest, however, the funding organization within NASA (ISS Program at Jonhson 
+      Space Center) is distinct from the performing organizations (Space Biosciences 
+      and Engineering Systems Divisions at NASA Ames Research Center), and the project 
+      leadership including the corresponding author (EACA) and project Managers (CSR 
+      and JS) are protected from funder influence by academic tenure-like civil service 
+      positions. In addition MB and RD are employed by Claremont Biosolutions and may 
+      benefit in their employment from the publication of their contributions.
+EDAT- 2017/09/07 06:00
+MHDA- 2017/10/17 06:00
+PMCR- 2017/09/06
+CRDT- 2017/09/07 06:00
+PHST- 2017/01/06 00:00 [received]
+PHST- 2017/08/04 00:00 [accepted]
+PHST- 2017/09/07 06:00 [entrez]
+PHST- 2017/09/07 06:00 [pubmed]
+PHST- 2017/10/17 06:00 [medline]
+PHST- 2017/09/06 00:00 [pmc-release]
+AID - PONE-D-17-00722 [pii]
+AID - 10.1371/journal.pone.0183480 [doi]
+PST - epublish
+SO  - PLoS One. 2017 Sep 6;12(9):e0183480. doi: 10.1371/journal.pone.0183480. 
+      eCollection 2017.

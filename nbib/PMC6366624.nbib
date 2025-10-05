@@ -1,0 +1,64 @@
+PMID- 30740592
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 2573-9832 (Electronic)
+IS  - 2573-9832 (Linking)
+VI  - 1
+IP  - 1
+DP  - 2019 Jan
+TI  - A comparison of unamplified and massively multiplexed PCR amplification for 
+      murine antibody repertoire sequencing.
+PG  - 6-17
+AB  - Sequencing antibody repertoires has steadily become cheaper and easier. 
+      Sequencing methods usually rely on some form of amplification, often a massively 
+      multiplexed PCR prior to sequencing. To eliminate potential biases and create a 
+      data set that could be used for other studies, our lab compared unamplified 
+      sequencing results from the splenic heavy-chain repertoire in the mouse to those 
+      processed through two commercial applications. We also compared the use of mRNA 
+      vs total RNA, reverse transcriptase, and primer usage for cDNA synthesis and 
+      submission. The use of mRNA for cDNA synthesis resulted in higher read counts but 
+      reverse transcriptase and primer usage had no statistical effects on read count. 
+      Although most of the amplified data sets contained more antibody reads than the 
+      unamplified data set, we detected more unique V-gene segments in the unamplified 
+      data set. Although unique CDR3 detection was much lower in the unamplified data 
+      set, RNASeq detected 98% of the high frequency CDR3s. We have shown that 
+      unamplified profiling of the antibody repertoire is possible, detects more V-gene 
+      segments, and detects high frequency clones in the repertoire.
+FAU - Rettig, Trisha A
+AU  - Rettig TA
+AD  - Division of Biology, Kansas State University, Manhattan, KS, USA.
+FAU - Pecaut, Michael J
+AU  - Pecaut MJ
+AD  - Division of Radiation Research, Loma Linda University, Loma Linda, CA, USA.
+FAU - Chapes, Stephen K
+AU  - Chapes SK
+AD  - Division of Biology, Kansas State University, Manhattan, KS, USA.
+LA  - eng
+GR  - NNX13AN34G/NASA/NASA/United States
+GR  - NNX15AB45G/NASA/NASA/United States
+GR  - P20 GM103418/GM/NIGMS NIH HHS/United States
+PT  - Journal Article
+DEP - 20180830
+PL  - United States
+TA  - FASEB Bioadv
+JT  - FASEB bioAdvances
+JID - 101733210
+PMC - PMC6366624
+MID - NIHMS987236
+OTO - NOTNLM
+OT  - Heavy Chain
+OT  - High throughput sequencing
+OT  - Immunoglobulin genes
+OT  - Mouse
+OT  - RepSEQ
+EDAT- 2019/02/12 06:00
+MHDA- 2019/02/12 06:01
+PMCR- 2020/01/01
+CRDT- 2019/02/12 06:00
+PHST- 2019/02/12 06:00 [entrez]
+PHST- 2019/02/12 06:00 [pubmed]
+PHST- 2019/02/12 06:01 [medline]
+PHST- 2020/01/01 00:00 [pmc-release]
+PST - ppublish
+SO  - FASEB Bioadv. 2019 Jan;1(1):6-17. Epub 2018 Aug 30.

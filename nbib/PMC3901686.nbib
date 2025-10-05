@@ -1,0 +1,150 @@
+PMID- 24475130
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20150220
+LR  - 20211021
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 9
+IP  - 1
+DP  - 2014
+TI  - Toll mediated infection response is altered by gravity and spaceflight in 
+      Drosophila.
+PG  - e86485
+LID - 10.1371/journal.pone.0086485 [doi]
+LID - e86485
+AB  - Space travel presents unlimited opportunities for exploration and discovery, but 
+      requires better understanding of the biological consequences of long-term 
+      exposure to spaceflight. Immune function in particular is relevant for space 
+      travel. Human immune responses are weakened in space, with increased 
+      vulnerability to opportunistic infections and immune-related conditions. In 
+      addition, microorganisms can become more virulent in space, causing further 
+      challenges to health. To understand these issues better and to contribute to 
+      design of effective countermeasures, we used the Drosophila model of innate 
+      immunity to study immune responses in both hypergravity and spaceflight. Focusing 
+      on infections mediated through the conserved Toll and Imd signaling pathways, we 
+      found that hypergravity improves resistance to Toll-mediated fungal infections 
+      except in a known gravitaxis mutant of the yuri gagarin gene. These results led 
+      to the first spaceflight project on Drosophila immunity, in which flies that 
+      developed to adulthood in microgravity were assessed for immune responses by 
+      transcription profiling on return to Earth. Spaceflight alone altered 
+      transcription, producing activation of the heat shock stress system. Space flies 
+      subsequently infected by fungus failed to activate the Toll pathway. In contrast, 
+      bacterial infection produced normal activation of the Imd pathway. We speculate 
+      on possible linkage between functional Toll signaling and the heat shock 
+      chaperone system. Our major findings are that hypergravity and spaceflight have 
+      opposing effects, and that spaceflight produces stress-related transcriptional 
+      responses and results in a specific inability to mount a Toll-mediated infection 
+      response.
+FAU - Taylor, Katherine
+AU  - Taylor K
+AD  - Department of Molecular and Cellular Biology, University of California Davis, 
+      Davis, California, United States of America.
+FAU - Kleinhesselink, Kurt
+AU  - Kleinhesselink K
+AD  - Department of Molecular and Cellular Biology, University of California Davis, 
+      Davis, California, United States of America.
+FAU - George, Michael D
+AU  - George MD
+AD  - Department of Medical Microbiology and Immunology, University of California 
+      Davis, Davis, California, United States of America.
+FAU - Morgan, Rachel
+AU  - Morgan R
+AD  - Department of Biology, University of Central Florida, Orlando, Florida, United 
+      States of America.
+FAU - Smallwood, Tangi
+AU  - Smallwood T
+AD  - Department of Biology, University of Central Florida, Orlando, Florida, United 
+      States of America.
+FAU - Hammonds, Ann S
+AU  - Hammonds AS
+AD  - Department of Genome Dynamics, Lawrence Berkeley National Laboratory, Berkeley, 
+      California, United States of America.
+FAU - Fuller, Patrick M
+AU  - Fuller PM
+AD  - Department of Neurobiology, Physiology and Behavior, University of California 
+      Davis, Davis, California, United States of America.
+FAU - Saelao, Perot
+AU  - Saelao P
+AD  - Department of Molecular and Cellular Biology, University of California Davis, 
+      Davis, California, United States of America.
+FAU - Alley, Jeff
+AU  - Alley J
+AD  - Laverlam International, Butte, Montana, United States of America.
+FAU - Gibbs, Allen G
+AU  - Gibbs AG
+AD  - School of Life Sciences, University of Nevada, Las Vegas, Nevada, United States 
+      of America.
+FAU - Hoshizaki, Deborah K
+AU  - Hoshizaki DK
+AD  - School of Life Sciences, University of Nevada, Las Vegas, Nevada, United States 
+      of America.
+FAU - von Kalm, Laurence
+AU  - von Kalm L
+AD  - Department of Biology, University of Central Florida, Orlando, Florida, United 
+      States of America.
+FAU - Fuller, Charles A
+AU  - Fuller CA
+AD  - Department of Neurobiology, Physiology and Behavior, University of California 
+      Davis, Davis, California, United States of America.
+FAU - Beckingham, Kathleen M
+AU  - Beckingham KM
+AD  - Department of Biochemistry and Cell Biology, Rice University, Houston, Texas, 
+      United States of America.
+FAU - Kimbrell, Deborah A
+AU  - Kimbrell DA
+AD  - Department of Molecular and Cellular Biology, University of California Davis, 
+      Davis, California, United States of America.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20140124
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Antimicrobial Cationic Peptides)
+RN  - 0 (Drosophila Proteins)
+RN  - 0 (Heat-Shock Proteins)
+RN  - 0 (Toll-Like Receptors)
+RN  - 0 (Yuri protein, Drosophila)
+RN  - 159522-55-1 (DRS protein, Drosophila)
+RN  - 175280-86-1 (Mtk protein, Drosophila)
+SB  - IM
+MH  - Animals
+MH  - Antimicrobial Cationic Peptides/genetics/immunology
+MH  - Botrytis/*immunology
+MH  - Drosophila Proteins/genetics/immunology
+MH  - Drosophila melanogaster/*genetics/immunology/microbiology
+MH  - Escherichia coli/*immunology
+MH  - Gene Expression Regulation
+MH  - Heat-Shock Proteins/genetics/immunology
+MH  - Hypergravity
+MH  - *Immunity, Innate
+MH  - *Immunocompromised Host
+MH  - Male
+MH  - Signal Transduction
+MH  - *Space Flight
+MH  - Toll-Like Receptors/*genetics/immunology
+MH  - Weightlessness
+PMC - PMC3901686
+COIS- Competing Interests: Jeff Alley is employed by a commercial company, Laverlam 
+      International, there are no products, patents, etc. that are connected to the 
+      authors' study. It is just that one of the authors is employed by the company, 
+      and this does not alter the authors' adherence to all the PLOS ONE policies on 
+      sharing data and materials.
+EDAT- 2014/01/30 06:00
+MHDA- 2015/02/24 06:00
+PMCR- 2014/01/24
+CRDT- 2014/01/30 06:00
+PHST- 2013/11/05 00:00 [received]
+PHST- 2013/12/12 00:00 [accepted]
+PHST- 2014/01/30 06:00 [entrez]
+PHST- 2014/01/30 06:00 [pubmed]
+PHST- 2015/02/24 06:00 [medline]
+PHST- 2014/01/24 00:00 [pmc-release]
+AID - PONE-D-13-46447 [pii]
+AID - 10.1371/journal.pone.0086485 [doi]
+PST - epublish
+SO  - PLoS One. 2014 Jan 24;9(1):e86485. doi: 10.1371/journal.pone.0086485. eCollection 
+      2014.

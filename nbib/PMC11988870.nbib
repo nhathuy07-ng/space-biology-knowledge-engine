@@ -1,0 +1,106 @@
+PMID- 40243850
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250417
+LR  - 20250423
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 26
+IP  - 7
+DP  - 2025 Mar 27
+TI  - Microgravity and Cellular Biology: Insights into Cellular Responses and 
+      Implications for Human Health.
+LID - 10.3390/ijms26073058 [doi]
+LID - 3058
+AB  - Microgravity, defined by minimal gravitational forces, represents a unique 
+      environment that profoundly influences biological systems, including human cells. 
+      This review examines the effects of microgravity on biological processes and 
+      their implications for human health. Microgravity significantly impacts the 
+      immune system by disrupting key mechanisms, such as T cell activation, cytokine 
+      production, and macrophage differentiation, leading to increased susceptibility 
+      to infections. In cancer biology, it promotes the formation of spheroids in 
+      cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor 
+      dynamics, providing novel insights for oncology research. Additionally, 
+      microgravity enhances tissue regeneration by modulating critical pathways, 
+      including Hippo and PI3K-Akt, thereby improving stem cell differentiation into 
+      hematopoietic and cardiomyocyte lineages. At the organ level, microgravity 
+      induces notable changes in hepatic metabolism, endothelial function, and bone 
+      mechanotransduction, contributing to lipid dysregulation, vascular remodeling, 
+      and accelerated bone loss. Notably, cardiomyocytes derived from human pluripotent 
+      stem cells and cultured under microgravity exhibit enhanced mitochondrial 
+      biogenesis, improved calcium handling, and advanced structural maturation, 
+      including increased sarcomere length and nuclear eccentricity. These advancements 
+      enable the development of functional cardiomyocytes, presenting promising 
+      therapeutic opportunities for treating cardiac diseases, such as myocardial 
+      infarctions. These findings underscore the dual implications of microgravity for 
+      space medicine and terrestrial health. They highlight its potential to drive 
+      advances in regenerative therapies, oncology, and immunological interventions. 
+      Continued research into the biological effects of microgravity is essential for 
+      protecting astronaut health during prolonged space missions and fostering 
+      biomedical innovations with transformative applications on Earth.
+FAU - Lopez Garzon, Nelson Adolfo
+AU  - Lopez Garzon NA
+AD  - Grupo de Investigacion en Salud (GIS), Departamento de Medicina Interna, 
+      Universidad del Cauca, Popayan 190003, Colombia.
+FAU - Pinzon-Fernandez, Maria Virginia
+AU  - Pinzon-Fernandez MV
+AD  - Grupo de Investigacion en Salud (GIS), Departamento de Medicina Interna, 
+      Universidad del Cauca, Popayan 190003, Colombia.
+FAU - Saavedra T, Jhan S
+AU  - Saavedra T JS
+AD  - Grupo de Investigacion en Salud (GIS), Departamento de Medicina Interna, 
+      Universidad del Cauca, Popayan 190003, Colombia.
+FAU - Nati-Castillo, Humberto A
+AU  - Nati-Castillo HA
+AUID- ORCID: 0000-0003-1890-4983
+AD  - Interinstitutional Internal Medicine Group (GIMI 1), Department of Internal 
+      Medicine, Universidad Libre, Cali 760031, Colombia.
+FAU - Arias-Intriago, Marlon
+AU  - Arias-Intriago M
+AUID- ORCID: 0009-0002-3717-383X
+AD  - One Health Research Group, Universidad de las Americas, Quito 170124, Ecuador.
+FAU - Salazar-Santoliva, Camila
+AU  - Salazar-Santoliva C
+AD  - One Health Research Group, Universidad de las Americas, Quito 170124, Ecuador.
+FAU - Izquierdo-Condoy, Juan S
+AU  - Izquierdo-Condoy JS
+AD  - One Health Research Group, Universidad de las Americas, Quito 170124, Ecuador.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20250327
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Humans
+MH  - *Weightlessness/adverse effects
+MH  - Animals
+MH  - Myocytes, Cardiac/metabolism/cytology
+MH  - Cell Differentiation
+PMC - PMC11988870
+OTO - NOTNLM
+OT  - cancer biology
+OT  - cardiomyocytes
+OT  - human health
+OT  - immune system
+OT  - microgravity
+OT  - tissue effects
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/04/17 12:26
+MHDA- 2025/04/17 12:27
+PMCR- 2025/03/27
+CRDT- 2025/04/17 10:16
+PHST- 2025/02/21 00:00 [received]
+PHST- 2025/03/21 00:00 [revised]
+PHST- 2025/03/25 00:00 [accepted]
+PHST- 2025/04/17 12:27 [medline]
+PHST- 2025/04/17 12:26 [pubmed]
+PHST- 2025/04/17 10:16 [entrez]
+PHST- 2025/03/27 00:00 [pmc-release]
+AID - ijms26073058 [pii]
+AID - ijms-26-03058 [pii]
+AID - 10.3390/ijms26073058 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2025 Mar 27;26(7):3058. doi: 10.3390/ijms26073058.

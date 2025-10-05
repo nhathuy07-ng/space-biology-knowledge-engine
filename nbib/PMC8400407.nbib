@@ -1,0 +1,103 @@
+PMID- 34440593
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20210831
+IS  - 2075-1729 (Print)
+IS  - 2075-1729 (Electronic)
+IS  - 2075-1729 (Linking)
+VI  - 11
+IP  - 8
+DP  - 2021 Aug 19
+TI  - Evaluating Ocular Response in the Retina and Optic Nerve Head after Single and 
+      Fractionated High-Energy Protons.
+LID - 10.3390/life11080849 [doi]
+LID - 849
+AB  - There are serious concerns about possible late radiation damage to ocular tissue 
+      from prolonged space radiation exposure, and occupational and medical procedures. 
+      This study aimed to investigate the effects of whole-body high-energy proton 
+      exposure at a single dose on apoptosis, oxidative stress, and blood-retina 
+      barrier (BRB) integrity in the retina and optic nerve head (ONH) region and to 
+      compare these radiation-induced effects with those produced by fractionated dose. 
+      Six-month-old C57BL/6 male mice were either sham irradiated or received 
+      whole-body high energy proton irradiation at an acute single dose of 0.5 Gy or 12 
+      equal dose fractions for a total dose of 0.5 Gy over twenty-five days. At four 
+      months following irradiation, mice were euthanized and ocular tissues were 
+      collected for histochemical analysis. Significant increases in the number of 
+      apoptotic cells were documented in the mouse retinas and ONHs that received 
+      proton radiation with a single or fractionated dose (p < 0.05). Immunochemical 
+      analysis revealed enhanced immunoreactivity for oxidative biomarker, 
+      4-hydroxynonenal (4-HNE) in the retina and ONH following single or fractionated 
+      protons with more pronounced changes observed with a single dose of 0.5 Gy. BRB 
+      integrity was also evaluated with biomarkers of aquaporin-4 (AQP-4), a water 
+      channel protein, a tight junction (TJ) protein, Zonula occludens-1 (ZO-1), and an 
+      adhesion molecule, the platelet endothelial cell adhesion molecule-1 (PECAM-1). A 
+      significantly increased expression of AQP-4 was observed in the retina following 
+      a single dose exposure compared to controls. There was also a significant 
+      increase in the expression of PECAM-1 and a decrease in the expression of ZO-1 in 
+      the retina. These changes give a strong indication of disturbance to BRB 
+      integrity in the retina. Interestingly, there was very limited immunoreactivity 
+      of AQP-4 and ZO-1 seen in the ONH region, pointing to possible lack of BRB 
+      properties as previously reported. Our data demonstrated that exposure to proton 
+      radiation of 0.5 Gy induced oxidative stress-associated apoptosis in the retina 
+      and ONH, and changes in BRB integrity in the retina. Our study also revealed the 
+      differences in BRB biomarker distribution between these two regions. In response 
+      to radiation insults, the cellular response in the retina and ONH may be 
+      differentially regulated in acute or hyperfractionated dose schedules.
+FAU - Mao, Xiao-Wen
+AU  - Mao XW
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 
+      92350, USA.
+FAU - Stanbouly, Seta
+AU  - Stanbouly S
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 
+      92350, USA.
+FAU - Jones, Tamako
+AU  - Jones T
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 
+      92350, USA.
+FAU - Nelson, Gregory
+AU  - Nelson G
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 
+      92350, USA.
+LA  - eng
+GR  - 80NSSC18K0310/NASA/NASA/United States
+GR  - 80NSSC18K0785/NASA/NASA/United States
+GR  - NNX15AB41G/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20210819
+PL  - Switzerland
+TA  - Life (Basel)
+JT  - Life (Basel, Switzerland)
+JID - 101580444
+PMC - PMC8400407
+OTO - NOTNLM
+OT  - apoptosis
+OT  - blood-retinal barrier
+OT  - fractionation dose
+OT  - mouse retina
+OT  - optic nerve head
+OT  - oxidative stress
+OT  - protons
+OT  - space radiation
+COIS- The authors declare no conflict of interest.
+EDAT- 2021/08/28 06:00
+MHDA- 2021/08/28 06:01
+PMCR- 2021/08/19
+CRDT- 2021/08/27 01:07
+PHST- 2021/06/29 00:00 [received]
+PHST- 2021/08/09 00:00 [revised]
+PHST- 2021/08/16 00:00 [accepted]
+PHST- 2021/08/27 01:07 [entrez]
+PHST- 2021/08/28 06:00 [pubmed]
+PHST- 2021/08/28 06:01 [medline]
+PHST- 2021/08/19 00:00 [pmc-release]
+AID - life11080849 [pii]
+AID - life-11-00849 [pii]
+AID - 10.3390/life11080849 [doi]
+PST - epublish
+SO  - Life (Basel). 2021 Aug 19;11(8):849. doi: 10.3390/life11080849.

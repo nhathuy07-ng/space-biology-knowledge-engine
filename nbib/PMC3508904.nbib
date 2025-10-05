@@ -1,0 +1,89 @@
+PMID- 22874845
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20130423
+LR  - 20211021
+IS  - 1933-6969 (Electronic)
+IS  - 1933-6950 (Print)
+IS  - 1933-6950 (Linking)
+VI  - 6
+IP  - 4
+DP  - 2012 Jul-Aug
+TI  - The dynamics of protein-protein interactions between domains of MscL at the 
+      cytoplasmic-lipid interface.
+PG  - 255-61
+LID - 10.4161/chan.20756 [doi]
+AB  - The bacterial mechanosensitive channel of large conductance, MscL, is one of the 
+      best characterized mechanosensitive channels serving as a paradigm for how 
+      proteins can sense and transduce mechanical forces. The physiological role of 
+      MscL is that of an emergency release valve that opens a large pore upon a sudden 
+      drop in the osmolarity of the environment. A crystal structure of a closed state 
+      of MscL shows it as a homopentamer, with each subunit consisting of two 
+      transmembrane domains (TM). There is consensus that the TM helices move in an 
+      iris like manner tilting in the plane of the membrane while gating. An N-terminal 
+      amphipathic helix that lies along the cytoplasmic membrane (S1), and the portion 
+      of TM2 near the cytoplasmic interface (TM2(ci)), are relatively close in the 
+      crystal structure, yet predicted to be dynamic upon gating. Here we determine how 
+      these two regions interact in the channel complex, and study how these 
+      interactions change as the channel opens. We have screened 143 double-cysteine 
+      mutants of E. coli MscL for their efficiency in disulfide bridging and generated 
+      a map of protein-protein interactions between these two regions. Interesting 
+      candidates have been further studied by patch clamp and show differences in 
+      channel activity under different redox potentials; the results suggest a model 
+      for the dynamics of these two domains during MscL gating.
+FAU - Iscla, Irene
+AU  - Iscla I
+AD  - Department of Physiology, UT Southwestern Medical Center at Dallas, Dallas, TX, 
+      USA.
+FAU - Wray, Robin
+AU  - Wray R
+FAU - Blount, Paul
+AU  - Blount P
+LA  - eng
+GR  - R01 GM061028/GM/NIGMS NIH HHS/United States
+GR  - R03 AI080807/AI/NIAID NIH HHS/United States
+GR  - GM61028/GM/NIGMS NIH HHS/United States
+GR  - AI080807/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20120701
+PL  - United States
+TA  - Channels (Austin)
+JT  - Channels (Austin, Tex.)
+JID - 101321614
+RN  - 0 (Disulfides)
+RN  - 0 (Escherichia coli Proteins)
+RN  - 0 (Ion Channels)
+RN  - 0 (MscL protein, E coli)
+SB  - IM
+MH  - Cell Membrane/chemistry/*metabolism
+MH  - Crystallography, X-Ray
+MH  - Disulfides/chemistry
+MH  - Electrophysiological Phenomena
+MH  - Escherichia coli/metabolism
+MH  - Escherichia coli Proteins/chemistry/genetics/*metabolism
+MH  - Ion Channels/chemistry/genetics/*metabolism
+MH  - Models, Molecular
+MH  - Mutagenesis
+MH  - Oxidation-Reduction
+MH  - Patch-Clamp Techniques
+MH  - Protein Interaction Maps
+MH  - Protein Structure, Secondary
+MH  - Protein Structure, Tertiary
+PMC - PMC3508904
+EDAT- 2012/08/10 06:00
+MHDA- 2013/04/24 06:00
+PMCR- 2013/07/01
+CRDT- 2012/08/10 06:00
+PHST- 2012/08/10 06:00 [entrez]
+PHST- 2012/08/10 06:00 [pubmed]
+PHST- 2013/04/24 06:00 [medline]
+PHST- 2013/07/01 00:00 [pmc-release]
+AID - 20756 [pii]
+AID - 2011CHANNELS0076R [pii]
+AID - 10.4161/chan.20756 [doi]
+PST - ppublish
+SO  - Channels (Austin). 2012 Jul-Aug;6(4):255-61. doi: 10.4161/chan.20756. Epub 2012 
+      Jul 1.

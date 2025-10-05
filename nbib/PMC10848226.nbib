@@ -1,0 +1,118 @@
+PMID- 38365248
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240219
+LR  - 20240219
+IS  - 1751-7370 (Electronic)
+IS  - 1751-7362 (Print)
+IS  - 1751-7362 (Linking)
+VI  - 18
+IP  - 1
+DP  - 2024 Jan 8
+TI  - Biocontrol in built environments to reduce pathogen exposure and infection risk.
+LID - 10.1093/ismejo/wrad024 [doi]
+LID - wrad024
+AB  - The microbiome of the built environment comprises bacterial, archaeal, fungal, 
+      and viral communities associated with human-made structures. Even though most of 
+      these microbes are benign, antibiotic-resistant pathogens can colonize and emerge 
+      indoors, creating infection risk through surface transmission or inhalation. 
+      Several studies have catalogued the microbial composition and ecology in 
+      different built environment types. These have informed in vitro studies that seek 
+      to replicate the physicochemical features that promote pathogenic survival and 
+      transmission, ultimately facilitating the development and validation of 
+      intervention techniques used to reduce pathogen accumulation. Such interventions 
+      include using Bacillus-based cleaning products on surfaces or integrating bacilli 
+      into printable materials. Though this work is in its infancy, early research 
+      suggests the potential to use microbial biocontrol to reduce hospital- and 
+      home-acquired multidrug-resistant infections. Although these techniques hold 
+      promise, there is an urgent need to better understand the microbial ecology of 
+      built environments and to determine how these biocontrol solutions alter species 
+      interactions. This review covers our current understanding of microbial ecology 
+      of the built environment and proposes strategies to translate that knowledge into 
+      effective biocontrol of antibiotic-resistant pathogens.
+CI  - (c) The Author(s) 2024. Published by Oxford University Press on behalf of the 
+      International Society for Microbial Ecology.
+FAU - Gottel, Neil R
+AU  - Gottel NR
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography, University of California San Diego, La Jolla, CA 92037, United 
+      States.
+FAU - Hill, Megan S
+AU  - Hill MS
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography, University of California San Diego, La Jolla, CA 92037, United 
+      States.
+AD  - Department of Pediatrics, School of Medicine, University of California San Diego, 
+      La Jolla, CA 92093, United States.
+FAU - Neal, Maxwell J
+AU  - Neal MJ
+AD  - Department of Bioengineering, University of California San Diego, La Jolla, CA 
+      92093, United States.
+FAU - Allard, Sarah M
+AU  - Allard SM
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography, University of California San Diego, La Jolla, CA 92037, United 
+      States.
+AD  - Department of Pediatrics, School of Medicine, University of California San Diego, 
+      La Jolla, CA 92093, United States.
+FAU - Zengler, Karsten
+AU  - Zengler K
+AD  - Department of Pediatrics, School of Medicine, University of California San Diego, 
+      La Jolla, CA 92093, United States.
+AD  - Department of Bioengineering, University of California San Diego, La Jolla, CA 
+      92093, United States.
+AD  - Center for Microbiome Innovation, University of California San Diego, La Jolla, 
+      CA 92093, United States.
+FAU - Gilbert, Jack A
+AU  - Gilbert JA
+AD  - Center for Marine Biotechnology and Biomedicine, Scripps Institution of 
+      Oceanography, University of California San Diego, La Jolla, CA 92037, United 
+      States.
+AD  - Department of Pediatrics, School of Medicine, University of California San Diego, 
+      La Jolla, CA 92093, United States.
+AD  - Center for Microbiome Innovation, University of California San Diego, La Jolla, 
+      CA 92093, United States.
+LA  - eng
+GR  - UCSD 2223669/NSF ENG-EPSRC EFRI ELiS/
+GR  - 80NSSC19K1604/NASA ROSBIO/
+PT  - Journal Article
+PT  - Review
+PL  - England
+TA  - ISME J
+JT  - The ISME journal
+JID - 101301086
+RN  - 0 (Anti-Bacterial Agents)
+SB  - IM
+MH  - Humans
+MH  - *Microbiota
+MH  - Bacteria/genetics
+MH  - *Bacillus
+MH  - Anti-Bacterial Agents
+MH  - Built Environment
+PMC - PMC10848226
+OTO - NOTNLM
+OT  - AMR
+OT  - antibiotic resistance
+OT  - bacillus
+OT  - biocontrol
+OT  - built environment
+OT  - indoor microbiome
+OT  - metabolic modelling
+OT  - probiotic cleaning
+COIS- The authors declare no conflict of interest.
+EDAT- 2024/02/17 10:43
+MHDA- 2024/02/19 06:42
+PMCR- 2024/01/10
+CRDT- 2024/02/16 20:13
+PHST- 2023/10/09 00:00 [received]
+PHST- 2023/11/27 00:00 [revised]
+PHST- 2023/12/06 00:00 [accepted]
+PHST- 2024/02/19 06:42 [medline]
+PHST- 2024/02/17 10:43 [pubmed]
+PHST- 2024/02/16 20:13 [entrez]
+PHST- 2024/01/10 00:00 [pmc-release]
+AID - 7513102 [pii]
+AID - wrad024 [pii]
+AID - 10.1093/ismejo/wrad024 [doi]
+PST - ppublish
+SO  - ISME J. 2024 Jan 8;18(1):wrad024. doi: 10.1093/ismejo/wrad024.

@@ -1,0 +1,105 @@
+PMID- 30753230
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20191105
+LR  - 20200309
+IS  - 1932-6203 (Electronic)
+IS  - 1932-6203 (Linking)
+VI  - 14
+IP  - 2
+DP  - 2019
+TI  - A combined computational strategy of sequence and structural analysis predicts 
+      the existence of a functional eicosanoid pathway in Drosophila melanogaster.
+PG  - e0211897
+LID - 10.1371/journal.pone.0211897 [doi]
+LID - e0211897
+AB  - This study reports on a putative eicosanoid biosynthesis pathway in Drosophila 
+      melanogaster and challenges the currently held view that mechanistic routes to 
+      synthesize eicosanoid or eicosanoid-like biolipids do not exist in insects, since 
+      to date, putative fly homologs of most mammalian enzymes have not been 
+      identified. Here we use systematic and comprehensive bioinformatics approaches to 
+      identify most of the mammalian eicosanoid synthesis enzymes. Sensitive sequence 
+      analysis techniques identified candidate Drosophila enzymes that share low global 
+      sequence identities with their human counterparts. Twenty Drosophila candidates 
+      were selected based upon (a) sequence identity with human enzymes of the 
+      cyclooxygenase and lipoxygenase branches, (b) similar domain architecture and 
+      structural conservation of the catalytic domain, and (c) presence of potentially 
+      equivalent functional residues. Evaluation of full-length structural models for 
+      these 20 top-scoring Drosophila candidates revealed a surprising degree of 
+      conservation in their overall folds and potential analogs for functional residues 
+      in all 20 enzymes. Although we were unable to identify any suitable candidate for 
+      lipoxygenase enzymes, we report structural homology models of three fly 
+      cyclooxygenases. Our findings predict that the D. melanogaster genome likely 
+      codes for one or more pathways for eicosanoid or eicosanoid-like biolipid 
+      synthesis. Our study suggests that classical and/or novel eicosanoids mediators 
+      must regulate biological functions in insects-predictions that can be tested with 
+      the power of Drosophila genetics. Such experimental analysis of eicosanoid 
+      biology in a simple model organism will have high relevance to human development 
+      and health.
+FAU - Scarpati, Michael
+AU  - Scarpati M
+AD  - Brooklyn College of the City University of New York, Brooklyn, New York, United 
+      States of America.
+AD  - PhD program in Biology, Graduate Center of the City University of New York, New 
+      York, New York, United States of America.
+FAU - Qi, Yan
+AU  - Qi Y
+AD  - Brooklyn College of the City University of New York, Brooklyn, New York, United 
+      States of America.
+AD  - PhD program in Biology, Graduate Center of the City University of New York, New 
+      York, New York, United States of America.
+FAU - Govind, Shubha
+AU  - Govind S
+AD  - PhD program in Biology, Graduate Center of the City University of New York, New 
+      York, New York, United States of America.
+AD  - PhD program in Biochemistry, Graduate Center of the City University of New York, 
+      New York, New York, United States of America.
+AD  - The City College of the City University of New York, New York, New York, United 
+      States of America.
+FAU - Singh, Shaneen
+AU  - Singh S
+AUID- ORCID: 0000-0002-4003-5756
+AD  - Brooklyn College of the City University of New York, Brooklyn, New York, United 
+      States of America.
+AD  - PhD program in Biology, Graduate Center of the City University of New York, New 
+      York, New York, United States of America.
+AD  - PhD program in Biochemistry, Graduate Center of the City University of New York, 
+      New York, New York, United States of America.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20190212
+PL  - United States
+TA  - PLoS One
+JT  - PloS one
+JID - 101285081
+RN  - 0 (Drosophila Proteins)
+RN  - 0 (Eicosanoids)
+RN  - EC 1.14.99.1 (Prostaglandin-Endoperoxide Synthases)
+SB  - IM
+MH  - Animals
+MH  - Drosophila Proteins/*genetics
+MH  - Drosophila melanogaster
+MH  - *Eicosanoids/biosynthesis/genetics
+MH  - *Genome, Insect
+MH  - Humans
+MH  - Prostaglandin-Endoperoxide Synthases/*genetics
+MH  - *Sequence Analysis, DNA
+PMC - PMC6372189
+COIS- The authors have declared that no competing interests exist.
+EDAT- 2019/02/13 06:00
+MHDA- 2019/11/07 06:00
+PMCR- 2019/02/12
+CRDT- 2019/02/13 06:00
+PHST- 2018/07/24 00:00 [received]
+PHST- 2019/01/22 00:00 [accepted]
+PHST- 2019/02/13 06:00 [entrez]
+PHST- 2019/02/13 06:00 [pubmed]
+PHST- 2019/11/07 06:00 [medline]
+PHST- 2019/02/12 00:00 [pmc-release]
+AID - PONE-D-18-21917 [pii]
+AID - 10.1371/journal.pone.0211897 [doi]
+PST - epublish
+SO  - PLoS One. 2019 Feb 12;14(2):e0211897. doi: 10.1371/journal.pone.0211897. 
+      eCollection 2019.

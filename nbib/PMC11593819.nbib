@@ -1,0 +1,123 @@
+PMID- 39596110
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241127
+LR  - 20241130
+IS  - 1422-0067 (Electronic)
+IS  - 1422-0067 (Linking)
+VI  - 25
+IP  - 22
+DP  - 2024 Nov 9
+TI  - Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the 
+      Optic Nerve and Retina.
+LID - 10.3390/ijms252212041 [doi]
+LID - 12041
+AB  - The development of eye pathology is a serious concern for astronauts who spend 
+      time in deep space. Microgravity is a major component of the spaceflight 
+      environment which could have adverse effects on ocular health. The use of 
+      centrifugation to exert forces that partially or fully mimic Earth-level gravity 
+      in space is a possible countermeasure to mitigate the effects of microgravity on 
+      the eye. Therefore, we subjected mice on the International Space Station (ISS) to 
+      microgravity (0 G) or artificial gravity by centrifugation at 0.33 G, 0.67 G, and 
+      1 G, and then performed RNA sequencing (RNA-seq) on optic nerve and retinal 
+      tissue after returning them to Earth alive. We find that the microgravity 
+      environment induces transcriptomic changes in the optic nerve and retina 
+      consistent with an increased oxidative stress load, inflammation, apoptosis, and 
+      lipid metabolic stress. We also find that adding artificial gravity on board the 
+      ISS attenuates the transcriptomic response to microgravity in a dose-dependent 
+      manner. Such attenuation may effectively protect from and mitigate 
+      spaceflight-induced detrimental effects on ocular tissue.
+FAU - Kremsky, Isaac
+AU  - Kremsky I
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+AD  - Center for Genomics, Loma Linda University School of Medicine, Loma Linda, CA 
+      92350, USA.
+FAU - Pergerson, Reyna
+AU  - Pergerson R
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Justinen, Stephen
+AU  - Justinen S
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Stanbouly, Seta
+AU  - Stanbouly S
+AUID- ORCID: 0000-0002-4297-0078
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+FAU - Willey, Jeffrey
+AU  - Willey J
+AD  - Department of Radiation Oncology, Wake Forest University School of Medicine, 
+      Winston-Salem, NC 27101, USA.
+FAU - Fuller, Charles A
+AU  - Fuller CA
+AD  - Department of Neurobiology, Physiology & Behavior, University of California, 
+      Davis, One Shields Avenue, Davis, CA 95616, USA.
+FAU - Takahashi, Satoru
+AU  - Takahashi S
+AUID- ORCID: 0000-0002-8540-7760
+AD  - Laboratory Animal Resource Center in Transborder Medical Research Center, 
+      Department of Anatomy and Embryology, Institute of Medicine, University of 
+      Tsukuba, Tsukuba 305-8575, Ibaraki, Japan.
+FAU - Vitaterna, Martha Hotz
+AU  - Vitaterna MH
+AUID- ORCID: 0000-0001-6243-2093
+AD  - Center for Sleep and Circadian Biology, Department of Neurobiology, Northwestern 
+      University, Evanston, IL 60208, USA.
+FAU - Bouxsein, Mary
+AU  - Bouxsein M
+AD  - Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center, 
+      Department of Orthopedic Surgery, Harvard Medical School, Boston, MA 02215, USA.
+FAU - Mao, Xiaowen
+AU  - Mao X
+AUID- ORCID: 0000-0002-4508-8689
+AD  - Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), 
+      Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.
+LA  - eng
+GR  - 80NSSC18K0310, 80NSSC19K0534, 80NSSC20K1501, 80NSSC20K1519/NASA/NASA/United 
+      States
+GR  - 21YT000361, 22YT000101, 23YT000129/Japan Aerospace Exploration Agency/
+GR  - T32GM144273/NH/NIH HHS/United States
+PT  - Journal Article
+DEP - 20241109
+PL  - Switzerland
+TA  - Int J Mol Sci
+JT  - International journal of molecular sciences
+JID - 101092791
+SB  - IM
+MH  - Animals
+MH  - *Space Flight
+MH  - *Retina/metabolism
+MH  - *Gravity, Altered/adverse effects
+MH  - Mice
+MH  - *Transcriptome
+MH  - *Weightlessness/adverse effects
+MH  - *Optic Nerve/metabolism
+MH  - Oxidative Stress
+MH  - Mice, Inbred C57BL
+MH  - Male
+PMC - PMC11593819
+OTO - NOTNLM
+OT  - RNA-seq
+OT  - artificial gravity
+OT  - optic nerve
+OT  - retina
+OT  - spaceflight associated neuro-ocular syndrome (SANS)
+COIS- The authors declare no conflicts of interest.
+EDAT- 2024/11/27 06:20
+MHDA- 2024/11/27 12:38
+PMCR- 2024/11/09
+CRDT- 2024/11/27 01:21
+PHST- 2024/10/03 00:00 [received]
+PHST- 2024/11/04 00:00 [revised]
+PHST- 2024/11/05 00:00 [accepted]
+PHST- 2024/11/27 12:38 [medline]
+PHST- 2024/11/27 06:20 [pubmed]
+PHST- 2024/11/27 01:21 [entrez]
+PHST- 2024/11/09 00:00 [pmc-release]
+AID - ijms252212041 [pii]
+AID - ijms-25-12041 [pii]
+AID - 10.3390/ijms252212041 [doi]
+PST - epublish
+SO  - Int J Mol Sci. 2024 Nov 9;25(22):12041. doi: 10.3390/ijms252212041.

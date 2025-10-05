@@ -1,0 +1,100 @@
+PMID- 28399805
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20171010
+LR  - 20181113
+IS  - 1471-2229 (Electronic)
+IS  - 1471-2229 (Linking)
+VI  - 17
+IP  - 1
+DP  - 2017 Apr 11
+TI  - TNO1, a TGN-localized SNARE-interacting protein, modulates root skewing in 
+      Arabidopsis thaliana.
+PG  - 73
+LID - 10.1186/s12870-017-1024-4 [doi]
+LID - 73
+AB  - BACKGROUND: The movement of plant roots within the soil is key to their ability 
+      to interact with the environment and maximize anchorage and nutrient acquisition. 
+      Directional growth of roots occurs by a combination of sensing external cues, 
+      hormonal signaling and cytoskeletal changes in the root cells. Roots growing on 
+      slanted, impenetrable growth medium display a characteristic waving and skewing, 
+      and mutants with deviations in these phenotypes assist in identifying genes 
+      required for root movement. Our study identifies a role for a trans-Golgi 
+      network-localized protein in root skewing. RESULTS: We found that Arabidopsis 
+      thaliana TNO1 (TGN-localized SYP41-interacting protein), a putative tethering 
+      factor localized at the trans-Golgi network, affects root skewing. tno1 knockout 
+      mutants display enhanced root skewing and epidermal cell file rotation. Skewing 
+      of tno1 roots increases upon microtubule stabilization, but is insensitive to 
+      microtubule destabilization. Microtubule destabilization leads to severe defects 
+      in cell morphology in tno1 seedlings. Microtubule array orientation is unaffected 
+      in the mutant roots, suggesting that the increase in cell file rotation is 
+      independent of the orientation of microtubule arrays. CONCLUSIONS: We conclude 
+      that TNO1 modulates root skewing in a mechanism that is dependent on microtubules 
+      but is not linked to disruption of the orientation of microtubule arrays. In 
+      addition, TNO1 is required for maintenance of cell morphology in mature regions 
+      of roots and the base of hypocotyls. The TGN-localized SNARE machinery might 
+      therefore be important for appropriate epidermal cell file rotation and cell 
+      expansion during root growth.
+FAU - Roy, Rahul
+AU  - Roy R
+AD  - Department of Genetics, Development and Cell Biology, 1035B Roy J Carver Co-Lab, 
+      1111 WOI Rd, Iowa State University, Ames, IA, 50011, USA.
+AD  - Interdepartmental Genetics Program, Iowa State University, Ames, IA, USA.
+AD  - Current Address: Department of Plant and Microbial Biology, University of 
+      Minnesota, Twin Cities, MN 55108, USA.
+FAU - Bassham, Diane C
+AU  - Bassham DC
+AD  - Department of Genetics, Development and Cell Biology, 1035B Roy J Carver Co-Lab, 
+      1111 WOI Rd, Iowa State University, Ames, IA, 50011, USA. bassham@iastate.edu.
+AD  - Interdepartmental Genetics Program, Iowa State University, Ames, IA, USA. 
+      bassham@iastate.edu.
+AD  - Plant Sciences Institute, Iowa State University, Ames, IA, USA. 
+      bassham@iastate.edu.
+LA  - eng
+PT  - Journal Article
+PT  - Research Support, U.S. Gov't, Non-P.H.S.
+DEP - 20170411
+PL  - England
+TA  - BMC Plant Biol
+JT  - BMC plant biology
+JID - 100967807
+RN  - 0 (Arabidopsis Proteins)
+RN  - 0 (Benzamides)
+RN  - 0 (SNARE Proteins)
+RN  - 0 (TGN-localized SYP41-interacting protein, Arabidopsis)
+RN  - 0 (Vesicular Transport Proteins)
+RN  - 2EZ95375S0 (pronamide)
+SB  - IM
+MH  - Arabidopsis/cytology/drug effects/*physiology
+MH  - Arabidopsis Proteins/genetics/*metabolism
+MH  - Benzamides/pharmacology
+MH  - Microtubules/metabolism
+MH  - Mutation
+MH  - Plant Epidermis/cytology/genetics
+MH  - Plant Roots/cytology/genetics/*growth & development/metabolism
+MH  - Plants, Genetically Modified
+MH  - SNARE Proteins/genetics/metabolism
+MH  - Vesicular Transport Proteins/genetics/*metabolism
+MH  - trans-Golgi Network/metabolism
+PMC - PMC5387210
+OTO - NOTNLM
+OT  - Cell file rotation
+OT  - Microtubules
+OT  - Root movement
+OT  - Tethering factor
+OT  - trans-Golgi network
+EDAT- 2017/04/13 06:00
+MHDA- 2017/10/11 06:00
+PMCR- 2017/04/11
+CRDT- 2017/04/13 06:00
+PHST- 2016/12/14 00:00 [received]
+PHST- 2017/04/05 00:00 [accepted]
+PHST- 2017/04/13 06:00 [entrez]
+PHST- 2017/04/13 06:00 [pubmed]
+PHST- 2017/10/11 06:00 [medline]
+PHST- 2017/04/11 00:00 [pmc-release]
+AID - 10.1186/s12870-017-1024-4 [pii]
+AID - 1024 [pii]
+AID - 10.1186/s12870-017-1024-4 [doi]
+PST - epublish
+SO  - BMC Plant Biol. 2017 Apr 11;17(1):73. doi: 10.1186/s12870-017-1024-4.

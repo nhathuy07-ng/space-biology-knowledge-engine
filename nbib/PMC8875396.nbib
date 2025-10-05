@@ -1,0 +1,123 @@
+PMID- 35205919
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20240824
+IS  - 2309-608X (Electronic)
+IS  - 2309-608X (Linking)
+VI  - 8
+IP  - 2
+DP  - 2022 Feb 8
+TI  - Genomic Characterization of the Titan-like Cell Producing Naganishia tulchinskyi, 
+      the First Novel Eukaryote Isolated from the International Space Station.
+LID - 10.3390/jof8020165 [doi]
+LID - 165
+AB  - Multiple strains of a novel yeast belonging to genus Naganishia were isolated 
+      from environmental surfaces aboard the International Space Station (ISS). These 
+      strains exhibited a phenotype similar to Titan cell (~10 microm diameter) morphology 
+      when grown under a combination of simulated microgravity and 5% CO(2) conditions. 
+      Confocal, scanning, and transmission electron microscopy revealed distinct 
+      morphological differences between the microgravity-grown cells and the standard 
+      Earth gravity-grown cells, including larger cells and thicker cell walls, altered 
+      intracellular morphology, modifications to extracellular fimbriae, budding, and 
+      the shedding of bud scars. Phylogenetic analyses via multi-locus sequence typing 
+      indicated that these ISS strains represented a single species in the genus 
+      Naganishia and were clustered with Naganishia diffluens. The name Naganishia 
+      tulchinskyi is proposed to accommodate these strains, with IF6SW-B1(T) as the 
+      holotype. The gene ontologies were assigned to the cell morphogenesis, 
+      microtubule-based response, and response to UV light, suggesting a variety of 
+      phenotypes that are well suited to respond to microgravity and radiation. Genomic 
+      analyses also indicated that the extracellular region, outer membrane, and cell 
+      wall were among the highest cellular component results, thus implying a set of 
+      genes associated with Titan-like cell plasticity. Finally, the highest molecular 
+      function matches included cytoskeletal motor activity, microtubule motor 
+      activity, and nuclear export signal receptor activity.
+FAU - Bijlani, Swati
+AU  - Bijlani S
+AUID- ORCID: 0000-0002-1846-7878
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA 90089, USA.
+FAU - Parker, Ceth
+AU  - Parker C
+AUID- ORCID: 0000-0002-4328-490X
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA 91109, USA.
+FAU - Singh, Nitin K
+AU  - Singh NK
+AUID- ORCID: 0000-0001-5344-1190
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA 91109, USA.
+FAU - Sierra, Maria A
+AU  - Sierra MA
+AUID- ORCID: 0000-0003-4115-034X
+AD  - Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY 
+      10021, USA.
+AD  - Tri-Institutional Computational Biology & Medicine Program, Weill Cornell 
+      Medicine, New York, NY 10021, USA.
+FAU - Foox, Jonathan
+AU  - Foox J
+AD  - Tri-Institutional Computational Biology & Medicine Program, Weill Cornell 
+      Medicine, New York, NY 10021, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY 10021, USA.
+FAU - Wang, Clay C C
+AU  - Wang CCC
+AD  - Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, 
+      University of Southern California, Los Angeles, CA 90089, USA.
+FAU - Mason, Christopher E
+AU  - Mason CE
+AUID- ORCID: 0000-0002-1850-1642
+AD  - Tri-Institutional Computational Biology & Medicine Program, Weill Cornell 
+      Medicine, New York, NY 10021, USA.
+AD  - The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, 
+      New York, NY 10021, USA.
+FAU - Venkateswaran, Kasthuri
+AU  - Venkateswaran K
+AUID- ORCID: 0000-0002-6742-0873
+AD  - Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, 
+      California Institute of Technology, Pasadena, CA 91109, USA.
+LA  - eng
+GR  - 19-12829-26/NASA/NASA/United States
+PT  - Journal Article
+DEP - 20220208
+PL  - Switzerland
+TA  - J Fungi (Basel)
+JT  - Journal of fungi (Basel, Switzerland)
+JID - 101671827
+PMC - PMC8875396
+OTO - NOTNLM
+OT  - International Space Station
+OT  - Naganisha tulchinskyi
+OT  - Titan-like cells
+OT  - phylogenetic analyses
+OT  - simulated microgravity
+OT  - yeast
+COIS- The author(s) declare that there are no conflict of interest. This manuscript was 
+      prepared as an account of work sponsored by NASA, an agency of the US Government. 
+      The US Government, NASA, California Institute of Technology, Jet Propulsion 
+      Laboratory, and their employees make no warranty, expressed or implied, or assume 
+      any liability or responsibility for the accuracy, completeness, or usefulness of 
+      information, apparatus, product, or process disclosed in this manuscript, or 
+      represents that its use would not infringe upon privately held rights. The use 
+      of, and references to any commercial product, process, or service does not 
+      necessarily constitute or imply endorsement, recommendation, or favoring by the 
+      US Government, NASA, California Institute of Technology, or Jet Propulsion 
+      Laboratory. Views and opinions presented herein by the authors of this manuscript 
+      do not necessarily reflect those of the US Government, NASA, California Institute 
+      of Technology, or Jet Propulsion Laboratory, and shall not be used for 
+      advertisements or product endorsements.
+EDAT- 2022/02/26 06:00
+MHDA- 2022/02/26 06:01
+PMCR- 2022/02/08
+CRDT- 2022/02/25 01:07
+PHST- 2021/12/24 00:00 [received]
+PHST- 2022/01/29 00:00 [revised]
+PHST- 2022/02/04 00:00 [accepted]
+PHST- 2022/02/25 01:07 [entrez]
+PHST- 2022/02/26 06:00 [pubmed]
+PHST- 2022/02/26 06:01 [medline]
+PHST- 2022/02/08 00:00 [pmc-release]
+AID - jof8020165 [pii]
+AID - jof-08-00165 [pii]
+AID - 10.3390/jof8020165 [doi]
+PST - epublish
+SO  - J Fungi (Basel). 2022 Feb 8;8(2):165. doi: 10.3390/jof8020165.
